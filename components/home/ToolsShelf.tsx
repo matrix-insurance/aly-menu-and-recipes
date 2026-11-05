@@ -9,11 +9,11 @@ const icons: Record<KitchenTool["icon"], React.ReactNode> = {
   calendar: <path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h3M8 17h6" />,
 };
 
-export function ToolsShelf({ items }: { items: KitchenTool[] }) {
+export function ToolsShelf({ items, hideHead = false }: { items: KitchenTool[]; hideHead?: boolean }) {
   return (
-    <section className="band" aria-labelledby="tools-title">
+    <section className="band" aria-labelledby={hideHead ? undefined : "tools-title"} aria-label={hideHead ? "Kitchen tools" : undefined}>
       <div className="container">
-        <SectionHead id="tools-title" title="Kitchen tools" intro="Free calculators for the questions that come up mid-recipe." />
+        {!hideHead && <SectionHead id="tools-title" title="Kitchen tools" intro="Free calculators for the questions that come up mid-recipe." link={{ href: "/tools/", label: "All tools" }} />}
         <ul className="tools">
           {items.map((t) => {
             const body = (
@@ -21,7 +21,7 @@ export function ToolsShelf({ items }: { items: KitchenTool[] }) {
                 <svg className="tool__icon" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{icons[t.icon]}</svg>
                 <span className="tool__name">{t.name}</span>
                 <span className="tool__does">{t.does}</span>
-                {!t.live && <span className="tool__soon">Coming soon</span>}
+                <span className="tool__soon">{t.live ? "Open tool" : "Coming soon"}</span>
               </>
             );
             return (
