@@ -1,0 +1,93 @@
+{
+  "slug": "fluffy-buttermilk-pancakes",
+  "title": "Fluffy Buttermilk Pancakes",
+  "seoTitle": "Fluffy Buttermilk Pancakes (Thick, Tender and Easy)",
+  "description": "Tall, tender buttermilk pancakes with golden edges, made from scratch in one bowl in about 25 minutes. Includes tips for perfectly fluffy stacks every time.",
+  "category": "breakfast",
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": ["pancakes", "buttermilk", "breakfast", "brunch", "from scratch"],
+  "datePublished": "2026-11-06",
+  "image": { "src": "fluffy-buttermilk-pancakes/hero.svg", "alt": "Stack of fluffy buttermilk pancakes with butter and maple syrup", "width": 1200, "height": 800 },
+  "pinImage": { "src": "fluffy-buttermilk-pancakes/pin.svg", "alt": "Fluffy Buttermilk Pancakes recipe pin", "width": 1000, "height": 1500 },
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 4,
+  "servingLabel": "servings (about 12 pancakes)",
+  "difficulty": "Easy",
+  "intro": [
+    "These buttermilk pancakes are thick, soft in the middle and lightly crisp at the edges, the kind that soak up maple syrup without turning soggy. They come together in one bowl with pantry staples, and you can have a full stack on the table in about 25 minutes.",
+    "Buttermilk is what makes them special. Its acidity reacts with the baking soda to create lots of tiny bubbles, which gives you that tall, airy texture, and it adds a gentle tang that makes them taste like diner pancakes.",
+    "Below you will find the exact griddle temperature, how to tell when to flip, and the one mixing mistake that makes pancakes flat and rubbery."
+  ],
+  "whyYoullLove": [
+    "Tall and fluffy with crisp golden edges",
+    "Made from scratch in one bowl",
+    "Batter can be mixed the night before",
+    "Freezes well for quick weekday breakfasts"
+  ],
+  "ingredientNotes": [
+    { "title": "Buttermilk", "text": "Real buttermilk gives the best rise and flavor. In a pinch, stir 2 tablespoons of lemon juice or white vinegar into 2 cups of milk and let it sit 5 minutes." },
+    { "title": "Baking powder and baking soda", "text": "Both are needed. Baking soda reacts with the buttermilk, and baking powder adds extra lift. Make sure they are fresh, since old leaveners give flat pancakes." },
+    { "title": "Flour", "text": "Spoon flour into the cup and level it, or weigh it. Packed flour makes thick, dry pancakes." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 2, "unit": "cups", "item": "all-purpose flour", "note": "250 g" },
+        { "amount": 2, "unit": "tbsp", "item": "granulated sugar" },
+        { "amount": 2, "unit": "tsp", "item": "baking powder" },
+        { "amount": 1, "unit": "tsp", "item": "baking soda" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 2, "unit": "cups", "item": "buttermilk", "note": "room temperature if possible" },
+        { "amount": 2, "item": "large eggs" },
+        { "amount": 3, "unit": "tbsp", "item": "unsalted butter", "note": "melted, plus more for the griddle" },
+        { "amount": 1, "unit": "tsp", "item": "vanilla extract" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Mix the dry ingredients", "text": "In a large bowl, whisk together the flour, sugar, baking powder, baking soda and salt." },
+    { "title": "Mix the wet ingredients", "text": "In a separate bowl or large measuring cup, whisk the buttermilk, eggs, melted butter and vanilla until smooth." },
+    { "title": "Combine gently", "text": "Pour the wet ingredients into the dry ingredients and stir with a spatula just until no dry streaks of flour remain. The batter should be thick and lumpy. Do not overmix." },
+    { "title": "Rest the batter", "text": "Let the batter rest for 5 to 10 minutes while the griddle heats. You will see bubbles form, which means the leaveners are working." },
+    { "title": "Heat the griddle", "text": "Heat a griddle or large nonstick skillet over medium heat, or set an electric griddle to 350°F to 375°F (175°C to 190°C). Lightly grease with butter." },
+    { "title": "Cook the pancakes", "text": "Pour about 1/4 cup of batter per pancake. Cook for 2 to 3 minutes, until bubbles appear on the surface and the edges look set and dry. Flip once and cook 1 to 2 minutes more, until golden on the bottom." },
+    { "title": "Keep warm and serve", "text": "Keep finished pancakes on a baking sheet in a 200°F (95°C) oven while you cook the rest. Serve with butter and maple syrup." }
+  ],
+  "tips": [
+    "Lumps in the batter are good. Smooth batter means the gluten is overworked and the pancakes will be tough.",
+    "Test with one small pancake first. If it browns before bubbles form, lower the heat.",
+    "Wipe the griddle with a paper towel between batches so leftover butter does not burn.",
+    "Do not press pancakes with the spatula after flipping. It squeezes out the air."
+  ],
+  "substitutions": [
+    { "swap": "Buttermilk", "with": "2 cups milk plus 2 tbsp lemon juice or white vinegar, rested 5 minutes." },
+    { "swap": "All-purpose flour", "with": "Up to half white whole wheat flour for a heartier pancake." },
+    { "swap": "Butter in the batter", "with": "Neutral oil such as canola or vegetable oil, same amount." }
+  ],
+  "mistakes": [
+    { "mistake": "Overmixing the batter", "fix": "Stir only until the flour disappears. Lumps are fine." },
+    { "mistake": "Griddle too hot", "fix": "Medium heat lets the centers cook before the outside burns." },
+    { "mistake": "Flipping too early", "fix": "Wait until bubbles pop and the edges look dry." },
+    { "mistake": "Expired baking powder", "fix": "Check the date. Fresh baking powder fizzes in hot water." }
+  ],
+  "serveWith": ["Maple syrup and butter", "Fresh berries and whipped cream", "Crispy bacon or breakfast sausage", "Scrambled eggs"],
+  "storage": {
+    "fridge": "Store cooled pancakes in an airtight container for up to 3 days.",
+    "freezer": "Freeze in a single layer on a baking sheet, then move to a freezer bag with parchment between layers for up to 2 months.",
+    "reheat": "Toast frozen pancakes in a toaster, or warm in a 350°F (175°C) oven for 8 to 10 minutes."
+  },
+  "equipment": [
+    { "name": "Electric griddle", "amazon": "electric pancake griddle nonstick", "why": "Even heat lets you cook 8 pancakes at once." },
+    { "name": "Pancake batter dispenser", "amazon": "pancake batter dispenser", "why": "Same size pancakes with no drips." },
+    { "name": "Wide flexible spatula", "amazon": "wide silicone pancake spatula", "why": "Gets fully under the pancake for a clean flip." }
+  ],
+  "nutrition": { "calories": 410, "protein": 13, "carbs": 58, "fat": 14, "saturatedFat": 7, "fiber": 2, "sugar": 13, "sodium": 850 },
+  "faqs": [
+    { "q": "Can I make the batter the night before?", "a": "Yes. Cover and refrigerate it for up to 12 hours. The pancakes will be slightly less tall, so stir in an extra 1/2 teaspoon of baking powder before cooking if you like." },
+    { "q": "Why are my pancakes flat?", "a": "Usually the batter was overmixed, the baking powder or soda is old, or the batter sat too long after mixing at room temperature." },
+    { "q": "What temperature should the griddle be?", "a": "350°F to 375°F (175°C to 190°C) on an electric griddle, or medium heat on the stove." },
+    { "q": "Can I add blueberries or chocolate chips?", "a": "Yes. Pour the batter first, then press a few berries or chips onto each pancake before flipping, so they do not sink or burn." }
+  ]
+}

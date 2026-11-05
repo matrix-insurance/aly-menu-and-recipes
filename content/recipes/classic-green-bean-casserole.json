@@ -1,0 +1,86 @@
+{
+  "slug": "classic-green-bean-casserole",
+  "title": "Classic Green Bean Casserole",
+  "seoTitle": "Classic Green Bean Casserole for Thanksgiving (Make Ahead)",
+  "description": "The classic holiday green bean casserole with creamy mushroom sauce and crispy fried onions. Six simple ingredients, about 10 minutes of prep, and easy to make ahead.",
+  "category": "holiday",
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": ["green bean casserole", "thanksgiving", "holiday side", "christmas", "casserole"],
+  "datePublished": "2026-11-06",
+  "image": { "src": "classic-green-bean-casserole/hero.svg", "alt": "Green bean casserole topped with crispy fried onions in a white baking dish", "width": 1200, "height": 800 },
+  "pinImage": { "src": "classic-green-bean-casserole/pin.svg", "alt": "Classic Green Bean Casserole recipe pin", "width": 1000, "height": 1500 },
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 6,
+  "servingLabel": "servings (about 2/3 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "No Thanksgiving table feels complete without green bean casserole. Tender green beans in a creamy mushroom sauce, topped with a crunchy layer of golden fried onions, it is the side dish everyone goes back for.",
+    "This is the classic, easy version made with condensed cream of mushroom soup. A teaspoon of soy sauce is the small trick that adds savory depth, and saving half the onions for the end keeps the topping extra crispy.",
+    "It takes about 10 minutes to put together and can be assembled a day ahead, which frees up your oven and your time on the big day."
+  ],
+  "whyYoullLove": [
+    "Classic holiday flavor everyone expects",
+    "About 10 minutes of prep",
+    "Can be assembled a day ahead",
+    "Only 6 simple ingredients"
+  ],
+  "ingredientNotes": [
+    { "title": "Green beans", "text": "Canned cut green beans are classic and easiest. For fresh beans, trim 1 1/2 lb, blanch in boiling salted water for 4 to 5 minutes, then drain well." },
+    { "title": "Fried onions", "text": "Use crispy French fried onions from the store. Half go into the casserole and half on top at the end." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 2, "unit": "cans", "item": "cut green beans", "note": "14.5 oz each, well drained (or 1 1/2 lb fresh, blanched)" },
+        { "amount": 1, "unit": "can", "item": "condensed cream of mushroom soup", "note": "10.5 oz" },
+        { "amount": 0.75, "unit": "cup", "item": "milk" },
+        { "amount": 1, "unit": "tsp", "item": "soy sauce" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 1.333, "unit": "cups", "item": "French fried onions", "note": "divided" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Preheat", "text": "Heat the oven to 350°F (175°C). Lightly grease a 1 1/2 quart baking dish." },
+    { "title": "Mix the sauce", "text": "In the baking dish or a bowl, stir together the cream of mushroom soup, milk, soy sauce and pepper until smooth." },
+    { "title": "Add beans and onions", "text": "Stir in the drained green beans and 2/3 cup of the fried onions, and spread evenly in the dish." },
+    { "title": "Bake", "text": "Bake uncovered for 25 minutes, until hot and bubbling." },
+    { "title": "Top and finish", "text": "Stir, then sprinkle the remaining 2/3 cup of fried onions on top. Bake 5 minutes more, until the onions are golden. Serve hot." }
+  ],
+  "tips": [
+    "Drain the green beans very well, or the sauce will be thin.",
+    "Add the top layer of onions only at the end so they stay crispy and do not burn.",
+    "For extra richness, stir in 1/2 cup shredded cheddar or a few slices of crumbled cooked bacon.",
+    "Doubling for a crowd? Use a 9x13 inch dish and bake 30 to 35 minutes before adding the topping."
+  ],
+  "substitutions": [
+    { "swap": "Canned green beans", "with": "Frozen cut green beans, thawed and drained, or fresh blanched beans." },
+    { "swap": "Cream of mushroom soup", "with": "Cream of chicken or cream of celery soup." },
+    { "swap": "Milk", "with": "Half and half for a richer sauce." }
+  ],
+  "mistakes": [
+    { "mistake": "Wet, undrained beans", "fix": "Drain thoroughly so the sauce stays creamy." },
+    { "mistake": "Adding all the onions at the start", "fix": "Save half for the last 5 minutes for crunch." },
+    { "mistake": "Topping too early when making ahead", "fix": "Add the onions just before baking, not the night before." }
+  ],
+  "serveWith": ["Roast turkey", "Mashed potatoes and gravy", "Glazed ham", "Cranberry sauce and stuffing"],
+  "storage": {
+    "fridge": "Assemble without the onion topping, cover and refrigerate up to 1 day ahead. Leftovers keep 3 to 4 days.",
+    "freezer": "Freezing is not recommended; the sauce can separate and the beans soften.",
+    "reheat": "Reheat covered at 350°F (175°C) for 15 to 20 minutes, adding fresh onions on top for the last 5 minutes."
+  },
+  "equipment": [
+    { "name": "Casserole dish with lid", "amazon": "1.5 quart casserole dish with lid", "why": "Bake, carry and serve in the same dish." },
+    { "name": "Insulated casserole carrier", "amazon": "insulated casserole carrier", "why": "Keeps the dish hot when bringing it to a holiday dinner." },
+    { "name": "Green bean trimmer or kitchen shears", "amazon": "kitchen shears heavy duty", "why": "Trims fresh beans faster than a knife." }
+  ],
+  "nutrition": { "calories": 160, "protein": 3, "carbs": 15, "fat": 10, "saturatedFat": 3, "fiber": 3, "sugar": 4, "sodium": 560 },
+  "faqs": [
+    { "q": "Can I make green bean casserole the day before?", "a": "Yes. Mix the beans and sauce in the dish, cover and refrigerate up to 1 day. Bake when ready, adding about 10 minutes, then top with onions for the last 5 minutes." },
+    { "q": "Can I use fresh green beans?", "a": "Yes. Trim 1 1/2 pounds of fresh beans, cook in boiling salted water for 4 to 5 minutes, drain well and use in place of canned." },
+    { "q": "How do I keep the fried onions crispy?", "a": "Add the topping layer only during the last 5 minutes of baking." },
+    { "q": "How many does this serve?", "a": "About 6 servings as a side. Double it in a 9x13 inch dish for 12." }
+  ]
+}

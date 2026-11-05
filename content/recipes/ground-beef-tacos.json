@@ -1,0 +1,103 @@
+{
+  "slug": "ground-beef-tacos",
+  "title": "Easy Ground Beef Tacos",
+  "seoTitle": "Easy Ground Beef Tacos with Homemade Taco Seasoning",
+  "description": "Juicy ground beef tacos made with a quick homemade taco seasoning in one skillet. Better than the packet and ready in about 25 minutes.",
+  "category": "beef",
+  "cuisine": "Mexican-American",
+  "course": "Main Course",
+  "keywords": ["tacos", "ground beef", "taco seasoning", "taco tuesday", "quick dinner"],
+  "datePublished": "2026-11-06",
+  "image": { "src": "ground-beef-tacos/hero.svg", "alt": "Ground beef tacos topped with lettuce, cheddar and tomatoes", "width": 1200, "height": 800 },
+  "pinImage": { "src": "ground-beef-tacos/pin.svg", "alt": "Easy Ground Beef Tacos recipe pin", "width": 1000, "height": 1500 },
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 4,
+  "servingLabel": "servings (2 tacos each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Taco night does not need a seasoning packet. A few spices you probably already have, plus a spoonful of tomato paste, turn a pound of ground beef into a saucy, deeply seasoned filling in about 15 minutes.",
+    "The tomato paste and a splash of broth are the secret. They cling to the meat and make it juicy instead of dry and crumbly, so every bite of taco is full of flavor.",
+    "Set out your favorite toppings and let everyone build their own. Leftover filling is great for nachos, burrito bowls and quesadillas."
+  ],
+  "whyYoullLove": [
+    "Homemade seasoning with no fillers",
+    "One skillet and about 25 minutes",
+    "Kid friendly and easy to customize",
+    "Filling works for nachos and burrito bowls too"
+  ],
+  "ingredientNotes": [
+    { "title": "Ground beef", "text": "85% lean gives the best flavor. If you use 80/20, drain the extra fat before adding the spices." },
+    { "title": "Chili powder", "text": "American chili powder is a mild spice blend, not pure ground chiles. Add the cayenne only if you like heat." }
+  ],
+  "ingredients": [
+    {
+      "title": "Taco meat",
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "ground beef", "note": "85% lean" },
+        { "amount": 1, "item": "small onion", "note": "finely diced" },
+        { "amount": 2, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1, "unit": "tbsp", "item": "chili powder" },
+        { "amount": 1, "unit": "tsp", "item": "ground cumin" },
+        { "amount": 1, "unit": "tsp", "item": "paprika" },
+        { "amount": 0.5, "unit": "tsp", "item": "dried oregano" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 0.25, "unit": "tsp", "item": "cayenne pepper", "note": "optional" },
+        { "amount": 1, "unit": "tbsp", "item": "tomato paste" },
+        { "amount": 0.5, "unit": "cup", "item": "beef broth or water" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "amount": 8, "item": "taco shells or small flour tortillas" },
+        { "amount": 1.5, "unit": "cups", "item": "shredded lettuce" },
+        { "amount": 1, "unit": "cup", "item": "shredded cheddar cheese" },
+        { "amount": 1, "item": "medium tomato", "note": "diced" },
+        { "item": "sour cream, salsa and lime wedges", "note": "as desired" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Brown the beef", "text": "Heat a large skillet over medium-high heat. Add the ground beef and onion and cook, breaking up the meat, for 6 to 8 minutes until the beef is browned with no pink left and the onion is soft. Drain excess fat if needed." },
+    { "title": "Add garlic and spices", "text": "Stir in the garlic, chili powder, cumin, paprika, oregano, salt, pepper and cayenne. Cook for 1 minute until fragrant." },
+    { "title": "Make it saucy", "text": "Stir in the tomato paste, then pour in the broth. Simmer for 3 to 5 minutes, stirring, until the liquid thickens and coats the meat. Taste and adjust salt." },
+    { "title": "Warm the shells", "text": "Warm taco shells in a 350°F (175°C) oven for 5 minutes, or heat tortillas in a dry skillet for 20 to 30 seconds per side." },
+    { "title": "Assemble", "text": "Spoon the beef into the shells and top with lettuce, cheese, tomato, sour cream and salsa. Serve with lime wedges." }
+  ],
+  "tips": [
+    "Let the beef sit undisturbed for a minute or two before stirring so it browns instead of steams.",
+    "Ground beef is safe at 160°F (71°C). Once there is no pink left, it is done.",
+    "Make a big batch of the dry spice mix and store it in a jar. About 2 tablespoons seasons 1 pound of meat.",
+    "Put cheese directly on the hot meat so it melts slightly."
+  ],
+  "substitutions": [
+    { "swap": "Ground beef", "with": "Ground turkey or chicken. Add 1 tbsp oil since they are leaner." },
+    { "swap": "Beef broth", "with": "Water or chicken broth." },
+    { "swap": "Taco shells", "with": "Corn tortillas, lettuce cups or a rice bowl." }
+  ],
+  "mistakes": [
+    { "mistake": "Skipping the liquid", "fix": "Broth and tomato paste keep the meat juicy instead of dry." },
+    { "mistake": "Not draining greasy beef", "fix": "Spoon off extra fat before adding spices so the filling is not oily." },
+    { "mistake": "Cold, stiff shells", "fix": "Warm shells and tortillas so they do not crack." }
+  ],
+  "serveWith": ["Mexican rice", "Refried or black beans", "Guacamole and chips", "Elote style corn"],
+  "storage": {
+    "fridge": "Store the taco meat in an airtight container for up to 3 to 4 days. Keep toppings separate.",
+    "freezer": "Freeze cooled taco meat for up to 3 months.",
+    "reheat": "Reheat in a skillet with a splash of water until hot, or microwave in 30 second bursts, stirring."
+  },
+  "equipment": [
+    { "name": "12-inch cast iron skillet", "amazon": "12 inch cast iron skillet", "why": "Browns ground beef beautifully and lasts forever." },
+    { "name": "Meat chopper tool", "amazon": "meat chopper ground beef masher", "why": "Breaks ground beef into small even crumbles fast." },
+    { "name": "Taco holder stands", "amazon": "taco holder stand", "why": "Keeps hard shells upright while you fill them." }
+  ],
+  "nutrition": { "calories": 480, "protein": 27, "carbs": 25, "fat": 30, "saturatedFat": 12, "fiber": 4, "sugar": 3, "sodium": 640 },
+  "faqs": [
+    { "q": "How much homemade taco seasoning equals one packet?", "a": "About 2 to 2 1/2 tablespoons of the spice blend in this recipe equals one store-bought packet." },
+    { "q": "Do I need to drain the ground beef?", "a": "With 85% lean beef you usually do not. With 80/20 or fattier beef, drain off the extra fat before adding spices." },
+    { "q": "Can I make taco meat ahead?", "a": "Yes. Make it up to 3 days ahead and reheat with a splash of water or broth." },
+    { "q": "How many tacos does 1 pound of beef make?", "a": "About 8 to 10 tacos, depending on how full you fill them." }
+  ]
+}

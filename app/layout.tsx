@@ -4,6 +4,10 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
+import { CookieConsent } from "@/components/CookieConsent";
+
+// Google Consent Mode v2: everything denied until the visitor chooses.
+const consentDefaults = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",functionality_storage:"granted",security_storage:"granted",wait_for_update:500});gtag("set","ads_data_redaction",true);`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -19,10 +23,14 @@ export const viewport: Viewport = { themeColor: "#B5432A", width: "device-width"
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: consentDefaults }} />
+      </head>
       <body>
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <CookieConsent />
         <JsonLd
           data={{
             "@context": "https://schema.org",

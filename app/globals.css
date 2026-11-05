@@ -250,3 +250,25 @@ th { background: var(--alt); font-weight: 700; }
   .header { position: relative; }
   .rbox { scroll-margin-top: 16px; }
 }
+
+/* ============ Legal pages, contact form, consent ============ */
+.legal h2 { font-size: 1.55rem; margin-top: 1.8em; }
+.legal address { font-style: normal; }
+.cform { display: grid; gap: 1rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.4rem; margin-top: 1.5rem; }
+.cform__row { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.cform label { display: flex; flex-direction: column; gap: .35rem; font-weight: 700; }
+.cform input, .cform select, .cform textarea { font: 400 1.1rem var(--sans); color: var(--ink); background: #fff; border: 2px solid #9c8d80; border-radius: 10px; padding: .7rem .8rem; width: 100%; }
+.cform input:focus, .cform select:focus, .cform textarea:focus { border-color: var(--brand); outline: none; box-shadow: 0 0 0 3px rgba(181,67,42,.2); }
+.cform .btn { justify-self: start; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.notice { padding: 1rem 1.2rem; border-radius: 12px; margin: 1rem 0; }
+.notice--ok { background: #e6f2dc; border: 2px solid var(--green); }
+.notice--err { background: #fbe4df; border: 2px solid var(--brand); }
+.consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 100; padding: 12px; }
+.consent__inner { max-width: 1000px; margin: 0 auto; background: var(--surface); border: 2px solid var(--ink); border-radius: 18px; box-shadow: 0 10px 40px rgba(0,0,0,.25); padding: 1.1rem 1.3rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+.consent__inner p { margin: 0; flex: 1 1 380px; font-size: 1.02rem; line-height: 1.55; }
+.consent__btns { display: flex; gap: .6rem; flex-wrap: wrap; }
+.linkbtn { background: none; border: 0; padding: 0; color: #f4ece3; font: inherit; cursor: pointer; text-align: left; }
+.linkbtn:hover { text-decoration: underline; color: #fff; }
+.inline-cookie .linkbtn { color: var(--brand-dark); text-decoration: underline; font-weight: 700; }
+.req { color: var(--brand); }

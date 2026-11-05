@@ -1,0 +1,93 @@
+{
+  "slug": "chewy-chocolate-chip-cookies",
+  "title": "Chewy Chocolate Chip Cookies",
+  "seoTitle": "Chewy Chocolate Chip Cookies (Melted Butter, Soft Centers)",
+  "description": "Soft and chewy chocolate chip cookies with crisp golden edges, made with melted butter and extra brown sugar. Includes gram weights for perfect results.",
+  "category": "desserts",
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": ["chocolate chip cookies", "cookies", "baking", "dessert", "chewy cookies"],
+  "datePublished": "2026-11-06",
+  "image": { "src": "chewy-chocolate-chip-cookies/hero.svg", "alt": "Chewy chocolate chip cookies with melty chocolate on a cooling rack", "width": 1200, "height": 800 },
+  "pinImage": { "src": "chewy-chocolate-chip-cookies/pin.svg", "alt": "Chewy Chocolate Chip Cookies recipe pin", "width": 1000, "height": 1500 },
+  "prepTime": 15,
+  "cookTime": 12,
+  "restTime": 30,
+  "servings": 30,
+  "servingLabel": "cookies",
+  "difficulty": "Easy",
+  "intro": [
+    "These are the chocolate chip cookies with soft, chewy centers, crisp golden edges and puddles of melted chocolate. No mixer needed, just a bowl and a whisk.",
+    "Two things make them chewy: melted butter, which makes a denser dough than creamed butter, and more brown sugar than white, which adds moisture and a light caramel flavor.",
+    "A short 30 minute chill keeps them thick instead of spreading thin. Gram weights are included because baking works best when you measure precisely."
+  ],
+  "whyYoullLove": [
+    "Chewy centers and crisp edges",
+    "No mixer needed",
+    "Dough freezes for fresh cookies anytime",
+    "Gram weights for reliable results"
+  ],
+  "ingredientNotes": [
+    { "title": "Melted butter", "text": "Let it cool for about 5 minutes after melting so it does not scramble the eggs or melt the chocolate." },
+    { "title": "Flour", "text": "Weigh it if you can (280 g). Too much flour makes thick, cakey cookies." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 2.25, "unit": "cups", "item": "all-purpose flour", "note": "280 g" },
+        { "amount": 1, "unit": "tsp", "item": "baking soda" },
+        { "amount": 1, "unit": "tsp", "item": "salt" },
+        { "amount": 1, "unit": "cup", "item": "unsalted butter", "note": "226 g, melted and slightly cooled" },
+        { "amount": 1, "unit": "cup", "item": "packed light brown sugar", "note": "200 g" },
+        { "amount": 0.5, "unit": "cup", "item": "granulated sugar", "note": "100 g" },
+        { "amount": 2, "item": "large eggs", "note": "room temperature" },
+        { "amount": 2, "unit": "tsp", "item": "vanilla extract" },
+        { "amount": 2, "unit": "cups", "item": "semisweet chocolate chips", "note": "340 g" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Mix dry ingredients", "text": "Whisk the flour, baking soda and salt together in a bowl and set aside." },
+    { "title": "Mix butter and sugars", "text": "In a large bowl, whisk the melted butter, brown sugar and granulated sugar for about 1 minute until smooth and glossy." },
+    { "title": "Add eggs and vanilla", "text": "Whisk in the eggs one at a time, then the vanilla, until the mixture looks lighter and creamy." },
+    { "title": "Make the dough", "text": "Add the flour mixture and stir with a spatula just until combined. Fold in the chocolate chips." },
+    { "title": "Chill", "text": "Cover and refrigerate the dough for at least 30 minutes, or up to 3 days for deeper flavor." },
+    { "title": "Bake", "text": "Heat the oven to 350°F (175°C) and line baking sheets with parchment. Scoop 2 tablespoon balls of dough about 2 inches apart. Bake 10 to 12 minutes, until the edges are golden and the centers still look slightly underbaked." },
+    { "title": "Cool", "text": "Let the cookies cool on the baking sheet for 5 minutes, then move them to a wire rack. They firm up as they cool." }
+  ],
+  "tips": [
+    "Pull cookies when the centers still look soft. They finish setting on the hot pan.",
+    "For bakery-style tops, press a few extra chocolate chips onto each ball before baking.",
+    "Bake one sheet at a time in the center of the oven for even browning.",
+    "A pinch of flaky sea salt on top right after baking balances the sweetness."
+  ],
+  "substitutions": [
+    { "swap": "Semisweet chips", "with": "Milk chocolate chips, dark chocolate chunks or a chopped chocolate bar." },
+    { "swap": "Light brown sugar", "with": "Dark brown sugar for a deeper molasses flavor." },
+    { "swap": "2 eggs", "with": "1 egg plus 1 egg yolk for an even chewier cookie." }
+  ],
+  "mistakes": [
+    { "mistake": "Using hot melted butter", "fix": "Cool it 5 minutes so the dough is not greasy." },
+    { "mistake": "Skipping the chill", "fix": "Warm dough spreads into thin, flat cookies." },
+    { "mistake": "Overbaking", "fix": "Take them out while the centers look a little underdone." },
+    { "mistake": "Packing the flour", "fix": "Spoon and level, or weigh 280 g." }
+  ],
+  "serveWith": ["A cold glass of milk", "Vanilla ice cream for cookie sandwiches", "Hot coffee or cocoa"],
+  "storage": {
+    "fridge": "Store baked cookies at room temperature in an airtight container for up to 5 days. Dough keeps in the fridge up to 3 days.",
+    "freezer": "Freeze scooped dough balls for up to 3 months and bake from frozen, adding 1 to 2 minutes. Baked cookies freeze for up to 3 months.",
+    "reheat": "Warm a cookie in the microwave for 8 to 10 seconds for a just-baked feel."
+  },
+  "equipment": [
+    { "name": "Cookie scoop (2 tbsp)", "amazon": "cookie scoop 2 tablespoon", "why": "Same size cookies that bake evenly." },
+    { "name": "Digital kitchen scale", "amazon": "digital kitchen scale grams", "why": "Measuring flour by weight is the best way to avoid cakey cookies." },
+    { "name": "Aluminum baking sheets", "amazon": "aluminum cookie sheet set", "why": "Light colored pans prevent burnt bottoms." }
+  ],
+  "nutrition": { "calories": 180, "protein": 2, "carbs": 24, "fat": 9, "saturatedFat": 5, "fiber": 1, "sugar": 16, "sodium": 130 },
+  "faqs": [
+    { "q": "Why are my chocolate chip cookies flat?", "a": "The butter was too warm, the dough was not chilled, or there was too little flour. Chill the dough and measure flour carefully." },
+    { "q": "Do I have to chill the dough?", "a": "It is strongly recommended. Even 30 minutes helps the cookies stay thick and improves the flavor." },
+    { "q": "How do I make cookies chewier?", "a": "Use more brown sugar than white, melted butter, an extra egg yolk, and slightly underbake them." },
+    { "q": "Can I freeze cookie dough?", "a": "Yes. Freeze scooped balls on a tray, then store in a bag up to 3 months and bake straight from frozen." }
+  ]
+}

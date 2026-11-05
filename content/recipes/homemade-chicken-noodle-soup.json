@@ -1,0 +1,95 @@
+{
+  "slug": "homemade-chicken-noodle-soup",
+  "title": "Homemade Chicken Noodle Soup",
+  "seoTitle": "Homemade Chicken Noodle Soup (One Pot, From Scratch)",
+  "description": "Cozy homemade chicken noodle soup with tender shredded chicken, carrots, celery and egg noodles in a flavorful broth. One pot, about 55 minutes.",
+  "category": "soups-stews",
+  "cuisine": "American",
+  "course": "Soup",
+  "keywords": ["chicken noodle soup", "soup", "comfort food", "one pot", "cold weather"],
+  "datePublished": "2026-11-06",
+  "image": { "src": "homemade-chicken-noodle-soup/hero.svg", "alt": "Bowl of homemade chicken noodle soup with carrots, celery and parsley", "width": 1200, "height": 800 },
+  "pinImage": { "src": "homemade-chicken-noodle-soup/pin.svg", "alt": "Homemade Chicken Noodle Soup recipe pin", "width": 1000, "height": 1500 },
+  "prepTime": 15,
+  "cookTime": 40,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/2 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Nothing beats a bowl of homemade chicken noodle soup on a cold day or when someone at home is feeling under the weather. This version is made in one pot with raw chicken that poaches right in the broth, so the soup gets extra flavor and the chicken stays tender.",
+    "A little thyme, a bay leaf and a squeeze of lemon at the end make the broth taste bright and homemade, even when you start with store-bought stock.",
+    "Read the tips below on cooking the noodles, which is the difference between a great soup and a pot of mushy leftovers."
+  ],
+  "whyYoullLove": [
+    "One pot and simple ingredients",
+    "Chicken poaches in the broth for extra flavor",
+    "Freezer friendly (without the noodles)",
+    "Classic comfort food the whole family likes"
+  ],
+  "ingredientNotes": [
+    { "title": "Chicken", "text": "Boneless thighs give richer flavor and stay juicier. Breasts work too; just pull them as soon as they reach 165°F." },
+    { "title": "Broth", "text": "Use low sodium broth so you can control the salt. Taste at the end and season." },
+    { "title": "Egg noodles", "text": "Wide or extra wide dried egg noodles are classic. They cook in 6 to 8 minutes." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 2, "unit": "tbsp", "item": "butter or olive oil" },
+        { "amount": 1, "item": "medium onion", "note": "diced" },
+        { "amount": 3, "item": "medium carrots", "note": "peeled and sliced" },
+        { "amount": 3, "item": "celery ribs", "note": "sliced" },
+        { "amount": 3, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1, "unit": "tsp", "item": "dried thyme" },
+        { "amount": 1, "item": "bay leaf" },
+        { "amount": 8, "unit": "cups", "item": "low sodium chicken broth" },
+        { "amount": 1.5, "unit": "lb", "item": "boneless skinless chicken thighs or breasts" },
+        { "amount": 3, "unit": "cups", "item": "wide egg noodles", "note": "about 6 oz" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh parsley", "note": "chopped" },
+        { "amount": 1, "unit": "tbsp", "item": "lemon juice" },
+        { "item": "salt and black pepper", "note": "to taste" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Cook the vegetables", "text": "Melt the butter in a large pot or Dutch oven over medium heat. Add the onion, carrots and celery and cook for 6 to 8 minutes, stirring, until the onion is soft. Add the garlic and thyme and cook 1 minute." },
+    { "title": "Add broth and chicken", "text": "Pour in the broth, add the bay leaf and nestle the chicken into the pot. Bring to a boil, then reduce to a gentle simmer." },
+    { "title": "Simmer", "text": "Simmer uncovered for 15 to 20 minutes, until the chicken reaches 165°F (74°C) and the carrots are tender." },
+    { "title": "Shred the chicken", "text": "Move the chicken to a cutting board and shred it with two forks. Remove and discard the bay leaf." },
+    { "title": "Cook the noodles", "text": "Bring the soup back to a boil and add the egg noodles. Cook 6 to 8 minutes, until just tender." },
+    { "title": "Finish", "text": "Return the shredded chicken to the pot. Stir in the parsley and lemon juice. Taste and season with salt and pepper." }
+  ],
+  "tips": [
+    "Simmer gently. A hard boil makes chicken tough and the broth cloudy.",
+    "If you plan to have leftovers, cook the noodles separately and add them to each bowl. They keep absorbing broth in the fridge.",
+    "Add a Parmesan rind while simmering for extra savory depth.",
+    "Short on time? Use 3 to 4 cups of rotisserie chicken and skip the poaching step."
+  ],
+  "substitutions": [
+    { "swap": "Egg noodles", "with": "Rotini, small shells or rice. Gluten-free pasta also works." },
+    { "swap": "Fresh chicken", "with": "Rotisserie chicken, added at the end just to warm through." },
+    { "swap": "Dried thyme", "with": "A few sprigs of fresh thyme or 1/2 tsp poultry seasoning." }
+  ],
+  "mistakes": [
+    { "mistake": "Overcooking the noodles", "fix": "They keep softening in hot broth. Cook just until tender." },
+    { "mistake": "Boiling the chicken hard", "fix": "Keep it at a gentle simmer for tender meat." },
+    { "mistake": "Under-seasoning", "fix": "Low sodium broth needs salt. Taste at the end." }
+  ],
+  "serveWith": ["Crusty bread or dinner rolls", "Grilled cheese sandwiches", "Saltine crackers", "Side salad"],
+  "storage": {
+    "fridge": "Refrigerate in airtight containers for up to 4 days.",
+    "freezer": "Freeze the soup without noodles for up to 3 months. Cook fresh noodles when reheating.",
+    "reheat": "Reheat on the stove over medium heat until steaming. Add a splash of broth if the noodles soaked up the liquid."
+  },
+  "equipment": [
+    { "name": "Enameled cast iron Dutch oven", "amazon": "6 quart enameled cast iron dutch oven", "why": "Holds heat evenly and fits a full batch of soup." },
+    { "name": "Soup ladle", "amazon": "stainless steel soup ladle", "why": "Serves broth, chicken and noodles in one scoop." },
+    { "name": "Freezer soup containers", "amazon": "freezer safe soup containers with lids", "why": "Freeze single portions for easy lunches." }
+  ],
+  "nutrition": { "calories": 290, "protein": 30, "carbs": 22, "fat": 8, "saturatedFat": 3, "fiber": 2, "sugar": 4, "sodium": 820 },
+  "faqs": [
+    { "q": "How do I keep noodles from getting soggy in chicken soup?", "a": "Cook them just until tender, and for leftovers cook and store the noodles separately, adding them to each bowl when serving." },
+    { "q": "Can I make chicken noodle soup in a slow cooker?", "a": "Yes. Add everything except the noodles, parsley and lemon, cook on low 6 to 7 hours or high 3 to 4 hours, shred the chicken, then cook the noodles on high for 15 to 20 minutes." },
+    { "q": "Can I freeze chicken noodle soup?", "a": "Yes, but freeze it without noodles. Noodles turn soft and mushy after thawing." },
+    { "q": "How long does chicken take to cook in soup?", "a": "Boneless chicken takes about 15 to 20 minutes at a gentle simmer to reach 165°F." }
+  ]
+}

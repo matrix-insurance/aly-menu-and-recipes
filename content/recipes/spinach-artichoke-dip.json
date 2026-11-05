@@ -1,0 +1,91 @@
+{
+  "slug": "spinach-artichoke-dip",
+  "title": "Hot Spinach Artichoke Dip",
+  "seoTitle": "Hot Spinach Artichoke Dip (Creamy, Cheesy, Make Ahead)",
+  "description": "Creamy, cheesy baked spinach artichoke dip with mozzarella and Parmesan. An easy party appetizer that can be made ahead and baked until bubbly.",
+  "category": "appetizers-snacks",
+  "cuisine": "American",
+  "course": "Appetizer",
+  "keywords": ["spinach artichoke dip", "dip", "party food", "appetizer", "game day"],
+  "datePublished": "2026-11-06",
+  "image": { "src": "spinach-artichoke-dip/hero.svg", "alt": "Bubbly baked spinach artichoke dip with tortilla chips", "width": 1200, "height": 800 },
+  "pinImage": { "src": "spinach-artichoke-dip/pin.svg", "alt": "Hot Spinach Artichoke Dip recipe pin", "width": 1000, "height": 1500 },
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 10,
+  "servingLabel": "servings (about 1/4 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Spinach artichoke dip is the appetizer that empties first at every party. Warm, creamy and loaded with melted cheese, it is easy to make at home and tastes even better than the restaurant version.",
+    "The most important step is squeezing every bit of water out of the thawed spinach. Wet spinach makes a runny, watery dip, while well-squeezed spinach gives you a thick, scoopable texture.",
+    "You can mix it a day ahead, keep it in the fridge and bake it right before guests arrive."
+  ],
+  "whyYoullLove": [
+    "Creamy, cheesy and crowd pleasing",
+    "Mix ahead and bake when needed",
+    "Uses frozen spinach and canned artichokes",
+    "Great with chips, bread or vegetables"
+  ],
+  "ingredientNotes": [
+    { "title": "Frozen spinach", "text": "Thaw it completely, then squeeze it in a clean kitchen towel until no more water comes out." },
+    { "title": "Artichoke hearts", "text": "Use canned or jarred artichoke hearts in water or brine, not marinated in oil." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 10, "unit": "oz", "item": "frozen chopped spinach", "note": "thawed and squeezed very dry" },
+        { "amount": 14, "unit": "oz", "item": "can artichoke hearts", "note": "drained and chopped" },
+        { "amount": 8, "unit": "oz", "item": "cream cheese", "note": "softened" },
+        { "amount": 0.5, "unit": "cup", "item": "sour cream" },
+        { "amount": 0.25, "unit": "cup", "item": "mayonnaise" },
+        { "amount": 2, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1, "unit": "cup", "item": "shredded mozzarella", "note": "divided" },
+        { "amount": 0.5, "unit": "cup", "item": "grated Parmesan", "note": "divided" },
+        { "amount": 0.25, "unit": "tsp", "item": "red pepper flakes", "note": "optional" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "item": "salt", "note": "to taste" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Preheat", "text": "Heat the oven to 375°F (190°C). Lightly grease a 1 1/2 quart baking dish or a 9 inch pie dish." },
+    { "title": "Mix the base", "text": "In a large bowl, beat or stir the softened cream cheese, sour cream, mayonnaise and garlic until smooth." },
+    { "title": "Add the filling", "text": "Stir in the spinach, artichokes, 3/4 cup of the mozzarella, 1/4 cup of the Parmesan, red pepper flakes and black pepper. Taste and add salt if needed." },
+    { "title": "Top and bake", "text": "Spread the dip in the baking dish and top with the remaining mozzarella and Parmesan. Bake for 20 to 25 minutes, until hot and bubbly around the edges." },
+    { "title": "Brown and serve", "text": "For a golden top, broil for 1 to 2 minutes, watching closely. Let it cool for 5 minutes and serve with chips, toasted baguette or vegetables." }
+  ],
+  "tips": [
+    "Let the cream cheese soften fully at room temperature for a smooth, lump-free dip.",
+    "Chop the artichokes into small pieces so every scoop gets some.",
+    "Serve in a small slow cooker on WARM to keep it hot during a party.",
+    "Taste before adding salt. The cheeses and artichokes are already salty."
+  ],
+  "substitutions": [
+    { "swap": "Frozen spinach", "with": "1 lb fresh spinach, sautéed until wilted, cooled and squeezed dry." },
+    { "swap": "Sour cream", "with": "Plain Greek yogurt." },
+    { "swap": "Mozzarella", "with": "Monterey Jack or white cheddar." }
+  ],
+  "mistakes": [
+    { "mistake": "Not squeezing the spinach", "fix": "Squeeze it in a towel until completely dry, or the dip turns watery." },
+    { "mistake": "Cold cream cheese", "fix": "Soften it first so the dip mixes smooth." },
+    { "mistake": "Overbaking", "fix": "Pull it when bubbly; too long and the oils separate." }
+  ],
+  "serveWith": ["Tortilla chips", "Toasted baguette slices", "Pita chips", "Carrot, celery and bell pepper sticks"],
+  "storage": {
+    "fridge": "Make the unbaked dip up to 2 days ahead and cover. Store baked leftovers for up to 4 days.",
+    "freezer": "Not recommended; the dairy can turn grainy after thawing.",
+    "reheat": "Reheat in a 350°F (175°C) oven for 10 to 15 minutes, or microwave in 30 second bursts, stirring."
+  },
+  "equipment": [
+    { "name": "Small ceramic baking dish", "amazon": "1.5 quart ceramic baking dish", "why": "The right size for a deep, gooey dip." },
+    { "name": "Mini slow cooker", "amazon": "mini slow cooker dip warmer", "why": "Keeps dip warm for hours at parties." },
+    { "name": "Nut milk bag or cheesecloth", "amazon": "nut milk bag reusable", "why": "Squeezes spinach completely dry with less mess." }
+  ],
+  "nutrition": { "calories": 200, "protein": 7, "carbs": 5, "fat": 17, "saturatedFat": 8, "fiber": 1, "sugar": 1, "sodium": 380 },
+  "faqs": [
+    { "q": "Can I make spinach artichoke dip ahead of time?", "a": "Yes. Mix it, spread it in the baking dish, cover and refrigerate up to 2 days. Add about 5 to 10 minutes to the baking time." },
+    { "q": "Can I make it in a slow cooker?", "a": "Yes. Mix everything, add to a small slow cooker and cook on LOW for 2 hours, stirring once or twice, until hot and melted." },
+    { "q": "Why is my spinach dip watery?", "a": "The spinach was not squeezed dry enough, or marinated artichokes in oil were used." },
+    { "q": "What do you dip in spinach artichoke dip?", "a": "Tortilla chips, pita chips, toasted bread, crackers or fresh vegetables." }
+  ]
+}

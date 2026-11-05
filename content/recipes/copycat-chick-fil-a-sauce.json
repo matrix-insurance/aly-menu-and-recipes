@@ -1,0 +1,82 @@
+{
+  "slug": "copycat-chick-fil-a-sauce",
+  "title": "Copycat Chick-fil-A Sauce",
+  "seoTitle": "Copycat Chick-fil-A Sauce (5 Ingredients, 5 Minutes)",
+  "description": "A homemade copycat of the famous honey mustard BBQ dipping sauce, made with 5 ingredients in 5 minutes. Perfect for nuggets, fries and sandwiches.",
+  "category": "copycat-recipes",
+  "extraCategories": ["appetizers-snacks"],
+  "cuisine": "American",
+  "course": "Condiment",
+  "keywords": ["copycat", "chick-fil-a sauce", "dipping sauce", "honey mustard", "nuggets"],
+  "datePublished": "2026-11-06",
+  "image": { "src": "copycat-chick-fil-a-sauce/hero.svg", "alt": "Small bowl of creamy golden dipping sauce with chicken nuggets", "width": 1200, "height": 800 },
+  "pinImage": { "src": "copycat-chick-fil-a-sauce/pin.svg", "alt": "Copycat Chick-fil-A Sauce recipe pin", "width": 1000, "height": 1500 },
+  "prepTime": 5,
+  "cookTime": 0,
+  "restTime": 30,
+  "servings": 6,
+  "servingLabel": "servings (2 tbsp each)",
+  "difficulty": "Easy",
+  "intro": [
+    "That creamy, sweet and smoky dipping sauce is one of the most loved restaurant sauces in America, and you can make a very close version at home with 5 ingredients you probably already have.",
+    "It is basically a honey mustard with a little smoky barbecue sauce stirred in. The mayonnaise makes it creamy, the honey and mustard give it that sweet tang, and the barbecue sauce adds the smoky note that makes it taste just right.",
+    "Note: this is our own homemade copycat version. It is not the official recipe, and this site is not affiliated with or endorsed by Chick-fil-A."
+  ],
+  "whyYoullLove": [
+    "Only 5 ingredients and 5 minutes",
+    "Tastes very close to the restaurant sauce",
+    "Make as much as you want, no little packets",
+    "Great on nuggets, fries, wraps and burgers"
+  ],
+  "ingredientNotes": [
+    { "title": "BBQ sauce", "text": "Use a smoky, sweet style barbecue sauce, not a thin vinegar sauce. The smokiness is what makes it taste right." },
+    { "title": "Mustard", "text": "Plain yellow mustard gives the classic flavor. Dijon makes it sharper." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 0.5, "unit": "cup", "item": "mayonnaise" },
+        { "amount": 2, "unit": "tbsp", "item": "yellow mustard" },
+        { "amount": 2, "unit": "tbsp", "item": "honey" },
+        { "amount": 1, "unit": "tbsp", "item": "smoky barbecue sauce" },
+        { "amount": 1, "unit": "tsp", "item": "lemon juice" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Whisk", "text": "In a small bowl, whisk together the mayonnaise, yellow mustard, honey, barbecue sauce and lemon juice until completely smooth." },
+    { "title": "Taste and adjust", "text": "Taste and adjust: add a little more honey for sweeter, more mustard for tangier, or more barbecue sauce for smokier." },
+    { "title": "Chill", "text": "Cover and refrigerate for at least 30 minutes so the flavors blend and the sauce thickens slightly. Stir before serving." }
+  ],
+  "tips": [
+    "Warm the honey for a few seconds if it is thick, so it mixes in smoothly.",
+    "Make a double batch; it keeps well in the fridge.",
+    "Store it in a squeeze bottle for easy drizzling on sandwiches and wraps."
+  ],
+  "substitutions": [
+    { "swap": "Mayonnaise", "with": "Half plain Greek yogurt for a lighter version." },
+    { "swap": "Honey", "with": "Agave or maple syrup." },
+    { "swap": "Lemon juice", "with": "Apple cider vinegar." }
+  ],
+  "mistakes": [
+    { "mistake": "Using a vinegary BBQ sauce", "fix": "Pick a sweet, smoky style sauce for the right flavor." },
+    { "mistake": "Serving right away", "fix": "Chilling 30 minutes makes it taste smoother and more balanced." }
+  ],
+  "serveWith": ["Crispy chicken nuggets or tenders", "Waffle fries", "Chicken sandwiches and wraps", "Air fryer chicken wings"],
+  "storage": {
+    "fridge": "Store in an airtight jar for up to 1 week, or until the mayonnaise's use-by date if sooner.",
+    "reheat": "Serve cold. Stir before using."
+  },
+  "equipment": [
+    { "name": "Squeeze bottles", "amazon": "condiment squeeze bottles", "why": "Store and drizzle homemade sauces neatly." },
+    { "name": "Mini whisk", "amazon": "mini whisk small", "why": "Perfect for mixing small batches of sauce." },
+    { "name": "Small glass jars with lids", "amazon": "small glass jars with lids 8 oz", "why": "Keeps the sauce fresh in the fridge." }
+  ],
+  "nutrition": { "calories": 160, "protein": 0, "carbs": 8, "fat": 14, "saturatedFat": 2, "fiber": 0, "sugar": 7, "sodium": 210 },
+  "faqs": [
+    { "q": "What is Chick-fil-A sauce made of?", "a": "The restaurant does not publish its recipe, but it tastes like a creamy blend of honey mustard and smoky barbecue sauce, which is what this copycat uses." },
+    { "q": "How long does homemade Chick-fil-A sauce last?", "a": "About 1 week in an airtight container in the fridge." },
+    { "q": "Can I make it without mayonnaise?", "a": "You can replace some or all of the mayo with plain Greek yogurt, though it will be tangier and less rich." },
+    { "q": "Is this the official recipe?", "a": "No. It is our own homemade copycat inspired by the restaurant sauce, and we are not affiliated with the brand." }
+  ]
+}

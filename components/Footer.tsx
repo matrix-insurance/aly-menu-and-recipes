@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { LogoMark } from "./Logo";
 import { categories } from "@/lib/categories";
-import { site } from "@/lib/site";
+import { site, legalLinks } from "@/lib/site";
+import { CookieSettingsLink } from "./CookieConsent";
 
 export function Footer() {
   return (
@@ -25,6 +26,15 @@ export function Footer() {
             <li><Link href="/about/">About Aly</Link></li>
             <li><Link href="/recipes/">All Recipes</Link></li>
             <li><Link href="/categories/">All Categories</Link></li>
+          </ul>
+        </div>
+        <div>
+          <h2 className="footer__h">Legal</h2>
+          <ul>
+            {legalLinks.map((l) => (
+              <li key={l.href}><Link href={l.href}>{l.label}</Link></li>
+            ))}
+            <li><CookieSettingsLink /></li>
           </ul>
         </div>
       </div>
