@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import "@fontsource/gloock/400.css";
 import "@fontsource-variable/instrument-sans/index.css";
 import "./globals.css";
@@ -18,6 +19,7 @@ export const metadata: Metadata = {
   openGraph: { siteName: site.name, locale: site.locale, type: "website" },
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },
+  verification: { google: site.gscVerification },
 };
 
 export const viewport: Viewport = { themeColor: "#FBF7F0", width: "device-width", initialScale: 1 };
@@ -33,6 +35,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <Footer />
         <CookieConsent />
+        {/* Google Analytics 4. Consent Mode defaults (in <head>) run first, so no analytics cookies are set until the visitor accepts. */}
+        <Script src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`} strategy="afterInteractive" />
+        <Script id="ga4-config" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '${site.ga4Id}');`}
+        </Script>
         <JsonLd
           data={{
             "@context": "https://schema.org",

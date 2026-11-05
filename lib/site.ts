@@ -19,6 +19,9 @@ export const site = {
     process.env.NEXT_PUBLIC_FORM_ENDPOINT || "https://formsubmit.co/ajax/jb.fapl1988@gmail.com",
   mailingAddress: "7246 Washington Ave S, Eden Prairie, MN 55344, USA",
   legalUpdated: "November 6, 2026",
+  // Head codes, all in one place.
+  gscVerification: "J8B9aCr6gOcUb-2etsX_Zgv272ceOJHNQ0Ulgv-Yhdk",
+  ga4Id: "G-8XX48NKMW9",
 };
 
 export const legalLinks = [
