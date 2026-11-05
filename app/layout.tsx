@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   openGraph: { siteName: site.name, locale: site.locale, type: "website" },
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },
-  verification: { google: site.gscVerification },
+  verification: { google: site.gscVerification, ...(site.pinterestVerify ? { other: { "p:domain_verify": site.pinterestVerify } } : {}) },
 };
 
 export const viewport: Viewport = { themeColor: "#FBF7F0", width: "device-width", initialScale: 1 };

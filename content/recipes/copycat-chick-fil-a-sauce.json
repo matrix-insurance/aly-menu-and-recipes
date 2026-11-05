@@ -23,7 +23,8 @@
     "width": 1200,
     "height": 800,
     "credit": "Pexels photo 11502373",
-    "creditUrl": "https://www.pexels.com/photo/11502373/"
+    "creditUrl": "https://www.pexels.com/photo/11502373/",
+    "focusY": 0.82
   },
   "prepTime": 5,
   "cookTime": 0,

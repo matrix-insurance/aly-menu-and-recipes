@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import fs from "node:fs";
+import path from "node:path";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getAllRecipes, getRecipe, getRelated, fmtMinutes, img, cardImg, totalTime } from "@/lib/recipes";
@@ -46,7 +48,8 @@ export default async function RecipePage({ params }: Props) {
   if (!r) notFound();
   const cat = getCategory(r.category);
   const url = `${site.url}/recipe/${r.slug}/`;
-  const pin = r.pinImage ?? r.image;
+  const pinFile = `/pins/${r.slug}-1.jpg`;
+  const pin = fs.existsSync(path.join(process.cwd(), "public", pinFile)) ? { src: pinFile, alt: r.title } : (r.pinImage ?? r.image);
   const related = getRelated(r);
 
   return (
