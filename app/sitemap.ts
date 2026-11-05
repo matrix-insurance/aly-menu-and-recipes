@@ -1,0 +1,16 @@
+import type { MetadataRoute } from "next";
+import { site } from "@/lib/site";
+import { categories } from "@/lib/categories";
+import { getAllRecipes } from "@/lib/recipes";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const u = (p: string) => `${site.url}${p}`;
+  return [
+    { url: u("/"), changeFrequency: "daily", priority: 1 },
+    { url: u("/recipes/"), changeFrequency: "daily", priority: 0.9 },
+    { url: u("/categories/"), changeFrequency: "weekly", priority: 0.8 },
+    { url: u("/about/"), changeFrequency: "yearly", priority: 0.3 },
+    ...categories.map((c) => ({ url: u(`/category/${c.slug}/`), changeFrequency: "daily" as const, priority: 0.8 })),
+    ...getAllRecipes().map((r) => ({ url: u(`/recipe/${r.slug}/`), lastModified: r.dateModified ?? r.datePublished, priority: 0.7 })),
+  ];
+}

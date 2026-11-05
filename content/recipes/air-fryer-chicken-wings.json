@@ -1,0 +1,168 @@
+{
+  "slug": "air-fryer-chicken-wings",
+  "title": "Crispy Air Fryer Chicken Wings",
+  "seoTitle": "Crispy Air Fryer Chicken Wings (Extra Crunchy, No Oil Needed)",
+  "description": "Extra crispy air fryer chicken wings with a simple dry rub and a little baking powder for crackly skin. Ready in about 35 minutes, no deep frying.",
+  "category": "air-fryer",
+  "extraCategories": ["chicken", "appetizers-snacks"],
+  "cuisine": "American",
+  "course": "Appetizer",
+  "keywords": ["air fryer", "chicken wings", "game day", "crispy wings", "buffalo wings"],
+  "datePublished": "2026-11-05",
+  "image": {
+    "src": "air-fryer-chicken-wings/hero.svg",
+    "alt": "Golden crispy air fryer chicken wings on a white plate with celery and ranch",
+    "width": 1200,
+    "height": 800
+  },
+  "pinImage": {
+    "src": "air-fryer-chicken-wings/pin.svg",
+    "alt": "Crispy Air Fryer Chicken Wings recipe pin",
+    "width": 1000,
+    "height": 1500
+  },
+  "prepTime": 10,
+  "cookTime": 28,
+  "servings": 4,
+  "servingLabel": "servings (about 6 wings each)",
+  "difficulty": "Easy",
+  "intro": [
+    "These air fryer chicken wings come out with skin so crispy you can hear it when you bite in, and the meat stays juicy all the way to the bone. No deep fryer, no pot of oil, and no greasy stove to clean afterward.",
+    "The trick is a small amount of baking powder in the dry rub. It raises the pH of the skin, which helps it brown faster and dry out into that crackly, bubbly texture you get from a good wing spot. Pair that with a two-stage cook (lower heat first, then a short blast of high heat) and the wings render their fat before the outside crisps.",
+    "Toss them in buffalo sauce, honey garlic, or serve them dry with ranch. Below you will find the exact times, the mistakes that make wings soggy, and how to reheat leftovers so they stay crunchy."
+  ],
+  "whyYoullLove": [
+    "Restaurant-level crunch with no frying oil",
+    "Only 6 pantry ingredients for the rub",
+    "Works with fresh or thawed frozen wings",
+    "Easy to double for game day in batches"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken wings",
+      "text": "Buy party wings (already split into flats and drumettes) to save time. If you buy whole wings, cut through the joints and save the tips for stock."
+    },
+    {
+      "title": "Baking powder",
+      "text": "Use baking powder, not baking soda. Baking soda tastes soapy at this amount. Aluminum-free baking powder avoids any metallic aftertaste."
+    },
+    {
+      "title": "Smoked paprika",
+      "text": "Adds color and a mild smoky flavor. Regular sweet paprika works too."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Wings",
+      "items": [
+        { "amount": 2, "unit": "lb", "item": "chicken wings", "note": "split into flats and drumettes, patted very dry" },
+        { "amount": 1, "unit": "tbsp", "item": "aluminum-free baking powder" },
+        { "amount": 1, "unit": "tsp", "item": "kosher salt" },
+        { "amount": 1, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 1, "unit": "tsp", "item": "smoked paprika" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
+        { "item": "cooking spray", "note": "for the basket" }
+      ]
+    },
+    {
+      "title": "Buffalo sauce (optional)",
+      "items": [
+        { "amount": 0.333, "unit": "cup", "item": "hot sauce", "note": "such as Frank's RedHot" },
+        { "amount": 3, "unit": "tbsp", "item": "unsalted butter", "note": "melted" },
+        { "amount": 1, "unit": "tsp", "item": "honey", "note": "optional, to round out the heat" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Dry the wings",
+      "text": "Pat the wings very dry with paper towels on all sides. Moisture is the number one reason wings turn out soft, so take an extra minute here."
+    },
+    {
+      "title": "Season",
+      "text": "In a large bowl, mix the baking powder, salt, garlic powder, smoked paprika and pepper. Add the wings and toss until every piece has a thin, even coating with no clumps of powder."
+    },
+    {
+      "title": "Arrange in the basket",
+      "text": "Lightly spray the air fryer basket. Lay the wings in a single layer with a little space between them, skin side up. Cook in two batches if needed; crowded wings steam instead of crisp."
+    },
+    {
+      "title": "First cook at 380°F",
+      "text": "Air fry at 380°F (193°C) for 20 to 22 minutes, flipping the wings with tongs halfway through. This lower heat renders the fat under the skin."
+    },
+    {
+      "title": "Crisp at 400°F",
+      "text": "Increase the heat to 400°F (204°C) and cook 5 to 6 minutes more, until the skin is deep golden and crackly and the thickest wing reads at least 165°F (74°C) on an instant-read thermometer. Many cooks prefer 175°F to 185°F for wings, since the meat gets more tender."
+    },
+    {
+      "title": "Sauce and serve",
+      "text": "While the wings cook, whisk the hot sauce, melted butter and honey in a large bowl. Toss the hot wings in the sauce right before serving, or serve the sauce on the side to keep them extra crunchy."
+    }
+  ],
+  "tips": [
+    "For the crispiest skin, season the wings and leave them uncovered on a rack in the fridge for 1 to 8 hours before cooking. The skin dries out even more.",
+    "Air fryers vary. Check the first batch 3 minutes early, then adjust times for the next batches.",
+    "Second batches cook a little faster because the air fryer is already hot.",
+    "Toss in sauce at the last moment. Wings sitting in sauce for 10 minutes or more lose their crunch."
+  ],
+  "substitutions": [
+    { "swap": "Baking powder", "with": "Cornstarch (same amount) gives crisp skin too, though slightly less bubbly." },
+    { "swap": "Smoked paprika", "with": "Sweet paprika or chili powder." },
+    { "swap": "Buffalo sauce", "with": "Barbecue sauce, honey garlic sauce, or lemon pepper seasoning." }
+  ],
+  "mistakes": [
+    { "mistake": "Skipping the drying step", "fix": "Wet skin steams. Always pat wings dry before seasoning." },
+    { "mistake": "Overcrowding the basket", "fix": "Leave space for air to move around each wing and cook in batches." },
+    { "mistake": "Using baking soda", "fix": "Baking soda gives a bitter, soapy taste. Use baking powder." },
+    { "mistake": "Saucing too early", "fix": "Toss right before serving or serve sauce on the side." }
+  ],
+  "serveWith": [
+    "Celery and carrot sticks",
+    "Ranch or blue cheese dressing",
+    "Air fryer French fries",
+    "Coleslaw"
+  ],
+  "storage": {
+    "fridge": "Store cooled wings in an airtight container for up to 3 to 4 days. Keep unsauced wings separate from sauce if possible.",
+    "freezer": "Freeze unsauced cooked wings in a single layer, then move to a freezer bag for up to 3 months.",
+    "reheat": "Reheat in the air fryer at 375°F (190°C) for 4 to 6 minutes until hot and crisp again. Avoid the microwave, which makes the skin rubbery."
+  },
+  "equipment": [
+    { "name": "Basket air fryer (5 quart or larger)", "amazon": "5 quart basket air fryer", "why": "A larger basket fits 1 pound of wings in a single layer." },
+    { "name": "Instant-read meat thermometer", "amazon": "instant read meat thermometer", "why": "The only reliable way to know wings are done." },
+    { "name": "Locking kitchen tongs", "amazon": "locking kitchen tongs silicone tips", "why": "Flip wings without scratching the nonstick basket." },
+    { "name": "Air fryer parchment liners", "amazon": "perforated air fryer parchment liners", "why": "Easier cleanup with sticky sauces." }
+  ],
+  "nutrition": {
+    "calories": 390,
+    "protein": 34,
+    "carbs": 2,
+    "fat": 27,
+    "saturatedFat": 8,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 690
+  },
+  "faqs": [
+    {
+      "q": "Do I need to preheat the air fryer for chicken wings?",
+      "a": "It is not required, but preheating for 3 minutes gives slightly crispier results and more accurate cooking times. If you skip it, add 1 to 2 minutes to the first stage."
+    },
+    {
+      "q": "Can I cook frozen chicken wings in the air fryer?",
+      "a": "Yes. Cook frozen wings at 380°F for about 10 minutes to thaw, pat them dry, season, then follow the recipe from step 4. Total time will be about 10 minutes longer."
+    },
+    {
+      "q": "Why are my air fryer wings not crispy?",
+      "a": "The usual causes are wet skin, an overcrowded basket, or skipping the final high heat stage. Dry the wings well, cook in a single layer and finish at 400°F."
+    },
+    {
+      "q": "How do I know when the wings are done?",
+      "a": "Use an instant-read thermometer in the thickest part without touching bone. Wings are safe at 165°F (74°C), and many cooks take them to 175°F to 185°F for more tender meat."
+    },
+    {
+      "q": "How many wings are in 2 pounds?",
+      "a": "About 20 to 24 pieces of split wings, depending on size. That serves 4 as a main or 6 to 8 as an appetizer."
+    }
+  ]
+}

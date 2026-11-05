@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><radialGradient id="g" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#F6D7B5"/><stop offset="1" stop-color="#D98C5F"/></radialGradient></defs>
+<rect width="100%" height="100%" fill="url(#g)"/>
+<circle cx="600" cy="360" r="240" fill="#FFF8EF" opacity=".95"/>
+<circle cx="600" cy="360" r="171" fill="none" stroke="#E9B98F" stroke-width="6"/>
+<g fill="#B5432A" opacity=".85">
+<ellipse cx="560" cy="350" rx="44" ry="26" transform="rotate(-25 560 350)"/>
+<ellipse cx="638" cy="366" rx="40" ry="24" transform="rotate(30 638 366)"/>
+<ellipse cx="600" cy="400" rx="38" ry="22"/>
+</g>
+<text x="50%" y="656" text-anchor="middle" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#2A211C">Crispy Air Fryer Chicken Wings</text>
+<text x="50%" y="724" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2A211C" letter-spacing="2">ALYMENUANDRECIPES.COM</text>
+</svg>
