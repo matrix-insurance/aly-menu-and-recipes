@@ -11,7 +11,7 @@ const icons: Record<KitchenTool["icon"], React.ReactNode> = {
 
 export function ToolsShelf({ items, hideHead = false }: { items: KitchenTool[]; hideHead?: boolean }) {
   return (
-    <section className="band" aria-labelledby={hideHead ? undefined : "tools-title"} aria-label={hideHead ? "Kitchen tools" : undefined}>
+    <section className="band band--crust" aria-labelledby={hideHead ? undefined : "tools-title"} aria-label={hideHead ? "Kitchen tools" : undefined}>
       <div className="container">
         {!hideHead && <SectionHead id="tools-title" title="Kitchen tools" intro="Free calculators for the questions that come up mid-recipe." link={{ href: "/tools/", label: "All tools" }} />}
         <ul className="tools">

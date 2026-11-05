@@ -8,6 +8,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RecipeGrid } from "@/components/RecipeCard";
 import { Ingredients } from "@/components/recipe/Ingredients";
 import { PrintButton } from "@/components/recipe/PrintButton";
+import { ReadAloud } from "@/components/recipe/ReadAloud";
 import { PinButton } from "@/components/recipe/PinButton";
 import { Nutrition } from "@/components/recipe/Nutrition";
 import { Equipment } from "@/components/recipe/Equipment";
@@ -157,6 +158,7 @@ export default async function RecipePage({ params }: Props) {
               <p>{r.description}</p>
               <div className="rbox__btns">
                 <PrintButton />
+                <ReadAloud targetId="recipe-card" />
                 <PinButton url={url} media={`${site.url}${img(pin.src)}`} description={`${r.title}. ${r.description}`} />
               </div>
             </div>

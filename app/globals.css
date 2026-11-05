@@ -490,3 +490,50 @@ th { background: var(--crust); font-weight: 700; }
   .toolpage__head, .toolpage__body, .toolpage__faq, .planner__days, .planner__btns, .crumbs { display: none !important; }
   .planner { border: 0; outline: 0; padding: 0; display: block; }
 }
+
+/* =========================================================
+   Contrast and readability pass (Nov 2026)
+   Dark header, alternating section colors, larger text.
+   ========================================================= */
+body { font-size: 1.25rem; line-height: 1.7; }            /* 20px body text */
+.small, .meta, .kicker, .rcard__meta, .rcard__cat, .crumbs ol, .byline,
+.plate__count, .mtile__status, .tool__soon, .news__fine, .recipe__credit { font-size: 1.02rem; }
+.lead, .shead__intro, .hero__lead { font-size: 1.32rem; }
+.chip { font-size: 1.05rem; }
+.tile__title { font-size: 1.42rem; }
+.rcard__title { font-size: 1.5rem; }
+.mtile__items, .tool__does, .catcard__short { font-size: 1.08rem; }
+.footer { font-size: 1.1rem; }
+
+/* Header: charcoal bar with cream text */
+.header { background: var(--ink); border-bottom: 4px solid var(--apricot); }
+.header .logo, .header .logo__name { color: #fbf7f0; }
+.header .logo__sub { color: #f6c39c; }
+.nav a { color: #fbf7f0; font-size: 1.12rem; padding: .55rem 1rem; }
+.nav a:hover, .nav a:focus-visible { background: rgba(251, 247, 240, .14); color: #fff; }
+.nav a[aria-current="page"] { background: var(--apricot); color: var(--ink); }
+.header .search input { background: #fbf7f0; border-color: transparent; }
+.header .search input:focus { border-color: var(--apricot); box-shadow: 0 0 0 3px rgba(238, 143, 78, .45); }
+.header :focus-visible { outline-color: var(--apricot); }
+.mnav summary span { background: #fbf7f0; }
+.mnav__panel { background: var(--ink); border-color: #4a463f; }
+.mnav a { color: #fbf7f0; font-size: 1.15rem; }
+.mnav a:hover { background: rgba(251, 247, 240, .12); }
+
+/* Section bands alternate so the page has rhythm */
+.band--sage { background: var(--sage-soft); }
+.band--crust .mtile, .band--crust .tool { background: var(--card); }
+.band--crust .tool { border: 1px solid var(--line); }
+.band--sage .rank li, .band--sage .rank li:first-child { border-color: #b9c4a8; }
+
+/* Text-to-speech button */
+.tts {
+  position: absolute; z-index: 120; transform: translateX(-50%);
+  display: inline-flex; align-items: center; gap: .45rem;
+  padding: .55rem 1.1rem; min-height: 46px; border-radius: 999px;
+  background: var(--ink); color: #fbf7f0; border: 2px solid var(--apricot);
+  font: 600 1.05rem var(--sans); cursor: pointer; box-shadow: 0 8px 24px rgba(43, 42, 39, .28);
+}
+.tts:hover { background: #000; }
+.tts.is-on { background: var(--apricot); color: var(--ink); border-color: var(--ink); }
+@media print { .tts { display: none !important; } }

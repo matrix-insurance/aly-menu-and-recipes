@@ -5,7 +5,7 @@ import { cardImg, fmtMinutes, totalTime } from "@/lib/recipes";
 /** Recipes ranked by total time: a real order, so numbering is meaningful. */
 export function Shortlist({ items }: { items: Recipe[] }) {
   return (
-    <section className="band band--crust" aria-labelledby="quick-title">
+    <section className="band band--sage" aria-labelledby="quick-title">
       <div className="container shortlist">
         <div className="shortlist__intro">
           <h2 id="quick-title" className="shead__title">Dinner in 30 minutes or less</h2>

@@ -9,7 +9,7 @@ export function Footer() {
     <footer className="footer">
       <div className="container footer__grid">
         <div>
-          <div className="footer__brand"><LogoMark size={40} /> <strong>{site.name}</strong></div>
+          <div className="footer__brand"><LogoMark size={44} onDark /> <strong>{site.name}</strong></div>
           <p>{site.tagline}</p>
         </div>
         <div>

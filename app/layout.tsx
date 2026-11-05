@@ -8,6 +8,7 @@ import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
 import { CookieConsent } from "@/components/CookieConsent";
+import { SelectToSpeak } from "@/components/SelectToSpeak";
 
 // Google Consent Mode v2: everything denied until the visitor chooses.
 const consentDefaults = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",functionality_storage:"granted",security_storage:"granted",wait_for_update:500});gtag("set","ads_data_redaction",true);`;
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <Footer />
         <CookieConsent />
+        <SelectToSpeak />
         {/* Google Analytics 4. Consent Mode defaults (in <head>) run first, so no analytics cookies are set until the visitor accepts. */}
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`} strategy="afterInteractive" />
         <Script id="ga4-config" strategy="afterInteractive">

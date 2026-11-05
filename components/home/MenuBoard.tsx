@@ -23,7 +23,7 @@ function MenuTile({ r }: { r: Restaurant }) {
 
 export function MenuBoard({ items }: { items: Restaurant[] }) {
   return (
-    <section className="band" aria-labelledby="menus-title">
+    <section className="band band--crust" aria-labelledby="menus-title">
       <div className="container">
         <SectionHead
           id="menus-title"

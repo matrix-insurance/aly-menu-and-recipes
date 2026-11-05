@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { NavLinks } from "./NavLinks";
 import { Logo } from "./Logo";
 import { SearchForm } from "./SearchForm";
 import { nav } from "@/lib/site";
@@ -8,13 +8,9 @@ export function Header() {
     <header className="header">
       <a href="#main" className="skip">Skip to content</a>
       <div className="container header__inner">
-        <Logo />
+        <Logo onDark />
         <nav className="nav" aria-label="Main">
-          <ul>
-            {nav.map((n) => (
-              <li key={n.href}><Link href={n.href}>{n.label}</Link></li>
-            ))}
-          </ul>
+          <NavLinks items={nav} />
         </nav>
         <div className="header__search"><SearchForm /></div>
         <details className="mnav">
@@ -23,11 +19,7 @@ export function Header() {
           </summary>
           <div className="mnav__panel">
             <SearchForm />
-            <ul>
-              {nav.map((n) => (
-                <li key={n.href}><Link href={n.href}>{n.label}</Link></li>
-              ))}
-            </ul>
+            <NavLinks items={nav} />
           </div>
         </details>
       </div>
