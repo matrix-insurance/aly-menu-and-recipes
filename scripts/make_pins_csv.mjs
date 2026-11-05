@@ -22,7 +22,7 @@ const perDay = Math.min(Number(args["per-day"] ?? 5), 10);
 const SLOTS = ["13:00", "16:00", "19:00", "22:00", "01:00", "15:00", "18:00", "21:00", "00:00", "14:00"];
 
 const catSrc = fs.readFileSync(path.join(ROOT, "lib/categories.ts"), "utf8");
-const catName = Object.fromEntries([...catSrc.matchAll(/slug: "([^"]+)",\s*name: "([^"]+)"/g)].map((m) => [m[1], m[2]]));
+const catName = Object.fromEntries([...catSrc.matchAll(/slug: "([^"]+)",\s*name: "[^"]+",\s*board: "([^"]+)"/g)].map((m) => [m[1], m[2]]));
 
 const recipes = fs
   .readdirSync(path.join(ROOT, "content/recipes"))

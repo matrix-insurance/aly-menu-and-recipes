@@ -5,12 +5,15 @@ export type Category = {
   color: string;
   short: string;
   intro: string;
+  /** Pinterest board name for this category (created automatically by bulk upload). */
+  board: string;
 };
 
 export const categories: Category[] = [
   {
     slug: "breakfast",
     name: "Breakfast",
+    board: "Easy Breakfast Recipes",
     icon: "🥞",
     color: "#F6D7A7",
     short: "Pancakes, eggs, waffles and make-ahead mornings.",
@@ -20,6 +23,7 @@ export const categories: Category[] = [
   {
     slug: "chicken",
     name: "Chicken Recipes",
+    board: "Easy Chicken Recipes",
     icon: "🍗",
     color: "#F4C6A5",
     short: "Juicy weeknight chicken, baked, grilled and fried.",
@@ -29,6 +33,7 @@ export const categories: Category[] = [
   {
     slug: "beef",
     name: "Beef Recipes",
+    board: "Easy Beef Recipes",
     icon: "🥩",
     color: "#E8B4A0",
     short: "Burgers, steaks, roasts and ground beef dinners.",
@@ -38,6 +43,7 @@ export const categories: Category[] = [
   {
     slug: "seafood",
     name: "Fish & Seafood",
+    board: "Fish and Seafood Recipes",
     icon: "🍤",
     color: "#BFD9E6",
     short: "Salmon, shrimp and easy fish dinners.",
@@ -47,6 +53,7 @@ export const categories: Category[] = [
   {
     slug: "pasta",
     name: "Pasta & Noodles",
+    board: "Easy Pasta Recipes",
     icon: "🍝",
     color: "#F3E1A6",
     short: "Creamy, cheesy and tomato pasta favorites.",
@@ -56,6 +63,7 @@ export const categories: Category[] = [
   {
     slug: "soups-stews",
     name: "Soups & Stews",
+    board: "Soup and Stew Recipes",
     icon: "🍲",
     color: "#E9C9A0",
     short: "Hearty soups, chili and slow-simmered stews.",
@@ -65,6 +73,7 @@ export const categories: Category[] = [
   {
     slug: "salads",
     name: "Salads & Bowls",
+    board: "Healthy Salad Recipes",
     icon: "🥗",
     color: "#CFE3B5",
     short: "Fresh salads, grain bowls and homemade dressings.",
@@ -74,6 +83,7 @@ export const categories: Category[] = [
   {
     slug: "air-fryer",
     name: "Air Fryer Recipes",
+    board: "Air Fryer Recipes",
     icon: "🌀",
     color: "#D6D3EC",
     short: "Crispy results with less oil and less time.",
@@ -83,6 +93,7 @@ export const categories: Category[] = [
   {
     slug: "slow-cooker-instant-pot",
     name: "Slow Cooker & Instant Pot",
+    board: "Slow Cooker and Instant Pot Recipes",
     icon: "⏲️",
     color: "#D9CBB8",
     short: "Set it and forget it dinners.",
@@ -92,6 +103,7 @@ export const categories: Category[] = [
   {
     slug: "copycat-recipes",
     name: "Copycat Restaurant Recipes",
+    board: "Copycat Restaurant Recipes",
     icon: "🍔",
     color: "#F2B8A2",
     short: "Make your restaurant favorites at home.",
@@ -101,6 +113,7 @@ export const categories: Category[] = [
   {
     slug: "vegetarian",
     name: "Vegetarian",
+    board: "Easy Vegetarian Recipes",
     icon: "🥦",
     color: "#C7E0C1",
     short: "Meatless mains and veggie-packed sides.",
@@ -110,6 +123,7 @@ export const categories: Category[] = [
   {
     slug: "appetizers-snacks",
     name: "Appetizers & Snacks",
+    board: "Party Appetizers and Snacks",
     icon: "🧀",
     color: "#F5DE9C",
     short: "Party dips, finger foods and game day bites.",
@@ -119,6 +133,7 @@ export const categories: Category[] = [
   {
     slug: "desserts",
     name: "Desserts",
+    board: "Easy Dessert Recipes",
     icon: "🍰",
     color: "#F3C9D3",
     short: "Cakes, cookies, pies and no-bake treats.",
@@ -128,6 +143,7 @@ export const categories: Category[] = [
   {
     slug: "baking-bread",
     name: "Baking & Bread",
+    board: "Baking and Bread Recipes",
     icon: "🍞",
     color: "#E7D2AE",
     short: "Breads, rolls, muffins and quick breads.",
@@ -137,6 +153,7 @@ export const categories: Category[] = [
   {
     slug: "drinks-smoothies",
     name: "Drinks & Smoothies",
+    board: "Smoothies and Drinks",
     icon: "🥤",
     color: "#BEE0DA",
     short: "Smoothies, lemonades and coffee shop drinks.",
@@ -146,6 +163,7 @@ export const categories: Category[] = [
   {
     slug: "holiday",
     name: "Holiday Recipes",
+    board: "Holiday Recipes",
     icon: "🦃",
     color: "#E6C2A8",
     short: "Thanksgiving, Christmas and celebration menus.",
