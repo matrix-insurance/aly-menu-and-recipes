@@ -25,12 +25,6 @@
     "credit": "Pexels photo 5419308",
     "creditUrl": "https://www.pexels.com/photo/5419308/"
   },
-  "pinImage": {
-    "src": "easy-banana-bread/pin.svg",
-    "alt": "Easy Moist Banana Bread recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 10,
   "cookTime": 60,
   "servings": 10,

@@ -22,12 +22,6 @@
     "credit": "Pexels photo 2516025",
     "creditUrl": "https://www.pexels.com/photo/2516025/"
   },
-  "pinImage": {
-    "src": "fluffy-buttermilk-pancakes/pin.svg",
-    "alt": "Fluffy Buttermilk Pancakes recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 10,
   "cookTime": 15,
   "servings": 4,
@@ -182,7 +176,7 @@
   "serveWith": [
     "Maple syrup and butter",
     "Fresh berries and whipped cream",
-    "Crispy bacon or breakfast sausage",
+    "A bowl of fresh fruit salad",
     "Scrambled eggs"
   ],
   "storage": {

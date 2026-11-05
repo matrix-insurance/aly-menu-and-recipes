@@ -1,0 +1,116 @@
+{
+  "slug": "slow-cooker-beef-pot-roast",
+  "title": "Slow Cooker Beef Pot Roast",
+  "seoTitle": "Slow Cooker Beef Pot Roast with Carrots and Potatoes (Plus Gravy)",
+  "description": "Fork-tender slow cooker pot roast with carrots, potatoes and an easy gravy made from the cooking juices. About 20 minutes of prep, with Instant Pot directions included.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": ["beef"],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": ["pot roast", "slow cooker", "crockpot", "chuck roast", "beef", "instant pot", "sunday dinner"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "slow-cooker-beef-pot-roast/hero.webp",
+    "alt": "Tender sliced beef pot roast with carrots and potatoes on a white plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6545671",
+    "creditUrl": "https://www.pexels.com/photo/6545671/"
+  },
+  "prepTime": 20,
+  "cookTime": 480,
+  "servings": 8,
+  "difficulty": "Easy",
+  "intro": [
+    "Pot roast is the kind of dinner that makes the whole house smell amazing. A beef chuck roast cooks low and slow with onions, garlic and herbs until it falls apart with a fork, and the carrots and potatoes cook right alongside it, so dinner is done in one pot.",
+    "Searing the roast first is the step that makes the biggest difference. It only takes about 10 minutes and builds a deep, savory crust that flavors the whole pot. At the end, the cooking juices become a rich gravy with a little cornstarch.",
+    "Below you will find slow cooker and Instant Pot times, how to tell when the roast is really done, and why tough pot roast usually means it needs more time, not less."
+  ],
+  "whyYoullLove": [
+    "Meat, vegetables and gravy in one pot",
+    "About 20 minutes of hands-on time",
+    "Uses an affordable cut that turns very tender",
+    "Leftovers are great in sandwiches and wraps"
+  ],
+  "ingredientNotes": [
+    { "title": "Chuck roast", "text": "Choose a boneless beef chuck roast with visible marbling. Its fat and connective tissue melt during long cooking, which makes it tender. Lean cuts like round or sirloin tip turn dry. If you eat halal, buy it from a halal butcher." },
+    { "title": "Potatoes", "text": "Yukon Gold or baby gold potatoes hold their shape best. Russets tend to fall apart over 8 hours." },
+    { "title": "Beef broth", "text": "Low sodium broth lets you control the salt, since the liquid reduces into gravy." }
+  ],
+  "ingredients": [
+    {
+      "title": "Pot roast",
+      "items": [
+        { "amount": 3.5, "unit": "lb", "item": "boneless beef chuck roast" },
+        { "amount": 2, "unit": "tsp", "item": "kosher salt" },
+        { "amount": 1, "unit": "tsp", "item": "black pepper" },
+        { "amount": 2, "unit": "tbsp", "item": "olive or vegetable oil" },
+        { "amount": 1, "item": "large onion", "note": "cut into wedges" },
+        { "amount": 4, "item": "garlic cloves", "note": "smashed" },
+        { "amount": 1, "unit": "lb", "item": "carrots", "note": "peeled and cut into 2 inch pieces" },
+        { "amount": 1.5, "unit": "lb", "item": "baby gold potatoes", "note": "halved if large" },
+        { "amount": 1.5, "unit": "cups", "item": "low sodium beef broth" },
+        { "amount": 2, "unit": "tbsp", "item": "tomato paste" },
+        { "amount": 1, "unit": "tbsp", "item": "soy sauce" },
+        { "amount": 1, "unit": "tsp", "item": "dried thyme" },
+        { "amount": 1, "unit": "tsp", "item": "dried rosemary", "note": "crushed" },
+        { "amount": 2, "item": "bay leaves" }
+      ]
+    },
+    {
+      "title": "Gravy",
+      "items": [
+        { "amount": 2, "unit": "tbsp", "item": "cornstarch" },
+        { "amount": 2, "unit": "tbsp", "item": "cold water" },
+        { "item": "fresh parsley", "note": "chopped, for serving" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Season the beef", "text": "Pat the roast dry with paper towels and season all over with the salt and pepper." },
+    { "title": "Sear", "text": "Heat the oil in a large skillet over medium-high heat. Sear the roast for 4 to 5 minutes per side, until deeply browned. Move it to the slow cooker." },
+    { "title": "Deglaze", "text": "Lower the heat to medium. Add the onion and garlic to the skillet and cook 2 minutes. Stir in the tomato paste, then pour in the broth and soy sauce, scraping up the browned bits from the bottom of the pan." },
+    { "title": "Load the slow cooker", "text": "Arrange the carrots and potatoes around the roast. Pour the broth mixture over everything, then add the thyme, rosemary and bay leaves." },
+    { "title": "Cook low and slow", "text": "Cover and cook on LOW for 8 to 10 hours or HIGH for 5 to 6 hours, until the beef pulls apart easily with a fork. Pot roast is safe once it passes 145°F (63°C), but it needs to reach about 195°F to 205°F (90°C to 96°C) to become tender." },
+    { "title": "Make the gravy", "text": "Move the beef and vegetables to a platter and cover with foil. Discard the bay leaves and skim the fat from the liquid. Pour the liquid into a saucepan and bring to a simmer. Whisk the cornstarch with the cold water, stir it in and simmer 1 to 2 minutes until thickened. Taste and add salt if needed." },
+    { "title": "Serve", "text": "Slice or pull the beef into large pieces, spoon the gravy over the top and sprinkle with parsley." }
+  ],
+  "tips": [
+    "If the roast is still tough, it is not done yet. Cover and keep cooking for another 30 to 60 minutes.",
+    "Keep the lid on. Every time you lift it, you add about 15 to 20 minutes of cooking time.",
+    "Cut the carrots and potatoes into large pieces so they do not turn mushy over a long cook.",
+    "Let the beef rest 10 minutes before slicing so the juices stay in the meat."
+  ],
+  "substitutions": [
+    { "swap": "Beef chuck roast", "with": "Bottom round or brisket flat, though they turn out a little less juicy." },
+    { "swap": "Soy sauce", "with": "Coconut aminos, or leave it out and add an extra pinch of salt." },
+    { "swap": "Baby gold potatoes", "with": "Red potatoes or peeled Yukon Golds cut into chunks." },
+    { "swap": "Dried herbs", "with": "3 sprigs fresh thyme and 1 sprig fresh rosemary." }
+  ],
+  "mistakes": [
+    { "mistake": "Using a lean cut", "fix": "Chuck roast has the marbling that makes pot roast tender. Lean cuts dry out." },
+    { "mistake": "Taking it out too early", "fix": "Tough pot roast needs more time. Cook until it falls apart with a fork." },
+    { "mistake": "Skipping the sear", "fix": "Browning first adds deep flavor to the meat and the gravy." },
+    { "mistake": "Small vegetable pieces", "fix": "Cut vegetables large so they hold their shape." }
+  ],
+  "serveWith": ["Mashed potatoes or egg noodles (skip the potatoes in the pot)", "Dinner rolls or crusty bread for the gravy", "Green beans or roasted broccoli", "A simple green salad"],
+  "storage": {
+    "fridge": "Store beef and vegetables with some gravy in an airtight container for up to 4 days.",
+    "freezer": "Freeze the beef in gravy for up to 3 months. Potatoes can turn grainy after freezing, so freeze them separately or leave them out.",
+    "reheat": "Reheat covered in a saucepan over medium-low heat with a splash of broth, or in the microwave, stirring halfway."
+  },
+  "equipment": [
+    { "name": "6 to 7 quart programmable slow cooker", "amazon": "7 quart programmable slow cooker", "why": "Fits a 3 to 4 lb roast with all the vegetables and switches to warm automatically." },
+    { "name": "12-inch cast iron skillet", "amazon": "12 inch cast iron skillet", "why": "Gives the roast a deep, even sear before slow cooking." },
+    { "name": "Fat separator", "amazon": "gravy fat separator cup", "why": "Pours off the fat so the gravy is rich, not greasy." },
+    { "name": "Multi-cooker pressure cooker", "amazon": "instant pot 6 quart duo", "why": "Makes the same pot roast in under 2 hours." }
+  ],
+  "nutrition": { "calories": 450, "protein": 40, "carbs": 24, "fat": 21, "saturatedFat": 8, "fiber": 3, "sugar": 5, "sodium": 720 },
+  "faqs": [
+    { "q": "How do I make pot roast in the Instant Pot?", "a": "Sear the roast using the Sauté setting, add the onion, garlic, tomato paste, broth and soy sauce, and cook on high pressure for 60 to 70 minutes for a 3 to 4 lb roast, then let the pressure release naturally for 15 minutes. Add the carrots and potatoes and cook on high pressure for 4 more minutes with a quick release." },
+    { "q": "Why is my pot roast tough?", "a": "It almost always needs more time. Chuck roast gets tough before it gets tender, because its connective tissue only breaks down after hours of cooking. Keep cooking until it shreds easily." },
+    { "q": "Should pot roast be covered in liquid?", "a": "No. The liquid only needs to come about a third of the way up the roast. The slow cooker traps steam, and the meat releases its own juices as it cooks." },
+    { "q": "Can I put a frozen roast in the slow cooker?", "a": "No. The USDA advises thawing meat first, since frozen meat can stay in the unsafe temperature zone too long in a slow cooker. Thaw it in the fridge for 1 to 2 days." },
+    { "q": "What is the best cut of beef for pot roast?", "a": "Boneless chuck roast, sometimes sold as chuck shoulder or chuck eye roast, is the best choice for flavor and tenderness." }
+  ]
+}

@@ -22,12 +22,6 @@
     "credit": "Pexels photo 10172749",
     "creditUrl": "https://www.pexels.com/photo/10172749/"
   },
-  "pinImage": {
-    "src": "homemade-chicken-noodle-soup/pin.svg",
-    "alt": "Homemade Chicken Noodle Soup recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 15,
   "cookTime": 40,
   "servings": 6,

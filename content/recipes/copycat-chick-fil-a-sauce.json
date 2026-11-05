@@ -25,12 +25,6 @@
     "credit": "Pexels photo 11502373",
     "creditUrl": "https://www.pexels.com/photo/11502373/"
   },
-  "pinImage": {
-    "src": "copycat-chick-fil-a-sauce/pin.svg",
-    "alt": "Copycat Chick-fil-A Sauce recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 5,
   "cookTime": 0,
   "restTime": 30,

@@ -1,8 +1,8 @@
 {
   "slug": "classic-baked-ziti",
   "title": "Classic Baked Ziti",
-  "seoTitle": "Classic Baked Ziti with Ricotta and Sausage (Make Ahead)",
-  "description": "Cheesy baked ziti layered with Italian sausage, marinara, creamy ricotta and melted mozzarella. A crowd-pleasing make-ahead dinner that feeds 8.",
+  "seoTitle": "Classic Baked Ziti with Ricotta and Ground Beef (Make Ahead)",
+  "description": "Cheesy baked ziti layered with a ground beef marinara, creamy ricotta and melted mozzarella. A crowd-pleasing make-ahead dinner that feeds 8.",
   "category": "pasta",
   "cuisine": "Italian-American",
   "course": "Main Course",
@@ -21,12 +21,6 @@
     "height": 800,
     "credit": "Pexels photo 38103947",
     "creditUrl": "https://www.pexels.com/photo/38103947/"
-  },
-  "pinImage": {
-    "src": "classic-baked-ziti/pin.svg",
-    "alt": "Classic Baked Ziti recipe pin",
-    "width": 1000,
-    "height": 1500
   },
   "prepTime": 20,
   "cookTime": 50,
@@ -71,8 +65,8 @@
         {
           "amount": 1,
           "unit": "lb",
-          "item": "Italian sausage or ground beef",
-          "note": "casings removed, optional"
+          "item": "ground beef",
+          "note": "85% lean, optional for a meatless version"
         },
         {
           "amount": 1,
@@ -137,7 +131,7 @@
     },
     {
       "title": "Make the meat sauce",
-      "text": "Heat the olive oil in a large skillet over medium-high heat. Cook the sausage and onion, breaking up the meat, for 7 to 8 minutes until browned and cooked through. Add the garlic and cook 1 minute. Stir in the marinara and Italian seasoning and simmer 5 minutes."
+      "text": "Heat the olive oil in a large skillet over medium-high heat. Cook the ground beef and onion, breaking up the meat, for 7 to 8 minutes until browned and cooked through. Add the garlic and cook 1 minute. Stir in the marinara and Italian seasoning and simmer 5 minutes."
     },
     {
       "title": "Mix the ricotta",
@@ -168,8 +162,8 @@
   ],
   "substitutions": [
     {
-      "swap": "Italian sausage",
-      "with": "Ground beef, ground turkey, or leave it out for a vegetarian bake."
+      "swap": "Ground beef",
+      "with": "Ground chicken or turkey, or leave it out for a vegetarian bake. Add 1 tsp fennel seed and a pinch of red pepper flakes for an Italian-style flavor."
     },
     {
       "swap": "Ricotta",
@@ -223,14 +217,14 @@
     }
   ],
   "nutrition": {
-    "calories": 560,
+    "calories": 540,
     "protein": 28,
     "carbs": 56,
     "fat": 24,
     "saturatedFat": 11,
     "fiber": 4,
     "sugar": 9,
-    "sodium": 1050
+    "sodium": 960
   },
   "faqs": [
     {

@@ -22,12 +22,6 @@
     "credit": "Pexels photo 6419574",
     "creditUrl": "https://www.pexels.com/photo/6419574/"
   },
-  "pinImage": {
-    "src": "spinach-artichoke-dip/pin.svg",
-    "alt": "Hot Spinach Artichoke Dip recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 10,
   "cookTime": 25,
   "servings": 10,

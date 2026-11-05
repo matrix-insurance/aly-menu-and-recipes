@@ -26,12 +26,6 @@
     "credit": "Pexels photo 8862753",
     "creditUrl": "https://www.pexels.com/photo/8862753/"
   },
-  "pinImage": {
-    "src": "air-fryer-chicken-wings/pin.svg",
-    "alt": "Crispy Air Fryer Chicken Wings recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 10,
   "cookTime": 28,
   "servings": 4,

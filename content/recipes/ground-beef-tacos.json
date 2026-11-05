@@ -22,12 +22,6 @@
     "credit": "Pexels photo 3264572",
     "creditUrl": "https://www.pexels.com/photo/3264572/"
   },
-  "pinImage": {
-    "src": "ground-beef-tacos/pin.svg",
-    "alt": "Easy Ground Beef Tacos recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 10,
   "cookTime": 15,
   "servings": 4,

@@ -35,7 +35,7 @@ export default function Page() {
           <h2>How to plan a week of dinners</h2>
           <ol>
             <li>Start with your busiest nights and give them a quick recipe under 30 minutes.</li>
-            <li>Pick one bigger cook, like slow cooker pulled pork or baked ziti, that leaves leftovers for another night.</li>
+            <li>Pick one bigger cook, like slow cooker pot roast or baked ziti, that leaves leftovers for another night.</li>
             <li>Mark one night as leftovers or eating out.</li>
             <li>Check the shopping list against your fridge and pantry, then tick off what you already have.</li>
           </ol>

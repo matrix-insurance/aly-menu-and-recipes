@@ -22,12 +22,6 @@
     "credit": "Pexels photo 24902945",
     "creditUrl": "https://www.pexels.com/photo/24902945/"
   },
-  "pinImage": {
-    "src": "garlic-butter-baked-chicken-thighs/pin.svg",
-    "alt": "Garlic Butter Baked Chicken Thighs recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 10,
   "cookTime": 40,
   "servings": 6,

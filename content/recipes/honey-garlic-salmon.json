@@ -22,12 +22,6 @@
     "credit": "Pexels photo 676560",
     "creditUrl": "https://www.pexels.com/photo/676560/"
   },
-  "pinImage": {
-    "src": "honey-garlic-salmon/pin.svg",
-    "alt": "Honey Garlic Baked Salmon recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 5,
   "cookTime": 15,
   "servings": 4,

@@ -22,12 +22,6 @@
     "credit": "Pexels photo 2942331",
     "creditUrl": "https://www.pexels.com/photo/2942331/"
   },
-  "pinImage": {
-    "src": "classic-green-bean-casserole/pin.svg",
-    "alt": "Classic Green Bean Casserole recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 10,
   "cookTime": 30,
   "servings": 6,
@@ -118,7 +112,7 @@
   "tips": [
     "Drain the green beans very well, or the sauce will be thin.",
     "Add the top layer of onions only at the end so they stay crispy and do not burn.",
-    "For extra richness, stir in 1/2 cup shredded cheddar or a few slices of crumbled cooked bacon.",
+    "For extra richness, stir in 1/2 cup shredded cheddar or a handful of sautéed sliced mushrooms.",
     "Doubling for a crowd? Use a 9x13 inch dish and bake 30 to 35 minutes before adding the topping."
   ],
   "substitutions": [
@@ -152,7 +146,7 @@
   "serveWith": [
     "Roast turkey",
     "Mashed potatoes and gravy",
-    "Glazed ham",
+    "Roast chicken",
     "Cranberry sauce and stuffing"
   ],
   "storage": {

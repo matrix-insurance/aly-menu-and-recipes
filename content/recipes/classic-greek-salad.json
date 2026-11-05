@@ -22,12 +22,6 @@
     "credit": "Pexels photo 724664",
     "creditUrl": "https://www.pexels.com/photo/724664/"
   },
-  "pinImage": {
-    "src": "classic-greek-salad/pin.svg",
-    "alt": "Classic Greek Salad recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 15,
   "cookTime": 0,
   "servings": 4,

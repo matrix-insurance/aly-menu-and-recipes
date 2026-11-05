@@ -22,12 +22,6 @@
     "credit": "Pexels photo 20741663",
     "creditUrl": "https://www.pexels.com/photo/20741663/"
   },
-  "pinImage": {
-    "src": "black-bean-burgers/pin.svg",
-    "alt": "Easy Black Bean Burgers recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 15,
   "cookTime": 25,
   "servings": 6,

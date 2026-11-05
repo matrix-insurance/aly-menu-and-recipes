@@ -17,7 +17,7 @@ export default function Home() {
   const side = pick("fluffy-buttermilk-pancakes");
   const menu = ["honey-garlic-salmon", "ground-beef-tacos", "chewy-chocolate-chip-cookies"].map(pick);
   const lead = pick("garlic-butter-baked-chicken-thighs");
-  const spread = ["slow-cooker-pulled-pork", "classic-greek-salad", "homemade-chicken-noodle-soup", "easy-banana-bread"].map(pick);
+  const spread = ["slow-cooker-beef-pot-roast", "classic-greek-salad", "homemade-chicken-noodle-soup", "easy-banana-bread"].map(pick);
   const quick = all
     .filter((r) => totalTime(r) <= 30 && ["Main Course", "Soup", "Breakfast"].includes(r.course))
     .sort((a, b) => totalTime(a) - totalTime(b))

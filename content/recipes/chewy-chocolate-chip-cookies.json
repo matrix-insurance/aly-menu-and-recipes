@@ -22,12 +22,6 @@
     "credit": "Pexels photo 14133096",
     "creditUrl": "https://www.pexels.com/photo/14133096/"
   },
-  "pinImage": {
-    "src": "chewy-chocolate-chip-cookies/pin.svg",
-    "alt": "Chewy Chocolate Chip Cookies recipe pin",
-    "width": 1000,
-    "height": 1500
-  },
   "prepTime": 15,
   "cookTime": 12,
   "restTime": 30,

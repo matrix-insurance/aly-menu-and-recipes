@@ -16,5 +16,5 @@ export const restaurants: Restaurant[] = [
   { slug: "chipotle", name: "Chipotle", cuisine: "Burritos and bowls", known: ["Burrito Bowl", "Chicken Burrito", "Chips and Guacamole"] },
   { slug: "olive-garden", name: "Olive Garden", cuisine: "Italian-American", known: ["Breadsticks", "Fettuccine Alfredo", "Zuppa Toscana"] },
   { slug: "panda-express", name: "Panda Express", cuisine: "American Chinese", known: ["Orange Chicken", "Chow Mein", "Beijing Beef"] },
-  { slug: "wendys", name: "Wendy's", cuisine: "Burgers and Frosty", known: ["Dave's Single", "Baconator", "Frosty"] },
+  { slug: "wendys", name: "Wendy's", cuisine: "Burgers and Frosty", known: ["Dave's Single", "Spicy Chicken Sandwich", "Frosty"] },
 ];

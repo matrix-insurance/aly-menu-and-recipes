@@ -13,7 +13,7 @@ const faqs = [
   { q: "Why lower the temperature in an air fryer?", a: "An air fryer is a small convection oven with a strong fan close to the food. The moving hot air browns the outside faster, so a slightly lower temperature helps the inside cook through before the outside overbrowns." },
   { q: "Do I need to preheat my air fryer?", a: "Many models work without it, but 3 to 5 minutes of preheating gives more even browning and makes recipe times more accurate." },
   { q: "Can I put foil or parchment in the air fryer?", a: "Yes, if it does not block the air flow and is weighed down by food. Never preheat with loose parchment inside, because it can fly into the heating element." },
-  { q: "Is the converted time exact?", a: "No. It is a reliable starting estimate. Thickness, how full the basket is and your model all change the time. Use a thermometer for meat: 165°F for chicken, 145°F for fish and whole cuts of pork, beef or lamb, and 160°F for ground meat." },
+  { q: "Is the converted time exact?", a: "No. It is a reliable starting estimate. Thickness, how full the basket is and your model all change the time. Use a thermometer for meat: 165°F for chicken, 145°F for fish and whole cuts of beef or lamb, and 160°F for ground meat." },
 ];
 
 export default function Page() {
