@@ -6,10 +6,28 @@
   "category": "seafood",
   "cuisine": "American",
   "course": "Main Course",
-  "keywords": ["salmon", "baked salmon", "honey garlic", "healthy dinner", "seafood"],
+  "keywords": [
+    "salmon",
+    "baked salmon",
+    "honey garlic",
+    "healthy dinner",
+    "seafood"
+  ],
   "datePublished": "2026-11-06",
-  "image": { "src": "honey-garlic-salmon/hero.svg", "alt": "Honey garlic glazed salmon fillets with sesame seeds and green onion", "width": 1200, "height": 800 },
-  "pinImage": { "src": "honey-garlic-salmon/pin.svg", "alt": "Honey Garlic Baked Salmon recipe pin", "width": 1000, "height": 1500 },
+  "image": {
+    "src": "honey-garlic-salmon/hero.webp",
+    "alt": "Baked salmon fillet with fresh basil on a white plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 676560",
+    "creditUrl": "https://www.pexels.com/photo/676560/"
+  },
+  "pinImage": {
+    "src": "honey-garlic-salmon/pin.svg",
+    "alt": "Honey Garlic Baked Salmon recipe pin",
+    "width": 1000,
+    "height": 1500
+  },
   "prepTime": 5,
   "cookTime": 15,
   "servings": 4,
@@ -27,36 +45,93 @@
     "Works with fresh or thawed frozen salmon"
   ],
   "ingredientNotes": [
-    { "title": "Salmon", "text": "Choose fillets of the same thickness, about 1 inch, so they cook evenly. Skin on or off both work." },
-    { "title": "Soy sauce", "text": "Low sodium soy sauce keeps the glaze from getting too salty. Use tamari for gluten-free." }
+    {
+      "title": "Salmon",
+      "text": "Choose fillets of the same thickness, about 1 inch, so they cook evenly. Skin on or off both work."
+    },
+    {
+      "title": "Soy sauce",
+      "text": "Low sodium soy sauce keeps the glaze from getting too salty. Use tamari for gluten-free."
+    }
   ],
   "ingredients": [
     {
       "title": "Salmon",
       "items": [
-        { "amount": 4, "item": "salmon fillets", "note": "about 6 oz each, 1 inch thick" },
-        { "amount": 0.25, "unit": "tsp", "item": "salt" },
-        { "amount": 0.25, "unit": "tsp", "item": "black pepper" }
+        {
+          "amount": 4,
+          "item": "salmon fillets",
+          "note": "about 6 oz each, 1 inch thick"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        }
       ]
     },
     {
       "title": "Honey garlic glaze",
       "items": [
-        { "amount": 3, "unit": "tbsp", "item": "honey" },
-        { "amount": 2, "unit": "tbsp", "item": "low sodium soy sauce" },
-        { "amount": 1, "unit": "tbsp", "item": "lemon juice" },
-        { "amount": 3, "item": "garlic cloves", "note": "minced" },
-        { "amount": 1, "unit": "tbsp", "item": "butter", "note": "melted" },
-        { "item": "sesame seeds and sliced green onion", "note": "for garnish" }
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "honey"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "low sodium soy sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "lemon juice"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "butter",
+          "note": "melted"
+        },
+        {
+          "item": "sesame seeds and sliced green onion",
+          "note": "for garnish"
+        }
       ]
     }
   ],
   "steps": [
-    { "title": "Preheat", "text": "Heat the oven to 400°F (200°C). Line a baking sheet with parchment paper or foil." },
-    { "title": "Make the glaze", "text": "Whisk together the honey, soy sauce, lemon juice, garlic and melted butter." },
-    { "title": "Season the salmon", "text": "Pat the salmon dry and place it on the baking sheet, skin side down. Season with salt and pepper, then brush with about half of the glaze." },
-    { "title": "Bake", "text": "Bake for 12 to 15 minutes, until the salmon flakes easily with a fork. The FDA recommends 145°F (63°C); many cooks remove salmon at 125°F to 130°F for a moist, medium center, as it keeps cooking slightly while resting." },
-    { "title": "Glaze and finish", "text": "Brush the remaining glaze over the hot salmon. For extra caramelization, broil 1 to 2 minutes, watching closely so the honey does not burn. Garnish with sesame seeds and green onion." }
+    {
+      "title": "Preheat",
+      "text": "Heat the oven to 400°F (200°C). Line a baking sheet with parchment paper or foil."
+    },
+    {
+      "title": "Make the glaze",
+      "text": "Whisk together the honey, soy sauce, lemon juice, garlic and melted butter."
+    },
+    {
+      "title": "Season the salmon",
+      "text": "Pat the salmon dry and place it on the baking sheet, skin side down. Season with salt and pepper, then brush with about half of the glaze."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake for 12 to 15 minutes, until the salmon flakes easily with a fork. The FDA recommends 145°F (63°C); many cooks remove salmon at 125°F to 130°F for a moist, medium center, as it keeps cooking slightly while resting."
+    },
+    {
+      "title": "Glaze and finish",
+      "text": "Brush the remaining glaze over the hot salmon. For extra caramelization, broil 1 to 2 minutes, watching closely so the honey does not burn. Garnish with sesame seeds and green onion."
+    }
   ],
   "tips": [
     "Thin fillets cook in 8 to 10 minutes, so check them early.",
@@ -65,31 +140,87 @@
     "Let the salmon rest 2 minutes before serving."
   ],
   "substitutions": [
-    { "swap": "Honey", "with": "Maple syrup or brown sugar." },
-    { "swap": "Soy sauce", "with": "Tamari or coconut aminos." },
-    { "swap": "Butter", "with": "Olive oil or sesame oil." }
+    {
+      "swap": "Honey",
+      "with": "Maple syrup or brown sugar."
+    },
+    {
+      "swap": "Soy sauce",
+      "with": "Tamari or coconut aminos."
+    },
+    {
+      "swap": "Butter",
+      "with": "Olive oil or sesame oil."
+    }
   ],
   "mistakes": [
-    { "mistake": "Overcooking", "fix": "Check at 12 minutes. Salmon turns dry fast once it goes past done." },
-    { "mistake": "Broiling too long", "fix": "Honey burns in seconds under the broiler. Stay close and watch." },
-    { "mistake": "Uneven fillets", "fix": "Fold the thin tail end under so it cooks at the same rate." }
+    {
+      "mistake": "Overcooking",
+      "fix": "Check at 12 minutes. Salmon turns dry fast once it goes past done."
+    },
+    {
+      "mistake": "Broiling too long",
+      "fix": "Honey burns in seconds under the broiler. Stay close and watch."
+    },
+    {
+      "mistake": "Uneven fillets",
+      "fix": "Fold the thin tail end under so it cooks at the same rate."
+    }
   ],
-  "serveWith": ["Steamed jasmine rice", "Roasted asparagus", "Garlic green beans", "Cucumber salad"],
+  "serveWith": [
+    "Steamed jasmine rice",
+    "Roasted asparagus",
+    "Garlic green beans",
+    "Cucumber salad"
+  ],
   "storage": {
     "fridge": "Store in an airtight container for up to 2 to 3 days.",
     "freezer": "Cooked salmon can be frozen for up to 2 months, though the texture is best fresh.",
     "reheat": "Warm gently at 275°F (135°C) for about 10 to 15 minutes, or enjoy cold over salad."
   },
   "equipment": [
-    { "name": "Parchment paper sheets", "amazon": "precut parchment paper sheets half sheet", "why": "Stops the glaze from sticking and burning on the pan." },
-    { "name": "Silicone basting brush", "amazon": "silicone basting brush", "why": "Spreads glaze evenly and washes easily." },
-    { "name": "Instant-read thermometer", "amazon": "instant read meat thermometer", "why": "Helps you pull fish at the perfect moment." }
+    {
+      "name": "Parchment paper sheets",
+      "amazon": "precut parchment paper sheets half sheet",
+      "why": "Stops the glaze from sticking and burning on the pan."
+    },
+    {
+      "name": "Silicone basting brush",
+      "amazon": "silicone basting brush",
+      "why": "Spreads glaze evenly and washes easily."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Helps you pull fish at the perfect moment."
+    }
   ],
-  "nutrition": { "calories": 350, "protein": 34, "carbs": 14, "fat": 17, "saturatedFat": 5, "fiber": 0, "sugar": 13, "sodium": 520 },
+  "nutrition": {
+    "calories": 350,
+    "protein": 34,
+    "carbs": 14,
+    "fat": 17,
+    "saturatedFat": 5,
+    "fiber": 0,
+    "sugar": 13,
+    "sodium": 520
+  },
   "faqs": [
-    { "q": "How long do you bake salmon at 400°F?", "a": "About 12 to 15 minutes for 1 inch thick fillets. Thinner pieces need 8 to 10 minutes." },
-    { "q": "How do I know when salmon is done?", "a": "It flakes easily with a fork and turns opaque. The FDA recommends 145°F (63°C) internal temperature." },
-    { "q": "Can I use frozen salmon?", "a": "Yes. Thaw it overnight in the fridge, or seal it in a bag and place it in cold water for about an hour, then pat dry." },
-    { "q": "Should I bake salmon skin side up or down?", "a": "Skin side down. The skin protects the bottom from overcooking and slides off easily after baking." }
+    {
+      "q": "How long do you bake salmon at 400°F?",
+      "a": "About 12 to 15 minutes for 1 inch thick fillets. Thinner pieces need 8 to 10 minutes."
+    },
+    {
+      "q": "How do I know when salmon is done?",
+      "a": "It flakes easily with a fork and turns opaque. The FDA recommends 145°F (63°C) internal temperature."
+    },
+    {
+      "q": "Can I use frozen salmon?",
+      "a": "Yes. Thaw it overnight in the fridge, or seal it in a bag and place it in cold water for about an hour, then pat dry."
+    },
+    {
+      "q": "Should I bake salmon skin side up or down?",
+      "a": "Skin side down. The skin protects the bottom from overcooking and slides off easily after baking."
+    }
   ]
 }

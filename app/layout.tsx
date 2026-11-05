@@ -1,4 +1,6 @@
 import type { Metadata, Viewport } from "next";
+import "@fontsource/gloock/400.css";
+import "@fontsource-variable/instrument-sans/index.css";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -11,14 +13,14 @@ const consentDefaults = `window.dataLayer=window.dataLayer||[];function gtag(){d
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: `${site.name} | Easy Tested Recipes & Restaurant Menus`, template: `%s | ${site.name}` },
+  title: { default: `${site.name} | Recipes and Restaurant Menus`, template: `%s | ${site.name}` },
   description: site.description,
   openGraph: { siteName: site.name, locale: site.locale, type: "website" },
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },
 };
 
-export const viewport: Viewport = { themeColor: "#B5432A", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#FBF7F0", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

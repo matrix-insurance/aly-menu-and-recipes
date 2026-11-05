@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { getAllRecipes, getRecipe, getRelated, fmtMinutes, img, totalTime } from "@/lib/recipes";
+import { getAllRecipes, getRecipe, getRelated, fmtMinutes, img, cardImg, totalTime } from "@/lib/recipes";
 import { getCategory } from "@/lib/categories";
 import { site } from "@/lib/site";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -76,6 +76,9 @@ export default async function RecipePage({ params }: Props) {
 
         <figure className="recipe__hero">
           <img src={img(r.image.src)} alt={r.image.alt} width={r.image.width ?? 1200} height={r.image.height ?? 800} fetchPriority="high" />
+          {r.image.creditUrl && (
+            <figcaption className="recipe__credit">Photo: <a href={r.image.creditUrl} rel="nofollow noopener" target="_blank">Pexels</a></figcaption>
+          )}
         </figure>
 
         <div className="prose">
@@ -148,7 +151,7 @@ export default async function RecipePage({ params }: Props) {
         {/* ---------- Printable recipe card ---------- */}
         <section id="recipe-card" className="rbox" aria-labelledby="rbox-title">
           <div className="rbox__top">
-            <img className="rbox__img" src={img(r.image.src)} alt="" width={240} height={240} loading="lazy" />
+            <img className="rbox__img" src={cardImg(r.image.src)} alt="" width={240} height={240} loading="lazy" />
             <div>
               <h2 id="rbox-title">{r.title}</h2>
               <p>{r.description}</p>
@@ -187,7 +190,7 @@ export default async function RecipePage({ params }: Props) {
       </div>
 
       {related.length > 0 && (
-        <section className="section section--alt">
+        <section className="band band--crust">
           <div className="container">
             <h2>You Might Also Like</h2>
             <RecipeGrid recipes={related} />

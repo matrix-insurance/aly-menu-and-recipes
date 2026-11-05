@@ -4,13 +4,33 @@
   "seoTitle": "Easy Moist Banana Bread (One Bowl, No Mixer)",
   "description": "Moist, tender one-bowl banana bread made with very ripe bananas, brown sugar and melted butter. No mixer needed and perfect for using up spotty bananas.",
   "category": "baking-bread",
-  "extraCategories": ["breakfast"],
+  "extraCategories": [
+    "breakfast"
+  ],
   "cuisine": "American",
   "course": "Breakfast",
-  "keywords": ["banana bread", "quick bread", "baking", "ripe bananas", "one bowl"],
+  "keywords": [
+    "banana bread",
+    "quick bread",
+    "baking",
+    "ripe bananas",
+    "one bowl"
+  ],
   "datePublished": "2026-11-06",
-  "image": { "src": "easy-banana-bread/hero.svg", "alt": "Sliced loaf of moist banana bread on a wooden board", "width": 1200, "height": 800 },
-  "pinImage": { "src": "easy-banana-bread/pin.svg", "alt": "Easy Moist Banana Bread recipe pin", "width": 1000, "height": 1500 },
+  "image": {
+    "src": "easy-banana-bread/hero.webp",
+    "alt": "Sliced loaf of moist banana bread",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5419308",
+    "creditUrl": "https://www.pexels.com/photo/5419308/"
+  },
+  "pinImage": {
+    "src": "easy-banana-bread/pin.svg",
+    "alt": "Easy Moist Banana Bread recipe pin",
+    "width": 1000,
+    "height": 1500
+  },
   "prepTime": 10,
   "cookTime": 60,
   "servings": 10,
@@ -28,32 +48,100 @@
     "Easy to add nuts or chocolate chips"
   ],
   "ingredientNotes": [
-    { "title": "Bananas", "text": "Use 3 large or 4 small very ripe bananas, heavily spotted or nearly black, for about 1 1/2 cups mashed." },
-    { "title": "Baking soda", "text": "Do not swap for baking powder. Baking soda reacts with the bananas and brown sugar to rise and brown." }
+    {
+      "title": "Bananas",
+      "text": "Use 3 large or 4 small very ripe bananas, heavily spotted or nearly black, for about 1 1/2 cups mashed."
+    },
+    {
+      "title": "Baking soda",
+      "text": "Do not swap for baking powder. Baking soda reacts with the bananas and brown sugar to rise and brown."
+    }
   ],
   "ingredients": [
     {
       "items": [
-        { "amount": 3, "item": "very ripe large bananas", "note": "about 1 1/2 cups mashed" },
-        { "amount": 0.333, "unit": "cup", "item": "unsalted butter", "note": "76 g, melted" },
-        { "amount": 0.75, "unit": "cup", "item": "packed brown sugar", "note": "150 g" },
-        { "amount": 1, "item": "large egg", "note": "beaten" },
-        { "amount": 1, "unit": "tsp", "item": "vanilla extract" },
-        { "amount": 1, "unit": "tsp", "item": "baking soda" },
-        { "amount": 0.25, "unit": "tsp", "item": "salt" },
-        { "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
-        { "amount": 1.5, "unit": "cups", "item": "all-purpose flour", "note": "190 g" },
-        { "amount": 0.5, "unit": "cup", "item": "chopped walnuts or chocolate chips", "note": "optional" }
+        {
+          "amount": 3,
+          "item": "very ripe large bananas",
+          "note": "about 1 1/2 cups mashed"
+        },
+        {
+          "amount": 0.333,
+          "unit": "cup",
+          "item": "unsalted butter",
+          "note": "76 g, melted"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "packed brown sugar",
+          "note": "150 g"
+        },
+        {
+          "amount": 1,
+          "item": "large egg",
+          "note": "beaten"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "baking soda"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "all-purpose flour",
+          "note": "190 g"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "chopped walnuts or chocolate chips",
+          "note": "optional"
+        }
       ]
     }
   ],
   "steps": [
-    { "title": "Prepare the pan", "text": "Heat the oven to 350°F (175°C). Grease a 9x5 inch loaf pan and line it with a strip of parchment for easy removal." },
-    { "title": "Mash the bananas", "text": "In a large bowl, mash the bananas with a fork until mostly smooth with a few small lumps." },
-    { "title": "Add wet ingredients", "text": "Stir in the melted butter, then the brown sugar, egg and vanilla until combined." },
-    { "title": "Add dry ingredients", "text": "Sprinkle the baking soda, salt and cinnamon over the batter and stir well. Add the flour and fold gently just until no dry flour remains. Fold in walnuts or chocolate chips if using." },
-    { "title": "Bake", "text": "Pour the batter into the pan and smooth the top. Bake for 55 to 65 minutes, until a toothpick inserted in the center comes out clean or with a few moist crumbs. If the top browns too fast, cover loosely with foil after 40 minutes." },
-    { "title": "Cool", "text": "Cool in the pan for 15 minutes, then lift out and cool on a wire rack before slicing." }
+    {
+      "title": "Prepare the pan",
+      "text": "Heat the oven to 350°F (175°C). Grease a 9x5 inch loaf pan and line it with a strip of parchment for easy removal."
+    },
+    {
+      "title": "Mash the bananas",
+      "text": "In a large bowl, mash the bananas with a fork until mostly smooth with a few small lumps."
+    },
+    {
+      "title": "Add wet ingredients",
+      "text": "Stir in the melted butter, then the brown sugar, egg and vanilla until combined."
+    },
+    {
+      "title": "Add dry ingredients",
+      "text": "Sprinkle the baking soda, salt and cinnamon over the batter and stir well. Add the flour and fold gently just until no dry flour remains. Fold in walnuts or chocolate chips if using."
+    },
+    {
+      "title": "Bake",
+      "text": "Pour the batter into the pan and smooth the top. Bake for 55 to 65 minutes, until a toothpick inserted in the center comes out clean or with a few moist crumbs. If the top browns too fast, cover loosely with foil after 40 minutes."
+    },
+    {
+      "title": "Cool",
+      "text": "Cool in the pan for 15 minutes, then lift out and cool on a wire rack before slicing."
+    }
   ],
   "tips": [
     "Ripen bananas fast by baking them in their peels at 300°F (150°C) for 15 to 20 minutes until black, then cool.",
@@ -62,31 +150,87 @@
     "The flavor is even better the next day, once the loaf has rested wrapped overnight."
   ],
   "substitutions": [
-    { "swap": "Butter", "with": "1/3 cup neutral oil such as canola, for an even moister loaf." },
-    { "swap": "Brown sugar", "with": "Granulated sugar, or reduce to 1/2 cup if bananas are very sweet." },
-    { "swap": "All-purpose flour", "with": "Up to half white whole wheat flour." }
+    {
+      "swap": "Butter",
+      "with": "1/3 cup neutral oil such as canola, for an even moister loaf."
+    },
+    {
+      "swap": "Brown sugar",
+      "with": "Granulated sugar, or reduce to 1/2 cup if bananas are very sweet."
+    },
+    {
+      "swap": "All-purpose flour",
+      "with": "Up to half white whole wheat flour."
+    }
   ],
   "mistakes": [
-    { "mistake": "Using yellow bananas", "fix": "Wait for brown spots, or roast them to speed up ripening." },
-    { "mistake": "Overmixing the flour", "fix": "Fold until just combined." },
-    { "mistake": "Slicing while hot", "fix": "Let it cool so slices are clean and not gummy." }
+    {
+      "mistake": "Using yellow bananas",
+      "fix": "Wait for brown spots, or roast them to speed up ripening."
+    },
+    {
+      "mistake": "Overmixing the flour",
+      "fix": "Fold until just combined."
+    },
+    {
+      "mistake": "Slicing while hot",
+      "fix": "Let it cool so slices are clean and not gummy."
+    }
   ],
-  "serveWith": ["Butter or cream cheese", "Coffee or tea", "Greek yogurt and berries", "A drizzle of honey"],
+  "serveWith": [
+    "Butter or cream cheese",
+    "Coffee or tea",
+    "Greek yogurt and berries",
+    "A drizzle of honey"
+  ],
   "storage": {
     "fridge": "Keep wrapped at room temperature for up to 3 days, or in the fridge for up to 1 week.",
     "freezer": "Freeze the whole loaf or individual slices, well wrapped, for up to 3 months.",
     "reheat": "Toast slices or warm them in the microwave for 10 to 15 seconds."
   },
   "equipment": [
-    { "name": "9x5 inch loaf pan", "amazon": "9x5 loaf pan nonstick", "why": "The standard size this recipe is tested for." },
-    { "name": "Precut parchment paper", "amazon": "precut parchment paper sheets", "why": "Lifts the loaf out cleanly every time." },
-    { "name": "Silicone spatula", "amazon": "silicone spatula set", "why": "Folds batter gently without overmixing." }
+    {
+      "name": "9x5 inch loaf pan",
+      "amazon": "9x5 loaf pan nonstick",
+      "why": "The standard size this recipe is tested for."
+    },
+    {
+      "name": "Precut parchment paper",
+      "amazon": "precut parchment paper sheets",
+      "why": "Lifts the loaf out cleanly every time."
+    },
+    {
+      "name": "Silicone spatula",
+      "amazon": "silicone spatula set",
+      "why": "Folds batter gently without overmixing."
+    }
   ],
-  "nutrition": { "calories": 220, "protein": 3, "carbs": 37, "fat": 7, "saturatedFat": 4, "fiber": 1, "sugar": 21, "sodium": 200 },
+  "nutrition": {
+    "calories": 220,
+    "protein": 3,
+    "carbs": 37,
+    "fat": 7,
+    "saturatedFat": 4,
+    "fiber": 1,
+    "sugar": 21,
+    "sodium": 200
+  },
   "faqs": [
-    { "q": "How ripe should bananas be for banana bread?", "a": "Very ripe, with lots of brown spots or mostly brown peels. They should be soft and very sweet." },
-    { "q": "Why is my banana bread raw in the middle?", "a": "It needs more time, or the oven runs cool. Cover with foil to stop the top browning and keep baking until a toothpick comes out clean." },
-    { "q": "Can I make banana bread muffins?", "a": "Yes. Fill 12 lined muffin cups and bake at 350°F (175°C) for 20 to 25 minutes." },
-    { "q": "Can I freeze banana bread?", "a": "Yes. Wrap it tightly and freeze up to 3 months. Thaw at room temperature." }
+    {
+      "q": "How ripe should bananas be for banana bread?",
+      "a": "Very ripe, with lots of brown spots or mostly brown peels. They should be soft and very sweet."
+    },
+    {
+      "q": "Why is my banana bread raw in the middle?",
+      "a": "It needs more time, or the oven runs cool. Cover with foil to stop the top browning and keep baking until a toothpick comes out clean."
+    },
+    {
+      "q": "Can I make banana bread muffins?",
+      "a": "Yes. Fill 12 lined muffin cups and bake at 350°F (175°C) for 20 to 25 minutes."
+    },
+    {
+      "q": "Can I freeze banana bread?",
+      "a": "Yes. Wrap it tightly and freeze up to 3 months. Thaw at room temperature."
+    }
   ]
 }

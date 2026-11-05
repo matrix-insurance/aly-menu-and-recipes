@@ -6,10 +6,28 @@
   "category": "vegetarian",
   "cuisine": "American",
   "course": "Main Course",
-  "keywords": ["black bean burgers", "veggie burger", "vegetarian", "meatless", "beans"],
+  "keywords": [
+    "black bean burgers",
+    "veggie burger",
+    "vegetarian",
+    "meatless",
+    "beans"
+  ],
   "datePublished": "2026-11-06",
-  "image": { "src": "black-bean-burgers/hero.svg", "alt": "Black bean burger on a bun with avocado, tomato and lettuce", "width": 1200, "height": 800 },
-  "pinImage": { "src": "black-bean-burgers/pin.svg", "alt": "Easy Black Bean Burgers recipe pin", "width": 1000, "height": 1500 },
+  "image": {
+    "src": "black-bean-burgers/hero.webp",
+    "alt": "Veggie burger with lettuce, tomato and cheese on a sesame bun",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 20741663",
+    "creditUrl": "https://www.pexels.com/photo/20741663/"
+  },
+  "pinImage": {
+    "src": "black-bean-burgers/pin.svg",
+    "alt": "Easy Black Bean Burgers recipe pin",
+    "width": 1000,
+    "height": 1500
+  },
   "prepTime": 15,
   "cookTime": 25,
   "servings": 6,
@@ -27,34 +45,106 @@
     "Smoky, savory and filling"
   ],
   "ingredientNotes": [
-    { "title": "Black beans", "text": "Rinse and drain canned beans well, then dry them in the oven. This one step is what makes the burgers firm." },
-    { "title": "Panko", "text": "Panko breadcrumbs absorb moisture and add structure. Regular breadcrumbs work but use a little less." }
+    {
+      "title": "Black beans",
+      "text": "Rinse and drain canned beans well, then dry them in the oven. This one step is what makes the burgers firm."
+    },
+    {
+      "title": "Panko",
+      "text": "Panko breadcrumbs absorb moisture and add structure. Regular breadcrumbs work but use a little less."
+    }
   ],
   "ingredients": [
     {
       "items": [
-        { "amount": 2, "unit": "cans", "item": "black beans", "note": "15 oz each, rinsed and drained" },
-        { "amount": 2, "unit": "tbsp", "item": "olive oil", "note": "divided" },
-        { "amount": 0.5, "item": "small onion", "note": "finely diced" },
-        { "amount": 2, "item": "garlic cloves", "note": "minced" },
-        { "amount": 1, "unit": "tsp", "item": "ground cumin" },
-        { "amount": 1, "unit": "tsp", "item": "smoked paprika" },
-        { "amount": 0.5, "unit": "tsp", "item": "chili powder" },
-        { "amount": 0.5, "unit": "tsp", "item": "salt" },
-        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
-        { "amount": 1, "item": "large egg" },
-        { "amount": 0.5, "unit": "cup", "item": "panko breadcrumbs" },
-        { "item": "burger buns and toppings", "note": "for serving" }
+        {
+          "amount": 2,
+          "unit": "cans",
+          "item": "black beans",
+          "note": "15 oz each, rinsed and drained"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil",
+          "note": "divided"
+        },
+        {
+          "amount": 0.5,
+          "item": "small onion",
+          "note": "finely diced"
+        },
+        {
+          "amount": 2,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "chili powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "item": "large egg"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "panko breadcrumbs"
+        },
+        {
+          "item": "burger buns and toppings",
+          "note": "for serving"
+        }
       ]
     }
   ],
   "steps": [
-    { "title": "Dry the beans", "text": "Heat the oven to 350°F (175°C). Spread the rinsed beans on a parchment-lined baking sheet and bake for 15 minutes, until they look dry and some skins split." },
-    { "title": "Cook the aromatics", "text": "Meanwhile, heat 1 tablespoon of the oil in a skillet over medium heat. Cook the onion for 4 to 5 minutes until soft, add the garlic, cumin, smoked paprika and chili powder and cook 1 minute more." },
-    { "title": "Mash", "text": "Put the warm beans in a large bowl and mash with a potato masher or fork, leaving some beans partly whole for texture." },
-    { "title": "Mix", "text": "Add the onion mixture, salt, pepper, egg and panko. Mix well. The mixture should hold together when squeezed. If it is sticky, add 1 to 2 tablespoons more panko." },
-    { "title": "Shape and chill", "text": "Divide into 6 portions and shape into patties about 3/4 inch thick. Chill for 15 minutes if you have time; it helps them hold together." },
-    { "title": "Cook", "text": "Heat the remaining oil in a large skillet over medium heat. Cook the patties for 4 to 5 minutes per side, until crisp and heated through. Serve on buns with your favorite toppings." }
+    {
+      "title": "Dry the beans",
+      "text": "Heat the oven to 350°F (175°C). Spread the rinsed beans on a parchment-lined baking sheet and bake for 15 minutes, until they look dry and some skins split."
+    },
+    {
+      "title": "Cook the aromatics",
+      "text": "Meanwhile, heat 1 tablespoon of the oil in a skillet over medium heat. Cook the onion for 4 to 5 minutes until soft, add the garlic, cumin, smoked paprika and chili powder and cook 1 minute more."
+    },
+    {
+      "title": "Mash",
+      "text": "Put the warm beans in a large bowl and mash with a potato masher or fork, leaving some beans partly whole for texture."
+    },
+    {
+      "title": "Mix",
+      "text": "Add the onion mixture, salt, pepper, egg and panko. Mix well. The mixture should hold together when squeezed. If it is sticky, add 1 to 2 tablespoons more panko."
+    },
+    {
+      "title": "Shape and chill",
+      "text": "Divide into 6 portions and shape into patties about 3/4 inch thick. Chill for 15 minutes if you have time; it helps them hold together."
+    },
+    {
+      "title": "Cook",
+      "text": "Heat the remaining oil in a large skillet over medium heat. Cook the patties for 4 to 5 minutes per side, until crisp and heated through. Serve on buns with your favorite toppings."
+    }
   ],
   "tips": [
     "Leave some texture when mashing. Fully smooth beans make pasty burgers.",
@@ -63,31 +153,87 @@
     "Add a slice of pepper jack cheese in the last minute for a cheeseburger version."
   ],
   "substitutions": [
-    { "swap": "Egg", "with": "A flax egg (1 tbsp ground flaxseed plus 3 tbsp water, rested 5 minutes) to make them vegan." },
-    { "swap": "Panko", "with": "Quick oats or gluten-free breadcrumbs." },
-    { "swap": "Black beans", "with": "Pinto or kidney beans, dried the same way." }
+    {
+      "swap": "Egg",
+      "with": "A flax egg (1 tbsp ground flaxseed plus 3 tbsp water, rested 5 minutes) to make them vegan."
+    },
+    {
+      "swap": "Panko",
+      "with": "Quick oats or gluten-free breadcrumbs."
+    },
+    {
+      "swap": "Black beans",
+      "with": "Pinto or kidney beans, dried the same way."
+    }
   ],
   "mistakes": [
-    { "mistake": "Skipping the bean drying step", "fix": "Wet beans make mushy patties that fall apart." },
-    { "mistake": "Pan too hot", "fix": "Medium heat crisps the outside while the inside heats through." },
-    { "mistake": "Flipping too soon", "fix": "Wait until a crust forms, about 4 minutes." }
+    {
+      "mistake": "Skipping the bean drying step",
+      "fix": "Wet beans make mushy patties that fall apart."
+    },
+    {
+      "mistake": "Pan too hot",
+      "fix": "Medium heat crisps the outside while the inside heats through."
+    },
+    {
+      "mistake": "Flipping too soon",
+      "fix": "Wait until a crust forms, about 4 minutes."
+    }
   ],
-  "serveWith": ["Sweet potato fries", "Corn on the cob", "Coleslaw", "Avocado and pico de gallo"],
+  "serveWith": [
+    "Sweet potato fries",
+    "Corn on the cob",
+    "Coleslaw",
+    "Avocado and pico de gallo"
+  ],
   "storage": {
     "fridge": "Store cooked or uncooked patties in an airtight container for up to 4 days.",
     "freezer": "Freeze uncooked patties with parchment between them for up to 3 months. Cook from frozen, adding 2 to 3 minutes per side.",
     "reheat": "Reheat in a skillet or air fryer at 375°F (190°C) for 5 to 6 minutes."
   },
   "equipment": [
-    { "name": "Potato masher", "amazon": "stainless steel potato masher", "why": "Mashes beans quickly while leaving some texture." },
-    { "name": "Burger patty press", "amazon": "burger patty press", "why": "Makes even patties that cook at the same rate." },
-    { "name": "Nonstick skillet", "amazon": "12 inch nonstick skillet", "why": "Bean patties release cleanly without breaking." }
+    {
+      "name": "Potato masher",
+      "amazon": "stainless steel potato masher",
+      "why": "Mashes beans quickly while leaving some texture."
+    },
+    {
+      "name": "Burger patty press",
+      "amazon": "burger patty press",
+      "why": "Makes even patties that cook at the same rate."
+    },
+    {
+      "name": "Nonstick skillet",
+      "amazon": "12 inch nonstick skillet",
+      "why": "Bean patties release cleanly without breaking."
+    }
   ],
-  "nutrition": { "calories": 190, "protein": 9, "carbs": 27, "fat": 6, "saturatedFat": 1, "fiber": 9, "sugar": 1, "sodium": 420 },
+  "nutrition": {
+    "calories": 190,
+    "protein": 9,
+    "carbs": 27,
+    "fat": 6,
+    "saturatedFat": 1,
+    "fiber": 9,
+    "sugar": 1,
+    "sodium": 420
+  },
   "faqs": [
-    { "q": "Why do my black bean burgers fall apart?", "a": "Usually the beans were too wet. Drying them in the oven and chilling the patties before cooking keeps them firm." },
-    { "q": "Can I bake black bean burgers?", "a": "Yes. Bake on a greased, lined sheet at 375°F (190°C) for about 20 minutes, flipping halfway." },
-    { "q": "Are black bean burgers healthy?", "a": "They are high in fiber and plant protein and lower in saturated fat than beef burgers, though nutrition depends on your buns and toppings." },
-    { "q": "Can I make them vegan?", "a": "Yes. Use a flax egg instead of the egg and serve on vegan buns." }
+    {
+      "q": "Why do my black bean burgers fall apart?",
+      "a": "Usually the beans were too wet. Drying them in the oven and chilling the patties before cooking keeps them firm."
+    },
+    {
+      "q": "Can I bake black bean burgers?",
+      "a": "Yes. Bake on a greased, lined sheet at 375°F (190°C) for about 20 minutes, flipping halfway."
+    },
+    {
+      "q": "Are black bean burgers healthy?",
+      "a": "They are high in fiber and plant protein and lower in saturated fat than beef burgers, though nutrition depends on your buns and toppings."
+    },
+    {
+      "q": "Can I make them vegan?",
+      "a": "Yes. Use a flax egg instead of the egg and serve on vegan buns."
+    }
   ]
 }

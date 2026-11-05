@@ -4,6 +4,8 @@ export type RecipeImage = {
   alt: string;
   width?: number;
   height?: number;
+  credit?: string;
+  creditUrl?: string;
 };
 
 export type Ingredient = {

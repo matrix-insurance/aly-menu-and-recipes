@@ -4,13 +4,33 @@
   "seoTitle": "Strawberry Banana Smoothie (Thick and Creamy, 5 Minutes)",
   "description": "A thick, creamy strawberry banana smoothie made with frozen strawberries, banana, Greek yogurt and milk. Ready in 5 minutes with no added ice.",
   "category": "drinks-smoothies",
-  "extraCategories": ["breakfast"],
+  "extraCategories": [
+    "breakfast"
+  ],
   "cuisine": "American",
   "course": "Drinks",
-  "keywords": ["smoothie", "strawberry banana", "breakfast", "healthy drink", "greek yogurt"],
+  "keywords": [
+    "smoothie",
+    "strawberry banana",
+    "breakfast",
+    "healthy drink",
+    "greek yogurt"
+  ],
   "datePublished": "2026-11-06",
-  "image": { "src": "strawberry-banana-smoothie/hero.svg", "alt": "Two glasses of pink strawberry banana smoothie with fresh strawberries", "width": 1200, "height": 800 },
-  "pinImage": { "src": "strawberry-banana-smoothie/pin.svg", "alt": "Strawberry Banana Smoothie recipe pin", "width": 1000, "height": 1500 },
+  "image": {
+    "src": "strawberry-banana-smoothie/hero.webp",
+    "alt": "Pink strawberry banana smoothie in a tall glass with fresh strawberries",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 103566",
+    "creditUrl": "https://www.pexels.com/photo/103566/"
+  },
+  "pinImage": {
+    "src": "strawberry-banana-smoothie/pin.svg",
+    "alt": "Strawberry Banana Smoothie recipe pin",
+    "width": 1000,
+    "height": 1500
+  },
   "prepTime": 5,
   "cookTime": 0,
   "servings": 2,
@@ -28,25 +48,66 @@
     "Protein from Greek yogurt"
   ],
   "ingredientNotes": [
-    { "title": "Frozen strawberries", "text": "They make the smoothie cold and thick. If you only have fresh berries, freeze the banana or add a few ice cubes." },
-    { "title": "Banana", "text": "A ripe banana with some brown spots is sweetest. Freeze peeled ripe bananas in chunks for even thicker smoothies." }
+    {
+      "title": "Frozen strawberries",
+      "text": "They make the smoothie cold and thick. If you only have fresh berries, freeze the banana or add a few ice cubes."
+    },
+    {
+      "title": "Banana",
+      "text": "A ripe banana with some brown spots is sweetest. Freeze peeled ripe bananas in chunks for even thicker smoothies."
+    }
   ],
   "ingredients": [
     {
       "items": [
-        { "amount": 1.5, "unit": "cups", "item": "frozen strawberries", "note": "about 225 g" },
-        { "amount": 1, "item": "ripe banana", "note": "fresh or frozen" },
-        { "amount": 0.5, "unit": "cup", "item": "plain or vanilla Greek yogurt" },
-        { "amount": 0.75, "unit": "cup", "item": "milk", "note": "any kind" },
-        { "amount": 1, "unit": "tsp", "item": "honey", "note": "optional" }
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "frozen strawberries",
+          "note": "about 225 g"
+        },
+        {
+          "amount": 1,
+          "item": "ripe banana",
+          "note": "fresh or frozen"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "plain or vanilla Greek yogurt"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "milk",
+          "note": "any kind"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "honey",
+          "note": "optional"
+        }
       ]
     }
   ],
   "steps": [
-    { "title": "Add liquids first", "text": "Pour the milk into the blender, then add the yogurt. Liquids at the bottom help the blades move." },
-    { "title": "Add the fruit", "text": "Add the banana, frozen strawberries and honey if using." },
-    { "title": "Blend", "text": "Blend on low for a few seconds, then increase to high and blend for 45 to 60 seconds until completely smooth. Stop and scrape the sides if needed." },
-    { "title": "Adjust and serve", "text": "If it is too thick, add milk 1 tablespoon at a time. If too thin, add a few more frozen strawberries. Pour into glasses and serve right away." }
+    {
+      "title": "Add liquids first",
+      "text": "Pour the milk into the blender, then add the yogurt. Liquids at the bottom help the blades move."
+    },
+    {
+      "title": "Add the fruit",
+      "text": "Add the banana, frozen strawberries and honey if using."
+    },
+    {
+      "title": "Blend",
+      "text": "Blend on low for a few seconds, then increase to high and blend for 45 to 60 seconds until completely smooth. Stop and scrape the sides if needed."
+    },
+    {
+      "title": "Adjust and serve",
+      "text": "If it is too thick, add milk 1 tablespoon at a time. If too thin, add a few more frozen strawberries. Pour into glasses and serve right away."
+    }
   ],
   "tips": [
     "Add a handful of baby spinach; the strawberries hide the color and flavor.",
@@ -55,31 +116,87 @@
     "Taste before adding honey. Ripe bananas are often sweet enough."
   ],
   "substitutions": [
-    { "swap": "Greek yogurt", "with": "Regular yogurt, dairy-free yogurt or 2 tbsp nut butter." },
-    { "swap": "Milk", "with": "Almond, oat or soy milk, or orange juice for a tangier smoothie." },
-    { "swap": "Honey", "with": "Maple syrup or 2 pitted dates." }
+    {
+      "swap": "Greek yogurt",
+      "with": "Regular yogurt, dairy-free yogurt or 2 tbsp nut butter."
+    },
+    {
+      "swap": "Milk",
+      "with": "Almond, oat or soy milk, or orange juice for a tangier smoothie."
+    },
+    {
+      "swap": "Honey",
+      "with": "Maple syrup or 2 pitted dates."
+    }
   ],
   "mistakes": [
-    { "mistake": "Adding lots of ice", "fix": "Ice waters down the flavor. Use frozen fruit instead." },
-    { "mistake": "Fruit first in the blender", "fix": "Add liquid first so the blender does not jam." },
-    { "mistake": "Unripe banana", "fix": "Green bananas taste starchy. Use a spotty ripe one." }
+    {
+      "mistake": "Adding lots of ice",
+      "fix": "Ice waters down the flavor. Use frozen fruit instead."
+    },
+    {
+      "mistake": "Fruit first in the blender",
+      "fix": "Add liquid first so the blender does not jam."
+    },
+    {
+      "mistake": "Unripe banana",
+      "fix": "Green bananas taste starchy. Use a spotty ripe one."
+    }
   ],
-  "serveWith": ["Granola or a breakfast bar", "Avocado toast", "Scrambled eggs", "A handful of nuts"],
+  "serveWith": [
+    "Granola or a breakfast bar",
+    "Avocado toast",
+    "Scrambled eggs",
+    "A handful of nuts"
+  ],
   "storage": {
     "fridge": "Best enjoyed fresh. You can refrigerate it in a sealed jar for up to 24 hours; shake before drinking.",
     "freezer": "Pour leftovers into popsicle molds and freeze for a frozen treat.",
     "reheat": "Serve cold. Re-blend with a few ice cubes if it separates."
   },
   "equipment": [
-    { "name": "Personal blender", "amazon": "personal blender to go cups", "why": "Blend and drink from the same cup." },
-    { "name": "High speed blender", "amazon": "high speed blender", "why": "Blends frozen fruit perfectly smooth." },
-    { "name": "Reusable glass straws", "amazon": "reusable glass smoothie straws", "why": "Wide straws handle thick smoothies." }
+    {
+      "name": "Personal blender",
+      "amazon": "personal blender to go cups",
+      "why": "Blend and drink from the same cup."
+    },
+    {
+      "name": "High speed blender",
+      "amazon": "high speed blender",
+      "why": "Blends frozen fruit perfectly smooth."
+    },
+    {
+      "name": "Reusable glass straws",
+      "amazon": "reusable glass smoothie straws",
+      "why": "Wide straws handle thick smoothies."
+    }
   ],
-  "nutrition": { "calories": 190, "protein": 9, "carbs": 33, "fat": 3, "saturatedFat": 2, "fiber": 4, "sugar": 22, "sodium": 70 },
+  "nutrition": {
+    "calories": 190,
+    "protein": 9,
+    "carbs": 33,
+    "fat": 3,
+    "saturatedFat": 2,
+    "fiber": 4,
+    "sugar": 22,
+    "sodium": 70
+  },
   "faqs": [
-    { "q": "Can I make a strawberry banana smoothie without yogurt?", "a": "Yes. Replace the yogurt with more milk and an extra half banana, or add 2 tablespoons of nut butter for creaminess." },
-    { "q": "Is a strawberry banana smoothie healthy?", "a": "It is a good source of fruit, fiber, vitamin C and protein from the yogurt. Skip the honey to keep added sugar low." },
-    { "q": "Can I use fresh strawberries?", "a": "Yes. Use a frozen banana or add 4 to 5 ice cubes so the smoothie is still cold and thick." },
-    { "q": "Can I make it the night before?", "a": "It is best fresh, but you can store it sealed in the fridge for up to 24 hours. Shake or re-blend before drinking." }
+    {
+      "q": "Can I make a strawberry banana smoothie without yogurt?",
+      "a": "Yes. Replace the yogurt with more milk and an extra half banana, or add 2 tablespoons of nut butter for creaminess."
+    },
+    {
+      "q": "Is a strawberry banana smoothie healthy?",
+      "a": "It is a good source of fruit, fiber, vitamin C and protein from the yogurt. Skip the honey to keep added sugar low."
+    },
+    {
+      "q": "Can I use fresh strawberries?",
+      "a": "Yes. Use a frozen banana or add 4 to 5 ice cubes so the smoothie is still cold and thick."
+    },
+    {
+      "q": "Can I make it the night before?",
+      "a": "It is best fresh, but you can store it sealed in the fridge for up to 24 hours. Shake or re-blend before drinking."
+    }
   ]
 }

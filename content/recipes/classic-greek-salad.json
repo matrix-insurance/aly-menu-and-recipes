@@ -6,10 +6,28 @@
   "category": "salads",
   "cuisine": "Greek",
   "course": "Side Dish",
-  "keywords": ["greek salad", "salad", "feta", "vinaigrette", "no cook"],
+  "keywords": [
+    "greek salad",
+    "salad",
+    "feta",
+    "vinaigrette",
+    "no cook"
+  ],
   "datePublished": "2026-11-06",
-  "image": { "src": "classic-greek-salad/hero.svg", "alt": "Greek salad with tomatoes, cucumber, olives, red onion and feta", "width": 1200, "height": 800 },
-  "pinImage": { "src": "classic-greek-salad/pin.svg", "alt": "Classic Greek Salad recipe pin", "width": 1000, "height": 1500 },
+  "image": {
+    "src": "classic-greek-salad/hero.webp",
+    "alt": "Greek salad with feta, black olives, tomatoes and red onion rings",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 724664",
+    "creditUrl": "https://www.pexels.com/photo/724664/"
+  },
+  "pinImage": {
+    "src": "classic-greek-salad/pin.svg",
+    "alt": "Classic Greek Salad recipe pin",
+    "width": 1000,
+    "height": 1500
+  },
   "prepTime": 15,
   "cookTime": 0,
   "servings": 4,
@@ -26,39 +44,110 @@
     "Pairs with almost any main dish"
   ],
   "ingredientNotes": [
-    { "title": "Feta", "text": "Buy feta packed in brine as a block. It is creamier and less dry than pre-crumbled feta." },
-    { "title": "Cucumber", "text": "English or Persian cucumbers have thin skin and few seeds, so there is no need to peel them." }
+    {
+      "title": "Feta",
+      "text": "Buy feta packed in brine as a block. It is creamier and less dry than pre-crumbled feta."
+    },
+    {
+      "title": "Cucumber",
+      "text": "English or Persian cucumbers have thin skin and few seeds, so there is no need to peel them."
+    }
   ],
   "ingredients": [
     {
       "title": "Salad",
       "items": [
-        { "amount": 1, "item": "English cucumber", "note": "halved and sliced into half moons" },
-        { "amount": 4, "item": "ripe Roma tomatoes", "note": "cut into wedges, or 1 pint cherry tomatoes halved" },
-        { "amount": 1, "item": "green bell pepper", "note": "sliced into rings or strips" },
-        { "amount": 0.5, "item": "small red onion", "note": "thinly sliced" },
-        { "amount": 0.5, "unit": "cup", "item": "Kalamata olives", "note": "pitted" },
-        { "amount": 6, "unit": "oz", "item": "feta cheese block" }
+        {
+          "amount": 1,
+          "item": "English cucumber",
+          "note": "halved and sliced into half moons"
+        },
+        {
+          "amount": 4,
+          "item": "ripe Roma tomatoes",
+          "note": "cut into wedges, or 1 pint cherry tomatoes halved"
+        },
+        {
+          "amount": 1,
+          "item": "green bell pepper",
+          "note": "sliced into rings or strips"
+        },
+        {
+          "amount": 0.5,
+          "item": "small red onion",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "Kalamata olives",
+          "note": "pitted"
+        },
+        {
+          "amount": 6,
+          "unit": "oz",
+          "item": "feta cheese block"
+        }
       ]
     },
     {
       "title": "Dressing",
       "items": [
-        { "amount": 0.25, "unit": "cup", "item": "extra virgin olive oil" },
-        { "amount": 2, "unit": "tbsp", "item": "red wine vinegar" },
-        { "amount": 1, "unit": "tsp", "item": "dried oregano", "note": "plus more for topping" },
-        { "amount": 1, "item": "small garlic clove", "note": "finely minced or grated" },
-        { "amount": 0.5, "unit": "tsp", "item": "salt" },
-        { "amount": 0.25, "unit": "tsp", "item": "black pepper" }
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "extra virgin olive oil"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "red wine vinegar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "dried oregano",
+          "note": "plus more for topping"
+        },
+        {
+          "amount": 1,
+          "item": "small garlic clove",
+          "note": "finely minced or grated"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        }
       ]
     }
   ],
   "steps": [
-    { "title": "Soak the onion", "text": "Place the sliced red onion in a small bowl of cold water for 5 to 10 minutes to soften its sharp bite, then drain and pat dry." },
-    { "title": "Make the dressing", "text": "In a jar or small bowl, shake or whisk together the olive oil, red wine vinegar, oregano, garlic, salt and pepper." },
-    { "title": "Combine the vegetables", "text": "In a large shallow bowl, combine the cucumber, tomatoes, bell pepper, red onion and olives." },
-    { "title": "Dress", "text": "Pour most of the dressing over the vegetables and toss gently." },
-    { "title": "Add the feta", "text": "Place the block of feta on top (or cut it into cubes), drizzle with the remaining dressing and sprinkle with a little extra oregano. Serve right away." }
+    {
+      "title": "Soak the onion",
+      "text": "Place the sliced red onion in a small bowl of cold water for 5 to 10 minutes to soften its sharp bite, then drain and pat dry."
+    },
+    {
+      "title": "Make the dressing",
+      "text": "In a jar or small bowl, shake or whisk together the olive oil, red wine vinegar, oregano, garlic, salt and pepper."
+    },
+    {
+      "title": "Combine the vegetables",
+      "text": "In a large shallow bowl, combine the cucumber, tomatoes, bell pepper, red onion and olives."
+    },
+    {
+      "title": "Dress",
+      "text": "Pour most of the dressing over the vegetables and toss gently."
+    },
+    {
+      "title": "Add the feta",
+      "text": "Place the block of feta on top (or cut it into cubes), drizzle with the remaining dressing and sprinkle with a little extra oregano. Serve right away."
+    }
   ],
   "tips": [
     "Salt the tomatoes lightly a few minutes before serving to draw out their juices, which mix with the dressing.",
@@ -67,30 +156,86 @@
     "Use the best olive oil you have. It is the main flavor of the dressing."
   ],
   "substitutions": [
-    { "swap": "Green bell pepper", "with": "Red or yellow bell pepper for a sweeter flavor." },
-    { "swap": "Red wine vinegar", "with": "Fresh lemon juice." },
-    { "swap": "Kalamata olives", "with": "Any brined black or green olives." }
+    {
+      "swap": "Green bell pepper",
+      "with": "Red or yellow bell pepper for a sweeter flavor."
+    },
+    {
+      "swap": "Red wine vinegar",
+      "with": "Fresh lemon juice."
+    },
+    {
+      "swap": "Kalamata olives",
+      "with": "Any brined black or green olives."
+    }
   ],
   "mistakes": [
-    { "mistake": "Using pale, unripe tomatoes", "fix": "Use the ripest tomatoes you can find, or cherry tomatoes in winter." },
-    { "mistake": "Dressing too early", "fix": "Toss right before serving to keep everything crisp." },
-    { "mistake": "Using pre-crumbled feta", "fix": "A block of feta in brine is creamier and tastier." }
+    {
+      "mistake": "Using pale, unripe tomatoes",
+      "fix": "Use the ripest tomatoes you can find, or cherry tomatoes in winter."
+    },
+    {
+      "mistake": "Dressing too early",
+      "fix": "Toss right before serving to keep everything crisp."
+    },
+    {
+      "mistake": "Using pre-crumbled feta",
+      "fix": "A block of feta in brine is creamier and tastier."
+    }
   ],
-  "serveWith": ["Grilled chicken souvlaki", "Lemon roasted potatoes", "Grilled fish", "Pita bread and hummus"],
+  "serveWith": [
+    "Grilled chicken souvlaki",
+    "Lemon roasted potatoes",
+    "Grilled fish",
+    "Pita bread and hummus"
+  ],
   "storage": {
     "fridge": "Undressed salad keeps up to 2 days in the fridge. Store the dressing separately for up to 1 week.",
     "reheat": "Serve cold. Let the dressing sit at room temperature for 10 minutes if the olive oil solidifies."
   },
   "equipment": [
-    { "name": "Large wooden salad bowl", "amazon": "large acacia wood salad bowl", "why": "Wide and shallow so the feta can sit on top." },
-    { "name": "Glass salad dressing shaker", "amazon": "glass salad dressing shaker bottle", "why": "Shake and store dressing in the same jar." },
-    { "name": "Chef's knife", "amazon": "8 inch chef knife", "why": "A sharp knife slices tomatoes cleanly without crushing them." }
+    {
+      "name": "Large wooden salad bowl",
+      "amazon": "large acacia wood salad bowl",
+      "why": "Wide and shallow so the feta can sit on top."
+    },
+    {
+      "name": "Glass salad dressing shaker",
+      "amazon": "glass salad dressing shaker bottle",
+      "why": "Shake and store dressing in the same jar."
+    },
+    {
+      "name": "Chef's knife",
+      "amazon": "8 inch chef knife",
+      "why": "A sharp knife slices tomatoes cleanly without crushing them."
+    }
   ],
-  "nutrition": { "calories": 280, "protein": 7, "carbs": 10, "fat": 24, "saturatedFat": 8, "fiber": 3, "sugar": 5, "sodium": 780 },
+  "nutrition": {
+    "calories": 280,
+    "protein": 7,
+    "carbs": 10,
+    "fat": 24,
+    "saturatedFat": 8,
+    "fiber": 3,
+    "sugar": 5,
+    "sodium": 780
+  },
   "faqs": [
-    { "q": "Does a traditional Greek salad have lettuce?", "a": "No. Traditional horiatiki is made without lettuce. Many American restaurants add romaine, which is fine if you prefer it." },
-    { "q": "Can I make Greek salad ahead of time?", "a": "Chop the vegetables and make the dressing up to a day ahead, store them separately, then combine just before serving." },
-    { "q": "What dressing goes on a Greek salad?", "a": "A simple vinaigrette of extra virgin olive oil, red wine vinegar, dried oregano, salt and pepper." },
-    { "q": "How do I make it a full meal?", "a": "Add a can of drained chickpeas, grilled chicken or shrimp, and serve with warm pita." }
+    {
+      "q": "Does a traditional Greek salad have lettuce?",
+      "a": "No. Traditional horiatiki is made without lettuce. Many American restaurants add romaine, which is fine if you prefer it."
+    },
+    {
+      "q": "Can I make Greek salad ahead of time?",
+      "a": "Chop the vegetables and make the dressing up to a day ahead, store them separately, then combine just before serving."
+    },
+    {
+      "q": "What dressing goes on a Greek salad?",
+      "a": "A simple vinaigrette of extra virgin olive oil, red wine vinegar, dried oregano, salt and pepper."
+    },
+    {
+      "q": "How do I make it a full meal?",
+      "a": "Add a can of drained chickpeas, grilled chicken or shrimp, and serve with warm pita."
+    }
   ]
 }

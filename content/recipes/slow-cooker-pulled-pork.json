@@ -6,10 +6,29 @@
   "category": "slow-cooker-instant-pot",
   "cuisine": "American",
   "course": "Main Course",
-  "keywords": ["pulled pork", "slow cooker", "crockpot", "instant pot", "bbq", "pork shoulder"],
+  "keywords": [
+    "pulled pork",
+    "slow cooker",
+    "crockpot",
+    "instant pot",
+    "bbq",
+    "pork shoulder"
+  ],
   "datePublished": "2026-11-06",
-  "image": { "src": "slow-cooker-pulled-pork/hero.svg", "alt": "Shredded BBQ pulled pork piled on a brioche bun with coleslaw", "width": 1200, "height": 800 },
-  "pinImage": { "src": "slow-cooker-pulled-pork/pin.svg", "alt": "Slow Cooker Pulled Pork recipe pin", "width": 1000, "height": 1500 },
+  "image": {
+    "src": "slow-cooker-pulled-pork/hero.webp",
+    "alt": "Pulled pork sandwich piled high on a toasted bun",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 7181419",
+    "creditUrl": "https://www.pexels.com/photo/7181419/"
+  },
+  "pinImage": {
+    "src": "slow-cooker-pulled-pork/pin.svg",
+    "alt": "Slow Cooker Pulled Pork recipe pin",
+    "width": 1000,
+    "height": 1500
+  },
   "prepTime": 15,
   "cookTime": 480,
   "servings": 10,
@@ -27,39 +46,110 @@
     "Slow cooker and Instant Pot options"
   ],
   "ingredientNotes": [
-    { "title": "Pork shoulder", "text": "Also called pork butt or Boston butt. Its fat and connective tissue melt during long cooking, which makes it tender. Do not use pork loin; it dries out." },
-    { "title": "BBQ sauce", "text": "Use your favorite. It is stirred in after shredding so it tastes fresh and is not watered down." }
+    {
+      "title": "Pork shoulder",
+      "text": "Also called pork butt or Boston butt. Its fat and connective tissue melt during long cooking, which makes it tender. Do not use pork loin; it dries out."
+    },
+    {
+      "title": "BBQ sauce",
+      "text": "Use your favorite. It is stirred in after shredding so it tastes fresh and is not watered down."
+    }
   ],
   "ingredients": [
     {
       "title": "Spice rub",
       "items": [
-        { "amount": 2, "unit": "tbsp", "item": "brown sugar" },
-        { "amount": 1, "unit": "tbsp", "item": "smoked paprika" },
-        { "amount": 2, "unit": "tsp", "item": "kosher salt" },
-        { "amount": 1, "unit": "tsp", "item": "garlic powder" },
-        { "amount": 1, "unit": "tsp", "item": "onion powder" },
-        { "amount": 1, "unit": "tsp", "item": "chili powder" },
-        { "amount": 0.5, "unit": "tsp", "item": "black pepper" }
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "brown sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "onion powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "chili powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        }
       ]
     },
     {
       "title": "Pork",
       "items": [
-        { "amount": 4, "unit": "lb", "item": "boneless pork shoulder", "note": "trimmed of large fat pieces" },
-        { "amount": 1, "item": "large onion", "note": "sliced" },
-        { "amount": 0.5, "unit": "cup", "item": "chicken broth" },
-        { "amount": 2, "unit": "tbsp", "item": "apple cider vinegar" },
-        { "amount": 1, "unit": "cup", "item": "BBQ sauce", "note": "plus more for serving" }
+        {
+          "amount": 4,
+          "unit": "lb",
+          "item": "boneless pork shoulder",
+          "note": "trimmed of large fat pieces"
+        },
+        {
+          "amount": 1,
+          "item": "large onion",
+          "note": "sliced"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "chicken broth"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "apple cider vinegar"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "BBQ sauce",
+          "note": "plus more for serving"
+        }
       ]
     }
   ],
   "steps": [
-    { "title": "Season the pork", "text": "Mix all the rub ingredients in a small bowl. Pat the pork dry and rub the spice mix all over it." },
-    { "title": "Load the slow cooker", "text": "Spread the onion slices on the bottom of the slow cooker. Place the pork on top. Pour the broth and vinegar around the pork, not over it, so the rub stays in place." },
-    { "title": "Cook low and slow", "text": "Cover and cook on LOW for 8 to 10 hours or HIGH for 5 to 6 hours, until the pork shreds easily with a fork. It should reach about 195°F to 205°F (90°C to 96°C) inside for easy shredding." },
-    { "title": "Shred", "text": "Move the pork to a large board or bowl and shred it with two forks, discarding any large pieces of fat." },
-    { "title": "Sauce and serve", "text": "Skim the fat from the cooking liquid. Return the pork to the slow cooker with the onions, add the BBQ sauce and about 1/2 cup of the cooking liquid, and toss. Keep on WARM until serving." }
+    {
+      "title": "Season the pork",
+      "text": "Mix all the rub ingredients in a small bowl. Pat the pork dry and rub the spice mix all over it."
+    },
+    {
+      "title": "Load the slow cooker",
+      "text": "Spread the onion slices on the bottom of the slow cooker. Place the pork on top. Pour the broth and vinegar around the pork, not over it, so the rub stays in place."
+    },
+    {
+      "title": "Cook low and slow",
+      "text": "Cover and cook on LOW for 8 to 10 hours or HIGH for 5 to 6 hours, until the pork shreds easily with a fork. It should reach about 195°F to 205°F (90°C to 96°C) inside for easy shredding."
+    },
+    {
+      "title": "Shred",
+      "text": "Move the pork to a large board or bowl and shred it with two forks, discarding any large pieces of fat."
+    },
+    {
+      "title": "Sauce and serve",
+      "text": "Skim the fat from the cooking liquid. Return the pork to the slow cooker with the onions, add the BBQ sauce and about 1/2 cup of the cooking liquid, and toss. Keep on WARM until serving."
+    }
   ],
   "tips": [
     "LOW gives more tender results than HIGH if you have the time.",
@@ -68,31 +158,87 @@
     "Save extra cooking liquid to moisten leftovers when reheating."
   ],
   "substitutions": [
-    { "swap": "Chicken broth", "with": "Apple juice, beer or water." },
-    { "swap": "Brown sugar", "with": "Coconut sugar or leave it out for a less sweet rub." },
-    { "swap": "BBQ sauce", "with": "A vinegar-based Carolina sauce or salsa verde." }
+    {
+      "swap": "Chicken broth",
+      "with": "Apple juice, beer or water."
+    },
+    {
+      "swap": "Brown sugar",
+      "with": "Coconut sugar or leave it out for a less sweet rub."
+    },
+    {
+      "swap": "BBQ sauce",
+      "with": "A vinegar-based Carolina sauce or salsa verde."
+    }
   ],
   "mistakes": [
-    { "mistake": "Using pork loin or tenderloin", "fix": "Lean cuts dry out. Use pork shoulder (butt)." },
-    { "mistake": "Shredding too early", "fix": "If it does not pull apart easily, cook it longer." },
-    { "mistake": "Adding all the sauce at the start", "fix": "Sauce goes in after shredding so the flavor stays bold." }
+    {
+      "mistake": "Using pork loin or tenderloin",
+      "fix": "Lean cuts dry out. Use pork shoulder (butt)."
+    },
+    {
+      "mistake": "Shredding too early",
+      "fix": "If it does not pull apart easily, cook it longer."
+    },
+    {
+      "mistake": "Adding all the sauce at the start",
+      "fix": "Sauce goes in after shredding so the flavor stays bold."
+    }
   ],
-  "serveWith": ["Brioche buns and coleslaw", "Mac and cheese", "Cornbread", "Baked beans"],
+  "serveWith": [
+    "Brioche buns and coleslaw",
+    "Mac and cheese",
+    "Cornbread",
+    "Baked beans"
+  ],
   "storage": {
     "fridge": "Refrigerate with some cooking liquid for up to 4 days.",
     "freezer": "Freeze in portions with a little liquid for up to 3 months.",
     "reheat": "Reheat covered in a saucepan with a splash of cooking liquid or broth over medium-low heat, or in the microwave, stirring halfway."
   },
   "equipment": [
-    { "name": "6 to 7 quart programmable slow cooker", "amazon": "7 quart programmable slow cooker", "why": "Fits a 4 lb shoulder and switches to warm automatically." },
-    { "name": "Meat shredder claws", "amazon": "meat shredder claws", "why": "Shreds a big batch of pork in seconds." },
-    { "name": "Multi-cooker pressure cooker", "amazon": "instant pot 6 quart duo", "why": "Makes pulled pork in about 1 1/2 hours." }
+    {
+      "name": "6 to 7 quart programmable slow cooker",
+      "amazon": "7 quart programmable slow cooker",
+      "why": "Fits a 4 lb shoulder and switches to warm automatically."
+    },
+    {
+      "name": "Meat shredder claws",
+      "amazon": "meat shredder claws",
+      "why": "Shreds a big batch of pork in seconds."
+    },
+    {
+      "name": "Multi-cooker pressure cooker",
+      "amazon": "instant pot 6 quart duo",
+      "why": "Makes pulled pork in about 1 1/2 hours."
+    }
   ],
-  "nutrition": { "calories": 380, "protein": 34, "carbs": 17, "fat": 19, "saturatedFat": 7, "fiber": 1, "sugar": 14, "sodium": 750 },
+  "nutrition": {
+    "calories": 380,
+    "protein": 34,
+    "carbs": 17,
+    "fat": 19,
+    "saturatedFat": 7,
+    "fiber": 1,
+    "sugar": 14,
+    "sodium": 750
+  },
   "faqs": [
-    { "q": "How do I make pulled pork in the Instant Pot?", "a": "Cut the rubbed pork into 4 chunks, add the onion, broth and vinegar plus another 1/2 cup of broth or water, and cook on high pressure for 60 to 75 minutes. Let the pressure release naturally for 15 minutes, then shred and sauce." },
-    { "q": "Should pulled pork be cooked on low or high?", "a": "Both work, but LOW for 8 to 10 hours gives the most tender, juicy result." },
-    { "q": "How much pulled pork per person?", "a": "Plan on about 1/3 pound cooked meat per person for sandwiches. A 4 pound raw shoulder makes about 10 servings." },
-    { "q": "Can I put frozen pork in the slow cooker?", "a": "No. USDA advises thawing meat first, since frozen meat may stay in the unsafe temperature zone too long in a slow cooker." }
+    {
+      "q": "How do I make pulled pork in the Instant Pot?",
+      "a": "Cut the rubbed pork into 4 chunks, add the onion, broth and vinegar plus another 1/2 cup of broth or water, and cook on high pressure for 60 to 75 minutes. Let the pressure release naturally for 15 minutes, then shred and sauce."
+    },
+    {
+      "q": "Should pulled pork be cooked on low or high?",
+      "a": "Both work, but LOW for 8 to 10 hours gives the most tender, juicy result."
+    },
+    {
+      "q": "How much pulled pork per person?",
+      "a": "Plan on about 1/3 pound cooked meat per person for sandwiches. A 4 pound raw shoulder makes about 10 servings."
+    },
+    {
+      "q": "Can I put frozen pork in the slow cooker?",
+      "a": "No. USDA advises thawing meat first, since frozen meat may stay in the unsafe temperature zone too long in a slow cooker."
+    }
   ]
 }

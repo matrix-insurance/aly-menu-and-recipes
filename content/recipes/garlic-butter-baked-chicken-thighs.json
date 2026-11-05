@@ -6,10 +6,28 @@
   "category": "chicken",
   "cuisine": "American",
   "course": "Main Course",
-  "keywords": ["chicken thighs", "baked chicken", "garlic butter", "weeknight dinner", "oven"],
+  "keywords": [
+    "chicken thighs",
+    "baked chicken",
+    "garlic butter",
+    "weeknight dinner",
+    "oven"
+  ],
   "datePublished": "2026-11-06",
-  "image": { "src": "garlic-butter-baked-chicken-thighs/hero.svg", "alt": "Golden baked chicken thighs with garlic butter and parsley on a sheet pan", "width": 1200, "height": 800 },
-  "pinImage": { "src": "garlic-butter-baked-chicken-thighs/pin.svg", "alt": "Garlic Butter Baked Chicken Thighs recipe pin", "width": 1000, "height": 1500 },
+  "image": {
+    "src": "garlic-butter-baked-chicken-thighs/hero.webp",
+    "alt": "Golden crispy-skinned chicken thighs in a hot pan",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 24902945",
+    "creditUrl": "https://www.pexels.com/photo/24902945/"
+  },
+  "pinImage": {
+    "src": "garlic-butter-baked-chicken-thighs/pin.svg",
+    "alt": "Garlic Butter Baked Chicken Thighs recipe pin",
+    "width": 1000,
+    "height": 1500
+  },
   "prepTime": 10,
   "cookTime": 40,
   "servings": 6,
@@ -27,38 +45,104 @@
     "Budget friendly and family approved"
   ],
   "ingredientNotes": [
-    { "title": "Chicken thighs", "text": "Use bone-in, skin-on thighs for this method. Boneless skinless thighs work too, but cook them for about 20 to 25 minutes." },
-    { "title": "Fresh garlic", "text": "It goes into the butter at the end. Garlic added at the start of a 40 minute roast would burn and taste bitter." }
+    {
+      "title": "Chicken thighs",
+      "text": "Use bone-in, skin-on thighs for this method. Boneless skinless thighs work too, but cook them for about 20 to 25 minutes."
+    },
+    {
+      "title": "Fresh garlic",
+      "text": "It goes into the butter at the end. Garlic added at the start of a 40 minute roast would burn and taste bitter."
+    }
   ],
   "ingredients": [
     {
       "title": "Chicken",
       "items": [
-        { "amount": 6, "item": "bone-in, skin-on chicken thighs", "note": "about 2.5 lb total" },
-        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
-        { "amount": 1, "unit": "tsp", "item": "kosher salt" },
-        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
-        { "amount": 1, "unit": "tsp", "item": "paprika" },
-        { "amount": 1, "unit": "tsp", "item": "garlic powder" },
-        { "amount": 0.5, "unit": "tsp", "item": "dried thyme" }
+        {
+          "amount": 6,
+          "item": "bone-in, skin-on chicken thighs",
+          "note": "about 2.5 lb total"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "paprika"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "dried thyme"
+        }
       ]
     },
     {
       "title": "Garlic butter",
       "items": [
-        { "amount": 3, "unit": "tbsp", "item": "unsalted butter" },
-        { "amount": 4, "item": "garlic cloves", "note": "minced" },
-        { "amount": 1, "unit": "tbsp", "item": "fresh parsley", "note": "chopped" },
-        { "amount": 1, "unit": "tsp", "item": "lemon juice" }
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh parsley",
+          "note": "chopped"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "lemon juice"
+        }
       ]
     }
   ],
   "steps": [
-    { "title": "Preheat the oven", "text": "Heat the oven to 425°F (220°C). Line a rimmed baking sheet with foil and set a wire rack on top if you have one." },
-    { "title": "Dry and season", "text": "Pat the chicken thighs very dry with paper towels. Rub them with olive oil, then season all over with salt, pepper, paprika, garlic powder and thyme." },
-    { "title": "Bake skin side up", "text": "Arrange the thighs skin side up with space between them. Bake for 35 to 45 minutes, until the skin is crisp and deep golden and the thickest thigh reads at least 165°F (74°C) near the bone. For the most tender meat, aim for 175°F to 185°F (80°C to 85°C)." },
-    { "title": "Make the garlic butter", "text": "While the chicken bakes, melt the butter in a small pan over low heat. Add the garlic and cook 1 to 2 minutes until fragrant but not browned. Stir in the parsley and lemon juice." },
-    { "title": "Brush and rest", "text": "Brush or spoon the garlic butter over the hot chicken. Let it rest for 5 minutes before serving." }
+    {
+      "title": "Preheat the oven",
+      "text": "Heat the oven to 425°F (220°C). Line a rimmed baking sheet with foil and set a wire rack on top if you have one."
+    },
+    {
+      "title": "Dry and season",
+      "text": "Pat the chicken thighs very dry with paper towels. Rub them with olive oil, then season all over with salt, pepper, paprika, garlic powder and thyme."
+    },
+    {
+      "title": "Bake skin side up",
+      "text": "Arrange the thighs skin side up with space between them. Bake for 35 to 45 minutes, until the skin is crisp and deep golden and the thickest thigh reads at least 165°F (74°C) near the bone. For the most tender meat, aim for 175°F to 185°F (80°C to 85°C)."
+    },
+    {
+      "title": "Make the garlic butter",
+      "text": "While the chicken bakes, melt the butter in a small pan over low heat. Add the garlic and cook 1 to 2 minutes until fragrant but not browned. Stir in the parsley and lemon juice."
+    },
+    {
+      "title": "Brush and rest",
+      "text": "Brush or spoon the garlic butter over the hot chicken. Let it rest for 5 minutes before serving."
+    }
   ],
   "tips": [
     "Leave the thighs uncovered in the fridge for a few hours or overnight after seasoning for even crispier skin.",
@@ -67,31 +151,87 @@
     "Save the pan drippings to drizzle over rice or roasted potatoes."
   ],
   "substitutions": [
-    { "swap": "Bone-in thighs", "with": "Boneless skinless thighs, baked 20 to 25 minutes." },
-    { "swap": "Dried thyme", "with": "Dried oregano, Italian seasoning or rosemary." },
-    { "swap": "Butter", "with": "Olive oil for a dairy-free garlic drizzle." }
+    {
+      "swap": "Bone-in thighs",
+      "with": "Boneless skinless thighs, baked 20 to 25 minutes."
+    },
+    {
+      "swap": "Dried thyme",
+      "with": "Dried oregano, Italian seasoning or rosemary."
+    },
+    {
+      "swap": "Butter",
+      "with": "Olive oil for a dairy-free garlic drizzle."
+    }
   ],
   "mistakes": [
-    { "mistake": "Not drying the skin", "fix": "Moisture stops the skin from crisping. Pat it dry." },
-    { "mistake": "Crowding the pan", "fix": "Leave space between thighs so they roast instead of steam." },
-    { "mistake": "Pulling them at exactly 165°F", "fix": "Thighs have more connective tissue and get more tender at 175°F to 185°F." }
+    {
+      "mistake": "Not drying the skin",
+      "fix": "Moisture stops the skin from crisping. Pat it dry."
+    },
+    {
+      "mistake": "Crowding the pan",
+      "fix": "Leave space between thighs so they roast instead of steam."
+    },
+    {
+      "mistake": "Pulling them at exactly 165°F",
+      "fix": "Thighs have more connective tissue and get more tender at 175°F to 185°F."
+    }
   ],
-  "serveWith": ["Mashed potatoes", "Roasted broccoli or green beans", "Rice pilaf", "A simple green salad"],
+  "serveWith": [
+    "Mashed potatoes",
+    "Roasted broccoli or green beans",
+    "Rice pilaf",
+    "A simple green salad"
+  ],
   "storage": {
     "fridge": "Refrigerate in an airtight container for up to 3 to 4 days.",
     "freezer": "Freeze cooked thighs for up to 3 months. Thaw overnight in the fridge.",
     "reheat": "Reheat at 375°F (190°C) in the oven or air fryer for 8 to 12 minutes to re-crisp the skin."
   },
   "equipment": [
-    { "name": "Rimmed half sheet pan", "amazon": "half sheet pan rimmed aluminum", "why": "Holds 6 thighs with room for air to circulate." },
-    { "name": "Oven-safe cooling rack", "amazon": "oven safe wire cooling rack half sheet", "why": "Lifts the chicken for crispier skin all around." },
-    { "name": "Instant-read meat thermometer", "amazon": "instant read meat thermometer", "why": "Takes the guesswork out of doneness." }
+    {
+      "name": "Rimmed half sheet pan",
+      "amazon": "half sheet pan rimmed aluminum",
+      "why": "Holds 6 thighs with room for air to circulate."
+    },
+    {
+      "name": "Oven-safe cooling rack",
+      "amazon": "oven safe wire cooling rack half sheet",
+      "why": "Lifts the chicken for crispier skin all around."
+    },
+    {
+      "name": "Instant-read meat thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Takes the guesswork out of doneness."
+    }
   ],
-  "nutrition": { "calories": 330, "protein": 24, "carbs": 1, "fat": 25, "saturatedFat": 9, "fiber": 0, "sugar": 0, "sodium": 480 },
+  "nutrition": {
+    "calories": 330,
+    "protein": 24,
+    "carbs": 1,
+    "fat": 25,
+    "saturatedFat": 9,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 480
+  },
   "faqs": [
-    { "q": "How long do you bake chicken thighs at 425°F?", "a": "Bone-in, skin-on thighs take 35 to 45 minutes. Boneless thighs take about 20 to 25 minutes. Always check with a thermometer." },
-    { "q": "Should I cover chicken thighs when baking?", "a": "No. Baking uncovered is what makes the skin crisp. Covering traps steam and softens it." },
-    { "q": "What internal temperature should chicken thighs reach?", "a": "They are safe at 165°F (74°C), but thighs are juicier and more tender at 175°F to 185°F." },
-    { "q": "Can I use frozen chicken thighs?", "a": "Thaw them first in the fridge overnight. Baking from frozen cooks unevenly and the skin will not crisp." }
+    {
+      "q": "How long do you bake chicken thighs at 425°F?",
+      "a": "Bone-in, skin-on thighs take 35 to 45 minutes. Boneless thighs take about 20 to 25 minutes. Always check with a thermometer."
+    },
+    {
+      "q": "Should I cover chicken thighs when baking?",
+      "a": "No. Baking uncovered is what makes the skin crisp. Covering traps steam and softens it."
+    },
+    {
+      "q": "What internal temperature should chicken thighs reach?",
+      "a": "They are safe at 165°F (74°C), but thighs are juicier and more tender at 175°F to 185°F."
+    },
+    {
+      "q": "Can I use frozen chicken thighs?",
+      "a": "Thaw them first in the fridge overnight. Baking from frozen cooks unevenly and the skin will not crisp."
+    }
   ]
 }

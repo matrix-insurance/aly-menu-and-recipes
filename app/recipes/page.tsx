@@ -15,7 +15,7 @@ export default function RecipesPage() {
     <div className="container page">
       <Breadcrumbs items={[{ name: "All Recipes", href: "/recipes/" }]} />
       <h1>All Recipes</h1>
-      <p className="lead">{recipes.length} tested recipes, newest first.</p>
+      <p className="lead">{recipes.length} recipes, newest first.</p>
       <RecipeGrid recipes={recipes} />
     </div>
   );

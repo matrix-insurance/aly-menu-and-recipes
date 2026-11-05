@@ -47,6 +47,9 @@ export function img(src: string) {
   return site.imageBase ? `${site.imageBase.replace(/\/$/, "")}/${src}` : `/images/${src}`;
 }
 
+/** Smaller variant for cards and thumbnails (hero.webp -> card.webp). */
+export const cardImg = (src: string) => img(src.replace(/hero\.webp$/, "card.webp"));
+
 export function fmtMinutes(min: number) {
   if (min < 60) return `${min} min`;
   const h = Math.floor(min / 60);

@@ -3,9 +3,9 @@ export const site = {
   shortName: "Aly's",
   domain: "alymenuandrecipes.com",
   url: "https://alymenuandrecipes.com",
-  tagline: "Tested home recipes and restaurant menus, made simple.",
+  tagline: "Home recipes and restaurant menus, made simple.",
   description:
-    "Easy, tested recipes for every meal plus restaurant menus with prices. Step-by-step photos, kitchen tips, and the tools that actually help.",
+    "Easy recipes for every meal plus restaurant menus with prices. Step-by-step photos, kitchen tips, and the tools that actually help.",
   author: "Aly",
   locale: "en_US",
   pinterest: "https://www.pinterest.com/",
@@ -31,8 +31,7 @@ export const legalLinks = [
 ];
 
 export const nav = [
-  { label: "Home", href: "/" },
-  { label: "All Recipes", href: "/recipes/" },
+  { label: "Recipes", href: "/recipes/" },
   { label: "Categories", href: "/categories/" },
   { label: "About", href: "/about/" },
   { label: "Contact", href: "/contact/" },

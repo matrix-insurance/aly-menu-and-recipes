@@ -6,10 +6,28 @@
   "category": "pasta",
   "cuisine": "Italian-American",
   "course": "Main Course",
-  "keywords": ["baked ziti", "pasta bake", "ricotta", "make ahead", "family dinner"],
+  "keywords": [
+    "baked ziti",
+    "pasta bake",
+    "ricotta",
+    "make ahead",
+    "family dinner"
+  ],
   "datePublished": "2026-11-06",
-  "image": { "src": "classic-baked-ziti/hero.svg", "alt": "Baked ziti with bubbling mozzarella in a casserole dish", "width": 1200, "height": 800 },
-  "pinImage": { "src": "classic-baked-ziti/pin.svg", "alt": "Classic Baked Ziti recipe pin", "width": 1000, "height": 1500 },
+  "image": {
+    "src": "classic-baked-ziti/hero.webp",
+    "alt": "Cheesy baked pasta with a golden top and parsley in a cast iron dish",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 38103947",
+    "creditUrl": "https://www.pexels.com/photo/38103947/"
+  },
+  "pinImage": {
+    "src": "classic-baked-ziti/pin.svg",
+    "alt": "Classic Baked Ziti recipe pin",
+    "width": 1000,
+    "height": 1500
+  },
   "prepTime": 20,
   "cookTime": 50,
   "restTime": 10,
@@ -27,41 +45,120 @@
     "Easy to make vegetarian"
   ],
   "ingredientNotes": [
-    { "title": "Ziti", "text": "Penne or rigatoni work the same way if you cannot find ziti." },
-    { "title": "Ricotta", "text": "Whole milk ricotta is creamier and less grainy than part skim. Mixing it with an egg and Parmesan helps it set." }
+    {
+      "title": "Ziti",
+      "text": "Penne or rigatoni work the same way if you cannot find ziti."
+    },
+    {
+      "title": "Ricotta",
+      "text": "Whole milk ricotta is creamier and less grainy than part skim. Mixing it with an egg and Parmesan helps it set."
+    }
   ],
   "ingredients": [
     {
       "title": "Pasta and sauce",
       "items": [
-        { "amount": 1, "unit": "lb", "item": "ziti pasta" },
-        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
-        { "amount": 1, "unit": "lb", "item": "Italian sausage or ground beef", "note": "casings removed, optional" },
-        { "amount": 1, "item": "medium onion", "note": "diced" },
-        { "amount": 3, "item": "garlic cloves", "note": "minced" },
-        { "amount": 48, "unit": "oz", "item": "marinara sauce", "note": "two 24 oz jars" },
-        { "amount": 1, "unit": "tsp", "item": "Italian seasoning" }
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "ziti pasta"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "Italian sausage or ground beef",
+          "note": "casings removed, optional"
+        },
+        {
+          "amount": 1,
+          "item": "medium onion",
+          "note": "diced"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 48,
+          "unit": "oz",
+          "item": "marinara sauce",
+          "note": "two 24 oz jars"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "Italian seasoning"
+        }
       ]
     },
     {
       "title": "Cheese",
       "items": [
-        { "amount": 15, "unit": "oz", "item": "whole milk ricotta" },
-        { "amount": 1, "item": "large egg" },
-        { "amount": 0.5, "unit": "cup", "item": "grated Parmesan", "note": "divided" },
-        { "amount": 2, "unit": "tbsp", "item": "fresh parsley or basil", "note": "chopped" },
-        { "amount": 3, "unit": "cups", "item": "shredded mozzarella", "note": "12 oz, divided" }
+        {
+          "amount": 15,
+          "unit": "oz",
+          "item": "whole milk ricotta"
+        },
+        {
+          "amount": 1,
+          "item": "large egg"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "grated Parmesan",
+          "note": "divided"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh parsley or basil",
+          "note": "chopped"
+        },
+        {
+          "amount": 3,
+          "unit": "cups",
+          "item": "shredded mozzarella",
+          "note": "12 oz, divided"
+        }
       ]
     }
   ],
   "steps": [
-    { "title": "Boil the pasta", "text": "Heat the oven to 375°F (190°C). Cook the ziti in well-salted boiling water for 2 minutes less than the package directions. Drain and set aside." },
-    { "title": "Make the meat sauce", "text": "Heat the olive oil in a large skillet over medium-high heat. Cook the sausage and onion, breaking up the meat, for 7 to 8 minutes until browned and cooked through. Add the garlic and cook 1 minute. Stir in the marinara and Italian seasoning and simmer 5 minutes." },
-    { "title": "Mix the ricotta", "text": "In a bowl, stir together the ricotta, egg, half of the Parmesan and the parsley." },
-    { "title": "Combine", "text": "Toss the drained pasta with about two thirds of the sauce and 1 cup of the mozzarella." },
-    { "title": "Layer", "text": "Spread half of the pasta in a 9x13 inch baking dish. Dollop the ricotta mixture over it and spread gently. Top with the remaining pasta, then the remaining sauce, mozzarella and Parmesan." },
-    { "title": "Bake", "text": "Cover with foil and bake for 20 minutes. Remove the foil and bake 15 to 20 minutes more, until the cheese is melted, bubbly and lightly browned." },
-    { "title": "Rest", "text": "Let the baked ziti rest for 10 minutes before cutting so the layers hold together." }
+    {
+      "title": "Boil the pasta",
+      "text": "Heat the oven to 375°F (190°C). Cook the ziti in well-salted boiling water for 2 minutes less than the package directions. Drain and set aside."
+    },
+    {
+      "title": "Make the meat sauce",
+      "text": "Heat the olive oil in a large skillet over medium-high heat. Cook the sausage and onion, breaking up the meat, for 7 to 8 minutes until browned and cooked through. Add the garlic and cook 1 minute. Stir in the marinara and Italian seasoning and simmer 5 minutes."
+    },
+    {
+      "title": "Mix the ricotta",
+      "text": "In a bowl, stir together the ricotta, egg, half of the Parmesan and the parsley."
+    },
+    {
+      "title": "Combine",
+      "text": "Toss the drained pasta with about two thirds of the sauce and 1 cup of the mozzarella."
+    },
+    {
+      "title": "Layer",
+      "text": "Spread half of the pasta in a 9x13 inch baking dish. Dollop the ricotta mixture over it and spread gently. Top with the remaining pasta, then the remaining sauce, mozzarella and Parmesan."
+    },
+    {
+      "title": "Bake",
+      "text": "Cover with foil and bake for 20 minutes. Remove the foil and bake 15 to 20 minutes more, until the cheese is melted, bubbly and lightly browned."
+    },
+    {
+      "title": "Rest",
+      "text": "Let the baked ziti rest for 10 minutes before cutting so the layers hold together."
+    }
   ],
   "tips": [
     "Spray the underside of the foil with cooking spray so the cheese does not stick to it.",
@@ -70,31 +167,87 @@
     "Salt the pasta water well. It is the only chance to season the pasta itself."
   ],
   "substitutions": [
-    { "swap": "Italian sausage", "with": "Ground beef, ground turkey, or leave it out for a vegetarian bake." },
-    { "swap": "Ricotta", "with": "Cottage cheese, blended until smooth." },
-    { "swap": "Ziti", "with": "Penne or rigatoni." }
+    {
+      "swap": "Italian sausage",
+      "with": "Ground beef, ground turkey, or leave it out for a vegetarian bake."
+    },
+    {
+      "swap": "Ricotta",
+      "with": "Cottage cheese, blended until smooth."
+    },
+    {
+      "swap": "Ziti",
+      "with": "Penne or rigatoni."
+    }
   ],
   "mistakes": [
-    { "mistake": "Fully cooking the pasta first", "fix": "Undercook by 2 minutes; it finishes in the oven." },
-    { "mistake": "Too little sauce", "fix": "Pasta absorbs sauce while baking. Use the full 48 oz." },
-    { "mistake": "Cutting right away", "fix": "Rest 10 minutes so it does not fall apart on the plate." }
+    {
+      "mistake": "Fully cooking the pasta first",
+      "fix": "Undercook by 2 minutes; it finishes in the oven."
+    },
+    {
+      "mistake": "Too little sauce",
+      "fix": "Pasta absorbs sauce while baking. Use the full 48 oz."
+    },
+    {
+      "mistake": "Cutting right away",
+      "fix": "Rest 10 minutes so it does not fall apart on the plate."
+    }
   ],
-  "serveWith": ["Garlic bread", "Caesar salad", "Roasted broccoli", "Green beans with lemon"],
+  "serveWith": [
+    "Garlic bread",
+    "Caesar salad",
+    "Roasted broccoli",
+    "Green beans with lemon"
+  ],
   "storage": {
     "fridge": "Cover and refrigerate leftovers for up to 4 days. You can also assemble it unbaked and refrigerate up to 24 hours; add 10 minutes to the covered baking time.",
     "freezer": "Freeze unbaked, tightly wrapped, for up to 3 months. Thaw overnight in the fridge, then bake as directed with 10 to 15 extra minutes covered.",
     "reheat": "Reheat portions in the microwave, or cover the dish with foil and warm at 350°F (175°C) for 20 to 25 minutes."
   },
   "equipment": [
-    { "name": "9x13 inch ceramic baking dish", "amazon": "9x13 ceramic baking dish", "why": "The right size for 1 pound of pasta with room for cheese." },
-    { "name": "Large pasta pot with strainer", "amazon": "pasta pot with strainer insert", "why": "Drain pasta safely without a separate colander." },
-    { "name": "Box grater", "amazon": "stainless steel box grater", "why": "Freshly shredded mozzarella melts better." }
+    {
+      "name": "9x13 inch ceramic baking dish",
+      "amazon": "9x13 ceramic baking dish",
+      "why": "The right size for 1 pound of pasta with room for cheese."
+    },
+    {
+      "name": "Large pasta pot with strainer",
+      "amazon": "pasta pot with strainer insert",
+      "why": "Drain pasta safely without a separate colander."
+    },
+    {
+      "name": "Box grater",
+      "amazon": "stainless steel box grater",
+      "why": "Freshly shredded mozzarella melts better."
+    }
   ],
-  "nutrition": { "calories": 560, "protein": 28, "carbs": 56, "fat": 24, "saturatedFat": 11, "fiber": 4, "sugar": 9, "sodium": 1050 },
+  "nutrition": {
+    "calories": 560,
+    "protein": 28,
+    "carbs": 56,
+    "fat": 24,
+    "saturatedFat": 11,
+    "fiber": 4,
+    "sugar": 9,
+    "sodium": 1050
+  },
   "faqs": [
-    { "q": "Do you cover baked ziti when baking?", "a": "Cover it with foil for the first 20 minutes so it heats through without drying out, then uncover to melt and brown the cheese." },
-    { "q": "Can I make baked ziti the day before?", "a": "Yes. Assemble it, cover and refrigerate up to 24 hours. Add about 10 minutes to the covered baking time." },
-    { "q": "What is the difference between baked ziti and lasagna?", "a": "Both use similar sauce and cheese, but baked ziti uses short tube pasta tossed with sauce instead of flat layered noodles, so it is faster to assemble." },
-    { "q": "Why is my baked ziti dry?", "a": "The pasta was fully cooked first or there was not enough sauce. Undercook the pasta and use plenty of sauce." }
+    {
+      "q": "Do you cover baked ziti when baking?",
+      "a": "Cover it with foil for the first 20 minutes so it heats through without drying out, then uncover to melt and brown the cheese."
+    },
+    {
+      "q": "Can I make baked ziti the day before?",
+      "a": "Yes. Assemble it, cover and refrigerate up to 24 hours. Add about 10 minutes to the covered baking time."
+    },
+    {
+      "q": "What is the difference between baked ziti and lasagna?",
+      "a": "Both use similar sauce and cheese, but baked ziti uses short tube pasta tossed with sauce instead of flat layered noodles, so it is faster to assemble."
+    },
+    {
+      "q": "Why is my baked ziti dry?",
+      "a": "The pasta was fully cooked first or there was not enough sauce. Undercook the pasta and use plenty of sauce."
+    }
   ]
 }

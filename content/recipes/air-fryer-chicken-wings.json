@@ -4,16 +4,27 @@
   "seoTitle": "Crispy Air Fryer Chicken Wings (Extra Crunchy, No Oil Needed)",
   "description": "Extra crispy air fryer chicken wings with a simple dry rub and a little baking powder for crackly skin. Ready in about 35 minutes, no deep frying.",
   "category": "air-fryer",
-  "extraCategories": ["chicken", "appetizers-snacks"],
+  "extraCategories": [
+    "chicken",
+    "appetizers-snacks"
+  ],
   "cuisine": "American",
   "course": "Appetizer",
-  "keywords": ["air fryer", "chicken wings", "game day", "crispy wings", "buffalo wings"],
+  "keywords": [
+    "air fryer",
+    "chicken wings",
+    "game day",
+    "crispy wings",
+    "buffalo wings"
+  ],
   "datePublished": "2026-11-05",
   "image": {
-    "src": "air-fryer-chicken-wings/hero.svg",
-    "alt": "Golden crispy air fryer chicken wings on a white plate with celery and ranch",
+    "src": "air-fryer-chicken-wings/hero.webp",
+    "alt": "Crispy chicken wings on a white plate with a bowl of ranch dip",
     "width": 1200,
-    "height": 800
+    "height": 800,
+    "credit": "Pexels photo 8862753",
+    "creditUrl": "https://www.pexels.com/photo/8862753/"
   },
   "pinImage": {
     "src": "air-fryer-chicken-wings/pin.svg",
@@ -55,21 +66,64 @@
     {
       "title": "Wings",
       "items": [
-        { "amount": 2, "unit": "lb", "item": "chicken wings", "note": "split into flats and drumettes, patted very dry" },
-        { "amount": 1, "unit": "tbsp", "item": "aluminum-free baking powder" },
-        { "amount": 1, "unit": "tsp", "item": "kosher salt" },
-        { "amount": 1, "unit": "tsp", "item": "garlic powder" },
-        { "amount": 1, "unit": "tsp", "item": "smoked paprika" },
-        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
-        { "item": "cooking spray", "note": "for the basket" }
+        {
+          "amount": 2,
+          "unit": "lb",
+          "item": "chicken wings",
+          "note": "split into flats and drumettes, patted very dry"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "aluminum-free baking powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "item": "cooking spray",
+          "note": "for the basket"
+        }
       ]
     },
     {
       "title": "Buffalo sauce (optional)",
       "items": [
-        { "amount": 0.333, "unit": "cup", "item": "hot sauce", "note": "such as Frank's RedHot" },
-        { "amount": 3, "unit": "tbsp", "item": "unsalted butter", "note": "melted" },
-        { "amount": 1, "unit": "tsp", "item": "honey", "note": "optional, to round out the heat" }
+        {
+          "amount": 0.333,
+          "unit": "cup",
+          "item": "hot sauce",
+          "note": "such as Frank's RedHot"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "unsalted butter",
+          "note": "melted"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "honey",
+          "note": "optional, to round out the heat"
+        }
       ]
     }
   ],
@@ -106,15 +160,36 @@
     "Toss in sauce at the last moment. Wings sitting in sauce for 10 minutes or more lose their crunch."
   ],
   "substitutions": [
-    { "swap": "Baking powder", "with": "Cornstarch (same amount) gives crisp skin too, though slightly less bubbly." },
-    { "swap": "Smoked paprika", "with": "Sweet paprika or chili powder." },
-    { "swap": "Buffalo sauce", "with": "Barbecue sauce, honey garlic sauce, or lemon pepper seasoning." }
+    {
+      "swap": "Baking powder",
+      "with": "Cornstarch (same amount) gives crisp skin too, though slightly less bubbly."
+    },
+    {
+      "swap": "Smoked paprika",
+      "with": "Sweet paprika or chili powder."
+    },
+    {
+      "swap": "Buffalo sauce",
+      "with": "Barbecue sauce, honey garlic sauce, or lemon pepper seasoning."
+    }
   ],
   "mistakes": [
-    { "mistake": "Skipping the drying step", "fix": "Wet skin steams. Always pat wings dry before seasoning." },
-    { "mistake": "Overcrowding the basket", "fix": "Leave space for air to move around each wing and cook in batches." },
-    { "mistake": "Using baking soda", "fix": "Baking soda gives a bitter, soapy taste. Use baking powder." },
-    { "mistake": "Saucing too early", "fix": "Toss right before serving or serve sauce on the side." }
+    {
+      "mistake": "Skipping the drying step",
+      "fix": "Wet skin steams. Always pat wings dry before seasoning."
+    },
+    {
+      "mistake": "Overcrowding the basket",
+      "fix": "Leave space for air to move around each wing and cook in batches."
+    },
+    {
+      "mistake": "Using baking soda",
+      "fix": "Baking soda gives a bitter, soapy taste. Use baking powder."
+    },
+    {
+      "mistake": "Saucing too early",
+      "fix": "Toss right before serving or serve sauce on the side."
+    }
   ],
   "serveWith": [
     "Celery and carrot sticks",
@@ -128,10 +203,26 @@
     "reheat": "Reheat in the air fryer at 375°F (190°C) for 4 to 6 minutes until hot and crisp again. Avoid the microwave, which makes the skin rubbery."
   },
   "equipment": [
-    { "name": "Basket air fryer (5 quart or larger)", "amazon": "5 quart basket air fryer", "why": "A larger basket fits 1 pound of wings in a single layer." },
-    { "name": "Instant-read meat thermometer", "amazon": "instant read meat thermometer", "why": "The only reliable way to know wings are done." },
-    { "name": "Locking kitchen tongs", "amazon": "locking kitchen tongs silicone tips", "why": "Flip wings without scratching the nonstick basket." },
-    { "name": "Air fryer parchment liners", "amazon": "perforated air fryer parchment liners", "why": "Easier cleanup with sticky sauces." }
+    {
+      "name": "Basket air fryer (5 quart or larger)",
+      "amazon": "5 quart basket air fryer",
+      "why": "A larger basket fits 1 pound of wings in a single layer."
+    },
+    {
+      "name": "Instant-read meat thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "The only reliable way to know wings are done."
+    },
+    {
+      "name": "Locking kitchen tongs",
+      "amazon": "locking kitchen tongs silicone tips",
+      "why": "Flip wings without scratching the nonstick basket."
+    },
+    {
+      "name": "Air fryer parchment liners",
+      "amazon": "perforated air fryer parchment liners",
+      "why": "Easier cleanup with sticky sauces."
+    }
   ],
   "nutrition": {
     "calories": 390,
