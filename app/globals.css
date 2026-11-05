@@ -244,3 +244,9 @@ th { background: var(--alt); font-weight: 700; }
   .rbox { border: 1px solid #999; box-shadow: none; margin: 0; }
 }
 @media (max-width: 480px) { .nutri dl { grid-template-columns: 1fr; } }
+
+/* Mobile: header stays at the top of the page only (no floating over content) */
+@media (max-width: 760px) {
+  .header { position: relative; }
+  .rbox { scroll-margin-top: 16px; }
+}
