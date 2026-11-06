@@ -1,0 +1,96 @@
+{
+  "slug": "maple-mashed-sweet-potatoes",
+  "title": "Maple Mashed Sweet Potatoes",
+  "seoTitle": "Maple Mashed Sweet Potatoes (Easy Thanksgiving Side)",
+  "description": "Smooth, lightly sweet mashed sweet potatoes with butter, maple syrup and a pinch of cinnamon. A simple holiday side that can be made ahead.",
+  "category": "holiday",
+  "extraCategories": ["vegetarian"],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": ["mashed sweet potatoes", "sweet potatoes", "thanksgiving side", "holiday side dish", "maple"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "maple-mashed-sweet-potatoes/hero.webp",
+    "alt": "Bowl of smooth orange mashed sweet potatoes on a holiday table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5718107",
+    "creditUrl": "https://www.pexels.com/photo/5718107/",
+    "focusY": 0.6
+  },
+  "prepTime": 15,
+  "cookTime": 20,
+  "servings": 8,
+  "servingLabel": "servings (about 2/3 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Mashed sweet potatoes are the easy, colorful side dish that makes a holiday plate look complete. They are naturally sweet, so they need only a little maple syrup, butter and a pinch of cinnamon to taste special.",
+    "This version is lighter than a marshmallow-topped casserole and takes about half the time. Simmering the sweet potatoes in cubes keeps them moist, and mashing them warm with melted butter gives a silky texture.",
+    "Like regular mashed potatoes, they can be made a day or two ahead and reheated, which helps a lot on a busy cooking day."
+  ],
+  "whyYoullLove": [
+    "Ready in about 35 minutes",
+    "Lightly sweet, not sugary",
+    "Make ahead and reheat",
+    "Naturally vegetarian and gluten-free"
+  ],
+  "ingredientNotes": [
+    { "title": "Sweet potatoes", "text": "Choose orange-fleshed sweet potatoes (sometimes labeled yams in US stores). Pick ones of similar size so the cubes cook evenly." },
+    { "title": "Maple syrup", "text": "Use pure maple syrup, not pancake syrup. Brown sugar works too." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 3, "unit": "lb", "item": "sweet potatoes", "note": "about 4 medium, peeled and cut into 1 1/2 inch cubes" },
+        { "amount": 1, "unit": "tbsp", "item": "kosher salt", "note": "for the cooking water" },
+        { "amount": 4, "unit": "tbsp", "item": "unsalted butter", "note": "melted" },
+        { "amount": 3, "unit": "tbsp", "item": "pure maple syrup", "note": "plus more to taste" },
+        { "amount": 0.333, "unit": "cup", "item": "milk", "note": "warm, or as needed" },
+        { "amount": 0.5, "unit": "tsp", "item": "ground cinnamon" },
+        { "amount": 0.125, "unit": "tsp", "item": "ground nutmeg" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt", "note": "or to taste" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Simmer the sweet potatoes", "text": "Put the sweet potato cubes in a large pot, cover with cold water by 1 inch and add the kosher salt. Bring to a boil, then simmer 12 to 15 minutes until very tender when pierced with a fork." },
+    { "title": "Drain and dry", "text": "Drain well, then return the sweet potatoes to the hot pot over low heat for 1 minute to steam off extra water." },
+    { "title": "Mash", "text": "Mash with a potato masher until mostly smooth. Add the melted butter, maple syrup, cinnamon, nutmeg and salt and mash again." },
+    { "title": "Adjust", "text": "Stir in warm milk a little at a time until creamy. Taste and add more maple syrup or salt if needed." },
+    { "title": "Serve", "text": "Spoon into a warm bowl and top with a small pat of butter, a drizzle of maple syrup or chopped toasted pecans." }
+  ],
+  "tips": [
+    "For deeper flavor, roast whole sweet potatoes at 400°F (200°C) for 45 to 60 minutes until soft, then scoop and mash.",
+    "Sweet potatoes vary in sweetness. Add the maple syrup a little at a time.",
+    "A hand mixer on low gives an extra-smooth texture and, unlike regular potatoes, will not make them gluey.",
+    "A pinch of salt is important; it balances the sweetness."
+  ],
+  "substitutions": [
+    { "swap": "Maple syrup", "with": "Brown sugar or honey." },
+    { "swap": "Milk", "with": "Coconut milk, oat milk or orange juice." },
+    { "swap": "Butter", "with": "Vegan butter or olive oil for a dairy-free side." }
+  ],
+  "mistakes": [
+    { "mistake": "Watery mash", "fix": "Drain well and dry in the hot pot before mashing." },
+    { "mistake": "Too sweet", "fix": "Start with less maple syrup and taste, and do not skip the salt." },
+    { "mistake": "Uneven cubes", "fix": "Cut pieces the same size so all are tender at once." }
+  ],
+  "serveWith": ["Easy roast turkey", "Garlic butter baked chicken thighs", "Cranberry sauce", "Green bean casserole"],
+  "storage": {
+    "fridge": "Refrigerate in an airtight container for up to 4 days. Make up to 2 days before a holiday.",
+    "freezer": "Freeze for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Reheat covered at 350°F (175°C) for 20 to 25 minutes, or in the microwave, stirring in a splash of milk."
+  },
+  "equipment": [
+    { "name": "Y-peeler", "amazon": "y peeler vegetable", "why": "Peels thick sweet potato skins quickly and safely." },
+    { "name": "Potato masher", "amazon": "stainless steel potato masher", "why": "Smooth mash with a little texture." },
+    { "name": "Hand mixer", "amazon": "hand mixer electric", "why": "Whips sweet potatoes extra smooth in seconds." }
+  ],
+  "nutrition": { "calories": 200, "protein": 3, "carbs": 33, "fat": 6, "saturatedFat": 4, "fiber": 5, "sugar": 12, "sodium": 290 },
+  "faqs": [
+    { "q": "Should I boil or roast sweet potatoes for mashing?", "a": "Boiling cubes is faster, about 15 minutes. Roasting whole takes longer but gives a deeper, caramelized flavor. Both make great mashed sweet potatoes." },
+    { "q": "Are yams and sweet potatoes the same?", "a": "In most US grocery stores, the orange-fleshed vegetables labeled yams are actually sweet potatoes, so either works for this recipe." },
+    { "q": "Can I make mashed sweet potatoes ahead?", "a": "Yes. Make them up to 2 days ahead, refrigerate, and reheat covered in the oven with a splash of milk." },
+    { "q": "How can I make them savory instead of sweet?", "a": "Skip the maple syrup and cinnamon and add garlic, a pinch of smoked paprika and chopped fresh herbs." }
+  ]
+}

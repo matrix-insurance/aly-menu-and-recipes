@@ -1,0 +1,94 @@
+{
+  "slug": "homemade-cranberry-sauce",
+  "title": "Homemade Cranberry Sauce",
+  "seoTitle": "Homemade Cranberry Sauce (4 Ingredients, 15 Minutes)",
+  "description": "Bright, tangy homemade cranberry sauce with orange juice and zest. Four main ingredients, about 15 minutes on the stove, and it can be made a week ahead.",
+  "category": "holiday",
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": ["cranberry sauce", "thanksgiving side", "make ahead", "holiday recipes", "cranberries"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "homemade-cranberry-sauce/hero.webp",
+    "alt": "Bowl of whole berry cranberry sauce with a slice of lemon on a dark table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5718126",
+    "creditUrl": "https://www.pexels.com/photo/5718126/"
+  },
+  "prepTime": 5,
+  "cookTime": 12,
+  "restTime": 60,
+  "servings": 8,
+  "servingLabel": "servings (about 1/4 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Once you make cranberry sauce from scratch, it is hard to go back to the can. It takes about 15 minutes, needs only a handful of ingredients, and tastes bright and fresh next to rich holiday food like turkey and mashed potatoes.",
+    "Cranberries are full of natural pectin, so the sauce thickens on its own as it cools. Orange juice and a little zest balance the tartness, and you can adjust the sugar to your taste.",
+    "It is also one of the best make-ahead holiday dishes. Cook it up to a week before and it will be ready and waiting in the fridge."
+  ],
+  "whyYoullLove": [
+    "Ready in about 15 minutes",
+    "Only 4 main ingredients",
+    "Make up to a week ahead",
+    "Sweet-tart flavor you can adjust"
+  ],
+  "ingredientNotes": [
+    { "title": "Cranberries", "text": "Fresh or frozen both work. There is no need to thaw frozen cranberries; just add a minute or two to the cooking time." },
+    { "title": "Sugar", "text": "3/4 cup gives a balanced sweet-tart sauce. Use up to 1 cup if you like it sweeter, or swap part of it for maple syrup." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 12, "unit": "oz", "item": "fresh or frozen cranberries", "note": "about 3 cups, rinsed" },
+        { "amount": 0.75, "unit": "cup", "item": "granulated sugar" },
+        { "amount": 0.5, "unit": "cup", "item": "orange juice", "note": "fresh or bottled" },
+        { "amount": 0.5, "unit": "cup", "item": "water" },
+        { "amount": 1, "unit": "tsp", "item": "orange zest" },
+        { "amount": 1, "unit": "pinch", "item": "salt" },
+        { "amount": 1, "item": "cinnamon stick", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Dissolve the sugar", "text": "In a medium saucepan, stir together the sugar, orange juice, water and salt. Bring to a boil over medium-high heat, stirring until the sugar dissolves." },
+    { "title": "Add the cranberries", "text": "Add the cranberries and the cinnamon stick, if using. Return to a boil, then lower the heat to a gentle simmer." },
+    { "title": "Simmer", "text": "Simmer for 10 to 12 minutes, stirring now and then, until most of the berries have burst and the sauce looks glossy. Press some berries against the side of the pan if you like a smoother sauce." },
+    { "title": "Finish", "text": "Remove from the heat, discard the cinnamon stick and stir in the orange zest. The sauce will look loose but thickens a lot as it cools." },
+    { "title": "Cool", "text": "Cool to room temperature, about 1 hour, then serve or refrigerate. It is good at room temperature or chilled." }
+  ],
+  "tips": [
+    "Do not cook it too long. Over-reduced sauce turns thick and jammy once it cools.",
+    "Use a large enough pan; the berries pop and can splatter.",
+    "Taste once it is cool and stir in a little more sugar or orange juice if needed.",
+    "Leftovers are great on turkey sandwiches, yogurt or toast."
+  ],
+  "substitutions": [
+    { "swap": "Orange juice", "with": "Apple juice or all water with extra orange zest." },
+    { "swap": "Granulated sugar", "with": "Brown sugar, maple syrup or honey (start with a little less and adjust)." },
+    { "swap": "Cinnamon stick", "with": "A pinch of ground ginger or a few cloves." }
+  ],
+  "mistakes": [
+    { "mistake": "Cooking until thick in the pan", "fix": "Stop when the berries burst. It thickens as it cools." },
+    { "mistake": "Serving it hot and runny", "fix": "Let it cool at least 1 hour to set." },
+    { "mistake": "Adding all the sugar without tasting", "fix": "Cranberries vary. Taste and adjust after cooling." }
+  ],
+  "serveWith": ["Easy roast turkey", "Creamy mashed potatoes", "Roast chicken", "Turkey leftover sandwiches"],
+  "storage": {
+    "fridge": "Store in a covered container for up to 10 days.",
+    "freezer": "Freeze for up to 2 months. Thaw overnight in the fridge and stir before serving.",
+    "reheat": "Serve chilled or at room temperature. Warm gently on the stove if you prefer it warm."
+  },
+  "equipment": [
+    { "name": "Medium heavy-bottom saucepan", "amazon": "2 quart stainless steel saucepan", "why": "Even heat so the sugar does not scorch." },
+    { "name": "Citrus zester", "amazon": "microplane zester grater", "why": "Fine orange zest with none of the bitter white pith." },
+    { "name": "Glass storage jars", "amazon": "glass jars with lids 16 oz", "why": "Make the sauce ahead and keep it fresh in the fridge." }
+  ],
+  "nutrition": { "calories": 100, "protein": 0, "carbs": 26, "fat": 0, "saturatedFat": 0, "fiber": 2, "sugar": 22, "sodium": 20 },
+  "faqs": [
+    { "q": "How long does homemade cranberry sauce last?", "a": "Up to 10 days in the fridge in a covered container, or 2 months in the freezer." },
+    { "q": "Why is my cranberry sauce runny?", "a": "It is probably still warm. Cranberry sauce thickens a lot as it cools. If it is still loose after chilling, simmer it a few more minutes." },
+    { "q": "Can I use frozen cranberries?", "a": "Yes. Add them straight from frozen and cook a minute or two longer." },
+    { "q": "Can I make it less sweet?", "a": "Yes. Start with 1/2 cup sugar, taste after it cools, and add more only if needed." }
+  ]
+}

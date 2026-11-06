@@ -180,6 +180,27 @@ def design_3(photo, r):
     return c
 
 
+def design_season(photo, r, label):
+    """Event pin: photo with a ribbon label (e.g. Thanksgiving 2026) and the title below."""
+    c = Image.new("RGB", (W, H), INK)
+    c.paste(ImageOps.fit(photo, (W, 1000), Image.LANCZOS, centering=(0.5, r.get("_fy", 0.5))), (0, 0))
+    d = ImageDraw.Draw(c)
+    lf = sans(40, 700)
+    lw = d.textlength(label, font=lf) + 80
+    d.rounded_rectangle([(W - lw) / 2, 50, (W + lw) / 2, 124], radius=37, fill=APRICOT)
+    centered(d, 64, label, lf, INK)
+    f, lines = fit_title(d, r["title"], 880, 3, 96)
+    lh = int(f.size * 1.08)
+    block = lh * len(lines) + 66
+    y = 1000 + max(30, (H - 1000 - 90 - block) // 2)
+    for ln in lines:
+        centered(d, y, ln, f, PAPER)
+        y += lh
+    centered(d, y + 12, f"Easy recipe, ready in {mins(total(r))}", sans(36, 500), (246, 195, 156))
+    centered(d, H - 70, "alymenuandrecipes.com", sans(30, 600), (230, 222, 210))
+    return c
+
+
 def main():
     global CATEGORY_NAMES
     src = open(os.path.join(ROOT, "lib", "categories.ts")).read()
@@ -187,6 +208,8 @@ def main():
     for slug, name in re.findall(r'slug: "([^"]+)",\s*name: "([^"]+)"', src):
         CATEGORY_NAMES[slug] = name
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    season = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--season=")), "")
+    suffix = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--suffix=")), "s")
     force = "--force" in sys.argv
     os.makedirs(OUT, exist_ok=True)
     made = 0
@@ -199,6 +222,12 @@ def main():
         if not os.path.exists(sp):
             sp = os.path.join(ROOT, "public", "images", r["slug"], "hero.webp")
         photo = Image.open(sp).convert("RGB")
+        if season:
+            out = os.path.join(OUT, f"{r['slug']}-{suffix}.jpg")
+            if force or not os.path.exists(out):
+                design_season(photo, r, season).save(out, "JPEG", quality=84, optimize=True, progressive=True)
+                made += 1
+            continue
         for i, fn in enumerate((design_1, design_2, design_3), 1):
             out = os.path.join(OUT, f"{r['slug']}-{i}.jpg")
             if os.path.exists(out) and not force:

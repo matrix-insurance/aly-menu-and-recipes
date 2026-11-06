@@ -9,9 +9,15 @@ import { Shortlist } from "@/components/home/Shortlist";
 import { CategoryPlates } from "@/components/home/CategoryPlates";
 import { ToolsShelf } from "@/components/home/ToolsShelf";
 import { Newsletter } from "@/components/home/Newsletter";
+import { SeasonalFeature } from "@/components/home/SeasonalFeature";
+import { activeCollection } from "@/lib/collections";
+
+// Rebuild daily so seasonal features switch on and off by date.
+export const revalidate = 86400;
 
 export default function Home() {
   const all = getAllRecipes();
+  const season = activeCollection();
   const pick = (slug: string) => getRecipe(slug) ?? all[0];
   const feature = pick("classic-baked-ziti");
   const side = pick("fluffy-buttermilk-pancakes");
@@ -30,6 +36,7 @@ export default function Home() {
   return (
     <>
       <Hero feature={feature} side={side} menu={menu} />
+      {season && <SeasonalFeature c={season} />}
       <MenuBoard items={restaurants} />
       <RecipeSpread lead={lead} rest={spread} />
       {quick.length > 0 && <Shortlist items={quick} />}

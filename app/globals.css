@@ -553,3 +553,24 @@ body { font-size: 1.25rem; line-height: 1.7; }            /* 20px body text */
 .rating__pick button.on svg path { fill: var(--apricot); stroke: var(--apricot-ink); }
 .rating__msg { margin: 0; font-weight: 600; color: var(--sage-ink); }
 @media print { .rbox__rate { display: none; } }
+
+/* Seasonal feature + collection pages */
+.season { background: #6b2f1a; color: #fbf7f0; padding: 3rem 0; }
+.season__inner { display: grid; gap: 2rem; grid-template-columns: minmax(0, 1fr); align-items: center; }
+@media (min-width: 960px) { .season__inner { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 3rem; } }
+.season__title { color: #fbf7f0; margin: 0 0 .5rem; font-size: clamp(2rem, 4vw, 2.8rem); }
+.season__copy p { color: #f3e3d6; }
+.season__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 700px) { .season__list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.season__list a { display: flex; flex-direction: column; gap: .5rem; color: #fbf7f0; text-decoration: none; font-weight: 600; line-height: 1.3; }
+.season__list img { border-radius: 16px; aspect-ratio: 1; object-fit: cover; width: 100%; }
+.season__list a:hover span { text-decoration: underline; }
+.season .btn--cream:focus-visible { outline-color: var(--apricot); }
+.collection__head { max-width: 780px; }
+.collection__group h2 { margin-top: 2.2rem; }
+.collection__plan { margin-top: 3rem; background: var(--crust); border-radius: 20px; padding: 1.6rem 1.8rem; }
+.collection__plan h2 { margin-top: 0; }
+.timeline { list-style: none; padding: 0; margin: 0; display: grid; gap: 1.2rem; }
+.timeline > li { padding-left: 1.4rem; border-left: 3px solid var(--apricot); }
+.timeline h3 { margin: 0 0 .3rem; font-size: 1.35rem; }
+.timeline ul { margin: 0; padding-left: 1.2rem; }

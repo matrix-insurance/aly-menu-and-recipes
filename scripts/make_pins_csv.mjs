@@ -6,6 +6,8 @@
  * - Uses the pin images in public/pins/<slug>-<n>.jpg (run make_pins.py first).
  * - Spreads pins so the same recipe never appears twice in 3 days.
  * - Skips pins already scheduled before (tracked in pinterest/scheduled.json).
+ * Options: --only=slug1,slug2  --designs=1,2,3,tg  --board="Board name" (overrides category boards)
+ *          --gap=3 (min days between pins of one recipe)  --slot-offset=0 (use later time slots)
  * - Writes pinterest/pins-<start>.csv. Upload it in Pinterest:
  *   Settings > Bulk create Pins. Max 200 pins per file.
  */
@@ -39,21 +41,29 @@ const cut = (s, n) => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, 
 
 function titleFor(r, n) {
   const t = r.title;
+  if (n === "tg") return cut(`${t} for Thanksgiving`, 100);
+  n = Number(n);
   if (n === 1) return t;
   if (n === 2) return cut(`${t} (Ready in ${mins(total(r))})`, 100);
   return cut(/^easy/i.test(t) ? `${t} Recipe` : `Easy ${t}`, 100);
 }
 
 function descFor(r, n) {
-  const lead = [r.description, `${r.whyYoullLove?.[0] ?? ""}. Save this for later and get the full recipe with step-by-step tips.`, `${r.description} Includes common mistakes, swaps and storage tips.`][n - 1];
+  if (n === "tg") return cut(`${r.description} An easy addition to your Thanksgiving 2026 menu. #thanksgiving #thanksgivingrecipes #${r.keywords[0].replace(/[^a-z0-9]/gi, "")}`, 500);
+  const lead = [r.description, `${r.whyYoullLove?.[0] ?? ""}. Save this for later and get the full recipe with step-by-step tips.`, `${r.description} Includes common mistakes, swaps and storage tips.`][Number(n) - 1];
   const tags = r.keywords.slice(0, 4).map((k) => "#" + k.replace(/[^a-z0-9]/gi, "")).join(" ");
   return cut(`${lead} ${tags}`.replace(/\s+/g, " ").trim(), 500);
 }
 
 // Build the pool: design 1 of every recipe first, then design 2, then design 3.
+const only = args.only ? new Set(args.only.split(",")) : null;
+const designs = (args.designs ?? "1,2,3").split(",");
+const gap = Number(args.gap ?? 3);
+const slotOffset = Number(args["slot-offset"] ?? 0);
 const pool = [];
-for (const n of [1, 2, 3]) {
+for (const n of designs) {
   for (const r of recipes) {
+    if (only && !only.has(r.slug)) continue;
     const id = `${r.slug}-${n}`;
     if (done.has(id) || !fs.existsSync(path.join(ROOT, "public/pins", `${id}.jpg`))) continue;
     pool.push({ r, n, id });
@@ -68,8 +78,8 @@ for (let d = 0; d < days && pool.length; d++) {
   let used = 0;
   for (let i = 0; i < pool.length && used < perDay; ) {
     const p = pool[i];
-    if (lastDay[p.r.slug] !== undefined && d - lastDay[p.r.slug] < 3) { i++; continue; }
-    const slot = SLOTS[used];
+    if (lastDay[p.r.slug] !== undefined && d - lastDay[p.r.slug] < gap) { i++; continue; }
+    const slot = SLOTS[(used + slotOffset) % SLOTS.length];
     const when = new Date(date);
     const [hh, mm] = slot.split(":").map(Number);
     when.setUTCHours(hh, mm, 0, 0);
@@ -77,10 +87,10 @@ for (let d = 0; d < days && pool.length; d++) {
     rows.push({
       Title: titleFor(p.r, p.n),
       "Media URL": `${SITE}/pins/${p.id}.jpg`,
-      "Pinterest board": catName[p.r.category] ?? "Recipes",
+      "Pinterest board": args.board ?? catName[p.r.category] ?? "Recipes",
       Thumbnail: "",
       Description: descFor(p.r, p.n),
-      Link: `${SITE}/recipe/${p.r.slug}/?utm_source=pinterest&utm_medium=social&utm_campaign=pin${p.n}`,
+      Link: `${SITE}/recipe/${p.r.slug}/?utm_source=pinterest&utm_medium=social&utm_campaign=pin-${p.n}`,
       "Publish date": when.toISOString().slice(0, 19),
       Keywords: p.r.keywords.join(", "),
       _id: p.id,

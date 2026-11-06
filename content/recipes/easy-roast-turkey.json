@@ -1,0 +1,118 @@
+{
+  "slug": "easy-roast-turkey",
+  "title": "Easy Roast Turkey with Herb Butter",
+  "seoTitle": "Easy Roast Turkey with Herb Butter and Pan Gravy (First-Timer Friendly)",
+  "description": "A juicy, golden roast turkey with garlic herb butter and an easy pan gravy. Clear thawing times, roasting times by weight and safe temperatures for first-time cooks.",
+  "category": "holiday",
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": ["roast turkey", "thanksgiving turkey", "turkey recipe", "thanksgiving dinner", "holiday main"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "easy-roast-turkey/hero.webp",
+    "alt": "Golden roast turkey on a wooden tray with roasted potatoes and lemon halves",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5876544",
+    "creditUrl": "https://www.pexels.com/photo/5876544/"
+  },
+  "prepTime": 30,
+  "cookTime": 210,
+  "restTime": 30,
+  "servings": 12,
+  "difficulty": "Medium",
+  "intro": [
+    "Roasting a whole turkey sounds like a big job, but it is mostly waiting. The real work is planning ahead: giving the bird enough time to thaw, getting it dry, and checking the temperature in the right spot so it comes out juicy instead of dry.",
+    "This recipe keeps the method simple. A garlic and herb butter goes under and over the skin for flavor and color, the turkey roasts at a steady 325°F, and the drippings in the pan become a smooth gravy while the bird rests.",
+    "If you eat halal, many halal butchers and grocery stores in the US sell whole halal turkeys in November. Order a week or two ahead, since they sell out before Thanksgiving."
+  ],
+  "whyYoullLove": [
+    "Step by step, made for first-time turkey cooks",
+    "Golden skin and juicy breast meat",
+    "Easy pan gravy from the drippings",
+    "Roasting time chart by weight"
+  ],
+  "ingredientNotes": [
+    { "title": "Turkey size", "text": "Plan on about 1 to 1 1/2 pounds of whole turkey per person. A 12 to 14 pound turkey feeds about 10 to 12 people with some leftovers." },
+    { "title": "Thawing", "text": "Thaw a frozen turkey in the refrigerator, allowing about 24 hours for every 4 to 5 pounds. A 14 pound turkey needs about 3 full days in the fridge." },
+    { "title": "Unsalted butter", "text": "Lets you control the salt, especially if your turkey has been pre-brined. Check the label: if it says 'enhanced' or 'pre-basted', skip the salt in the butter." }
+  ],
+  "ingredients": [
+    {
+      "title": "Turkey",
+      "items": [
+        { "amount": 12, "amountMax": 14, "unit": "lb", "item": "whole turkey", "note": "fully thawed, neck and giblets removed" },
+        { "amount": 1, "item": "onion", "note": "quartered" },
+        { "amount": 1, "item": "lemon", "note": "halved" },
+        { "amount": 1, "item": "head of garlic", "note": "halved crosswise" },
+        { "amount": 2, "unit": "cups", "item": "low sodium chicken broth", "note": "for the pan" }
+      ]
+    },
+    {
+      "title": "Herb butter",
+      "items": [
+        { "amount": 0.75, "unit": "cup", "item": "unsalted butter", "note": "softened" },
+        { "amount": 4, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh thyme leaves", "note": "or 1 tsp dried" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh rosemary", "note": "finely chopped, or 1 tsp dried" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh sage", "note": "chopped, or 1 tsp dried" },
+        { "amount": 2, "unit": "tsp", "item": "kosher salt" },
+        { "amount": 1, "unit": "tsp", "item": "black pepper" }
+      ]
+    },
+    {
+      "title": "Pan gravy",
+      "items": [
+        { "amount": 0.25, "unit": "cup", "item": "fat from the pan drippings", "note": "or butter" },
+        { "amount": 0.25, "unit": "cup", "item": "all-purpose flour" },
+        { "amount": 2.5, "unit": "cups", "item": "pan juices plus chicken broth" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Prepare the turkey", "text": "Take the thawed turkey out of the fridge about 1 hour before roasting. Remove the neck and giblets from the cavities. Pat the turkey very dry inside and out with paper towels. Heat the oven to 325°F (165°C) with a rack in the lowest position." },
+    { "title": "Make the herb butter", "text": "Mix the softened butter, garlic, thyme, rosemary, sage, salt and pepper in a bowl." },
+    { "title": "Butter the turkey", "text": "Gently slide your fingers between the skin and the breast meat to loosen it. Spread about half of the herb butter under the skin, then rub the rest all over the outside. Fill the cavity with the onion, lemon and garlic. Tuck the wing tips under the body and tie the legs together loosely." },
+    { "title": "Roast", "text": "Set the turkey breast side up on a rack in a roasting pan and pour the broth into the pan. Roast at 325°F for about 3 to 3 3/4 hours for a 12 to 14 pound unstuffed turkey. If the breast browns too fast, tent it loosely with foil." },
+    { "title": "Check the temperature", "text": "Start checking about 30 minutes early. The turkey is done when an instant-read thermometer reads 165°F (74°C) in the thickest part of the breast, the innermost part of the thigh and the wing, without touching bone." },
+    { "title": "Rest", "text": "Move the turkey to a cutting board, cover loosely with foil and rest for 30 minutes before carving. The juices settle back into the meat." },
+    { "title": "Make the gravy", "text": "Pour the pan drippings into a fat separator or measuring cup and let the fat rise. Spoon 1/4 cup of the fat into a saucepan over medium heat, whisk in the flour and cook 2 minutes. Slowly whisk in 2 1/2 cups of pan juices topped up with broth. Simmer 5 minutes until thickened, then season with salt and pepper." }
+  ],
+  "tips": [
+    "Pat the skin as dry as you can. Dry skin turns golden and crisp, wet skin steams.",
+    "Do not rely on the pop-up timer. Use an instant-read thermometer in the thigh and breast.",
+    "Basting is optional. Every time you open the oven it loses heat; the herb butter does most of the work.",
+    "Roasting times are a guide. Thaw state, oven accuracy and pan type all change the time, so the thermometer has the final say."
+  ],
+  "substitutions": [
+    { "swap": "Fresh herbs", "with": "1 tablespoon poultry seasoning in place of the thyme, rosemary and sage." },
+    { "swap": "Whole turkey", "with": "A 6 to 7 lb bone-in turkey breast, roasted at 325°F for about 2 to 2 1/2 hours to 165°F." },
+    { "swap": "Butter", "with": "Olive oil mixed with the herbs, for a dairy-free turkey." }
+  ],
+  "mistakes": [
+    { "mistake": "Not thawing long enough", "fix": "Allow 24 hours in the fridge for every 4 to 5 pounds. A partly frozen turkey cooks unevenly." },
+    { "mistake": "Carving right away", "fix": "Rest 30 minutes so the juices stay in the meat." },
+    { "mistake": "Checking only the breast", "fix": "Check the thigh and wing too. All must reach 165°F." },
+    { "mistake": "Stuffing the bird", "fix": "Bake stuffing in a separate dish. A stuffed turkey takes longer and the stuffing must also reach 165°F." }
+  ],
+  "serveWith": ["Creamy mashed potatoes", "Cranberry sauce", "Green bean casserole", "Maple mashed sweet potatoes"],
+  "storage": {
+    "fridge": "Carve the leftover meat off the bones and refrigerate within 2 hours of cooking. Keeps 3 to 4 days.",
+    "freezer": "Freeze carved turkey in freezer bags, with a little broth or gravy to keep it moist, for up to 3 months.",
+    "reheat": "Reheat covered in a 325°F (165°C) oven with a splash of broth until it reaches 165°F, about 20 to 30 minutes."
+  },
+  "equipment": [
+    { "name": "Roasting pan with rack", "amazon": "turkey roasting pan with rack", "why": "Lifts the turkey for even browning and catches the drippings for gravy." },
+    { "name": "Instant-read meat thermometer", "amazon": "instant read meat thermometer", "why": "The only reliable way to know the turkey is done and safe." },
+    { "name": "Fat separator", "amazon": "gravy fat separator cup", "why": "Separates fat from juices for smooth, not greasy, gravy." },
+    { "name": "Carving knife and fork set", "amazon": "carving knife and fork set", "why": "Clean, even slices at the table." }
+  ],
+  "nutrition": { "calories": 520, "protein": 66, "carbs": 3, "fat": 26, "saturatedFat": 10, "fiber": 0, "sugar": 0, "sodium": 640 },
+  "faqs": [
+    { "q": "How long do I cook a turkey at 325°F?", "a": "For an unstuffed turkey, roughly 2 3/4 to 3 hours for 8 to 12 lb, 3 to 3 3/4 hours for 12 to 14 lb, and 3 3/4 to 4 1/4 hours for 14 to 18 lb. Always confirm with a thermometer reading 165°F." },
+    { "q": "How long does it take to thaw a turkey?", "a": "In the refrigerator, allow about 24 hours for every 4 to 5 pounds. You can also thaw it in cold water, changed every 30 minutes, allowing about 30 minutes per pound, then cook it right away." },
+    { "q": "Where do I put the thermometer in a turkey?", "a": "Check the thickest part of the breast, the innermost part of the thigh and the thickest part of the wing. Do not touch the bone. All should read at least 165°F (74°C)." },
+    { "q": "Should I cover the turkey while roasting?", "a": "Roast uncovered so the skin browns. If the breast gets dark before the turkey is done, tent it loosely with foil." },
+    { "q": "Where can I buy a halal turkey?", "a": "Many halal butchers and grocery stores with a halal meat section sell whole halal turkeys in November. Order ahead, since they often sell out the week before Thanksgiving." }
+  ]
+}
