@@ -1,0 +1,111 @@
+{
+  "slug": "easy-pumpkin-pie",
+  "title": "Easy Pumpkin Pie",
+  "seoTitle": "Easy Pumpkin Pie from Scratch (Smooth, No Cracks)",
+  "description": "A smooth, creamy pumpkin pie with warm spices and a hint of brown sugar. One bowl filling, a store-bought or homemade crust, and tips for a crack-free top.",
+  "category": "desserts",
+  "extraCategories": ["holiday"],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": ["pumpkin pie", "thanksgiving dessert", "pie", "holiday baking", "fall dessert"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "easy-pumpkin-pie/hero.webp",
+    "alt": "Slice of pumpkin pie with a dollop of whipped cream on a white plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 669736",
+    "creditUrl": "https://www.pexels.com/photo/669736/"
+  },
+  "prepTime": 15,
+  "cookTime": 60,
+  "restTime": 120,
+  "servings": 8,
+  "servingLabel": "slices",
+  "difficulty": "Easy",
+  "intro": [
+    "Pumpkin pie is the dessert most people picture on a Thanksgiving table, and it is one of the easiest pies to make. The filling is mixed in one bowl in about 5 minutes, and the oven does the rest.",
+    "This version uses a mix of brown and white sugar for a deeper, caramel-like sweetness, plus cinnamon, ginger, nutmeg and a little cloves. Evaporated milk gives the custard its classic silky texture without being heavy.",
+    "The two most common problems with pumpkin pie are a cracked top and a soggy crust. Both come down to temperature, and the steps below show you exactly when to lower the oven and how to tell when the pie is done."
+  ],
+  "whyYoullLove": [
+    "Filling mixed in one bowl in 5 minutes",
+    "Smooth, creamy custard that slices cleanly",
+    "Can be baked a day ahead",
+    "Tips for avoiding cracks and a soggy crust"
+  ],
+  "ingredientNotes": [
+    { "title": "Pumpkin puree", "text": "Use plain canned pumpkin puree, not pumpkin pie filling, which already has sugar and spices added." },
+    { "title": "Evaporated milk", "text": "It is milk with some water removed, which makes the custard rich and stable. Do not swap in sweetened condensed milk; it is much sweeter." },
+    { "title": "Pie crust", "text": "A refrigerated or frozen 9-inch deep dish crust works well. Check the label and choose one made with butter or vegetable shortening." }
+  ],
+  "ingredients": [
+    {
+      "title": "Filling",
+      "items": [
+        { "amount": 15, "unit": "oz", "item": "can pumpkin puree", "note": "about 1 3/4 cups" },
+        { "amount": 12, "unit": "oz", "item": "can evaporated milk" },
+        { "amount": 2, "item": "large eggs", "note": "plus 1 egg yolk" },
+        { "amount": 0.5, "unit": "cup", "item": "packed light brown sugar" },
+        { "amount": 0.25, "unit": "cup", "item": "granulated sugar" },
+        { "amount": 1.5, "unit": "tsp", "item": "ground cinnamon" },
+        { "amount": 0.75, "unit": "tsp", "item": "ground ginger" },
+        { "amount": 0.25, "unit": "tsp", "item": "ground nutmeg" },
+        { "amount": 0.125, "unit": "tsp", "item": "ground cloves" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 1, "unit": "tsp", "item": "vanilla extract" }
+      ]
+    },
+    {
+      "title": "Crust and topping",
+      "items": [
+        { "amount": 1, "item": "9-inch deep dish pie crust", "note": "unbaked" },
+        { "item": "whipped cream", "note": "for serving" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Heat the oven", "text": "Place a rack in the lower third of the oven and heat it to 425°F (220°C). Set the pie crust in its pan on a rimmed baking sheet." },
+    { "title": "Mix the filling", "text": "In a large bowl, whisk the brown sugar, granulated sugar, cinnamon, ginger, nutmeg, cloves and salt until no lumps remain. Whisk in the pumpkin, then the eggs and egg yolk, then the evaporated milk and vanilla until smooth." },
+    { "title": "Fill the crust", "text": "Pour the filling into the crust. It should come almost to the top of a deep dish crust. Move the baking sheet to the oven carefully so the filling does not spill." },
+    { "title": "Bake hot, then lower the heat", "text": "Bake at 425°F (220°C) for 15 minutes to set the crust. Without opening the door, lower the temperature to 350°F (175°C) and bake 40 to 50 minutes more." },
+    { "title": "Check for doneness", "text": "The pie is done when the edges are set and the center still jiggles slightly when you gently shake the pan. A knife inserted 1 inch from the edge should come out clean, and the center should read about 175°F (80°C) on an instant-read thermometer." },
+    { "title": "Cool slowly", "text": "Cool the pie on a wire rack for at least 2 hours, so the center finishes setting. Serve at room temperature or chilled, with whipped cream." }
+  ],
+  "tips": [
+    "If the crust edges brown too fast, cover them with strips of foil or a pie shield after the first 15 minutes.",
+    "Overbaking is the main cause of cracks. Take the pie out while the center still has a slight wobble.",
+    "Cool the pie away from drafts. A sudden temperature change can also cause cracks.",
+    "Bake the pie a day ahead. The flavor of the spices gets even better overnight in the fridge."
+  ],
+  "substitutions": [
+    { "swap": "Individual spices", "with": "2 1/2 teaspoons pumpkin pie spice." },
+    { "swap": "Evaporated milk", "with": "1 1/2 cups heavy cream or half and half for a richer custard." },
+    { "swap": "Brown sugar", "with": "All granulated sugar (3/4 cup total), or maple syrup for half of the sugar." }
+  ],
+  "mistakes": [
+    { "mistake": "Using pumpkin pie filling", "fix": "Buy plain pumpkin puree. Pie filling is already sweetened and spiced." },
+    { "mistake": "Baking until the center is firm", "fix": "Stop when the center still jiggles slightly. It sets as it cools." },
+    { "mistake": "Slicing while warm", "fix": "Cool for at least 2 hours for clean slices." },
+    { "mistake": "Pale, soggy bottom crust", "fix": "Bake on the lower rack and start at 425°F." }
+  ],
+  "serveWith": ["Whipped cream or vanilla ice cream", "Coffee or hot cider", "A sprinkle of cinnamon or toasted pecans"],
+  "storage": {
+    "fridge": "Pumpkin pie is a custard pie, so refrigerate it within 2 hours of cooling. Cover loosely and keep up to 4 days.",
+    "freezer": "Freeze the baked, fully cooled pie wrapped tightly for up to 1 month. Thaw overnight in the fridge.",
+    "reheat": "Serve chilled or let slices sit at room temperature for 20 to 30 minutes."
+  },
+  "equipment": [
+    { "name": "9-inch deep dish glass pie plate", "amazon": "9 inch deep dish glass pie plate", "why": "Lets you see when the bottom crust is golden." },
+    { "name": "Pie crust shield", "amazon": "adjustable pie crust shield", "why": "Stops the edges from burning before the filling sets." },
+    { "name": "Instant-read thermometer", "amazon": "instant read thermometer", "why": "The most reliable way to know a custard pie is done." }
+  ],
+  "nutrition": { "calories": 300, "protein": 7, "carbs": 42, "fat": 12, "saturatedFat": 5, "fiber": 3, "sugar": 26, "sodium": 330 },
+  "faqs": [
+    { "q": "How do I know when pumpkin pie is done?", "a": "The edges should be set and the center should still jiggle slightly. A thermometer in the center should read about 175°F (80°C). It finishes setting as it cools." },
+    { "q": "Why did my pumpkin pie crack?", "a": "Usually it was overbaked or cooled too quickly. Remove it while the center still wobbles a little and cool it slowly on a rack away from drafts." },
+    { "q": "Does pumpkin pie need to be refrigerated?", "a": "Yes. Because it is made with eggs and milk, the USDA advises refrigerating it after it cools. Do not leave it at room temperature for more than 2 hours." },
+    { "q": "Can I make pumpkin pie ahead of time?", "a": "Yes. Bake it 1 to 2 days ahead, cool completely, cover and refrigerate. Add whipped cream just before serving." },
+    { "q": "Can I use fresh pumpkin?", "a": "Yes, use 1 3/4 cups of smooth, well-drained roasted sugar pumpkin puree. Fresh puree is often wetter, so strain it if it looks watery." }
+  ]
+}

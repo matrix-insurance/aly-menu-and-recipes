@@ -126,7 +126,7 @@ def design_2(photo, r):
     f, lines = fit_title(d, r["title"], 780, 3, 100)
     lh = int(f.size * 1.08)
     box_h = 120 + lh * len(lines) + 70
-    top = (H - box_h) // 2 + 120
+    top = H - 96 - 60 - box_h   # sit in the lower part so the food stays visible
     card = Image.new("RGBA", (880, box_h), (*INK, 238))
     c.paste(card, (60, top), card)
     d = ImageDraw.Draw(c)

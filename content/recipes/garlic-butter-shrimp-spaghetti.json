@@ -1,0 +1,102 @@
+{
+  "slug": "garlic-butter-shrimp-spaghetti",
+  "title": "Garlic Butter Shrimp Spaghetti",
+  "seoTitle": "Garlic Butter Shrimp Spaghetti with Lemon and Chili (20 Minutes)",
+  "description": "Juicy shrimp and spaghetti tossed in garlic butter with lemon, red chili, spinach and Parmesan. A fast, restaurant-style seafood pasta ready in about 20 minutes.",
+  "category": "pasta",
+  "extraCategories": ["seafood"],
+  "cuisine": "Italian-American",
+  "course": "Main Course",
+  "keywords": ["shrimp pasta", "garlic butter shrimp", "spaghetti", "seafood pasta", "quick dinner"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "garlic-butter-shrimp-spaghetti/hero.webp",
+    "alt": "Spaghetti with shrimp, red chili, greens and Parmesan on a blue plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 2092906",
+    "creditUrl": "https://www.pexels.com/photo/2092906/",
+    "focusY": 0.55
+  },
+  "prepTime": 5,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Easy",
+  "intro": [
+    "This garlic butter shrimp spaghetti is the kind of dinner that tastes like a night out but comes together in the time it takes to boil pasta. Plump shrimp, lots of garlic, a squeeze of lemon and a little red chili, all tossed with spaghetti and a handful of spinach.",
+    "The secret to a glossy sauce without cream is starchy pasta water. A splash of it mixed with butter and Parmesan turns into a silky coating that clings to every strand instead of pooling at the bottom of the plate.",
+    "Shrimp cook in just a few minutes, so the timing tips below show you how to keep them tender instead of rubbery."
+  ],
+  "whyYoullLove": [
+    "Ready in about 20 minutes",
+    "Silky garlic butter sauce with no cream",
+    "Uses fresh or frozen shrimp",
+    "Easy to make mild or spicy"
+  ],
+  "ingredientNotes": [
+    { "title": "Shrimp", "text": "Large shrimp (26 to 30 per pound), peeled and deveined, work best. Frozen raw shrimp are fine; thaw them in cold water for about 10 minutes and pat dry." },
+    { "title": "Pasta water", "text": "Scoop out a cup of the cooking water before draining. Its starch is what makes the sauce smooth." },
+    { "title": "Red chili", "text": "A fresh red chili adds color and gentle heat. Use red pepper flakes if that is what you have." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 12, "unit": "oz", "item": "spaghetti" },
+        { "amount": 1, "unit": "lb", "item": "large raw shrimp", "note": "peeled and deveined, patted dry" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt", "note": "plus more for the pasta water" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 4, "unit": "tbsp", "item": "unsalted butter", "note": "divided" },
+        { "amount": 6, "item": "garlic cloves", "note": "thinly sliced" },
+        { "amount": 1, "item": "fresh red chili", "note": "sliced, or 1/2 tsp red pepper flakes" },
+        { "amount": 2, "unit": "cups", "item": "baby spinach", "note": "loosely packed" },
+        { "amount": 1, "item": "lemon", "note": "zest and 2 tbsp juice" },
+        { "amount": 0.5, "unit": "cup", "item": "grated Parmesan", "note": "plus more to serve" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh parsley", "note": "chopped" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Cook the pasta", "text": "Bring a large pot of well-salted water to a boil. Cook the spaghetti until just al dente, about 1 minute less than the package says. Scoop out 1 cup of pasta water, then drain." },
+    { "title": "Sear the shrimp", "text": "While the pasta cooks, season the shrimp with the salt and pepper. Heat the olive oil and 1 tablespoon of the butter in a large skillet over medium-high heat. Add the shrimp in a single layer and cook 1 to 2 minutes per side, just until pink and opaque. Move them to a plate." },
+    { "title": "Make the garlic butter", "text": "Lower the heat to medium. Add 2 tablespoons of butter, the garlic and chili and cook 1 to 2 minutes, stirring, until the garlic is fragrant and pale golden. Do not let it brown." },
+    { "title": "Build the sauce", "text": "Pour in 1/2 cup of the pasta water and the lemon juice and let it bubble for 1 minute." },
+    { "title": "Toss", "text": "Add the drained spaghetti, spinach, Parmesan and the last tablespoon of butter. Toss with tongs for about 1 minute, until the spinach wilts and the sauce turns glossy. Add more pasta water a splash at a time if it looks dry." },
+    { "title": "Finish", "text": "Return the shrimp and any juices to the pan, add the lemon zest and parsley and toss to warm through. Taste, adjust salt, and serve right away with extra Parmesan." }
+  ],
+  "tips": [
+    "Pat the shrimp completely dry so they sear instead of steam.",
+    "Shrimp are done when they turn pink and opaque and curl into a loose C shape. A tight O shape means overcooked.",
+    "Slice the garlic instead of mincing it; slices are less likely to burn.",
+    "Reserve the pasta water before draining. It is easy to forget and it makes the sauce."
+  ],
+  "substitutions": [
+    { "swap": "Spaghetti", "with": "Linguine, fettuccine or angel hair (cook angel hair only 2 to 3 minutes)." },
+    { "swap": "Baby spinach", "with": "Arugula, chopped kale or halved cherry tomatoes." },
+    { "swap": "Shrimp", "with": "Sliced chicken breast, cooked through to 165°F (74°C), or scallops." },
+    { "swap": "Butter", "with": "All olive oil for a dairy-free version, and skip the Parmesan." }
+  ],
+  "mistakes": [
+    { "mistake": "Overcooking the shrimp", "fix": "Cook only until pink, then remove. They warm through again at the end." },
+    { "mistake": "Burning the garlic", "fix": "Lower the heat before adding garlic and stir constantly." },
+    { "mistake": "Draining all the pasta water", "fix": "Save a cup first. It turns butter and cheese into a smooth sauce." }
+  ],
+  "serveWith": ["Garlic bread", "A simple green or Caesar salad", "Roasted asparagus", "Lemon wedges"],
+  "storage": {
+    "fridge": "Store leftovers in an airtight container for up to 2 days.",
+    "freezer": "Not recommended. Shrimp and pasta both turn soft after freezing.",
+    "reheat": "Warm gently in a skillet over low heat with a splash of water or broth until just hot, so the shrimp do not turn rubbery."
+  },
+  "equipment": [
+    { "name": "12-inch stainless steel skillet", "amazon": "12 inch stainless steel skillet", "why": "Big enough to sear shrimp and toss all the pasta in one pan." },
+    { "name": "Pasta pot with strainer insert", "amazon": "pasta pot with strainer insert", "why": "Lift the pasta out and keep the starchy water in the pot." },
+    { "name": "Microplane zester", "amazon": "microplane zester grater", "why": "Fine lemon zest and fluffy Parmesan in seconds." }
+  ],
+  "nutrition": { "calories": 560, "protein": 35, "carbs": 66, "fat": 17, "saturatedFat": 9, "fiber": 4, "sugar": 3, "sodium": 900 },
+  "faqs": [
+    { "q": "How do I know when shrimp are cooked?", "a": "They turn from gray to pink, the flesh becomes opaque, and they curl into a loose C shape. This takes only 1 to 2 minutes per side for large shrimp." },
+    { "q": "Can I use frozen shrimp?", "a": "Yes. Thaw raw frozen shrimp in a bowl of cold water for 10 to 15 minutes, then pat them very dry before cooking. Avoid precooked shrimp, which turn rubbery when heated again." },
+    { "q": "How do I make the sauce creamier?", "a": "Add 1/3 cup of heavy cream with the pasta water, or stir in 2 tablespoons of cream cheese until melted." },
+    { "q": "Can I make it without butter?", "a": "Yes. Use olive oil in place of the butter. The sauce will be lighter, so add a little extra pasta water and Parmesan to help it cling." }
+  ]
+}
