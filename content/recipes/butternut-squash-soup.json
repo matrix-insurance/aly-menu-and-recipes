@@ -1,0 +1,100 @@
+{
+  "slug": "butternut-squash-soup",
+  "title": "Creamy Butternut Squash Soup",
+  "seoTitle": "Creamy Butternut Squash Soup (Roasted, Easy, Make Ahead)",
+  "description": "Velvety roasted butternut squash soup with a touch of maple, warm spices and toasted pumpkin seeds on top. A cozy fall starter that freezes well.",
+  "category": "soups-stews",
+  "extraCategories": ["holiday", "vegetarian"],
+  "cuisine": "American",
+  "course": "Soup",
+  "keywords": ["butternut squash soup", "fall soup", "thanksgiving starter", "vegetarian soup", "roasted squash"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "butternut-squash-soup/hero.webp",
+    "alt": "Bowl of smooth orange butternut squash soup topped with pumpkin seeds, with a spoon",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 1277483",
+    "creditUrl": "https://www.pexels.com/photo/1277483/"
+  },
+  "prepTime": 15,
+  "cookTime": 50,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/3 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Butternut squash soup is fall in a bowl: smooth, naturally sweet and gently spiced. Roasting the squash first brings out a caramelized flavor that boiling alone cannot give you.",
+    "A little maple syrup and a pinch of nutmeg round it out, and a splash of cream (or coconut milk) makes it silky. Toasted pumpkin seeds on top add crunch.",
+    "It makes a lovely first course for Thanksgiving because it can be made up to 3 days ahead and simply reheated."
+  ],
+  "whyYoullLove": [
+    "Silky and naturally sweet",
+    "Roasted for deeper flavor",
+    "Make ahead or freeze",
+    "Easy to make vegan"
+  ],
+  "ingredientNotes": [
+    { "title": "Butternut squash", "text": "One large squash (about 3 lb) is enough. Many stores sell it already peeled and cubed, which saves 10 minutes." },
+    { "title": "Broth", "text": "Use vegetable broth to keep the soup vegetarian, or chicken broth if you prefer." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 3, "unit": "lb", "item": "butternut squash", "note": "peeled, seeded and cut into 1 inch cubes (about 8 cups)" },
+        { "amount": 3, "unit": "tbsp", "item": "olive oil", "note": "divided" },
+        { "amount": 1, "unit": "tsp", "item": "salt", "note": "divided, plus more to taste" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
+        { "amount": 1, "item": "medium onion", "note": "chopped" },
+        { "amount": 1, "item": "carrot", "note": "chopped" },
+        { "amount": 3, "item": "garlic cloves", "note": "minced" },
+        { "amount": 4, "unit": "cups", "item": "vegetable broth" },
+        { "amount": 1, "unit": "tbsp", "item": "pure maple syrup" },
+        { "amount": 0.25, "unit": "tsp", "item": "ground nutmeg" },
+        { "amount": 0.25, "unit": "tsp", "item": "ground cinnamon" },
+        { "amount": 0.5, "unit": "cup", "item": "heavy cream or canned coconut milk" },
+        { "amount": 0.25, "unit": "cup", "item": "toasted pumpkin seeds", "note": "for topping" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Roast the squash", "text": "Heat the oven to 400°F (200°C). Toss the squash with 2 tablespoons of the oil, 1/2 teaspoon salt and the pepper, and spread it on a large sheet pan. Roast 30 to 35 minutes, turning once, until tender and browned at the edges." },
+    { "title": "Cook the vegetables", "text": "Near the end of roasting, heat the remaining oil in a large pot over medium heat. Cook the onion and carrot for 6 to 8 minutes until soft. Add the garlic and cook 1 minute." },
+    { "title": "Simmer", "text": "Add the roasted squash, broth, maple syrup, nutmeg, cinnamon and the remaining salt. Bring to a boil, then simmer 10 minutes so the flavors blend." },
+    { "title": "Blend", "text": "Blend until completely smooth with an immersion blender, or carefully in batches in a regular blender with the lid cracked and covered with a towel to let steam escape." },
+    { "title": "Finish", "text": "Stir in the cream and warm through without boiling. Taste and adjust salt. Thin with a little more broth if it is too thick. Serve topped with pumpkin seeds." }
+  ],
+  "tips": [
+    "Do not crowd the sheet pan. Use two pans if needed so the squash browns instead of steams.",
+    "Never fill a blender more than halfway with hot soup.",
+    "A squeeze of lemon at the end brightens the flavor.",
+    "The soup thickens in the fridge; add broth when reheating."
+  ],
+  "substitutions": [
+    { "swap": "Heavy cream", "with": "Coconut milk for a dairy-free, vegan soup." },
+    { "swap": "Butternut squash", "with": "Sugar pumpkin or kabocha squash." },
+    { "swap": "Maple syrup", "with": "Brown sugar or honey, or leave it out." }
+  ],
+  "mistakes": [
+    { "mistake": "Boiling the squash instead of roasting", "fix": "Roasting gives a richer, caramelized flavor." },
+    { "mistake": "Blending hot soup in a sealed blender", "fix": "Vent the lid and blend in small batches." },
+    { "mistake": "Boiling after adding cream", "fix": "Warm gently so the cream does not separate." }
+  ],
+  "serveWith": ["Soft dinner rolls", "Grilled cheese sandwiches", "Classic Greek salad", "Crusty bread"],
+  "storage": {
+    "fridge": "Refrigerate in airtight containers for up to 4 days.",
+    "freezer": "Freeze for up to 3 months, ideally before adding the cream. Stir the cream in when reheating.",
+    "reheat": "Reheat on the stove over medium-low heat, stirring and adding broth to loosen."
+  },
+  "equipment": [
+    { "name": "Immersion blender", "amazon": "immersion blender", "why": "Blends soup right in the pot with no transferring." },
+    { "name": "Rimmed half sheet pans", "amazon": "half sheet pan rimmed aluminum", "why": "Room to roast the squash in one layer." },
+    { "name": "Y-peeler", "amazon": "y peeler vegetable", "why": "Peels tough squash skin safely." }
+  ],
+  "nutrition": { "calories": 220, "protein": 3, "carbs": 30, "fat": 12, "saturatedFat": 5, "fiber": 5, "sugar": 9, "sodium": 690 },
+  "faqs": [
+    { "q": "How do I peel a butternut squash easily?", "a": "Microwave the whole squash for 2 to 3 minutes to soften the skin, cut off both ends, then peel with a sturdy Y-peeler. Cut the neck from the bulb and scoop out the seeds." },
+    { "q": "Can I make butternut squash soup ahead?", "a": "Yes. It keeps 4 days in the fridge and tastes even better the next day. Reheat gently and add broth if it thickened." },
+    { "q": "Can I freeze butternut squash soup?", "a": "Yes, for up to 3 months. For the best texture, freeze it before adding the cream and stir the cream in when reheating." },
+    { "q": "Is this soup vegan?", "a": "It is vegan when you use vegetable broth and coconut milk instead of heavy cream." }
+  ]
+}

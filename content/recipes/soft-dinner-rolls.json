@@ -1,0 +1,102 @@
+{
+  "slug": "soft-dinner-rolls",
+  "title": "Soft Dinner Rolls",
+  "seoTitle": "Soft and Fluffy Dinner Rolls (Easy Homemade Yeast Rolls)",
+  "description": "Pillowy, buttery homemade dinner rolls made with instant yeast. Step-by-step shaping tips, with make-ahead and freezer directions for holidays.",
+  "category": "baking-bread",
+  "extraCategories": ["holiday"],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": ["dinner rolls", "yeast rolls", "homemade bread", "thanksgiving bread", "holiday baking"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "soft-dinner-rolls/hero.webp",
+    "alt": "Golden soft dinner rolls on a wooden board with warm lights behind",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 14800847",
+    "creditUrl": "https://www.pexels.com/photo/14800847/",
+    "focusY": 0.6
+  },
+  "prepTime": 25,
+  "cookTime": 20,
+  "restTime": 105,
+  "servings": 12,
+  "servingLabel": "rolls",
+  "difficulty": "Medium",
+  "intro": [
+    "Homemade dinner rolls are one of those small things that make a holiday meal feel special. These are soft and fluffy inside, golden on top and brushed with melted butter.",
+    "They use instant yeast, so there is no proofing step, and the dough can be kneaded by hand or with a stand mixer. Warm milk, butter, an egg and a little sugar make the crumb rich and tender.",
+    "If you are short on time on the big day, shape the rolls the night before and let them rise in the fridge, or bake them weeks ahead and freeze."
+  ],
+  "whyYoullLove": [
+    "Soft, fluffy and buttery",
+    "Instant yeast, no proofing needed",
+    "Make ahead or freeze",
+    "Only pantry ingredients"
+  ],
+  "ingredientNotes": [
+    { "title": "Instant yeast", "text": "Also sold as rapid-rise or bread machine yeast. If you only have active dry yeast, use the same amount but let it sit in the warm milk with the sugar for 5 to 10 minutes until foamy first." },
+    { "title": "Milk temperature", "text": "Warm the milk to about 110°F (43°C), like a warm bath. Too hot can kill the yeast." },
+    { "title": "Flour", "text": "Spoon and level, or weigh: 3 1/2 cups is about 420 g. Add the last half cup slowly; the dough should be soft and slightly tacky." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 1, "unit": "cup", "item": "whole milk", "note": "warmed to about 110°F" },
+        { "amount": 2.25, "unit": "tsp", "item": "instant yeast", "note": "1 packet" },
+        { "amount": 0.25, "unit": "cup", "item": "granulated sugar" },
+        { "amount": 0.25, "unit": "cup", "item": "unsalted butter", "note": "melted and slightly cooled" },
+        { "amount": 1, "item": "large egg", "note": "room temperature" },
+        { "amount": 1, "unit": "tsp", "item": "salt" },
+        { "amount": 3.5, "unit": "cups", "item": "all-purpose flour", "note": "420 g, plus more for dusting" },
+        { "amount": 2, "unit": "tbsp", "item": "melted butter", "note": "for brushing" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Mix the dough", "text": "In a large bowl or stand mixer, combine the warm milk, yeast, sugar, melted butter, egg and salt. Add 3 cups of the flour and mix until a shaggy dough forms. Add the remaining flour a little at a time until the dough pulls away from the bowl." },
+    { "title": "Knead", "text": "Knead by hand on a lightly floured surface for 7 to 8 minutes, or 5 to 6 minutes with a dough hook on medium-low, until smooth and elastic. It should feel soft and slightly tacky but not stick to your hands." },
+    { "title": "First rise", "text": "Place the dough in a greased bowl, cover and let it rise in a warm spot for about 1 hour, until doubled in size." },
+    { "title": "Shape", "text": "Grease a 9x13 inch pan. Punch down the dough and divide it into 12 equal pieces (about 65 g each). Roll each into a smooth ball by cupping it under your hand on the counter, and place in the pan in 3 rows of 4." },
+    { "title": "Second rise", "text": "Cover and let rise 30 to 45 minutes, until puffy and touching each other. Heat the oven to 375°F (190°C) during this rise." },
+    { "title": "Bake", "text": "Bake 18 to 22 minutes, until golden brown on top. The center of a roll should read about 190°F (88°C) on an instant-read thermometer." },
+    { "title": "Butter and serve", "text": "Brush the hot rolls with the melted butter. Cool in the pan for 10 minutes and serve warm." }
+  ],
+  "tips": [
+    "Use a kitchen scale to divide the dough so the rolls bake evenly.",
+    "A warm spot for rising: an oven with only the light turned on.",
+    "Do not add too much flour. A slightly tacky dough makes the softest rolls.",
+    "Brushing with butter right out of the oven keeps the tops soft."
+  ],
+  "substitutions": [
+    { "swap": "Whole milk", "with": "2% milk or unsweetened oat milk." },
+    { "swap": "All-purpose flour", "with": "Bread flour for slightly chewier rolls." },
+    { "swap": "Granulated sugar", "with": "Honey, same amount." }
+  ],
+  "mistakes": [
+    { "mistake": "Milk too hot", "fix": "Keep it around 110°F. Hot milk kills yeast and the rolls will not rise." },
+    { "mistake": "Too much flour", "fix": "Stop when the dough is soft and slightly tacky." },
+    { "mistake": "Under-risen dough", "fix": "Wait until doubled for the first rise and puffy for the second." },
+    { "mistake": "Pale, dense rolls", "fix": "Bake until golden and about 190°F inside." }
+  ],
+  "serveWith": ["Easy roast turkey", "Creamy butternut squash soup", "Slow cooker beef pot roast", "Homemade chicken noodle soup"],
+  "storage": {
+    "fridge": "Keep baked rolls in an airtight bag at room temperature for 2 to 3 days.",
+    "freezer": "Freeze baked, cooled rolls in a freezer bag for up to 3 months. Thaw at room temperature.",
+    "reheat": "Warm wrapped in foil at 300°F (150°C) for 10 to 12 minutes. To make ahead, shape the rolls, cover and refrigerate overnight, then let them sit at room temperature 45 to 60 minutes before baking."
+  },
+  "equipment": [
+    { "name": "Stand mixer with dough hook", "amazon": "stand mixer 5 quart", "why": "Kneads the dough hands-free in about 5 minutes." },
+    { "name": "9x13 inch metal baking pan", "amazon": "9x13 metal baking pan", "why": "Fits 12 rolls with room to rise into soft, pull-apart sides." },
+    { "name": "Digital kitchen scale", "amazon": "digital kitchen scale grams", "why": "Weighs flour and divides rolls evenly." },
+    { "name": "Bench scraper", "amazon": "bench scraper dough", "why": "Divides and lifts sticky dough cleanly." }
+  ],
+  "nutrition": { "calories": 190, "protein": 5, "carbs": 30, "fat": 6, "saturatedFat": 4, "fiber": 1, "sugar": 5, "sodium": 220 },
+  "faqs": [
+    { "q": "Why did my dinner rolls not rise?", "a": "The yeast may be old, or the milk was too hot. Check the yeast date, keep the milk around 110°F and let the dough rise somewhere warm." },
+    { "q": "Can I make dinner rolls the night before?", "a": "Yes. Shape them, cover the pan and refrigerate up to 18 hours. Let them sit at room temperature 45 to 60 minutes until puffy, then bake." },
+    { "q": "How do I keep dinner rolls soft?", "a": "Do not add too much flour, do not overbake, and brush them with melted butter as soon as they come out of the oven." },
+    { "q": "Can I use active dry yeast?", "a": "Yes, use the same amount. Stir it into the warm milk with the sugar and wait 5 to 10 minutes until foamy before adding the other ingredients." }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "classic-apple-pie",
+  "title": "Classic Apple Pie",
+  "seoTitle": "Classic Apple Pie with Lattice Top (No Soggy Bottom)",
+  "description": "A classic homestyle apple pie with tender spiced apples, a thick, sliceable filling and a golden lattice crust. Step-by-step tips for a crisp bottom crust.",
+  "category": "desserts",
+  "extraCategories": ["holiday", "baking-bread"],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": ["apple pie", "lattice pie", "thanksgiving dessert", "fall baking", "pie"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "classic-apple-pie/hero.webp",
+    "alt": "Golden lattice-topped apple pie with fresh apples on a white cloth",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 12782728",
+    "creditUrl": "https://www.pexels.com/photo/12782728/",
+    "focusY": 0.6
+  },
+  "prepTime": 40,
+  "cookTime": 65,
+  "restTime": 180,
+  "servings": 8,
+  "servingLabel": "slices",
+  "difficulty": "Medium",
+  "intro": [
+    "A good apple pie has a golden, flaky crust, apples that are tender but not mushy, and a filling that holds together when you slice it instead of running across the plate.",
+    "This recipe uses a mix of tart and sweet apples for the best flavor and texture, a little cornstarch so the juices thicken, and a hot start in the oven so the bottom crust bakes through.",
+    "The hardest part is waiting: apple pie needs a few hours to cool so the filling sets. Make it the day before a holiday and it will be perfect."
+  ],
+  "whyYoullLove": [
+    "Sliceable filling that does not run",
+    "Crisp, golden bottom crust",
+    "Classic warm cinnamon flavor",
+    "Bake it a day ahead"
+  ],
+  "ingredientNotes": [
+    { "title": "Apples", "text": "Use a mix: half tart apples like Granny Smith and half sweet-crisp apples like Honeycrisp or Gala. You need about 3 pounds (6 to 7 medium apples)." },
+    { "title": "Pie crust", "text": "A store-bought double crust (2 refrigerated rounds) works well. Choose one made with butter or vegetable shortening." },
+    { "title": "Cornstarch", "text": "Thickens the apple juices so the filling sets once the pie cools." }
+  ],
+  "ingredients": [
+    {
+      "title": "Filling",
+      "items": [
+        { "amount": 3, "unit": "lb", "item": "apples", "note": "mix of Granny Smith and Honeycrisp, peeled and sliced 1/4 inch thick" },
+        { "amount": 0.5, "unit": "cup", "item": "granulated sugar" },
+        { "amount": 0.25, "unit": "cup", "item": "packed brown sugar" },
+        { "amount": 3, "unit": "tbsp", "item": "cornstarch" },
+        { "amount": 1, "unit": "tbsp", "item": "lemon juice" },
+        { "amount": 1.5, "unit": "tsp", "item": "ground cinnamon" },
+        { "amount": 0.25, "unit": "tsp", "item": "ground nutmeg" },
+        { "amount": 0.25, "unit": "tsp", "item": "salt" },
+        { "amount": 1, "unit": "tbsp", "item": "unsalted butter", "note": "cut into small pieces" }
+      ]
+    },
+    {
+      "title": "Crust",
+      "items": [
+        { "amount": 2, "item": "9-inch pie crusts", "note": "for a double-crust pie" },
+        { "amount": 1, "item": "large egg", "note": "beaten with 1 tbsp milk, for the egg wash" },
+        { "amount": 1, "unit": "tbsp", "item": "coarse sugar", "note": "optional, for sprinkling" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Heat the oven", "text": "Place a rack in the lowest position with a rimmed baking sheet on it and heat the oven to 425°F (220°C). The hot sheet helps crisp the bottom crust and catches drips." },
+    { "title": "Mix the filling", "text": "In a large bowl, toss the sliced apples with the granulated sugar, brown sugar, cornstarch, lemon juice, cinnamon, nutmeg and salt. Let it sit 10 minutes while you prepare the crust." },
+    { "title": "Line the pan", "text": "Fit one crust into a 9-inch deep dish pie plate, leaving the overhang. Spoon in the apples, leaving most of the liquid in the bowl, then drizzle 2 tablespoons of that liquid over the top. Dot with the butter." },
+    { "title": "Make the lattice", "text": "Cut the second crust into 1 inch strips. Lay half the strips across the pie, then weave the rest in the other direction. Trim, fold the bottom crust overhang up over the strip ends and crimp the edge." },
+    { "title": "Egg wash and chill", "text": "Brush the lattice and edge with the egg wash and sprinkle with coarse sugar. Chill the pie for 15 minutes so the crust holds its shape." },
+    { "title": "Bake", "text": "Bake on the hot sheet at 425°F (220°C) for 20 minutes. Lower the heat to 375°F (190°C) and bake 40 to 50 minutes more, until the crust is deep golden and the juices bubble thickly through the lattice. Cover the edges with foil if they brown too fast." },
+    { "title": "Cool", "text": "Cool on a wire rack for at least 3 hours before slicing so the filling sets." }
+  ],
+  "tips": [
+    "Slice the apples evenly so they cook at the same rate.",
+    "Look for thick, slow bubbles in the center. Thin, watery bubbles mean the cornstarch has not cooked yet.",
+    "Warm slices are softer; for clean slices, let the pie cool completely and warm individual pieces.",
+    "Mound the apples high in the center; they shrink as they bake."
+  ],
+  "substitutions": [
+    { "swap": "Lattice top", "with": "A full top crust with 4 or 5 slits cut for steam." },
+    { "swap": "Cornstarch", "with": "1/4 cup all-purpose flour or 2 tablespoons quick tapioca." },
+    { "swap": "Brown sugar", "with": "More granulated sugar." }
+  ],
+  "mistakes": [
+    { "mistake": "Soggy bottom crust", "fix": "Bake low in the oven on a preheated baking sheet and start at 425°F." },
+    { "mistake": "Runny filling", "fix": "Bake until the juices bubble thickly, then cool at least 3 hours." },
+    { "mistake": "Mushy apples", "fix": "Use firm baking apples and slice them 1/4 inch thick." },
+    { "mistake": "Burnt edges", "fix": "Shield the crust edge with foil after the first 20 to 30 minutes." }
+  ],
+  "serveWith": ["Vanilla ice cream", "Whipped cream", "Rich homemade hot chocolate", "Coffee"],
+  "storage": {
+    "fridge": "Keep covered at room temperature for up to 2 days, or refrigerate for up to 5 days.",
+    "freezer": "Freeze the baked, cooled pie wrapped tightly for up to 3 months. Thaw at room temperature and warm in the oven.",
+    "reheat": "Warm slices at 350°F (175°C) for 10 to 15 minutes, or the whole pie for 20 minutes."
+  },
+  "equipment": [
+    { "name": "Apple peeler corer slicer", "amazon": "apple peeler corer slicer", "why": "Peels and slices 3 pounds of apples in minutes." },
+    { "name": "9-inch deep dish pie plate", "amazon": "9 inch deep dish glass pie plate", "why": "Holds a tall apple filling and shows the bottom crust color." },
+    { "name": "Pastry wheel", "amazon": "pastry wheel cutter", "why": "Cuts even lattice strips with a pretty edge." }
+  ],
+  "nutrition": { "calories": 390, "protein": 3, "carbs": 60, "fat": 16, "saturatedFat": 6, "fiber": 4, "sugar": 30, "sodium": 270 },
+  "faqs": [
+    { "q": "What are the best apples for apple pie?", "a": "A mix of tart and sweet firm apples works best, such as Granny Smith with Honeycrisp, Gala, Braeburn or Jonagold." },
+    { "q": "Why is my apple pie runny?", "a": "It was either underbaked, so the thickener did not activate, or it was sliced while warm. Bake until the juices bubble thickly and cool for at least 3 hours." },
+    { "q": "Can I make apple pie ahead?", "a": "Yes. Bake it a day ahead and keep it covered at room temperature. Warm slices before serving if you like." },
+    { "q": "Should apple pie be refrigerated?", "a": "It can stay at room temperature, covered, for up to 2 days. Refrigerate it after that for up to 5 days." }
+  ]
+}

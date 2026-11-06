@@ -1,0 +1,101 @@
+{
+  "slug": "homemade-hot-chocolate",
+  "title": "Rich Homemade Hot Chocolate",
+  "seoTitle": "Rich Homemade Hot Chocolate (Stovetop or Slow Cooker for a Crowd)",
+  "description": "Thick, creamy homemade hot chocolate made with real chocolate and cocoa, ready in 10 minutes. Includes a slow cooker version for holiday gatherings.",
+  "category": "drinks-smoothies",
+  "extraCategories": ["holiday"],
+  "cuisine": "American",
+  "course": "Drinks",
+  "keywords": ["hot chocolate", "hot cocoa", "holiday drinks", "winter drinks", "christmas"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "homemade-hot-chocolate/hero.webp",
+    "alt": "White enamel mug of hot chocolate topped with marshmallows and a cinnamon stick",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 1693652",
+    "creditUrl": "https://www.pexels.com/photo/1693652/",
+    "focusY": 0.45
+  },
+  "prepTime": 2,
+  "cookTime": 8,
+  "servings": 4,
+  "servingLabel": "mugs (about 1 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Real homemade hot chocolate is thick, smooth and deeply chocolatey, nothing like a powdered packet. It takes about 10 minutes and one saucepan.",
+    "The secret is using both cocoa powder and chopped chocolate. Cocoa gives a strong chocolate flavor, and real chocolate melts in to make it rich and velvety. A pinch of salt and a little vanilla make the chocolate taste even deeper.",
+    "For a holiday crowd, the slow cooker method keeps a big batch warm for hours so everyone can serve themselves."
+  ],
+  "whyYoullLove": [
+    "Ready in 10 minutes",
+    "Rich and creamy with real chocolate",
+    "Slow cooker option for parties",
+    "Easy toppings bar for kids and guests"
+  ],
+  "ingredientNotes": [
+    { "title": "Chocolate", "text": "Use a semisweet or bittersweet chocolate bar or good chocolate chips. Finely chopped chocolate melts fastest." },
+    { "title": "Marshmallows", "text": "Many marshmallows are not halal. Look for halal-certified or vegan marshmallows, or top with whipped cream instead." }
+  ],
+  "ingredients": [
+    {
+      "title": "Hot chocolate",
+      "items": [
+        { "amount": 4, "unit": "cups", "item": "whole milk" },
+        { "amount": 0.5, "unit": "cup", "item": "heavy cream", "note": "optional, for extra richness" },
+        { "amount": 3, "unit": "tbsp", "item": "unsweetened cocoa powder" },
+        { "amount": 3, "unit": "tbsp", "item": "granulated sugar", "note": "or to taste" },
+        { "amount": 4, "unit": "oz", "item": "semisweet chocolate", "note": "finely chopped (about 2/3 cup)" },
+        { "amount": 1, "unit": "tsp", "item": "vanilla extract" },
+        { "amount": 1, "unit": "pinch", "item": "salt" }
+      ]
+    },
+    {
+      "title": "Toppings",
+      "items": [
+        { "item": "halal or vegan marshmallows, or whipped cream" },
+        { "item": "cinnamon sticks", "note": "optional, for stirring" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Make a cocoa paste", "text": "In a medium saucepan, whisk the cocoa powder, sugar and salt with about 1/2 cup of the milk until smooth and lump-free." },
+    { "title": "Heat the milk", "text": "Whisk in the rest of the milk and the cream. Heat over medium heat, whisking often, until steaming and small bubbles form at the edges, about 5 minutes. Do not let it boil." },
+    { "title": "Melt in the chocolate", "text": "Lower the heat, add the chopped chocolate and whisk until completely melted and smooth, about 1 to 2 minutes." },
+    { "title": "Finish and serve", "text": "Remove from the heat and stir in the vanilla. Taste and add more sugar if you like. Pour into mugs and add marshmallows, whipped cream or a cinnamon stick." }
+  ],
+  "tips": [
+    "Whisking the cocoa into a little milk first prevents lumps.",
+    "Keep the heat at medium. Boiling milk can scorch and form a skin.",
+    "For a frothy top, whisk hard for 30 seconds just before pouring.",
+    "Set out a toppings bar at parties: marshmallows, whipped cream, cinnamon sticks, crushed candy canes and sprinkles."
+  ],
+  "substitutions": [
+    { "swap": "Whole milk", "with": "Oat or almond milk for dairy-free (use dairy-free chocolate too)." },
+    { "swap": "Semisweet chocolate", "with": "Milk chocolate (reduce the sugar) or dark chocolate (add a little more)." },
+    { "swap": "Vanilla", "with": "A pinch of cinnamon or a drop of peppermint extract." }
+  ],
+  "mistakes": [
+    { "mistake": "Lumpy cocoa", "fix": "Whisk cocoa and sugar into a little milk to make a paste first." },
+    { "mistake": "Boiling the milk", "fix": "Heat just until steaming to avoid a scorched taste." },
+    { "mistake": "Large chocolate chunks", "fix": "Chop finely so it melts smoothly." }
+  ],
+  "serveWith": ["Chewy chocolate chip cookies", "Easy banana bread", "Cinnamon toast", "Holiday cookies"],
+  "storage": {
+    "fridge": "Refrigerate leftovers in a covered jar for up to 3 days.",
+    "reheat": "Reheat on the stove over low heat, whisking, or in the microwave in 30 second bursts. Whisk well, since it thickens as it chills."
+  },
+  "equipment": [
+    { "name": "Milk frother", "amazon": "handheld milk frother", "why": "Makes a cafe-style foamy top in seconds." },
+    { "name": "Enamel camping mugs", "amazon": "enamel camping mugs set", "why": "Cozy, sturdy mugs for winter drinks." },
+    { "name": "Mini slow cooker", "amazon": "slow cooker 4 quart", "why": "Keeps a big batch warm for a party." }
+  ],
+  "nutrition": { "calories": 320, "protein": 10, "carbs": 33, "fat": 18, "saturatedFat": 11, "fiber": 3, "sugar": 28, "sodium": 130 },
+  "faqs": [
+    { "q": "How do I make hot chocolate in a slow cooker?", "a": "Multiply the recipe by 2 or 3, whisk the cocoa, sugar and salt with some of the milk, then add everything except the vanilla to the slow cooker. Cook on LOW for 2 hours, whisking every 30 minutes, then stir in the vanilla and keep on WARM for up to 2 hours." },
+    { "q": "What is the difference between hot chocolate and hot cocoa?", "a": "Hot cocoa is made with cocoa powder, while hot chocolate is made with melted chocolate. This recipe uses both for the best flavor and texture." },
+    { "q": "Are marshmallows halal?", "a": "Many regular marshmallows are not halal. Look for marshmallows labeled halal-certified or vegan, or use whipped cream instead." },
+    { "q": "Can I make it less sweet?", "a": "Yes. Use bittersweet chocolate and start with 1 tablespoon of sugar, then taste and adjust." }
+  ]
+}

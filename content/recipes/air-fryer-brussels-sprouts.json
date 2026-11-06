@@ -1,0 +1,93 @@
+{
+  "slug": "air-fryer-brussels-sprouts",
+  "title": "Crispy Air Fryer Brussels Sprouts",
+  "seoTitle": "Crispy Air Fryer Brussels Sprouts with Honey and Parmesan",
+  "description": "Crispy, caramelized Brussels sprouts made in the air fryer in about 15 minutes, finished with honey, lemon and Parmesan. An easy holiday side that frees up the oven.",
+  "category": "air-fryer",
+  "extraCategories": ["holiday", "vegetarian"],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": ["air fryer brussels sprouts", "brussels sprouts", "air fryer", "thanksgiving side", "vegetable side"],
+  "datePublished": "2026-11-06",
+  "image": {
+    "src": "air-fryer-brussels-sprouts/hero.webp",
+    "alt": "Crispy browned Brussels sprouts in a black pan with a wooden spoon",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 3510155",
+    "creditUrl": "https://www.pexels.com/photo/3510155/"
+  },
+  "prepTime": 5,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Easy",
+  "intro": [
+    "If you think you do not like Brussels sprouts, try them from the air fryer. The hot circulating air makes the outside leaves crispy and the cut sides deeply caramelized, while the centers stay tender.",
+    "They take about 15 minutes, and on a holiday that matters: the air fryer cooks them while your oven is busy with the turkey or a casserole.",
+    "A quick toss with honey, lemon and Parmesan at the end balances their natural bitterness with sweet, tangy and salty flavors."
+  ],
+  "whyYoullLove": [
+    "Crispy outside, tender inside",
+    "Ready in about 20 minutes",
+    "Frees up oven space on holidays",
+    "Sweet, tangy and salty finish"
+  ],
+  "ingredientNotes": [
+    { "title": "Brussels sprouts", "text": "Choose firm, bright green sprouts of similar size. Halve medium ones and quarter very large ones so they cook evenly." },
+    { "title": "Honey", "text": "Added after cooking so it does not burn in the air fryer." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "Brussels sprouts", "note": "trimmed and halved" },
+        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 0.5, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 1, "unit": "tbsp", "item": "honey" },
+        { "amount": 1, "unit": "tbsp", "item": "lemon juice" },
+        { "amount": 2, "unit": "tbsp", "item": "grated Parmesan" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Preheat", "text": "Preheat the air fryer to 375°F (190°C) for 3 minutes." },
+    { "title": "Season", "text": "Toss the halved Brussels sprouts with the olive oil, salt, pepper and garlic powder until evenly coated. Loose leaves are fine; they turn into crispy chips." },
+    { "title": "Air fry", "text": "Add the sprouts to the basket in a single layer, cut side down where possible. Air fry 12 to 15 minutes, shaking the basket halfway, until the cut sides are deep golden and a knife slides easily into the center." },
+    { "title": "Finish", "text": "Whisk the honey and lemon juice together. Toss the hot sprouts with the honey mixture, sprinkle with Parmesan and serve right away." }
+  ],
+  "tips": [
+    "Do not overfill the basket. Cook in two batches if needed for the crispiest result.",
+    "Dry the sprouts well after washing so they crisp instead of steam.",
+    "For extra crunch, finish with 2 minutes at 400°F (200°C).",
+    "Serve immediately; they soften as they sit."
+  ],
+  "substitutions": [
+    { "swap": "Honey", "with": "Maple syrup." },
+    { "swap": "Parmesan", "with": "Toasted chopped pecans or almonds for a dairy-free crunch." },
+    { "swap": "Lemon juice", "with": "Orange juice or a splash of apple cider vinegar." }
+  ],
+  "mistakes": [
+    { "mistake": "Crowded basket", "fix": "Cook in a single layer so every sprout gets crispy." },
+    { "mistake": "Adding honey before cooking", "fix": "Honey burns at high heat. Toss it on at the end." },
+    { "mistake": "Uneven pieces", "fix": "Halve medium and quarter large sprouts." }
+  ],
+  "serveWith": ["Easy roast turkey", "Garlic butter baked chicken thighs", "Creamy mashed potatoes", "Honey garlic baked salmon"],
+  "storage": {
+    "fridge": "Refrigerate leftovers for up to 3 days.",
+    "freezer": "Not recommended; they turn soft after freezing.",
+    "reheat": "Re-crisp in the air fryer at 375°F (190°C) for 3 to 4 minutes."
+  },
+  "equipment": [
+    { "name": "Basket air fryer (5 quart or larger)", "amazon": "5 quart basket air fryer", "why": "Fits a full pound of sprouts in one batch." },
+    { "name": "Silicone tongs", "amazon": "silicone tipped tongs", "why": "Toss and turn food without scratching the basket." },
+    { "name": "Microplane grater", "amazon": "microplane zester grater", "why": "Fluffy fresh Parmesan that melts on contact." }
+  ],
+  "nutrition": { "calories": 110, "protein": 5, "carbs": 14, "fat": 5, "saturatedFat": 1, "fiber": 4, "sugar": 6, "sodium": 360 },
+  "faqs": [
+    { "q": "How long do Brussels sprouts take in the air fryer?", "a": "About 12 to 15 minutes at 375°F (190°C) for halved sprouts, shaking halfway. Very small or very large sprouts need a few minutes less or more." },
+    { "q": "Do I need to preheat the air fryer?", "a": "It is not required, but a 3 minute preheat helps the cut sides caramelize right away. Add 1 to 2 minutes if you skip it." },
+    { "q": "Can I use frozen Brussels sprouts?", "a": "Yes. Air fry them from frozen at 400°F (200°C) for 18 to 20 minutes, shaking twice. They will be tender but a little less crispy than fresh." },
+    { "q": "Why are my Brussels sprouts bitter?", "a": "Overcooking brings out bitterness. Cook just until browned and tender, and the honey and lemon finish balances any bitterness." }
+  ]
+}
