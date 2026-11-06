@@ -5,7 +5,7 @@ import { getCategory } from "@/lib/categories";
 import { site } from "@/lib/site";
 import { formatAmount } from "@/lib/fraction";
 
-export function RecipeSchema({ r }: { r: Recipe }) {
+export function RecipeSchema({ r, rating }: { r: Recipe; rating?: { count: number; average: number } | null }) {
   const url = `${site.url}/recipe/${r.slug}/`;
   const abs = (s: string) => (s.startsWith("http") ? s : `${site.url}${img(s)}`);
   const n = r.nutrition;
@@ -55,6 +55,9 @@ export function RecipeSchema({ r }: { r: Recipe }) {
             ...(n.sugar !== undefined && { sugarContent: `${n.sugar} g` }),
             ...(n.sodium !== undefined && { sodiumContent: `${n.sodium} mg` }),
           },
+          ...(rating && rating.count > 0
+            ? { aggregateRating: { "@type": "AggregateRating", ratingValue: rating.average, ratingCount: rating.count, bestRating: 5, worstRating: 1 } }
+            : {}),
           mainEntityOfPage: url,
         }}
       />

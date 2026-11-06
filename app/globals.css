@@ -537,3 +537,19 @@ body { font-size: 1.25rem; line-height: 1.7; }            /* 20px body text */
 .tts:hover { background: #000; }
 .tts.is-on { background: var(--apricot); color: var(--ink); border-color: var(--ink); }
 @media print { .tts { display: none !important; } }
+
+/* Star ratings */
+.stars { display: inline-flex; gap: 1px; vertical-align: middle; }
+.rating__sum { display: inline-flex; align-items: center; gap: .5rem; flex-wrap: wrap; font-size: 1.05rem; color: var(--ink-2); }
+.rating__sum strong { color: var(--ink); }
+.rating__link { text-decoration: none; display: inline-block; margin-bottom: .4rem; }
+.rbox__rate { margin-top: 1.8rem; padding-top: 1.4rem; border-top: 1px solid var(--line); text-align: center; }
+.rating { display: flex; flex-direction: column; align-items: center; gap: .4rem; }
+.rating__q { font-family: var(--display); font-size: 1.5rem; margin: 0; }
+.rating__pick { display: flex; gap: .2rem; }
+.rating__pick button { background: none; border: 0; padding: 4px; cursor: pointer; min-width: 44px; min-height: 44px; }
+.rating__pick button:disabled { cursor: default; }
+.rating__pick svg path { fill: #e5d9c6; stroke: #cdbba1; stroke-width: .8; transition: fill .1s; }
+.rating__pick button.on svg path { fill: var(--apricot); stroke: var(--apricot-ink); }
+.rating__msg { margin: 0; font-weight: 600; color: var(--sage-ink); }
+@media print { .rbox__rate { display: none; } }

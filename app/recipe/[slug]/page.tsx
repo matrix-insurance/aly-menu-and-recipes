@@ -16,10 +16,14 @@ import { Nutrition } from "@/components/recipe/Nutrition";
 import { Equipment } from "@/components/recipe/Equipment";
 import { Faq } from "@/components/recipe/Faq";
 import { RecipeSchema } from "@/components/recipe/RecipeSchema";
+import { StarRating } from "@/components/recipe/StarRating";
+import { getRating, ratingsEnabled } from "@/lib/ratings";
 
 type Props = { params: Promise<{ slug: string }> };
 
 export const dynamicParams = false;
+// Re-render every 6 hours so new ratings reach the page and its schema.
+export const revalidate = 21600;
 export function generateStaticParams() {
   return getAllRecipes().map((r) => ({ slug: r.slug }));
 }
@@ -51,10 +55,11 @@ export default async function RecipePage({ params }: Props) {
   const pinFile = `/pins/${r.slug}-1.jpg`;
   const pin = fs.existsSync(path.join(process.cwd(), "public", pinFile)) ? { src: pinFile, alt: r.title } : (r.pinImage ?? r.image);
   const related = getRelated(r);
+  const rating = await getRating(r.slug);
 
   return (
     <article className="recipe">
-      <RecipeSchema r={r} />
+      <RecipeSchema r={r} rating={rating} />
       <div className="container container--narrow">
         <Breadcrumbs
           items={[
@@ -72,6 +77,7 @@ export default async function RecipePage({ params }: Props) {
               {new Date(r.datePublished + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}
             </time>
           </p>
+          {ratingsEnabled && rating && <a href="#rate" className="rating__link"><StarRating slug={r.slug} initial={rating} /></a>}
           <div className="recipe__actions">
             <a href="#recipe-card" className="btn btn--primary">↓ Jump to Recipe</a>
             <PinButton url={url} media={`${site.url}${img(pin.src)}`} description={`${r.title}. ${r.description}`} />
@@ -186,6 +192,11 @@ export default async function RecipePage({ params }: Props) {
 
           <h3 className="rbox__h">Nutrition (per serving)</h3>
           <Nutrition n={r.nutrition} />
+          {ratingsEnabled && (
+            <div id="rate" className="rbox__rate">
+              <StarRating slug={r.slug} initial={rating} interactive />
+            </div>
+          )}
         </section>
 
         <section className="prose">
