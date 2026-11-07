@@ -1,0 +1,113 @@
+{
+  "slug": "slow-cooker-vegetable-beef-soup",
+  "title": "Slow Cooker Vegetable Beef Soup",
+  "seoTitle": "Slow Cooker Vegetable Beef Soup (Hearty, Easy Crockpot Recipe)",
+  "description": "A hearty, cozy vegetable beef soup with tender chunks of beef, potatoes, carrots and green beans in a rich tomato broth. Just load the slow cooker and let it simmer.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": ["soups-stews", "beef"],
+  "cuisine": "American",
+  "course": "Soup",
+  "keywords": ["vegetable beef soup", "slow cooker beef soup", "crockpot soup", "beef and vegetable soup", "comfort food"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "slow-cooker-vegetable-beef-soup/hero.webp",
+    "alt": "Ladle lifting vegetable beef soup with potatoes and meat in a tomato broth",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 360939",
+    "creditUrl": "https://www.pexels.com/photo/360939/"
+  },
+  "prepTime": 20,
+  "cookTime": 480,
+  "servings": 8,
+  "servingLabel": "servings (about 1 1/2 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Vegetable beef soup is the kind of meal that warms you up from the inside. Chuck roast cubes slowly turn fall-apart tender in a tomato beef broth with potatoes, carrots, celery and green beans.",
+    "Browning the beef first takes 10 extra minutes and gives the soup a deeper, richer flavor, but you can skip it on busy mornings and still get a great pot of soup.",
+    "It makes a big batch and freezes beautifully, so you can stock the freezer for cold nights."
+  ],
+  "whyYoullLove": [
+    "Fall-apart tender beef",
+    "Packed with vegetables",
+    "Mostly hands-off cooking",
+    "Freezes for up to 3 months"
+  ],
+  "ingredientNotes": [
+    { "title": "Beef", "text": "Chuck roast is the best cut for slow cooking because its marbling melts and keeps the meat tender. Buy a roast and cube it yourself, or buy stew meat. Use halal beef if you keep halal." },
+    { "title": "Frozen vegetables", "text": "Corn, peas and green beans go in near the end so they stay bright and do not turn mushy." }
+  ],
+  "ingredients": [
+    {
+      "title": "Soup",
+      "items": [
+        { "amount": 2, "unit": "lb", "item": "beef chuck roast", "note": "cut into 1 inch cubes" },
+        { "amount": 1, "unit": "tsp", "item": "salt", "note": "plus more to taste" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
+        { "amount": 1, "unit": "tbsp", "item": "vegetable oil" },
+        { "amount": 1, "item": "large onion", "note": "diced" },
+        { "amount": 3, "item": "carrots", "note": "sliced" },
+        { "amount": 2, "item": "celery stalks", "note": "sliced" },
+        { "amount": 3, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1, "unit": "lb", "item": "Yukon gold potatoes", "note": "cut into 3/4 inch cubes" },
+        { "amount": 1, "unit": "can", "item": "diced tomatoes", "note": "14.5 oz, with juices" },
+        { "amount": 2, "unit": "tbsp", "item": "tomato paste" },
+        { "amount": 6, "unit": "cups", "item": "low-sodium beef broth" },
+        { "amount": 1, "unit": "tbsp", "item": "soy sauce" },
+        { "amount": 1, "unit": "tsp", "item": "Italian seasoning" },
+        { "amount": 0.5, "unit": "tsp", "item": "dried thyme" },
+        { "amount": 2, "item": "bay leaves" }
+      ]
+    },
+    {
+      "title": "To finish",
+      "items": [
+        { "amount": 1.5, "unit": "cups", "item": "frozen cut green beans" },
+        { "amount": 1, "unit": "cup", "item": "frozen corn" },
+        { "amount": 0.5, "unit": "cup", "item": "frozen peas" },
+        { "amount": 2, "unit": "tbsp", "item": "chopped fresh parsley" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Brown the beef", "text": "Pat the beef dry and season with the salt and pepper. Heat the oil in a large skillet over medium-high heat and brown the beef in two batches, about 2 minutes per side. Transfer to a 6 quart slow cooker. (You can skip this step if short on time.)" },
+    { "title": "Load the slow cooker", "text": "Add the onion, carrots, celery, garlic, potatoes, diced tomatoes, tomato paste, broth, soy sauce, Italian seasoning, thyme and bay leaves. Stir to dissolve the tomato paste." },
+    { "title": "Slow cook", "text": "Cover and cook on LOW for 7 to 8 hours or HIGH for 4 to 5 hours, until the beef is fork tender." },
+    { "title": "Add the vegetables", "text": "Remove the bay leaves. Stir in the green beans, corn and peas, cover and cook 20 to 30 minutes more on HIGH, until heated through." },
+    { "title": "Season and serve", "text": "Taste and add salt and pepper. Sprinkle with parsley and serve hot." }
+  ],
+  "tips": [
+    "Deglaze the browning skillet with a splash of broth and pour it into the slow cooker; those browned bits are flavor.",
+    "Cut the potatoes and carrots to similar sizes so they finish together.",
+    "If the soup is thicker than you like, stir in another cup of broth.",
+    "It tastes even better the next day as the flavors settle."
+  ],
+  "substitutions": [
+    { "swap": "Beef chuck", "with": "Ground beef, browned and drained, for a faster cook (LOW 5 to 6 hours)." },
+    { "swap": "Yukon gold potatoes", "with": "Red potatoes or 1 cup of barley (add 1 extra cup broth)." },
+    { "swap": "Soy sauce", "with": "1 tsp salt or 1 tbsp coconut aminos." }
+  ],
+  "mistakes": [
+    { "mistake": "Tough beef", "fix": "It needs the full cooking time. If it is chewy, keep cooking until tender." },
+    { "mistake": "Mushy vegetables", "fix": "Add frozen vegetables only at the end." },
+    { "mistake": "Bland soup", "fix": "Taste at the end; long cooking mellows salt, so season again before serving." }
+  ],
+  "serveWith": ["Soft dinner rolls", "Grilled cheese sandwiches", "Chicken Caesar salad", "Crusty bread"],
+  "storage": {
+    "fridge": "Refrigerate in airtight containers for up to 4 days.",
+    "freezer": "Freeze for up to 3 months. The potatoes soften slightly but stay good.",
+    "reheat": "Reheat on the stove over medium heat until steaming, or microwave individual bowls for 2 to 3 minutes, stirring halfway."
+  },
+  "equipment": [
+    { "name": "6 quart programmable slow cooker", "amazon": "6 quart programmable slow cooker", "why": "Holds a full batch and switches to warm when done." },
+    { "name": "12-inch cast iron skillet", "amazon": "cast iron skillet 12 inch", "why": "Browns the beef for deeper flavor." },
+    { "name": "Freezer soup containers", "amazon": "freezer soup containers with lids", "why": "Portions leftovers for quick meals." }
+  ],
+  "nutrition": { "calories": 300, "protein": 25, "carbs": 23, "fat": 12, "saturatedFat": 4, "fiber": 4, "sugar": 6, "sodium": 780 },
+  "faqs": [
+    { "q": "Do I have to brown the beef first?", "a": "No, but browning adds a deeper, richer flavor. If you skip it, the soup is still tasty and the beef still gets tender." },
+    { "q": "What cut of beef is best for soup?", "a": "Chuck roast. Its fat and connective tissue melt during slow cooking, so the meat turns tender instead of dry." },
+    { "q": "Can I put raw potatoes in the slow cooker?", "a": "Yes. Cut them into 3/4 inch cubes and add them at the start; they cook through in the broth." },
+    { "q": "Can I make this on the stovetop?", "a": "Yes. Simmer the soup covered over low heat for about 1 1/2 to 2 hours, until the beef is tender, then add the frozen vegetables." }
+  ]
+}

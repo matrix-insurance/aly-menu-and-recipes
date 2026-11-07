@@ -1,0 +1,92 @@
+{
+  "slug": "mango-lassi",
+  "title": "Mango Lassi",
+  "seoTitle": "Mango Lassi (Creamy Mango Yogurt Drink, 5 Minutes)",
+  "description": "A thick, creamy mango lassi made with ripe mango, yogurt, milk and a pinch of cardamom. Sweet, cooling and ready in 5 minutes in the blender.",
+  "category": "drinks-smoothies",
+  "extraCategories": ["breakfast", "vegetarian"],
+  "cuisine": "Indian",
+  "course": "Drinks",
+  "keywords": ["mango lassi", "lassi recipe", "mango yogurt drink", "mango smoothie", "cardamom"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "mango-lassi/hero.webp",
+    "alt": "Two glasses of yellow mango lassi on a round wooden board with a fresh mango",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 14509267",
+    "creditUrl": "https://www.pexels.com/photo/14509267/",
+    "focusY": 0.55
+  },
+  "prepTime": 5,
+  "cookTime": 0,
+  "servings": 2,
+  "servingLabel": "glasses",
+  "difficulty": "Easy",
+  "intro": [
+    "Mango lassi is a creamy yogurt drink from India and Pakistan, loved for being sweet, tangy and cooling, especially alongside spicy food. It is thicker than a smoothie and full of mango flavor.",
+    "You need only ripe mango, plain yogurt, a splash of milk, a little sugar and a pinch of ground cardamom. Everything goes into the blender for about 30 seconds.",
+    "Canned mango pulp makes it even easier and gives a consistent, bright flavor all year round."
+  ],
+  "whyYoullLove": [
+    "Ready in 5 minutes",
+    "Thick, creamy and cooling",
+    "Works with fresh, frozen or canned mango",
+    "Great with spicy meals"
+  ],
+  "ingredientNotes": [
+    { "title": "Mango", "text": "Use very ripe, sweet mangoes such as Ataulfo (honey) mangoes, or canned Alphonso or Kesar mango pulp from South Asian grocery stores. Frozen mango chunks make a thicker, colder lassi." },
+    { "title": "Yogurt", "text": "Plain whole milk yogurt gives the creamiest texture. Greek yogurt works but needs a little more milk." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 1.5, "unit": "cups", "item": "ripe mango, chopped", "note": "or 1 cup canned mango pulp" },
+        { "amount": 1, "unit": "cup", "item": "plain whole milk yogurt" },
+        { "amount": 0.5, "unit": "cup", "item": "cold milk" },
+        { "amount": 1, "amountMax": 2, "unit": "tbsp", "item": "sugar or honey", "note": "to taste" },
+        { "amount": 1, "unit": "pinch", "item": "ground cardamom" },
+        { "amount": 4, "item": "ice cubes", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Blend", "text": "Add the mango, yogurt, milk, 1 tablespoon sugar, cardamom and ice to a blender. Blend on high for 30 to 45 seconds, until completely smooth and frothy." },
+    { "title": "Taste", "text": "Taste and add more sugar if your mango was not very sweet, or more milk for a thinner drink. Blend again briefly." },
+    { "title": "Serve", "text": "Pour into glasses and dust with a tiny pinch of cardamom or chopped pistachios. Serve right away." }
+  ],
+  "tips": [
+    "Chill the mango and yogurt first for the coldest, thickest lassi.",
+    "Canned mango pulp is often already sweetened; taste before adding sugar.",
+    "A few strands of saffron soaked in a spoon of warm milk add a lovely aroma.",
+    "Freeze leftovers in ice pop molds for mango kulfi-style treats."
+  ],
+  "substitutions": [
+    { "swap": "Whole milk yogurt", "with": "Coconut or soy yogurt plus plant milk for dairy-free." },
+    { "swap": "Sugar", "with": "Honey, maple syrup or 2 pitted dates." },
+    { "swap": "Cardamom", "with": "A pinch of cinnamon, or leave it out." }
+  ],
+  "mistakes": [
+    { "mistake": "Using unripe mango", "fix": "Unripe mango is sour and fibrous. Use very ripe fruit or canned pulp." },
+    { "mistake": "Too much cardamom", "fix": "A pinch is enough; it is strong and can taste soapy in large amounts." },
+    { "mistake": "Watery lassi", "fix": "Use whole milk yogurt and add milk a little at a time." }
+  ],
+  "serveWith": ["Spicy dishes", "Garlic butter baked chicken thighs", "Overnight French toast casserole", "Easy banana bread"],
+  "storage": {
+    "fridge": "Refrigerate in a covered jar for up to 24 hours. Shake or stir before serving.",
+    "freezer": "Freeze in ice pop molds for up to 2 months.",
+    "reheat": "Serve cold. No reheating needed."
+  },
+  "equipment": [
+    { "name": "High speed blender", "amazon": "high speed blender", "why": "Blends mango completely smooth with no fibers." },
+    { "name": "Tall drinking glasses", "amazon": "tall drinking glasses set", "why": "The classic way to serve lassi." },
+    { "name": "Ice pop molds", "amazon": "ice pop molds silicone", "why": "Turns leftover lassi into frozen treats." }
+  ],
+  "nutrition": { "calories": 230, "protein": 7, "carbs": 39, "fat": 6, "saturatedFat": 4, "fiber": 2, "sugar": 36, "sodium": 85 },
+  "faqs": [
+    { "q": "What is mango lassi made of?", "a": "Mango, yogurt, a little milk or water, sugar and often a pinch of cardamom, blended until smooth." },
+    { "q": "Can I use frozen mango?", "a": "Yes. Frozen mango makes a thicker, colder lassi. Skip the ice and add a little extra milk if needed." },
+    { "q": "What is the difference between a lassi and a smoothie?", "a": "A lassi is yogurt based and usually thinner and tangier, often flavored with cardamom. Smoothies typically use more fruit and sometimes no dairy." },
+    { "q": "Is mango lassi healthy?", "a": "It provides protein and calcium from yogurt and vitamins from mango, but it also contains natural and added sugar, so enjoy it as a treat or reduce the sugar." }
+  ]
+}

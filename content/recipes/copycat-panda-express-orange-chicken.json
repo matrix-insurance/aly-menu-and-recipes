@@ -1,0 +1,114 @@
+{
+  "slug": "copycat-panda-express-orange-chicken",
+  "title": "Copycat Panda Express Orange Chicken",
+  "seoTitle": "Copycat Panda Express Orange Chicken (Crispy, Sweet and Tangy)",
+  "description": "Crispy chicken bites tossed in a glossy sweet, tangy and lightly spicy orange sauce made with fresh orange juice and zest. A homemade take on the takeout favorite.",
+  "category": "copycat-recipes",
+  "extraCategories": ["chicken"],
+  "cuisine": "American Chinese",
+  "course": "Main Course",
+  "keywords": ["copycat panda express", "orange chicken", "homemade orange chicken", "takeout at home", "crispy chicken"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "copycat-panda-express-orange-chicken/hero.webp",
+    "alt": "Glossy orange chicken pieces with cilantro next to white rice topped with black sesame seeds",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 12916862",
+    "creditUrl": "https://www.pexels.com/photo/12916862/"
+  },
+  "prepTime": 20,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Medium",
+  "intro": [
+    "Orange chicken is one of the most popular American Chinese takeout dishes, and the homemade version is crispier, fresher and easy to adjust. Bite-size pieces of chicken get a light cornstarch coating, a quick shallow fry and a toss in a sticky orange sauce.",
+    "The sauce uses fresh orange juice and zest, a little brown sugar, soy sauce, rice vinegar, ginger and garlic, with a pinch of red pepper flakes for gentle heat. It thickens in about a minute.",
+    "Note: this is our own homemade copycat version, not the official recipe, and this site is not affiliated with or endorsed by Panda Express."
+  ],
+  "whyYoullLove": [
+    "Crispy chicken, glossy sauce",
+    "Fresh orange flavor",
+    "Ready in about 40 minutes",
+    "Less sugar than many takeout versions"
+  ],
+  "ingredientNotes": [
+    { "title": "Chicken", "text": "Boneless thighs stay juicy and forgiving. Breasts work too; cut them into even 1 inch pieces and do not overcook." },
+    { "title": "Rice vinegar", "text": "Plain unseasoned rice vinegar adds a gentle tang. Apple cider vinegar also works." },
+    { "title": "Oranges", "text": "Zest the orange before juicing it. Two navel oranges give about 3/4 cup juice." }
+  ],
+  "ingredients": [
+    {
+      "title": "Crispy chicken",
+      "items": [
+        { "amount": 1.5, "unit": "lb", "item": "boneless skinless chicken thighs", "note": "cut into 1 inch pieces" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 1, "item": "large egg" },
+        { "amount": 0.75, "unit": "cup", "item": "cornstarch" },
+        { "amount": 0.25, "unit": "cup", "item": "all-purpose flour" },
+        { "amount": 1, "unit": "cup", "item": "vegetable oil", "note": "for shallow frying" }
+      ]
+    },
+    {
+      "title": "Orange sauce",
+      "items": [
+        { "amount": 0.75, "unit": "cup", "item": "fresh orange juice" },
+        { "amount": 1, "unit": "tbsp", "item": "orange zest" },
+        { "amount": 0.25, "unit": "cup", "item": "packed brown sugar" },
+        { "amount": 2, "unit": "tbsp", "item": "soy sauce" },
+        { "amount": 2, "unit": "tbsp", "item": "rice vinegar" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh ginger", "note": "grated" },
+        { "amount": 2, "item": "garlic cloves", "note": "minced" },
+        { "amount": 0.25, "unit": "tsp", "item": "red pepper flakes" },
+        { "amount": 1, "unit": "tbsp", "item": "cornstarch", "note": "mixed with 2 tbsp water" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "item": "steamed rice, sliced green onions and sesame seeds" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Coat the chicken", "text": "Season the chicken with the salt. Beat the egg in a bowl, add the chicken and toss to coat. In a second bowl, mix the cornstarch and flour. Lift the chicken out of the egg, letting extra drip off, and toss it in the cornstarch mixture until every piece is fully coated." },
+    { "title": "Fry", "text": "Heat the oil in a large skillet or wok over medium-high heat to about 350°F (175°C). Fry the chicken in two batches without crowding, 3 to 4 minutes per side, until golden, crisp and 165°F (74°C) inside. Drain on a rack set over a sheet pan." },
+    { "title": "Make the sauce", "text": "Pour off the oil and wipe the pan. Add the orange juice, zest, brown sugar, soy sauce, rice vinegar, ginger, garlic and red pepper flakes and bring to a simmer over medium heat, about 2 minutes." },
+    { "title": "Thicken", "text": "Stir the cornstarch slurry, pour it in and stir for about 1 minute, until the sauce is thick and glossy." },
+    { "title": "Toss and serve", "text": "Turn off the heat, add the crispy chicken and toss quickly to coat. Serve right away over rice with green onions and sesame seeds." }
+  ],
+  "tips": [
+    "Toss the chicken in the sauce right before serving so the coating stays crisp.",
+    "Use a thermometer for the oil. Too cool and the coating turns greasy; too hot and it browns before the chicken cooks.",
+    "For an air fryer version, spray the coated chicken with oil and air fry at 400°F (200°C) for 10 to 12 minutes, shaking halfway.",
+    "Add steamed broccoli to the sauce for an easy one-pan meal."
+  ],
+  "substitutions": [
+    { "swap": "Chicken thighs", "with": "Chicken breast or firm tofu cubes." },
+    { "swap": "Fresh orange juice", "with": "Store-bought 100% orange juice plus the zest of 1 orange." },
+    { "swap": "Soy sauce", "with": "Tamari or coconut aminos for gluten-free." }
+  ],
+  "mistakes": [
+    { "mistake": "Soggy chicken", "fix": "Fry in batches, drain on a rack and sauce at the last minute." },
+    { "mistake": "Sauce too thin", "fix": "Simmer until bubbling before adding the slurry, then stir until glossy." },
+    { "mistake": "Bitter sauce", "fix": "Zest only the orange part of the peel, not the white pith." }
+  ],
+  "serveWith": ["Steamed white rice", "Steamed broccoli", "Crispy air fryer shrimp", "Egg rolls"],
+  "storage": {
+    "fridge": "Refrigerate leftovers for up to 3 days. The coating will soften.",
+    "freezer": "Freeze the fried, unsauced chicken for up to 2 months; freeze sauce separately.",
+    "reheat": "Re-crisp the chicken in the air fryer at 375°F (190°C) for 4 to 5 minutes, warm the sauce and toss together."
+  },
+  "equipment": [
+    { "name": "Carbon steel wok", "amazon": "carbon steel wok flat bottom", "why": "Deep sides for frying and tossing the chicken in sauce." },
+    { "name": "Deep fry thermometer", "amazon": "deep fry thermometer clip", "why": "Keeps the oil at the right temperature for a crisp coating." },
+    { "name": "Microplane zester", "amazon": "microplane zester grater", "why": "Zests the orange without the bitter pith." }
+  ],
+  "nutrition": { "calories": 520, "protein": 34, "carbs": 46, "fat": 22, "saturatedFat": 4, "fiber": 1, "sugar": 22, "sodium": 760 },
+  "faqs": [
+    { "q": "What is orange chicken sauce made of?", "a": "Usually orange juice, sugar, soy sauce, vinegar, ginger and garlic, thickened with cornstarch. The restaurant's exact recipe is not public; this copycat uses those common ingredients." },
+    { "q": "How do I keep orange chicken crispy?", "a": "Fry in small batches, drain on a wire rack and toss the chicken in the sauce right before serving." },
+    { "q": "Can I make orange chicken in the air fryer?", "a": "Yes. Coat the chicken as directed, spray with oil and air fry at 400°F (200°C) for 10 to 12 minutes, shaking halfway, then toss with the sauce." },
+    { "q": "Is orange chicken spicy?", "a": "Only mildly. The red pepper flakes add a little warmth; leave them out for a kid-friendly version." }
+  ]
+}

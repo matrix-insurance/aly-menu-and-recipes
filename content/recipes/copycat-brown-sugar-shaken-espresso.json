@@ -1,0 +1,101 @@
+{
+  "slug": "copycat-brown-sugar-shaken-espresso",
+  "title": "Copycat Iced Brown Sugar Oatmilk Shaken Espresso",
+  "seoTitle": "Copycat Starbucks Iced Brown Sugar Oatmilk Shaken Espresso (Homemade Syrup)",
+  "description": "A homemade take on the coffee shop favorite: espresso shaken with cinnamon brown sugar syrup and ice, topped with creamy oat milk. Includes a no-machine method.",
+  "category": "copycat-recipes",
+  "extraCategories": ["drinks-smoothies"],
+  "cuisine": "American",
+  "course": "Drinks",
+  "keywords": ["copycat starbucks", "brown sugar shaken espresso", "oat milk iced coffee", "brown sugar syrup", "iced espresso"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "copycat-brown-sugar-shaken-espresso/hero.webp",
+    "alt": "Milk being poured into a glass of iced coffee with swirls of cream and coffee",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6328977",
+    "creditUrl": "https://www.pexels.com/photo/6328977/",
+    "focusY": 0.6
+  },
+  "prepTime": 5,
+  "cookTime": 5,
+  "servings": 1,
+  "servingLabel": "drink (16 oz glass)",
+  "difficulty": "Easy",
+  "intro": [
+    "The iced brown sugar oatmilk shaken espresso became one of the best-known coffee shop drinks for good reason: smooth espresso, warm cinnamon and brown sugar, and creamy oat milk, all ice cold.",
+    "At home it costs a fraction of the cafe price. Make a jar of cinnamon brown sugar syrup once, and each drink takes about 2 minutes. Shaking the hot espresso with ice chills it fast and gives it a light, foamy texture.",
+    "Note: this is our own homemade copycat version, not the official recipe, and this site is not affiliated with or endorsed by Starbucks."
+  ],
+  "whyYoullLove": [
+    "Cafe-style drink for much less",
+    "Syrup keeps for 2 weeks",
+    "No espresso machine needed",
+    "Easy to make less sweet"
+  ],
+  "ingredientNotes": [
+    { "title": "Espresso", "text": "Blonde (light roast) espresso gives the closest flavor. No machine? Use 1/3 cup very strong brewed coffee, moka pot coffee or 2 coffee pods." },
+    { "title": "Oat milk", "text": "Barista-style oat milk is creamier and pours in pretty layers." }
+  ],
+  "ingredients": [
+    {
+      "title": "Cinnamon brown sugar syrup (makes about 3/4 cup)",
+      "items": [
+        { "amount": 0.5, "unit": "cup", "item": "packed brown sugar" },
+        { "amount": 0.5, "unit": "cup", "item": "water" },
+        { "amount": 0.25, "unit": "tsp", "item": "ground cinnamon" }
+      ]
+    },
+    {
+      "title": "One drink",
+      "items": [
+        { "amount": 2, "unit": "oz", "item": "espresso", "note": "2 shots, hot" },
+        { "amount": 1.5, "unit": "tbsp", "item": "cinnamon brown sugar syrup", "note": "or to taste" },
+        { "amount": 1, "unit": "cup", "item": "ice" },
+        { "amount": 0.5, "unit": "cup", "item": "oat milk" },
+        { "amount": 1, "unit": "pinch", "item": "ground cinnamon", "note": "for topping" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Make the syrup", "text": "Simmer the brown sugar, water and cinnamon in a small saucepan over medium heat, stirring, for 2 to 3 minutes until the sugar dissolves. Cool, then pour into a jar." },
+    { "title": "Brew the espresso", "text": "Pull 2 shots of espresso, or brew about 1/3 cup of very strong coffee." },
+    { "title": "Shake", "text": "Add the ice, hot espresso and syrup to a cocktail shaker or a jar with a tight lid. Shake hard for 15 to 20 seconds, until the outside feels cold and the coffee looks foamy." },
+    { "title": "Pour and top", "text": "Pour everything, ice included, into a tall glass. Slowly top with the oat milk and sprinkle with cinnamon. Stir before drinking." }
+  ],
+  "tips": [
+    "Shaking is the key step; it chills, dilutes and froths the espresso all at once.",
+    "Start with 1 tablespoon of syrup and add more to taste.",
+    "Freeze coffee in ice cube trays so your drink does not water down.",
+    "For a bigger drink, use 3 shots and 2 tablespoons of syrup in a 24 oz cup."
+  ],
+  "substitutions": [
+    { "swap": "Oat milk", "with": "Almond, soy or regular milk." },
+    { "swap": "Brown sugar", "with": "Coconut sugar or maple syrup (no need to simmer maple syrup)." },
+    { "swap": "Espresso", "with": "Cold brew concentrate, about 1/3 cup, no shaking with hot coffee needed." }
+  ],
+  "mistakes": [
+    { "mistake": "Pouring hot espresso straight over milk", "fix": "Shake it with ice first so the drink is cold and the milk does not split." },
+    { "mistake": "Not enough ice", "fix": "Fill the shaker; too little ice melts and waters the drink down." },
+    { "mistake": "Grainy syrup", "fix": "Simmer until the sugar fully dissolves." }
+  ],
+  "serveWith": ["Easy banana bread", "Homemade cinnamon rolls", "Chewy chocolate chip cookies", "Fluffy buttermilk pancakes"],
+  "storage": {
+    "fridge": "Keep the syrup in a sealed jar in the fridge for up to 2 weeks. The drink is best made fresh.",
+    "freezer": "Freeze leftover coffee in ice cube trays for up to 1 month.",
+    "reheat": "Serve cold. For a hot version, steam the oat milk and stir in the espresso and syrup."
+  },
+  "equipment": [
+    { "name": "Espresso machine", "amazon": "espresso machine home", "why": "Pulls cafe-style shots at home." },
+    { "name": "Cocktail shaker", "amazon": "stainless steel cocktail shaker", "why": "Shakes espresso and ice into a foamy, cold drink." },
+    { "name": "Glass syrup bottle", "amazon": "glass syrup bottle with pump", "why": "Stores homemade syrup and pumps the right amount." }
+  ],
+  "nutrition": { "calories": 140, "protein": 2, "carbs": 26, "fat": 3, "saturatedFat": 0, "fiber": 1, "sugar": 21, "sodium": 70 },
+  "faqs": [
+    { "q": "What is in a brown sugar oatmilk shaken espresso?", "a": "Espresso, brown sugar syrup and ice, shaken together and topped with oat milk and a sprinkle of cinnamon. This copycat uses the same basic parts; the cafe's exact syrup recipe is not public." },
+    { "q": "Can I make it without an espresso machine?", "a": "Yes. Use about 1/3 cup of very strong brewed coffee, moka pot coffee or two coffee pods, and shake it with ice the same way." },
+    { "q": "How long does brown sugar syrup last?", "a": "About 2 weeks in a sealed jar in the fridge." },
+    { "q": "How much caffeine is in it?", "a": "Two shots of espresso usually contain roughly 120 to 150 mg of caffeine, depending on the beans and the shot size." }
+  ]
+}

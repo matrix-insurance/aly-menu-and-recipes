@@ -1,0 +1,116 @@
+{
+  "slug": "thai-steak-salad",
+  "title": "Thai-Style Steak Salad",
+  "seoTitle": "Thai-Style Steak Salad with Lime Dressing and Peanuts",
+  "description": "Juicy seared steak sliced over crisp lettuce, cucumber, carrots and fresh herbs, with a bright lime and fish sauce dressing and crunchy peanuts. A high-protein dinner salad.",
+  "category": "salads",
+  "extraCategories": ["beef"],
+  "cuisine": "Thai-inspired",
+  "course": "Main Course",
+  "keywords": ["thai steak salad", "steak salad", "beef salad", "high protein salad", "lime dressing"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "thai-steak-salad/hero.webp",
+    "alt": "Bowl of sliced seared beef with lettuce, cucumber, shredded carrots, jalapeños and herbs",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 2059153",
+    "creditUrl": "https://www.pexels.com/photo/2059153/"
+  },
+  "prepTime": 20,
+  "cookTime": 10,
+  "restTime": 30,
+  "servings": 4,
+  "difficulty": "Easy",
+  "intro": [
+    "This steak salad is fresh, crunchy and full of big flavors. Thinly sliced seared steak sits on crisp lettuce with cucumber, carrots, jalapeño and handfuls of mint, cilantro and basil.",
+    "The dressing is inspired by Thai flavors: lime juice, fish sauce, a little sugar, garlic and chili. It is salty, sour, sweet and spicy all at once, and it makes the steak taste even better.",
+    "It is filling enough for dinner, light enough for lunch and a great way to use leftover steak."
+  ],
+  "whyYoullLove": [
+    "High protein and full of crunch",
+    "Bright lime and herb flavors",
+    "Ready in about 30 minutes",
+    "Great with leftover steak"
+  ],
+  "ingredientNotes": [
+    { "title": "Steak", "text": "Flank or skirt steak is ideal: lean, flavorful and tender when sliced thinly across the grain. Sirloin works too." },
+    { "title": "Fish sauce", "text": "Made from fermented anchovies and salt, it adds deep savory flavor. Use soy sauce if you prefer." },
+    { "title": "Herbs", "text": "Use as many fresh herbs as you can. They make this salad taste authentic and fresh." }
+  ],
+  "ingredients": [
+    {
+      "title": "Steak",
+      "items": [
+        { "amount": 1.25, "unit": "lb", "item": "flank steak" },
+        { "amount": 2, "unit": "tbsp", "item": "soy sauce" },
+        { "amount": 1, "unit": "tbsp", "item": "vegetable oil" },
+        { "amount": 1, "unit": "tbsp", "item": "brown sugar" },
+        { "amount": 2, "item": "garlic cloves", "note": "minced" }
+      ]
+    },
+    {
+      "title": "Lime dressing",
+      "items": [
+        { "amount": 3, "unit": "tbsp", "item": "fresh lime juice" },
+        { "amount": 2, "unit": "tbsp", "item": "fish sauce", "note": "or soy sauce" },
+        { "amount": 1, "unit": "tbsp", "item": "brown sugar or honey" },
+        { "amount": 1, "unit": "tbsp", "item": "water" },
+        { "amount": 1, "item": "garlic clove", "note": "finely grated" },
+        { "amount": 1, "unit": "tsp", "item": "sriracha or chili garlic sauce" }
+      ]
+    },
+    {
+      "title": "Salad",
+      "items": [
+        { "amount": 6, "unit": "cups", "item": "romaine or butter lettuce", "note": "chopped" },
+        { "amount": 1, "item": "English cucumber", "note": "thinly sliced" },
+        { "amount": 1, "unit": "cup", "item": "shredded carrots" },
+        { "amount": 1, "item": "jalapeño", "note": "thinly sliced" },
+        { "amount": 0.5, "unit": "cup", "item": "fresh mint, cilantro and basil leaves" },
+        { "amount": 0.25, "unit": "cup", "item": "roasted peanuts", "note": "chopped" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Marinate", "text": "Mix the soy sauce, oil, brown sugar and garlic, rub over the steak and marinate 30 minutes at room temperature or up to 8 hours in the fridge." },
+    { "title": "Sear the steak", "text": "Heat a cast iron skillet or grill over high heat. Cook the steak 4 to 5 minutes per side, until it reaches 130°F (54°C) for medium-rare or 140°F (60°C) for medium. Rest 10 minutes." },
+    { "title": "Make the dressing", "text": "Whisk the lime juice, fish sauce, sugar, water, garlic and sriracha until the sugar dissolves." },
+    { "title": "Slice", "text": "Slice the steak very thinly against the grain." },
+    { "title": "Assemble", "text": "Arrange the lettuce, cucumber, carrots, jalapeño and herbs on a platter. Top with the steak, drizzle with the dressing and sprinkle with peanuts." }
+  ],
+  "tips": [
+    "Slicing across the grain is what makes flank steak tender.",
+    "Let the steak rest before slicing so the juices stay inside.",
+    "Toss the warm steak slices with a spoonful of dressing for extra flavor.",
+    "The USDA recommends 145°F (63°C) with a 3 minute rest for steaks; cook to your preferred doneness."
+  ],
+  "substitutions": [
+    { "swap": "Flank steak", "with": "Sirloin, skirt steak or grilled chicken thighs." },
+    { "swap": "Fish sauce", "with": "Soy sauce or tamari." },
+    { "swap": "Peanuts", "with": "Cashews or toasted sesame seeds." }
+  ],
+  "mistakes": [
+    { "mistake": "Chewy steak", "fix": "Slice thinly across the grain and do not overcook flank steak." },
+    { "mistake": "Wilted salad", "fix": "Dress right before serving." },
+    { "mistake": "Unbalanced dressing", "fix": "Taste and adjust: more lime for sour, sugar for sweet, fish sauce for salt." }
+  ],
+  "serveWith": ["Steamed jasmine rice", "Crispy air fryer shrimp", "Mango lassi", "Cucumber salad"],
+  "storage": {
+    "fridge": "Store steak, vegetables and dressing separately for up to 3 days.",
+    "freezer": "Not recommended for the salad. Cooked steak slices freeze for up to 2 months.",
+    "reheat": "Serve the steak cold or warm it briefly in a hot skillet before topping the salad."
+  },
+  "equipment": [
+    { "name": "Cast iron grill pan", "amazon": "cast iron grill pan", "why": "Gives steak grill marks indoors." },
+    { "name": "Chef's knife", "amazon": "chef knife 8 inch", "why": "Slices steak thinly across the grain." },
+    { "name": "Salad platter", "amazon": "large serving platter", "why": "Shows off the colorful salad." }
+  ],
+  "nutrition": { "calories": 390, "protein": 34, "carbs": 15, "fat": 22, "saturatedFat": 6, "fiber": 3, "sugar": 9, "sodium": 1100 },
+  "faqs": [
+    { "q": "What cut of steak is best for steak salad?", "a": "Flank or skirt steak, sliced thinly across the grain. Sirloin and ribeye also work well." },
+    { "q": "What does fish sauce taste like?", "a": "On its own it is very salty and pungent, but in a dressing it adds deep, savory flavor without tasting fishy." },
+    { "q": "Can I make this salad ahead?", "a": "Prep the vegetables, dressing and steak up to 3 days ahead and store them separately. Assemble right before serving." },
+    { "q": "How do I slice against the grain?", "a": "Look for the long lines of muscle fiber running along the steak and cut across them, at a slight angle, into thin slices." }
+  ]
+}

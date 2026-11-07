@@ -1,0 +1,122 @@
+{
+  "slug": "air-fryer-fish-tacos",
+  "title": "Air Fryer Fish Tacos",
+  "seoTitle": "Air Fryer Fish Tacos with Lime Slaw and Creamy Chipotle Sauce",
+  "description": "Crispy panko-coated fish made in the air fryer, tucked into warm tortillas with tangy lime cabbage slaw and a creamy chipotle sauce. Taco night in 30 minutes.",
+  "category": "air-fryer",
+  "extraCategories": ["seafood"],
+  "cuisine": "Mexican-American",
+  "course": "Main Course",
+  "keywords": ["air fryer fish tacos", "fish tacos", "baja fish tacos", "crispy fish", "taco night"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "air-fryer-fish-tacos/hero.webp",
+    "alt": "Three crispy fish tacos with slaw and creamy sauce on a wooden board with lime",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 18032209",
+    "creditUrl": "https://www.pexels.com/photo/18032209/",
+    "focusY": 0.45
+  },
+  "prepTime": 15,
+  "cookTime": 10,
+  "servings": 4,
+  "servingLabel": "servings (2 tacos each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Fish tacos are all about contrast: crispy, flaky fish, crunchy tangy slaw and a creamy, smoky sauce in a soft warm tortilla. This version skips the deep fryer and uses the air fryer for golden, crunchy fish with very little oil.",
+    "Mild white fish like cod or tilapia gets a seasoned panko coating and cooks in about 10 minutes. While it cooks, you toss a quick lime slaw and stir together a chipotle sauce.",
+    "Set everything out and let everyone build their own tacos."
+  ],
+  "whyYoullLove": [
+    "Crispy without deep frying",
+    "Ready in about 30 minutes",
+    "Tangy slaw and smoky sauce",
+    "Fun build-your-own dinner"
+  ],
+  "ingredientNotes": [
+    { "title": "Fish", "text": "Cod, tilapia, mahi mahi or haddock all work. Choose fillets about 3/4 inch thick and cut them into strips about 1 inch wide." },
+    { "title": "Tortillas", "text": "Small corn or flour tortillas, warmed so they bend without cracking." }
+  ],
+  "ingredients": [
+    {
+      "title": "Crispy fish",
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "cod or tilapia fillets", "note": "cut into 1 inch strips" },
+        { "amount": 0.33, "unit": "cup", "item": "all-purpose flour" },
+        { "amount": 1, "item": "large egg" },
+        { "amount": 1, "unit": "cup", "item": "panko breadcrumbs" },
+        { "amount": 1, "unit": "tsp", "item": "chili powder" },
+        { "amount": 0.5, "unit": "tsp", "item": "ground cumin" },
+        { "amount": 0.5, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 0.75, "unit": "tsp", "item": "salt" },
+        { "item": "olive oil spray" }
+      ]
+    },
+    {
+      "title": "Lime slaw",
+      "items": [
+        { "amount": 3, "unit": "cups", "item": "shredded cabbage", "note": "green, red or a mix" },
+        { "amount": 2, "unit": "tbsp", "item": "lime juice" },
+        { "amount": 2, "unit": "tbsp", "item": "chopped fresh cilantro" },
+        { "amount": 0.25, "unit": "tsp", "item": "salt" }
+      ]
+    },
+    {
+      "title": "Chipotle sauce",
+      "items": [
+        { "amount": 0.33, "unit": "cup", "item": "sour cream" },
+        { "amount": 2, "unit": "tbsp", "item": "mayonnaise" },
+        { "amount": 1, "unit": "tbsp", "item": "adobo sauce from canned chipotles", "note": "or 1 tsp sriracha" },
+        { "amount": 1, "unit": "tbsp", "item": "lime juice" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "amount": 8, "item": "small corn or flour tortillas", "note": "warmed" },
+        { "item": "lime wedges, sliced avocado and pickled red onion", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Bread the fish", "text": "Pat the fish dry. Put the flour in one shallow dish, beat the egg in another, and mix the panko, chili powder, cumin, garlic powder and salt in a third. Coat each strip in flour, then egg, then press into the panko." },
+    { "title": "Air fry", "text": "Preheat the air fryer to 400°F (200°C). Spray the basket and lay the fish in a single layer. Spray the tops with oil. Air fry 8 to 10 minutes, flipping halfway, until golden and the fish flakes easily (145°F / 63°C)." },
+    { "title": "Make the slaw and sauce", "text": "While the fish cooks, toss the cabbage with the lime juice, cilantro and salt. Stir the sour cream, mayonnaise, adobo sauce and lime juice together." },
+    { "title": "Assemble", "text": "Warm the tortillas. Fill each with slaw and a few pieces of fish, drizzle with chipotle sauce and serve with lime wedges and avocado." }
+  ],
+  "tips": [
+    "Fish is delicate; flip it gently with a thin spatula.",
+    "Make the slaw first so it softens slightly and soaks up the lime.",
+    "Double up corn tortillas so they do not tear.",
+    "Leftover fish is great on a salad or rice bowl."
+  ],
+  "substitutions": [
+    { "swap": "Cod or tilapia", "with": "Large shrimp, air fried 7 to 8 minutes." },
+    { "swap": "Sour cream", "with": "Plain Greek yogurt." },
+    { "swap": "Cabbage slaw", "with": "Shredded lettuce and diced mango." }
+  ],
+  "mistakes": [
+    { "mistake": "Soggy coating", "fix": "Pat the fish dry and do not crowd the basket." },
+    { "mistake": "Overcooked fish", "fix": "Thin strips cook fast. Check at 8 minutes." },
+    { "mistake": "Cold, cracking tortillas", "fix": "Warm them in a dry skillet for 20 seconds per side." }
+  ],
+  "serveWith": ["Easy homemade guacamole", "Watermelon agua fresca", "Cilantro lime rice", "Black beans"],
+  "storage": {
+    "fridge": "Store the fish, slaw and sauce separately for up to 2 days.",
+    "freezer": "Freeze breaded, uncooked fish strips on a tray, then bag them for up to 2 months. Air fry from frozen, adding 3 to 4 minutes.",
+    "reheat": "Re-crisp the fish in the air fryer at 375°F (190°C) for 3 to 4 minutes."
+  },
+  "equipment": [
+    { "name": "Basket air fryer (5 quart or larger)", "amazon": "5 quart basket air fryer", "why": "Crisps a pound of fish in one batch." },
+    { "name": "Fish spatula", "amazon": "fish spatula slotted", "why": "Thin, flexible blade turns fish without breaking it." },
+    { "name": "Taco holder stand", "amazon": "taco holder stand set", "why": "Keeps filled tacos upright for serving." }
+  ],
+  "nutrition": { "calories": 430, "protein": 28, "carbs": 42, "fat": 16, "saturatedFat": 4, "fiber": 4, "sugar": 3, "sodium": 640 },
+  "faqs": [
+    { "q": "What fish is best for fish tacos?", "a": "Mild, firm white fish like cod, tilapia, mahi mahi or haddock. They hold together and take on the seasoning well." },
+    { "q": "How long do you air fry fish?", "a": "Breaded fish strips about 3/4 inch thick take 8 to 10 minutes at 400°F (200°C), flipped halfway." },
+    { "q": "Can I use frozen fish?", "a": "Yes. Thaw it in the fridge overnight and pat it very dry before breading so the coating sticks." },
+    { "q": "What sauce goes on fish tacos?", "a": "A creamy sauce made from sour cream or mayonnaise with lime and chipotle is classic. Salsa verde and pico de gallo are also great." }
+  ]
+}
