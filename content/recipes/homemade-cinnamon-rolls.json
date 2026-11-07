@@ -1,0 +1,119 @@
+{
+  "slug": "homemade-cinnamon-rolls",
+  "title": "Homemade Cinnamon Rolls",
+  "seoTitle": "Soft Homemade Cinnamon Rolls with Cream Cheese Frosting (Make Ahead)",
+  "description": "Soft, fluffy cinnamon rolls with a gooey brown sugar cinnamon filling and tangy cream cheese frosting. Includes overnight directions for an easy holiday morning.",
+  "category": "baking-bread",
+  "extraCategories": ["breakfast", "holiday"],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": ["cinnamon rolls", "homemade cinnamon rolls", "cream cheese frosting", "christmas morning", "overnight cinnamon rolls"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "homemade-cinnamon-rolls/hero.webp",
+    "alt": "Pan of baked cinnamon rolls drizzled with glaze, with a serving spatula",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 3434526",
+    "creditUrl": "https://www.pexels.com/photo/3434526/",
+    "focusY": 0.4
+  },
+  "prepTime": 35,
+  "cookTime": 25,
+  "restTime": 105,
+  "servings": 12,
+  "servingLabel": "rolls",
+  "difficulty": "Medium",
+  "intro": [
+    "Warm cinnamon rolls fresh from the oven are one of the best ways to start a holiday morning. These are soft and fluffy, swirled with butter, brown sugar and cinnamon, and spread with a tangy cream cheese frosting.",
+    "The dough uses instant yeast and comes together in one bowl. You can knead it by hand or with a stand mixer, and it is soft and easy to roll.",
+    "If you want them for breakfast without waking up early, shape the rolls the night before, refrigerate the pan and bake them in the morning."
+  ],
+  "whyYoullLove": [
+    "Soft, fluffy and gooey",
+    "Cream cheese frosting",
+    "Overnight option for holidays",
+    "Instant yeast, no proofing step"
+  ],
+  "ingredientNotes": [
+    { "title": "Instant yeast", "text": "Also sold as rapid-rise yeast. To use active dry yeast instead, stir it into the warm milk with the sugar and wait 5 to 10 minutes until foamy before continuing." },
+    { "title": "Milk temperature", "text": "Warm the milk to about 110°F (43°C). Hotter milk can kill the yeast." },
+    { "title": "Soft butter", "text": "The filling butter must be very soft so it spreads without tearing the dough." }
+  ],
+  "ingredients": [
+    {
+      "title": "Dough",
+      "items": [
+        { "amount": 1, "unit": "cup", "item": "whole milk", "note": "warmed to about 110°F" },
+        { "amount": 2.25, "unit": "tsp", "item": "instant yeast", "note": "1 packet" },
+        { "amount": 0.25, "unit": "cup", "item": "granulated sugar" },
+        { "amount": 0.33, "unit": "cup", "item": "unsalted butter", "note": "melted and slightly cooled" },
+        { "amount": 1, "item": "large egg", "note": "room temperature" },
+        { "amount": 1, "unit": "tsp", "item": "salt" },
+        { "amount": 3.5, "unit": "cups", "item": "all-purpose flour", "note": "420 g, plus more for rolling" }
+      ]
+    },
+    {
+      "title": "Filling",
+      "items": [
+        { "amount": 0.5, "unit": "cup", "item": "unsalted butter", "note": "very soft" },
+        { "amount": 0.75, "unit": "cup", "item": "packed brown sugar" },
+        { "amount": 2, "unit": "tbsp", "item": "ground cinnamon" }
+      ]
+    },
+    {
+      "title": "Cream cheese frosting",
+      "items": [
+        { "amount": 4, "unit": "oz", "item": "cream cheese", "note": "softened" },
+        { "amount": 3, "unit": "tbsp", "item": "unsalted butter", "note": "softened" },
+        { "amount": 1.5, "unit": "cups", "item": "powdered sugar" },
+        { "amount": 1, "unit": "tsp", "item": "vanilla extract" },
+        { "amount": 1, "amountMax": 2, "unit": "tbsp", "item": "milk", "note": "as needed" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Make the dough", "text": "In a large bowl or stand mixer, stir together the warm milk, yeast, sugar, melted butter, egg and salt. Add 3 cups of the flour and mix until a shaggy dough forms, then add the rest a little at a time until the dough pulls away from the bowl." },
+    { "title": "Knead and rise", "text": "Knead 6 to 8 minutes by hand, or 5 minutes with a dough hook, until smooth, soft and slightly tacky. Place in a greased bowl, cover and let rise in a warm spot for about 1 hour, until doubled." },
+    { "title": "Roll and fill", "text": "On a lightly floured surface, roll the dough into a 16 x 12 inch rectangle. Spread the soft butter evenly to the edges. Mix the brown sugar and cinnamon and sprinkle it over the butter, pressing it in lightly." },
+    { "title": "Shape", "text": "Starting from a long side, roll the dough up tightly into a log and pinch the seam closed. Cut into 12 equal rolls with a sharp knife or unflavored dental floss. Place them cut side up in a greased 9x13 inch pan." },
+    { "title": "Second rise", "text": "Cover and let rise 30 to 45 minutes, until puffy and touching. Heat the oven to 350°F (175°C) during this rise. To make ahead, cover the pan and refrigerate overnight instead, then let it sit at room temperature for 1 hour before baking." },
+    { "title": "Bake", "text": "Bake 22 to 26 minutes, until golden brown and the center roll reads about 190°F (88°C). Cover loosely with foil after 15 minutes if the tops brown too quickly." },
+    { "title": "Frost", "text": "Beat the cream cheese and butter until smooth, then beat in the powdered sugar and vanilla. Add milk a little at a time until spreadable. Let the rolls cool 10 minutes, then spread the frosting over the warm rolls." }
+  ],
+  "tips": [
+    "Floss cuts cleaner than a knife: slide it under the log, cross the ends over the top and pull.",
+    "Use a ruler or tape measure for the rectangle so the rolls come out even.",
+    "Frost the rolls while warm, not hot, so the frosting melts slightly into the swirls without sliding off.",
+    "For extra gooey rolls, pour 1/4 cup warm heavy cream over the shaped rolls just before baking."
+  ],
+  "substitutions": [
+    { "swap": "Cream cheese frosting", "with": "A simple glaze of 1 cup powdered sugar and 2 tablespoons milk." },
+    { "swap": "Brown sugar", "with": "Coconut sugar." },
+    { "swap": "All-purpose flour", "with": "Bread flour for slightly chewier rolls." }
+  ],
+  "mistakes": [
+    { "mistake": "Dough too dry", "fix": "Stop adding flour once the dough is soft and slightly tacky." },
+    { "mistake": "Filling leaking out", "fix": "Use very soft, not melted, butter and roll the log tightly." },
+    { "mistake": "Rolls not rising", "fix": "Check the yeast date and keep the milk at about 110°F." },
+    { "mistake": "Doughy centers", "fix": "Bake until the center roll reaches about 190°F." }
+  ],
+  "serveWith": ["Rich homemade hot chocolate", "Strawberry banana smoothie", "Overnight French toast casserole", "Coffee"],
+  "storage": {
+    "fridge": "Keep frosted rolls covered at room temperature for 1 day, then refrigerate for up to 4 days.",
+    "freezer": "Freeze baked, unfrosted rolls for up to 3 months. Thaw, warm and frost before serving.",
+    "reheat": "Microwave a roll for 15 to 20 seconds, or warm the pan covered with foil at 300°F (150°C) for 10 minutes."
+  },
+  "equipment": [
+    { "name": "Stand mixer with dough hook", "amazon": "stand mixer 5 quart", "why": "Kneads the soft dough with no sticky hands." },
+    { "name": "9x13 inch metal baking pan", "amazon": "9x13 metal baking pan", "why": "Fits 12 rolls with room to rise." },
+    { "name": "Pastry mat with measurements", "amazon": "silicone pastry mat with measurements", "why": "Makes rolling an exact 16 x 12 inch rectangle easy." }
+  ],
+  "nutrition": { "calories": 420, "protein": 6, "carbs": 62, "fat": 17, "saturatedFat": 10, "fiber": 2, "sugar": 30, "sodium": 290 },
+  "faqs": [
+    { "q": "Can I make cinnamon rolls the night before?", "a": "Yes. Shape the rolls, cover the pan and refrigerate up to 16 hours. In the morning, let them sit at room temperature for about 1 hour until puffy, then bake." },
+    { "q": "Why are my cinnamon rolls hard?", "a": "Usually too much flour or overbaking. Keep the dough soft and slightly tacky, and bake just until golden and about 190°F in the center." },
+    { "q": "How do I keep the filling from leaking?", "a": "Use very soft butter instead of melted, leave a thin border along the far edge and roll the log tightly." },
+    { "q": "Can I freeze cinnamon rolls?", "a": "Yes. Freeze baked, unfrosted rolls for up to 3 months. Thaw at room temperature, warm in the oven and frost before serving." }
+  ]
+}

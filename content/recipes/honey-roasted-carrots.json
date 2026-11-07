@@ -1,0 +1,95 @@
+{
+  "slug": "honey-roasted-carrots",
+  "title": "Honey Roasted Carrots",
+  "seoTitle": "Honey Roasted Carrots with Butter and Thyme (Easy Holiday Side)",
+  "description": "Tender, caramelized roasted carrots tossed in a honey butter glaze with fresh thyme. A colorful, easy side dish for Christmas dinner or any weeknight.",
+  "category": "vegetarian",
+  "extraCategories": ["holiday"],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": ["honey roasted carrots", "roasted carrots", "glazed carrots", "christmas side dish", "easy vegetable side"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "honey-roasted-carrots/hero.webp",
+    "alt": "Roasted orange, yellow and purple carrots with herbs in a foil pan",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 8477225",
+    "creditUrl": "https://www.pexels.com/photo/8477225/"
+  },
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 6,
+  "difficulty": "Easy",
+  "intro": [
+    "Roasting brings out the natural sweetness of carrots. In a hot oven, the edges caramelize and the centers turn tender, and a quick honey butter glaze at the end makes them glossy and irresistible.",
+    "Rainbow carrots look beautiful on a holiday table, but regular orange carrots taste just as good. The key is cutting them evenly so they all finish at the same time.",
+    "They need only a handful of ingredients and about 30 minutes in the oven, which makes them an easy side for roast beef, turkey or chicken."
+  ],
+  "whyYoullLove": [
+    "Sweet, caramelized edges",
+    "Only 6 main ingredients",
+    "Colorful on a holiday table",
+    "Goes with almost any main dish"
+  ],
+  "ingredientNotes": [
+    { "title": "Carrots", "text": "Use medium carrots, about 1 inch thick at the top. Halve thick carrots lengthwise so every piece is about the same size. Baby carrots also work; roast them a few minutes less." },
+    { "title": "Honey", "text": "Added near the end so it glazes the carrots without burning." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 2, "unit": "lb", "item": "carrots", "note": "rainbow or orange, peeled" },
+        { "amount": 2, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 0.75, "unit": "tsp", "item": "salt" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
+        { "amount": 2, "unit": "tbsp", "item": "honey" },
+        { "amount": 2, "unit": "tbsp", "item": "unsalted butter", "note": "melted" },
+        { "amount": 1, "unit": "tsp", "item": "fresh thyme leaves", "note": "plus sprigs for garnish" },
+        { "amount": 1, "unit": "pinch", "item": "red pepper flakes", "note": "optional" },
+        { "amount": 1, "unit": "tbsp", "item": "chopped fresh parsley" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Heat the oven", "text": "Place a rack in the center and heat the oven to 425°F (220°C). Line a large rimmed baking sheet with parchment." },
+    { "title": "Cut and season", "text": "Trim the carrots and halve any thick ones lengthwise so the pieces are similar in size. Toss with the olive oil, salt and pepper and spread in a single layer with space between them." },
+    { "title": "Roast", "text": "Roast 20 minutes, turning once halfway, until the carrots are starting to brown." },
+    { "title": "Glaze", "text": "Stir the honey, melted butter, thyme and red pepper flakes together. Drizzle over the carrots and toss on the pan. Roast 8 to 12 minutes more, until tender when pierced with a fork and caramelized at the edges." },
+    { "title": "Serve", "text": "Spoon any glaze from the pan over the carrots, sprinkle with parsley and serve warm." }
+  ],
+  "tips": [
+    "Give the carrots space on the pan so they roast instead of steam. Use two pans if needed.",
+    "A squeeze of lemon or orange juice at the end brightens the sweet glaze.",
+    "Purple carrots can stain lighter carrots slightly; that is normal.",
+    "For a holiday make-ahead, peel and cut the carrots the day before and keep them in a zip-top bag in the fridge."
+  ],
+  "substitutions": [
+    { "swap": "Honey", "with": "Maple syrup or brown sugar." },
+    { "swap": "Butter", "with": "More olive oil for a dairy-free version." },
+    { "swap": "Fresh thyme", "with": "1/2 teaspoon dried thyme or fresh rosemary." }
+  ],
+  "mistakes": [
+    { "mistake": "Crowding the pan", "fix": "Spread the carrots in one layer with room around each piece." },
+    { "mistake": "Adding honey at the start", "fix": "It burns in a 425°F oven. Add it for the last 10 minutes." },
+    { "mistake": "Uneven pieces", "fix": "Halve thick carrots so everything finishes at the same time." }
+  ],
+  "serveWith": ["Garlic herb roast beef", "Easy roast turkey", "Garlic butter baked chicken thighs", "Creamy mashed potatoes"],
+  "storage": {
+    "fridge": "Refrigerate leftovers in an airtight container for up to 4 days.",
+    "freezer": "Not recommended; roasted carrots turn soft after freezing.",
+    "reheat": "Reheat on a sheet pan at 400°F (200°C) for 6 to 8 minutes, or in the air fryer at 375°F (190°C) for 4 to 5 minutes."
+  },
+  "equipment": [
+    { "name": "Rimmed half sheet pans", "amazon": "half sheet pan rimmed aluminum", "why": "Plenty of room so the carrots caramelize." },
+    { "name": "Unbleached parchment paper sheets", "amazon": "parchment paper sheets half sheet", "why": "Stops the honey glaze from sticking to the pan." },
+    { "name": "Y-peeler", "amazon": "y peeler vegetable", "why": "Peels carrots fast and safely." }
+  ],
+  "nutrition": { "calories": 140, "protein": 1, "carbs": 19, "fat": 8, "saturatedFat": 3, "fiber": 4, "sugar": 12, "sodium": 380 },
+  "faqs": [
+    { "q": "How long do carrots take to roast at 425°F?", "a": "About 25 to 30 minutes for medium carrots cut into even pieces, turning once. Baby carrots take about 20 to 25 minutes." },
+    { "q": "Do I need to peel carrots before roasting?", "a": "No. Scrub them well if you prefer to leave the skin on. Peeling gives a smoother, more even look." },
+    { "q": "Can I make roasted carrots ahead?", "a": "Yes. Roast them up to 2 days ahead, refrigerate and reheat in a hot oven for 6 to 8 minutes just before serving." },
+    { "q": "Are honey roasted carrots vegetarian?", "a": "Yes. They are vegetarian, and you can make them vegan by using maple syrup instead of honey and olive oil instead of butter." }
+  ]
+}

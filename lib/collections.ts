@@ -40,6 +40,32 @@ export const collections: Collection[] = [
     featureFrom: "2026-10-15",
     featureUntil: "2026-11-27",
   },
+  {
+    slug: "christmas-recipes",
+    title: "Easy Christmas Recipes",
+    seoTitle: "Easy Christmas Recipes 2026: Dinner, Breakfast, Cookies and Make-Ahead Plan",
+    description:
+      "Easy Christmas recipes for the whole holiday: a garlic herb roast beef or roast turkey dinner with classic sides, a make-ahead Christmas morning breakfast, cookies and hot chocolate.",
+    intro: [
+      "Christmas is easier when most of the cooking happens before the day. Here is a full holiday menu, from a make-ahead Christmas morning breakfast to a roast dinner with sides and a tray of homemade cookies.",
+      "Christmas Day 2026 falls on a Friday. Use the plan below to bake cookies early in the week, prep breakfast on Christmas Eve and keep the day itself relaxed.",
+    ],
+    groups: [
+      { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls"] },
+      { title: "The main", recipes: ["garlic-herb-roast-beef", "easy-roast-turkey"] },
+      { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "soft-dinner-rolls"] },
+      { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "classic-apple-pie", "homemade-hot-chocolate"] },
+    ],
+    plan: [
+      { when: "1 to 2 weeks before", tasks: ["Order your roast or a halal turkey.", "Make the sugar cookie and gingerbread doughs and freeze them.", "Bake the dinner rolls and freeze them."] },
+      { when: "Weekend before", tasks: ["Bake and decorate the cookies; royal icing needs 6 to 8 hours to set.", "If roasting a frozen turkey, check the thawing time with the turkey calculator and move it to the fridge in time."] },
+      { when: "Wednesday, December 23", tasks: ["Make the mashed potatoes and refrigerate.", "Peel and cut the carrots and trim the Brussels sprouts.", "Assemble the green bean casserole without the onion topping."] },
+      { when: "Christmas Eve", tasks: ["Assemble the French toast casserole or shape the cinnamon rolls and refrigerate overnight.", "Bake the apple pie.", "Season the roast beef and refrigerate it uncovered.", "Thaw the dinner rolls on the counter."] },
+      { when: "Christmas Day", tasks: ["Bake breakfast while the coffee brews.", "Roast the beef (about 1 1/4 hours for 3 lb) or the turkey, and rest it.", "While the meat rests, roast the carrots, air fry the sprouts, bake the casserole and reheat the potatoes and rolls.", "Make hot chocolate for dessert with the cookies."] },
+    ],
+    featureFrom: "2026-11-28",
+    featureUntil: "2026-12-25",
+  },
 ];
 
 export const getCollection = (slug: string) => collections.find((c) => c.slug === slug);

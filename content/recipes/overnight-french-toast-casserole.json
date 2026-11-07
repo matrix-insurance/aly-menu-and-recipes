@@ -1,0 +1,114 @@
+{
+  "slug": "overnight-french-toast-casserole",
+  "title": "Overnight French Toast Casserole",
+  "seoTitle": "Overnight French Toast Casserole with Cinnamon Crumb Topping",
+  "description": "A make-ahead French toast bake with a custardy center and a crisp cinnamon brown sugar crumb on top. Assemble it the night before and bake it in the morning.",
+  "category": "breakfast",
+  "extraCategories": ["holiday"],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": ["french toast casserole", "overnight french toast bake", "christmas breakfast", "make ahead breakfast", "brunch casserole"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "overnight-french-toast-casserole/hero.webp",
+    "alt": "Golden baked French toast casserole in a glass baking dish on a wooden board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6163259",
+    "creditUrl": "https://www.pexels.com/photo/6163259/"
+  },
+  "prepTime": 20,
+  "cookTime": 50,
+  "restTime": 480,
+  "servings": 10,
+  "difficulty": "Easy",
+  "intro": [
+    "On a busy holiday morning, nobody wants to stand at the stove flipping French toast one slice at a time. This casserole gives you the same cinnamon, vanilla and custard flavor in a single pan that feeds a crowd.",
+    "You cube the bread, soak it in a simple egg and milk custard and refrigerate it overnight. In the morning, sprinkle on a buttery brown sugar crumb and bake while the coffee brews.",
+    "The center comes out soft and custardy, the top turns crisp and golden, and a drizzle of maple syrup finishes it off."
+  ],
+  "whyYoullLove": [
+    "Assemble the night before",
+    "Feeds 10 from one pan",
+    "Crisp cinnamon crumb topping",
+    "Perfect for Christmas morning"
+  ],
+  "ingredientNotes": [
+    { "title": "Bread", "text": "Use sturdy French bread, challah or brioche. Slightly stale bread soaks up the custard without falling apart. If your bread is fresh, dry the cubes in a 300°F (150°C) oven for 10 minutes first." },
+    { "title": "Soaking time", "text": "At least 4 hours, and up to 12. The overnight rest lets the custard soak all the way into the bread so there are no dry spots." }
+  ],
+  "ingredients": [
+    {
+      "title": "Casserole",
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "French bread, challah or brioche", "note": "cut into 1 inch cubes (about 12 cups)" },
+        { "amount": 8, "item": "large eggs" },
+        { "amount": 2.5, "unit": "cups", "item": "whole milk" },
+        { "amount": 0.5, "unit": "cup", "item": "heavy cream" },
+        { "amount": 0.33, "unit": "cup", "item": "packed brown sugar" },
+        { "amount": 2, "unit": "tsp", "item": "vanilla extract" },
+        { "amount": 1.5, "unit": "tsp", "item": "ground cinnamon" },
+        { "amount": 0.25, "unit": "tsp", "item": "ground nutmeg" },
+        { "amount": 0.25, "unit": "tsp", "item": "salt" },
+        { "amount": 0.5, "unit": "cup", "item": "raisins", "note": "optional" }
+      ]
+    },
+    {
+      "title": "Crumb topping",
+      "items": [
+        { "amount": 0.5, "unit": "cup", "item": "all-purpose flour" },
+        { "amount": 0.5, "unit": "cup", "item": "packed brown sugar" },
+        { "amount": 1, "unit": "tsp", "item": "ground cinnamon" },
+        { "amount": 0.25, "unit": "cup", "item": "cold unsalted butter", "note": "cubed" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "item": "maple syrup and powdered sugar", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Fill the pan", "text": "Grease a 9x13 inch baking dish. Spread the bread cubes in an even layer and scatter the raisins over them if using." },
+    { "title": "Make the custard", "text": "In a large bowl, whisk the eggs, milk, cream, brown sugar, vanilla, cinnamon, nutmeg and salt until smooth and no streaks of egg remain." },
+    { "title": "Soak overnight", "text": "Pour the custard evenly over the bread and press the cubes down gently with a spatula so they all get wet. Cover tightly and refrigerate at least 4 hours or up to 12 hours." },
+    { "title": "Make the topping", "text": "Mix the flour, brown sugar and cinnamon, then rub in the cold butter with your fingertips until it looks like coarse crumbs. Refrigerate in a covered container until morning." },
+    { "title": "Bake", "text": "Take the casserole out of the fridge while the oven heats to 350°F (175°C). Sprinkle the crumb topping evenly over the top. Bake uncovered 45 to 55 minutes, until puffed and golden and a knife in the center comes out without wet custard. The center should reach 160°F (71°C). If the top browns too fast, cover loosely with foil." },
+    { "title": "Rest and serve", "text": "Let it rest 10 minutes so it sets, then cut into squares. Serve with maple syrup and a dusting of powdered sugar." }
+  ],
+  "tips": [
+    "Press the bread into the custard once more just before baking for an even texture.",
+    "A glass or ceramic dish shows you whether the bottom is set and golden.",
+    "Add a cup of fresh blueberries or diced apples along with the bread for a fruity version.",
+    "Leftovers reheat well, so it is also great for weekday breakfasts."
+  ],
+  "substitutions": [
+    { "swap": "Heavy cream", "with": "More whole milk for a lighter custard." },
+    { "swap": "Raisins", "with": "Chopped pecans, dried cranberries or chocolate chips." },
+    { "swap": "Crumb topping", "with": "A sprinkle of cinnamon sugar for a simpler finish." }
+  ],
+  "mistakes": [
+    { "mistake": "Using very soft, fresh bread", "fix": "Dry the cubes in the oven first so the casserole is not soggy." },
+    { "mistake": "Underbaking", "fix": "Bake until the center is puffed and no wet custard shows when you cut into it." },
+    { "mistake": "Skipping the soak", "fix": "Give it at least 4 hours so the bread absorbs the custard evenly." }
+  ],
+  "serveWith": ["Strawberry banana smoothie", "Rich homemade hot chocolate", "Fresh fruit salad", "Coffee"],
+  "storage": {
+    "fridge": "Refrigerate leftovers covered for up to 4 days.",
+    "freezer": "Freeze baked, cooled squares for up to 2 months. Thaw overnight in the fridge.",
+    "reheat": "Microwave squares for 45 to 60 seconds, or warm the pan covered with foil at 325°F (165°C) for 15 to 20 minutes."
+  },
+  "equipment": [
+    { "name": "9x13 inch ceramic baking dish", "amazon": "9x13 ceramic baking dish", "why": "Bakes evenly and goes straight to the table." },
+    { "name": "Bread knife", "amazon": "serrated bread knife", "why": "Cuts crusty bread into neat cubes without crushing it." },
+    { "name": "Large mixing bowls", "amazon": "stainless steel mixing bowls set", "why": "Room to whisk a big batch of custard." }
+  ],
+  "nutrition": { "calories": 390, "protein": 12, "carbs": 54, "fat": 14, "saturatedFat": 7, "fiber": 2, "sugar": 25, "sodium": 400 },
+  "faqs": [
+    { "q": "Can I bake French toast casserole the same day?", "a": "Yes, but let the bread soak for at least 1 hour, pressing it down a few times. An overnight soak gives the best texture." },
+    { "q": "How do I know when it is done?", "a": "It is puffed and golden, the center feels set when pressed and a knife comes out without wet custard. An instant-read thermometer in the center should read 160°F (71°C)." },
+    { "q": "Why is my French toast casserole soggy?", "a": "The bread was too soft or the casserole was underbaked. Use day-old bread and bake until the center is fully set." },
+    { "q": "Can I freeze it unbaked?", "a": "It is better to bake first and then freeze. Raw custard-soaked bread can turn mushy after thawing." }
+  ]
+}
