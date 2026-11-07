@@ -11,6 +11,7 @@ export function Footer() {
         <div>
           <div className="footer__brand"><LogoMark size={44} onDark /> <strong>{site.name}</strong></div>
           <p>{site.tagline}</p>
+          <p><a href={site.pinterestUrl} target="_blank" rel="noopener">Follow Aly on Pinterest</a></p>
         </div>
         <div>
           <h2 className="footer__h">Popular Categories</h2>

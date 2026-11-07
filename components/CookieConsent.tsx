@@ -35,6 +35,7 @@ export function CookieConsent() {
     try { localStorage.setItem(KEY, choice); } catch {}
     apply(choice);
     setOpen(false);
+    window.dispatchEvent(new Event("aly:consent-done"));
   }
 
   if (!open) return null;

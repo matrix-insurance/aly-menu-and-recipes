@@ -23,6 +23,7 @@ export const site = {
   gscVerification: "J8B9aCr6gOcUb-2etsX_Zgv272ceOJHNQ0Ulgv-Yhdk",
   ga4Id: "G-8XX48NKMW9",
   // Pinterest "Claim website" code (the content value of p:domain_verify). Leave empty until claimed.
+  pinterestUrl: "https://pin.it/36sC6Qvj0",
   pinterestVerify: "",
 };
 
