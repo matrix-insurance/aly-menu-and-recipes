@@ -18,7 +18,7 @@ export function RecipeSchema({ r, rating }: { r: Recipe; rating?: { count: numbe
           name: r.title,
           description: r.description,
           image: [abs(r.image.src), ...(r.pinImage ? [abs(r.pinImage.src)] : [])],
-          author: { "@type": "Person", name: site.author, url: `${site.url}/about/` },
+          author: { "@type": "Person", "@id": `${site.url}/about/#aly`, name: site.author, url: `${site.url}/about/` },
           publisher: { "@type": "Organization", name: site.name, url: site.url },
           datePublished: r.datePublished,
           dateModified: r.dateModified ?? r.datePublished,

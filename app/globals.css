@@ -574,3 +574,14 @@ body { font-size: 1.25rem; line-height: 1.7; }            /* 20px body text */
 .timeline > li { padding-left: 1.4rem; border-left: 3px solid var(--apricot); }
 .timeline h3 { margin: 0 0 .3rem; font-size: 1.35rem; }
 .timeline ul { margin: 0; padding-left: 1.2rem; }
+
+/* Author box */
+.author { display: flex; gap: 1.1rem; align-items: flex-start; background: var(--crust); border-left: 4px solid var(--apricot); border-radius: 10px; padding: 1.3rem 1.4rem; margin: 2.5rem 0; }
+.author--intro { align-items: center; margin: 1rem 0 1.6rem; }
+.author__avatar { flex-shrink: 0; display: grid; place-items: center; border-radius: 50%; background: var(--apricot-soft, #fbe3d1); color: var(--apricot-ink); font-family: var(--display); line-height: 1; }
+.author p { margin: 0; }
+.author__name { font-family: var(--display); font-size: 1.45rem; color: var(--ink); }
+.author__role { font-size: .98rem; color: var(--ink-2); margin-top: .15rem !important; }
+.author__bio { margin-top: .6rem !important; }
+.author__more { display: inline-block; margin-top: .6rem; font-weight: 600; color: var(--apricot-ink); }
+@media (max-width: 520px) { .author { flex-direction: column; gap: .8rem; } .author--intro { flex-direction: row; } }

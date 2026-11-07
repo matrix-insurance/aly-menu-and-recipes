@@ -17,6 +17,7 @@ import { Equipment } from "@/components/recipe/Equipment";
 import { Faq } from "@/components/recipe/Faq";
 import { RecipeSchema } from "@/components/recipe/RecipeSchema";
 import { StarRating } from "@/components/recipe/StarRating";
+import { AuthorBox } from "@/components/AuthorBox";
 import { getRating, ratingsEnabled } from "@/lib/ratings";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -203,6 +204,8 @@ export default async function RecipePage({ params }: Props) {
           <h2>Frequently Asked Questions</h2>
           <Faq items={r.faqs} />
         </section>
+
+        <AuthorBox />
       </div>
 
       {related.length > 0 && (
