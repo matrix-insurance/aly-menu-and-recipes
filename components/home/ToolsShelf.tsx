@@ -7,6 +7,10 @@ const icons: Record<KitchenTool["icon"], React.ReactNode> = {
   cup: <path d="M5 6h12v6a6 6 0 0 1-12 0zM17 8h2a2 2 0 0 1 0 4h-2M8 3v1M11 2v2M14 3v1" />,
   fan: <path d="M12 12c0-4 2-7 5-7 2 0 3 2 2 4-1 1.5-4 3-7 3zm0 0c4 0 7 2 7 5 0 2-2 3-4 2-1.5-1-3-4-3-7zm0 0c0 4-2 7-5 7-2 0-3-2-2-4 1-1.5 4-3 7-3zm0 0c-4 0-7-2-7-5 0-2 2-3 4-2 1.5 1 3 4 3 7z" />,
   calendar: <path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h3M8 17h6" />,
+  turkey: <path d="M3 15h18a2 2 0 0 1-2 3H5a2 2 0 0 1-2-3zM5 15a7 6 0 0 1 14 0M12 9V7M10 6h4" />,
+  swap: <path d="M4 8h13l-3-3M20 16H7l3 3" />,
+  pan: <path d="M3 9h18v9H3zM6 9V7M18 9V7M3 13h18" />,
+  thermo: <path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0zM12 11v6M17 6h3M17 10h3" />,
 };
 
 export function ToolsShelf({ items, hideHead = false }: { items: KitchenTool[]; hideHead?: boolean }) {

@@ -606,3 +606,18 @@ body { font-size: 1.25rem; line-height: 1.7; }            /* 20px body text */
 @media (max-width: 640px) { .pinf-fab { padding: 14px; } .pinf-fab-text { display: none; } .pinf-card { bottom: 82px; } }
 @media (prefers-reduced-motion: reduce) { .pinf-fab, .pinf-card { animation: none; } }
 @media print { .pinf-fab, .pinf-card { display: none; } }
+
+/* New tools */
+.toolbox__h { font-size: 1.45rem; margin: 0; }
+.toolbox__h3 { font-size: 1.2rem; margin: 1rem 0 .4rem; }
+.linkbtn { font: inherit; font-weight: 600; background: none; border: 0; padding: .3rem 0; color: var(--apricot-ink); text-decoration: underline; cursor: pointer; }
+.timeline { margin: 0 0 .8rem; padding-left: 1.4rem; line-height: 1.6; }
+.timeline li + li { margin-top: .35rem; }
+.subs { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.subs__name { font-family: var(--display); font-size: 1.3rem; font-weight: 400; }
+.subs__for { font-size: .95rem; color: var(--ink-2); font-weight: 400; }
+.chart { width: 100%; border-collapse: collapse; font-size: 1rem; margin: .5rem 0 1.5rem; }
+.chart th, .chart td { text-align: left; padding: .55rem .5rem; border-bottom: 1px solid var(--line-strong); vertical-align: top; }
+.chart th { font-weight: 700; background: var(--crust); }
+.chart td:nth-child(-n+4) { font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 560px) { .chart { font-size: .9rem; } .chart th, .chart td { padding: .45rem .3rem; } .chart th:nth-child(3), .chart td:nth-child(3) { display: none; } .chart td:last-child { min-width: 0; overflow-wrap: anywhere; } }

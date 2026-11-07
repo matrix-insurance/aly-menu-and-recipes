@@ -1,0 +1,38 @@
+// Common ingredient substitutions. Each "for" is the amount being replaced.
+// Halal rule: no alcohol or pork items or swaps belong in this list.
+export type Substitute = { name: string; group: string; for: string; swaps: string[]; note?: string };
+
+export const substitutes: Substitute[] = [
+  { name: "Buttermilk", group: "Dairy", for: "1 cup", swaps: ["1 tbsp lemon juice or white vinegar plus enough milk to make 1 cup; stir and let stand 5 minutes", "3/4 cup plain yogurt plus 1/4 cup milk"] },
+  { name: "Heavy cream", group: "Dairy", for: "1 cup (for cooking and baking)", swaps: ["3/4 cup whole milk plus 1/4 cup melted butter", "1 cup full-fat canned coconut milk"], note: "These will not whip. For whipped cream you need real heavy cream." },
+  { name: "Half-and-half", group: "Dairy", for: "1 cup", swaps: ["1/2 cup whole milk plus 1/2 cup heavy cream", "3/4 cup whole milk plus 1/4 cup heavy cream for a lighter version"] },
+  { name: "Sour cream", group: "Dairy", for: "1 cup", swaps: ["1 cup plain Greek yogurt", "1 cup plain full-fat yogurt"] },
+  { name: "Milk", group: "Dairy", for: "1 cup", swaps: ["1/2 cup evaporated milk plus 1/2 cup water", "1 cup unsweetened oat, soy or almond milk"] },
+  { name: "Butter", group: "Dairy", for: "1 cup", swaps: ["1 cup margarine or plant-based butter sticks", "3/4 cup vegetable oil, for recipes that use melted butter, such as muffins and quick breads"], note: "Oil does not work in recipes that cream butter and sugar, like most cookies." },
+  { name: "Mayonnaise", group: "Dairy", for: "1 cup", swaps: ["1 cup plain Greek yogurt", "1 cup sour cream"] },
+  { name: "Ricotta cheese", group: "Dairy", for: "1 cup", swaps: ["1 cup small-curd cottage cheese, blended smooth if you like"] },
+  { name: "Egg", group: "Eggs", for: "1 large egg (in baking)", swaps: ["1 tbsp ground flaxseed plus 3 tbsp water, rested 5 minutes", "1/4 cup unsweetened applesauce", "1/4 cup mashed ripe banana", "3 tbsp aquafaba (liquid from canned chickpeas)"], note: "Works best in recipes with 1 or 2 eggs. Fruit swaps add moisture and flavor." },
+  { name: "Baking powder", group: "Baking", for: "1 tsp", swaps: ["1/4 tsp baking soda plus 1/2 tsp cream of tartar"] },
+  { name: "Baking soda", group: "Baking", for: "1 tsp", swaps: ["3 tsp baking powder (reduce any salt in the recipe slightly)"], note: "Baking powder is weaker, so you need three times as much." },
+  { name: "Self-rising flour", group: "Baking", for: "1 cup", swaps: ["1 cup all-purpose flour plus 1 1/2 tsp baking powder plus 1/4 tsp salt"] },
+  { name: "Cake flour", group: "Baking", for: "1 cup", swaps: ["1 cup all-purpose flour, remove 2 tbsp, add 2 tbsp cornstarch, then sift together twice"] },
+  { name: "Cornstarch", group: "Baking", for: "1 tbsp (for thickening)", swaps: ["2 tbsp all-purpose flour", "1 tbsp arrowroot powder", "2 tsp potato starch"] },
+  { name: "Brown sugar", group: "Sweeteners", for: "1 cup packed", swaps: ["1 cup granulated sugar plus 1 tbsp molasses (light brown) or 2 tbsp molasses (dark brown)", "1 cup coconut sugar"] },
+  { name: "Powdered sugar", group: "Sweeteners", for: "1 cup", swaps: ["1 cup granulated sugar plus 1 tbsp cornstarch, blended in a blender until fine"] },
+  { name: "Honey", group: "Sweeteners", for: "1 cup", swaps: ["1 cup pure maple syrup", "1 1/4 cups granulated sugar plus 1/4 cup extra liquid from the recipe"] },
+  { name: "Light corn syrup", group: "Sweeteners", for: "1 cup", swaps: ["1 1/4 cups granulated sugar plus 1/3 cup water, simmered until the sugar dissolves", "1 cup golden syrup"] },
+  { name: "Molasses", group: "Sweeteners", for: "1 cup", swaps: ["1 cup dark corn syrup, honey or maple syrup (the flavor will be milder)"] },
+  { name: "Vanilla extract", group: "Sweeteners", for: "1 tsp", swaps: ["1 tsp vanilla bean paste", "1 tsp alcohol-free vanilla flavoring", "Seeds scraped from 1/2 vanilla bean"] },
+  { name: "Unsweetened chocolate", group: "Sweeteners", for: "1 oz", swaps: ["3 tbsp unsweetened cocoa powder plus 1 tbsp butter or oil"] },
+  { name: "Garlic", group: "Herbs and spices", for: "1 clove", swaps: ["1/8 tsp garlic powder", "1/2 tsp jarred minced garlic"] },
+  { name: "Onion", group: "Herbs and spices", for: "1 medium onion", swaps: ["1 tsp onion powder", "1 tbsp dried minced onion"] },
+  { name: "Fresh herbs", group: "Herbs and spices", for: "1 tbsp chopped", swaps: ["1 tsp dried herbs of the same kind"], note: "Add dried herbs earlier in cooking; fresh herbs at the end." },
+  { name: "Fresh ginger", group: "Herbs and spices", for: "1 tbsp grated", swaps: ["1/4 tsp ground ginger"] },
+  { name: "Pumpkin pie spice", group: "Herbs and spices", for: "1 tsp", swaps: ["1/2 tsp ground cinnamon plus 1/4 tsp ground ginger plus 1/8 tsp ground nutmeg plus 1/8 tsp ground cloves"] },
+  { name: "Allspice", group: "Herbs and spices", for: "1 tsp", swaps: ["1/2 tsp ground cinnamon plus 1/4 tsp ground nutmeg plus 1/4 tsp ground cloves"] },
+  { name: "Italian seasoning", group: "Herbs and spices", for: "1 tsp", swaps: ["1/4 tsp each dried basil, dried oregano, dried thyme and dried rosemary"] },
+  { name: "Lemon juice", group: "Pantry", for: "1 tbsp", swaps: ["1 tbsp lime juice", "1/2 tbsp white vinegar (for acidity, not flavor)"] },
+  { name: "Tomato sauce", group: "Pantry", for: "1 cup", swaps: ["1/2 cup tomato paste plus 1/2 cup water"] },
+  { name: "Chicken broth", group: "Pantry", for: "1 cup", swaps: ["1 cup vegetable broth", "1 cup water plus 1 bouillon cube or 1 tsp bouillon paste"] },
+  { name: "Breadcrumbs", group: "Pantry", for: "1 cup", swaps: ["1 cup crushed crackers or cornflakes", "1 cup quick oats", "1 cup panko"] },
+];

@@ -5,7 +5,7 @@ import { tools } from "@/lib/tools";
 
 export const metadata: Metadata = {
   title: "Free Kitchen Tools and Calculators",
-  description: "Free cooking calculators: scale any recipe, convert cups to grams, turn oven times into air fryer settings and plan a week of dinners with one shopping list.",
+  description: "Free cooking calculators: turkey size and roasting times, ingredient substitutes, baking pan sizes, oven temperatures, cups to grams, recipe scaling and more.",
   alternates: { canonical: "/tools/" },
 };
 
