@@ -1,0 +1,99 @@
+{
+  "slug": "copycat-chick-fil-a-lemonade",
+  "title": "Copycat Chick-fil-A Lemonade",
+  "seoTitle": "Copycat Chick-fil-A Lemonade (3 Ingredients) plus Frosted Lemonade",
+  "description": "Fresh-squeezed homemade lemonade inspired by the chicken chain's famous version: just real lemon juice, cane sugar and water. Includes a frosted lemonade variation.",
+  "category": "copycat-recipes",
+  "extraCategories": ["drinks-smoothies"],
+  "cuisine": "American",
+  "course": "Drinks",
+  "keywords": ["copycat chick-fil-a lemonade", "homemade lemonade", "fresh squeezed lemonade", "frosted lemonade", "summer drink"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "copycat-chick-fil-a-lemonade/hero.webp",
+    "alt": "Mason jar of iced lemonade next to sliced lemons on a light blue surface",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5507724",
+    "creditUrl": "https://www.pexels.com/photo/5507724/"
+  },
+  "prepTime": 15,
+  "cookTime": 0,
+  "servings": 8,
+  "servingLabel": "cups",
+  "difficulty": "Easy",
+  "intro": [
+    "The lemonade at the popular chicken chain is loved for its simple, fresh taste. It is made from just three things: real lemon juice, cane sugar and water.",
+    "At home the key is fresh-squeezed juice, never bottled, and dissolving the sugar fully so every glass tastes smooth. A pitcher costs a few dollars and takes about 15 minutes.",
+    "Note: this is our own homemade copycat version, not the official recipe, and this site is not affiliated with or endorsed by Chick-fil-A."
+  ],
+  "whyYoullLove": [
+    "Only 3 ingredients",
+    "Fresh, tart and sweet",
+    "Makes a full pitcher",
+    "Bonus frosted lemonade option"
+  ],
+  "ingredientNotes": [
+    { "title": "Lemons", "text": "You need about 6 to 8 lemons for 1 cup of juice. Roll them firmly on the counter before cutting to release more juice." },
+    { "title": "Cane sugar", "text": "Pure cane sugar dissolves cleanly and gives a classic flavor. Regular granulated sugar works the same way." }
+  ],
+  "ingredients": [
+    {
+      "title": "Lemonade",
+      "items": [
+        { "amount": 1, "unit": "cup", "item": "fresh lemon juice", "note": "6 to 8 lemons" },
+        { "amount": 1, "unit": "cup", "item": "cane sugar" },
+        { "amount": 7, "unit": "cups", "item": "cold water", "note": "divided" },
+        { "item": "ice and lemon slices", "note": "for serving" }
+      ]
+    },
+    {
+      "title": "Frosted lemonade (2 drinks)",
+      "items": [
+        { "amount": 1, "unit": "cup", "item": "lemonade", "note": "from above" },
+        { "amount": 2, "unit": "cups", "item": "vanilla ice cream" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Dissolve the sugar", "text": "Stir the sugar into 1 cup of warm water until completely dissolved, about 1 minute." },
+    { "title": "Juice the lemons", "text": "Squeeze the lemons and strain out the seeds. Pulp is fine if you like it." },
+    { "title": "Mix", "text": "In a large pitcher, stir together the lemon juice, sugar water and remaining 6 cups of cold water. Taste and add more water or sugar if you like." },
+    { "title": "Chill and serve", "text": "Refrigerate until very cold, then serve over ice with lemon slices." },
+    { "title": "Frosted lemonade (optional)", "text": "Blend 1 cup of the lemonade with 2 cups vanilla ice cream until smooth and thick. Pour into glasses and serve right away." }
+  ],
+  "tips": [
+    "Microwave lemons for 10 to 15 seconds for easier juicing.",
+    "Make lemonade ice cubes so it stays strong as the ice melts.",
+    "For a lighter drink, use 3/4 cup sugar.",
+    "A handful of crushed strawberries or mint turns it into a new flavor."
+  ],
+  "substitutions": [
+    { "swap": "Cane sugar", "with": "Honey (dissolve in warm water) or a zero-calorie sweetener for a diet version." },
+    { "swap": "Still water", "with": "Sparkling water, added just before serving." },
+    { "swap": "Lemons", "with": "Half lemons and half limes for limeade-style lemonade." }
+  ],
+  "mistakes": [
+    { "mistake": "Gritty sugar", "fix": "Dissolve it in warm water before mixing." },
+    { "mistake": "Bottled lemon juice", "fix": "Fresh juice is the whole point of this lemonade." },
+    { "mistake": "Watery lemonade", "fix": "Chill it in the fridge instead of relying on lots of ice." }
+  ],
+  "serveWith": ["Copycat Chick-fil-A sauce", "Crispy air fryer wings", "Copycat Chipotle chicken burrito", "Chewy chocolate chip cookies"],
+  "storage": {
+    "fridge": "Refrigerate in a covered pitcher for up to 5 days. Stir before serving.",
+    "freezer": "Freeze in ice cube trays for up to 3 months.",
+    "reheat": "Serve cold."
+  },
+  "equipment": [
+    { "name": "Citrus juicer press", "amazon": "citrus juicer press manual", "why": "Squeezes 8 lemons fast with little effort." },
+    { "name": "Glass pitcher with lid", "amazon": "glass pitcher with lid", "why": "Mixes, chills and serves the full batch." },
+    { "name": "Mason jar glasses", "amazon": "mason jar drinking glasses", "why": "The classic way to serve lemonade." }
+  ],
+  "nutrition": { "calories": 105, "protein": 0, "carbs": 28, "fat": 0, "saturatedFat": 0, "fiber": 0, "sugar": 25, "sodium": 5 },
+  "faqs": [
+    { "q": "What is in Chick-fil-A lemonade?", "a": "The company describes it as made with real lemon juice, cane sugar and water. This copycat uses those three ingredients; exact proportions are our own." },
+    { "q": "How many lemons do I need for 1 cup of juice?", "a": "Usually 6 to 8 medium lemons, depending on how juicy they are." },
+    { "q": "How long does homemade lemonade last?", "a": "Up to 5 days in the fridge in a covered pitcher." },
+    { "q": "How do I make frosted lemonade?", "a": "Blend 1 cup of lemonade with 2 cups of vanilla ice cream until smooth and thick, then serve right away." }
+  ]
+}

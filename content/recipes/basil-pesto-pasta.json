@@ -1,0 +1,102 @@
+{
+  "slug": "basil-pesto-pasta",
+  "title": "Basil Pesto Pasta",
+  "seoTitle": "Basil Pesto Pasta with Homemade Pesto (20 Minutes)",
+  "description": "Bright, fresh homemade basil pesto tossed with pasta and a splash of starchy pasta water for a silky, vibrant sauce. Dinner in about 20 minutes.",
+  "category": "pasta",
+  "extraCategories": ["vegetarian"],
+  "cuisine": "Italian",
+  "course": "Main Course",
+  "keywords": ["pesto pasta", "homemade pesto", "basil pesto", "vegetarian pasta", "20 minute dinner"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "basil-pesto-pasta/hero.webp",
+    "alt": "Twirl of green pesto pasta topped with grated Parmesan on a white plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 4162492",
+    "creditUrl": "https://www.pexels.com/photo/4162492/"
+  },
+  "prepTime": 10,
+  "cookTime": 12,
+  "servings": 6,
+  "difficulty": "Easy",
+  "intro": [
+    "Homemade pesto tastes nothing like the jarred kind. It is bright green, fresh and full of basil, garlic, toasted pine nuts and Parmesan, and it takes about 5 minutes in a food processor.",
+    "Tossing it with hot pasta and a splash of starchy cooking water turns it into a silky sauce that clings to every strand instead of sitting in oily clumps.",
+    "It is one of the fastest, most satisfying vegetarian dinners, and leftover pesto is great on sandwiches, eggs and roasted vegetables."
+  ],
+  "whyYoullLove": [
+    "Ready in about 20 minutes",
+    "Fresh, bright homemade pesto",
+    "Silky sauce, never oily",
+    "Pesto freezes for months"
+  ],
+  "ingredientNotes": [
+    { "title": "Basil", "text": "Use fresh, bright green basil leaves only, no thick stems. About 2 packed cups comes from one large bunch." },
+    { "title": "Pine nuts", "text": "Toasting brings out their nutty flavor. Walnuts or cashews are cheaper and work well." }
+  ],
+  "ingredients": [
+    {
+      "title": "Pesto",
+      "items": [
+        { "amount": 2, "unit": "cups", "item": "fresh basil leaves", "note": "packed" },
+        { "amount": 0.33, "unit": "cup", "item": "pine nuts", "note": "toasted" },
+        { "amount": 2, "item": "garlic cloves" },
+        { "amount": 0.5, "unit": "cup", "item": "grated Parmesan", "note": "plus more for serving" },
+        { "amount": 0.5, "unit": "cup", "item": "extra virgin olive oil" },
+        { "amount": 1, "unit": "tbsp", "item": "lemon juice" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" }
+      ]
+    },
+    {
+      "title": "Pasta",
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "linguine, spaghetti or fusilli" },
+        { "amount": 0.75, "unit": "cup", "item": "reserved pasta water" },
+        { "amount": 1, "unit": "cup", "item": "cherry tomatoes", "note": "halved, optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Toast the pine nuts", "text": "Toast the pine nuts in a dry skillet over medium-low heat for 3 to 4 minutes, stirring constantly, until golden. They burn quickly, so watch closely." },
+    { "title": "Make the pesto", "text": "Pulse the basil, pine nuts and garlic in a food processor until finely chopped. Add the Parmesan, lemon juice and salt. With the motor running, pour in the olive oil and process until smooth but still a little textured." },
+    { "title": "Cook the pasta", "text": "Cook the pasta in well-salted boiling water until al dente. Scoop out 1 cup of the cooking water, then drain." },
+    { "title": "Toss", "text": "Return the pasta to the pot off the heat. Add the pesto and 1/2 cup of the pasta water and toss vigorously until glossy, adding more water if needed. Fold in the tomatoes." },
+    { "title": "Serve", "text": "Serve right away with extra Parmesan and a crack of black pepper." }
+  ],
+  "tips": [
+    "Do not cook pesto over heat; it turns dark and loses its fresh flavor.",
+    "A squeeze of lemon helps keep the pesto bright green.",
+    "Add grilled chicken or shrimp for more protein.",
+    "Press plastic wrap on the surface of leftover pesto to stop browning."
+  ],
+  "substitutions": [
+    { "swap": "Pine nuts", "with": "Walnuts, cashews or almonds." },
+    { "swap": "Parmesan", "with": "Pecorino, or 2 tbsp nutritional yeast for dairy-free." },
+    { "swap": "Basil", "with": "Half basil and half baby spinach or arugula." }
+  ],
+  "mistakes": [
+    { "mistake": "Oily, clumpy pasta", "fix": "Toss with starchy pasta water to emulsify the sauce." },
+    { "mistake": "Burnt pine nuts", "fix": "Toast on low and stir constantly." },
+    { "mistake": "Dark pesto", "fix": "Keep it off the heat and add lemon juice." }
+  ],
+  "serveWith": ["Chicken Caesar salad", "Air fryer salmon", "Garlic butter shrimp spaghetti", "Classic Greek salad"],
+  "storage": {
+    "fridge": "Refrigerate leftover pasta up to 3 days; pesto alone keeps 5 days with plastic wrap on the surface.",
+    "freezer": "Freeze pesto in ice cube trays for up to 6 months.",
+    "reheat": "Reheat pasta gently in a skillet with a splash of water, or enjoy it cold as a pasta salad."
+  },
+  "equipment": [
+    { "name": "Food processor", "amazon": "food processor 8 cup", "why": "Makes smooth pesto in under a minute." },
+    { "name": "Silicone ice cube trays", "amazon": "silicone ice cube trays with lids", "why": "Freezes pesto in handy portions." },
+    { "name": "Pasta pot with strainer insert", "amazon": "pasta pot with strainer insert", "why": "Keeps pasta water for the sauce." }
+  ],
+  "nutrition": { "calories": 560, "protein": 15, "carbs": 60, "fat": 29, "saturatedFat": 5, "fiber": 3, "sugar": 3, "sodium": 380 },
+  "faqs": [
+    { "q": "How do I keep pesto green?", "a": "Use fresh basil, add lemon juice and avoid heating it. Cover stored pesto with plastic wrap or a thin layer of olive oil." },
+    { "q": "Can I make pesto without a food processor?", "a": "Yes. Use a blender, or finely chop everything by hand and stir in the oil for a rustic pesto." },
+    { "q": "How long does homemade pesto last?", "a": "About 5 days in the fridge or up to 6 months in the freezer." },
+    { "q": "Is pesto pasta vegetarian?", "a": "Yes, as written. Some traditional Parmesan uses animal rennet, so choose a vegetarian Parmesan-style cheese if that matters to you." }
+  ]
+}

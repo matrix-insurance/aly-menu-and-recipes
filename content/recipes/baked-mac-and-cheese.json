@@ -1,0 +1,107 @@
+{
+  "slug": "baked-mac-and-cheese",
+  "title": "Baked Mac and Cheese",
+  "seoTitle": "Creamy Baked Mac and Cheese with Crispy Panko Topping",
+  "description": "Ultra-creamy baked mac and cheese made with a sharp cheddar cheese sauce and a golden, crunchy Parmesan panko topping. A classic side or main for any gathering.",
+  "category": "pasta",
+  "extraCategories": ["vegetarian"],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": ["baked mac and cheese", "macaroni and cheese", "homemade mac and cheese", "cheddar mac and cheese", "holiday side"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "baked-mac-and-cheese/hero.webp",
+    "alt": "Plate of macaroni and cheese with a golden breadcrumb topping on a wooden table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 9397238",
+    "creditUrl": "https://www.pexels.com/photo/9397238/"
+  },
+  "prepTime": 20,
+  "cookTime": 25,
+  "servings": 8,
+  "difficulty": "Easy",
+  "intro": [
+    "Good baked mac and cheese should be creamy inside, not dry or grainy, with a crisp golden top. The secret is a smooth cheese sauce made from butter, flour and milk, plus plenty of sharp cheddar for real cheese flavor.",
+    "Undercooking the pasta slightly before baking keeps it from turning mushy, and a buttery Parmesan panko topping adds crunch in every scoop.",
+    "It is a favorite holiday side, a crowd-pleasing potluck dish and a comforting main with a green salad."
+  ],
+  "whyYoullLove": [
+    "Creamy, never dry",
+    "Crunchy golden topping",
+    "Make ahead for holidays",
+    "Feeds a crowd"
+  ],
+  "ingredientNotes": [
+    { "title": "Cheese", "text": "Shred your own from blocks. Pre-shredded cheese is coated in starch that can make the sauce grainy. Sharp cheddar gives the strongest flavor; Monterey Jack or Gruyere adds extra melt." },
+    { "title": "Milk", "text": "Whole milk makes the creamiest sauce. Warm it slightly so it whisks smoothly into the roux." }
+  ],
+  "ingredients": [
+    {
+      "title": "Mac and cheese",
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "elbow macaroni" },
+        { "amount": 4, "unit": "tbsp", "item": "unsalted butter" },
+        { "amount": 0.25, "unit": "cup", "item": "all-purpose flour" },
+        { "amount": 4, "unit": "cups", "item": "whole milk", "note": "warmed" },
+        { "amount": 1, "unit": "tsp", "item": "dry mustard powder" },
+        { "amount": 0.5, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 0.5, "unit": "tsp", "item": "paprika" },
+        { "amount": 1, "unit": "tsp", "item": "salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 3, "unit": "cups", "item": "shredded sharp cheddar", "note": "12 oz" },
+        { "amount": 1, "unit": "cup", "item": "shredded Monterey Jack or Gruyere", "note": "4 oz" }
+      ]
+    },
+    {
+      "title": "Topping",
+      "items": [
+        { "amount": 0.75, "unit": "cup", "item": "panko breadcrumbs" },
+        { "amount": 0.25, "unit": "cup", "item": "grated Parmesan" },
+        { "amount": 2, "unit": "tbsp", "item": "unsalted butter", "note": "melted" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Cook the pasta", "text": "Heat the oven to 375°F (190°C) and grease a 9x13 inch baking dish. Cook the macaroni in well-salted boiling water for 2 minutes less than the package directions. Drain." },
+    { "title": "Make the roux", "text": "In a large pot, melt the butter over medium heat. Whisk in the flour and cook, whisking, for 1 minute without browning." },
+    { "title": "Make the sauce", "text": "Slowly pour in the warm milk, whisking constantly to avoid lumps. Add the mustard powder, garlic powder, paprika, salt and pepper. Simmer gently, whisking often, for 5 to 6 minutes, until thick enough to coat a spoon." },
+    { "title": "Melt the cheese", "text": "Turn off the heat. Stir in the cheddar and Monterey Jack a handful at a time until smooth. Taste and adjust salt." },
+    { "title": "Combine", "text": "Stir the drained pasta into the cheese sauce and pour into the baking dish." },
+    { "title": "Top and bake", "text": "Mix the panko, Parmesan and melted butter and sprinkle over the top. Bake 20 to 25 minutes, until bubbling at the edges and golden on top. Rest 5 minutes before serving." }
+  ],
+  "tips": [
+    "Remove the sauce from the heat before adding cheese so it melts smoothly.",
+    "The sauce should look a little loose before baking; the pasta absorbs some as it bakes.",
+    "Add a pinch of cayenne for a subtle kick.",
+    "For a crispier top, broil for the last 1 to 2 minutes, watching closely."
+  ],
+  "substitutions": [
+    { "swap": "Elbow macaroni", "with": "Cavatappi, shells or penne." },
+    { "swap": "Monterey Jack", "with": "Mozzarella, Colby or more cheddar." },
+    { "swap": "Panko topping", "with": "Crushed buttery crackers." }
+  ],
+  "mistakes": [
+    { "mistake": "Grainy sauce", "fix": "Use block cheese and add it off the heat." },
+    { "mistake": "Dry mac and cheese", "fix": "Undercook the pasta and keep the sauce slightly loose before baking." },
+    { "mistake": "Lumpy sauce", "fix": "Add warm milk slowly while whisking." }
+  ],
+  "serveWith": ["Garlic herb roast beef", "Slow cooker beef pot roast", "Honey roasted carrots", "Classic green bean casserole"],
+  "storage": {
+    "fridge": "Refrigerate covered for up to 4 days.",
+    "freezer": "Freeze baked mac and cheese in portions for up to 2 months. Thaw overnight in the fridge.",
+    "reheat": "Add a splash of milk and reheat covered at 350°F (175°C) for 15 to 20 minutes, or microwave portions, stirring halfway."
+  },
+  "equipment": [
+    { "name": "9x13 inch ceramic baking dish", "amazon": "9x13 ceramic baking dish", "why": "Bakes evenly and goes straight to the table." },
+    { "name": "Box grater", "amazon": "box grater stainless steel", "why": "Shreds block cheese fast for a smooth sauce." },
+    { "name": "Balloon whisk", "amazon": "balloon whisk stainless steel", "why": "Keeps the cheese sauce lump-free." }
+  ],
+  "nutrition": { "calories": 610, "protein": 25, "carbs": 55, "fat": 32, "saturatedFat": 19, "fiber": 2, "sugar": 7, "sodium": 690 },
+  "faqs": [
+    { "q": "How do I keep baked mac and cheese creamy?", "a": "Undercook the pasta, make plenty of sauce and do not overbake. The sauce should look slightly loose when it goes into the oven." },
+    { "q": "What cheese is best for mac and cheese?", "a": "Sharp cheddar for flavor plus a good melting cheese like Monterey Jack, Gruyere or Colby for creaminess." },
+    { "q": "Can I make baked mac and cheese ahead?", "a": "Yes. Assemble it without the topping, cover and refrigerate up to 1 day. Add the topping and bake 30 to 35 minutes, until hot in the center." },
+    { "q": "Why is my cheese sauce grainy?", "a": "The sauce was too hot when the cheese went in, or pre-shredded cheese was used. Take it off the heat and use freshly shredded block cheese." }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "air-fryer-mozzarella-sticks",
+  "title": "Air Fryer Mozzarella Sticks",
+  "seoTitle": "Air Fryer Mozzarella Sticks (Crispy, Gooey, No Leaking)",
+  "description": "Crispy, golden mozzarella sticks with gooey melted centers, made in the air fryer from string cheese. Double coated and frozen first so the cheese never leaks.",
+  "category": "air-fryer",
+  "extraCategories": ["appetizers-snacks", "vegetarian"],
+  "cuisine": "American",
+  "course": "Appetizer",
+  "keywords": ["air fryer mozzarella sticks", "mozzarella sticks", "cheese sticks", "game day snacks", "easy appetizer"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "air-fryer-mozzarella-sticks/hero.webp",
+    "alt": "Golden breaded mozzarella sticks stacked on a white plate with dipping sauce and salad",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5639378",
+    "creditUrl": "https://www.pexels.com/photo/5639378/"
+  },
+  "prepTime": 20,
+  "cookTime": 7,
+  "restTime": 60,
+  "servings": 6,
+  "servingLabel": "servings (4 sticks each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Mozzarella sticks are one of the best party snacks: crunchy outside and stretchy, melty inside. Made in the air fryer, they turn golden with just a light spray of oil.",
+    "The two tricks that stop the cheese from bursting out are a double coating of egg and breadcrumbs, and freezing the sticks for at least an hour before cooking. That way the crust sets before the cheese melts.",
+    "Make a big batch, keep them in the freezer and air fry a few whenever you want a snack."
+  ],
+  "whyYoullLove": [
+    "Crispy and gooey with less oil",
+    "Made from simple string cheese",
+    "Freezer friendly for later",
+    "Perfect for game day"
+  ],
+  "ingredientNotes": [
+    { "title": "String cheese", "text": "Low-moisture mozzarella string cheese holds its shape best. Cut each stick in half for bite-size pieces." },
+    { "title": "Breadcrumbs", "text": "A mix of Italian breadcrumbs and panko gives flavor and crunch." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 12, "item": "mozzarella string cheese sticks", "note": "cut in half" },
+        { "amount": 0.5, "unit": "cup", "item": "all-purpose flour" },
+        { "amount": 2, "item": "large eggs", "note": "beaten" },
+        { "amount": 0.75, "unit": "cup", "item": "Italian-style breadcrumbs" },
+        { "amount": 0.5, "unit": "cup", "item": "panko breadcrumbs" },
+        { "amount": 0.25, "unit": "cup", "item": "grated Parmesan" },
+        { "amount": 1, "unit": "tsp", "item": "garlic powder" },
+        { "item": "olive oil spray" },
+        { "amount": 1, "unit": "cup", "item": "marinara sauce", "note": "warmed, for dipping" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Set up", "text": "Line a small tray with parchment. Put the flour in one shallow dish, the beaten eggs in a second and the breadcrumbs, panko, Parmesan and garlic powder mixed in a third." },
+    { "title": "First coat", "text": "Roll each cheese piece in flour, dip in egg, then roll in the crumbs, pressing them on." },
+    { "title": "Second coat", "text": "Dip each coated stick in the egg again and roll in the crumbs again so there are no bare spots. Place on the tray." },
+    { "title": "Freeze", "text": "Freeze the sticks for at least 1 hour, until solid. Do not skip this step." },
+    { "title": "Air fry", "text": "Preheat the air fryer to 390°F (200°C). Spray the basket and arrange the frozen sticks in a single layer with space between them. Spray generously with oil. Air fry 6 to 7 minutes, until golden. Watch closely after 5 minutes." },
+    { "title": "Serve", "text": "Let them sit 1 minute, then serve hot with warm marinara." }
+  ],
+  "tips": [
+    "Cook straight from frozen; thawed sticks leak.",
+    "If one starts to ooze, take the batch out right away.",
+    "Keep extra frozen sticks in a freezer bag for up to 2 months.",
+    "Spraying the crumbs with oil makes them golden instead of pale."
+  ],
+  "substitutions": [
+    { "swap": "String cheese", "with": "A block of low-moisture mozzarella cut into 3 x 1/2 inch sticks." },
+    { "swap": "Italian breadcrumbs", "with": "Plain breadcrumbs plus 1 tsp Italian seasoning." },
+    { "swap": "Marinara", "with": "Ranch dressing or sweet chili sauce." }
+  ],
+  "mistakes": [
+    { "mistake": "Cheese leaking out", "fix": "Double coat and freeze until solid before cooking." },
+    { "mistake": "Overcooking", "fix": "They go from perfect to burst fast. Check at 5 minutes." },
+    { "mistake": "Crowded basket", "fix": "Leave space so each stick crisps evenly." }
+  ],
+  "serveWith": ["Crispy air fryer wings", "Easy homemade guacamole", "Spinach artichoke dip", "Watermelon agua fresca"],
+  "storage": {
+    "fridge": "Best eaten fresh. Leftovers keep 2 days in the fridge.",
+    "freezer": "Freeze uncooked, breaded sticks in a bag for up to 2 months. Air fry straight from frozen.",
+    "reheat": "Re-crisp in the air fryer at 375°F (190°C) for 2 to 3 minutes."
+  },
+  "equipment": [
+    { "name": "Basket air fryer (5 quart or larger)", "amazon": "5 quart basket air fryer", "why": "Crisps a full batch of sticks at once." },
+    { "name": "Oil sprayer bottle", "amazon": "olive oil sprayer for cooking", "why": "Light, even oil for a golden crust." },
+    { "name": "Breading trays", "amazon": "breading station trays", "why": "Keeps the double-coating process neat." }
+  ],
+  "nutrition": { "calories": 300, "protein": 18, "carbs": 22, "fat": 15, "saturatedFat": 8, "fiber": 1, "sugar": 3, "sodium": 760 },
+  "faqs": [
+    { "q": "Why do mozzarella sticks explode in the air fryer?", "a": "The cheese melts before the crust sets. Double coat the sticks, freeze them until solid and cook them straight from frozen." },
+    { "q": "How long do you air fry mozzarella sticks?", "a": "About 6 to 7 minutes at 390°F (200°C) from frozen. Frozen store-bought sticks usually take 6 to 8 minutes." },
+    { "q": "Do I need to flip them?", "a": "No. Flipping can break them. Spray them well with oil so all sides brown." },
+    { "q": "Can I make them ahead?", "a": "Yes. Bread and freeze them for up to 2 months, then air fry as many as you need from frozen." }
+  ]
+}

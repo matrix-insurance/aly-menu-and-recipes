@@ -1,0 +1,105 @@
+{
+  "slug": "slow-cooker-garlic-parmesan-chicken-pasta",
+  "title": "Slow Cooker Garlic Parmesan Chicken Pasta",
+  "seoTitle": "Slow Cooker Garlic Parmesan Chicken Pasta (Creamy Crockpot Dinner)",
+  "description": "Tender shredded chicken slow cooked with garlic and herbs, then stirred into a creamy Parmesan sauce with pasta and spinach. An easy, family-friendly crockpot dinner.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": ["pasta", "chicken"],
+  "cuisine": "Italian-American",
+  "course": "Main Course",
+  "keywords": ["slow cooker chicken pasta", "crockpot garlic parmesan chicken", "creamy chicken pasta", "easy family dinner", "slow cooker pasta"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "slow-cooker-garlic-parmesan-chicken-pasta/hero.webp",
+    "alt": "Black pan of creamy fettuccine being lifted with tongs, with seasoned chicken on the side",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 10802305",
+    "creditUrl": "https://www.pexels.com/photo/10802305/"
+  },
+  "prepTime": 10,
+  "cookTime": 255,
+  "servings": 6,
+  "difficulty": "Easy",
+  "intro": [
+    "This is a busy-day dinner that tastes like you spent time on it. Chicken breasts cook low and slow with garlic, broth and Italian herbs until they shred with a fork.",
+    "At the end you stir in cream cheese, cream and Parmesan right in the slow cooker to make a rich garlic sauce, then toss it with pasta and a few handfuls of spinach.",
+    "Cooking the pasta on the stove instead of in the slow cooker keeps it from turning mushy, and it only takes 10 minutes while the sauce finishes."
+  ],
+  "whyYoullLove": [
+    "10 minutes of prep",
+    "Creamy garlic Parmesan sauce",
+    "Pasta that is never mushy",
+    "Kid-friendly family dinner"
+  ],
+  "ingredientNotes": [
+    { "title": "Chicken", "text": "Boneless skinless breasts or thighs both work. Thighs stay juicier if you cook on LOW longer." },
+    { "title": "Cream cheese", "text": "Cut it into cubes so it melts quickly into the sauce. Full-fat gives the smoothest texture." }
+  ],
+  "ingredients": [
+    {
+      "title": "Slow cooker chicken",
+      "items": [
+        { "amount": 1.5, "unit": "lb", "item": "boneless skinless chicken breasts" },
+        { "amount": 1, "unit": "cup", "item": "chicken broth" },
+        { "amount": 5, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1.5, "unit": "tsp", "item": "Italian seasoning" },
+        { "amount": 0.75, "unit": "tsp", "item": "salt" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" }
+      ]
+    },
+    {
+      "title": "Creamy sauce and pasta",
+      "items": [
+        { "amount": 4, "unit": "oz", "item": "cream cheese", "note": "cubed, softened" },
+        { "amount": 1, "unit": "cup", "item": "heavy cream" },
+        { "amount": 1, "unit": "cup", "item": "grated Parmesan", "note": "plus more for serving" },
+        { "amount": 12, "unit": "oz", "item": "fettuccine or penne" },
+        { "amount": 3, "unit": "cups", "item": "baby spinach" },
+        { "amount": 2, "unit": "tbsp", "item": "chopped fresh parsley" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Load the slow cooker", "text": "Place the chicken in a 6 quart slow cooker. Add the broth, garlic, Italian seasoning, salt and pepper." },
+    { "title": "Slow cook", "text": "Cover and cook on LOW for 4 hours or HIGH for 2 to 2 1/2 hours, until the chicken reaches 165°F (74°C) and shreds easily." },
+    { "title": "Shred", "text": "Transfer the chicken to a board and shred with two forks. Leave the liquid in the slow cooker." },
+    { "title": "Make the sauce", "text": "Turn the slow cooker to HIGH. Whisk in the cream cheese, heavy cream and Parmesan until smooth. Return the chicken, cover and cook 15 minutes, until hot and slightly thickened." },
+    { "title": "Cook the pasta", "text": "While the sauce heats, cook the pasta on the stove in salted water until al dente. Reserve 1/2 cup of pasta water and drain." },
+    { "title": "Combine and serve", "text": "Stir the pasta and spinach into the slow cooker until the spinach wilts. Add pasta water if the sauce is too thick. Serve with parsley and extra Parmesan." }
+  ],
+  "tips": [
+    "Do not add the cream at the start; long cooking can make dairy separate.",
+    "If your slow cooker is small, combine everything in a large pot instead.",
+    "Add sun-dried tomatoes or roasted red peppers for color.",
+    "Switch the slow cooker to WARM to hold it for up to 1 hour."
+  ],
+  "substitutions": [
+    { "swap": "Heavy cream", "with": "Half-and-half (the sauce will be thinner)." },
+    { "swap": "Spinach", "with": "Steamed broccoli florets." },
+    { "swap": "Fettuccine", "with": "Rotini, bow ties or cheese tortellini." }
+  ],
+  "mistakes": [
+    { "mistake": "Cooking pasta in the slow cooker", "fix": "Cook it on the stove so it stays al dente." },
+    { "mistake": "Overcooked dry chicken", "fix": "Check at the low end of the time range." },
+    { "mistake": "Lumpy sauce", "fix": "Use softened, cubed cream cheese and whisk well." }
+  ],
+  "serveWith": ["Chicken Caesar salad", "Soft dinner rolls", "Garlic bread", "Classic Greek salad"],
+  "storage": {
+    "fridge": "Refrigerate in airtight containers for up to 3 days.",
+    "freezer": "Freeze the shredded chicken in sauce without pasta for up to 2 months.",
+    "reheat": "Reheat in a skillet over low heat with a splash of milk or broth, stirring until creamy."
+  },
+  "equipment": [
+    { "name": "6 quart programmable slow cooker", "amazon": "6 quart programmable slow cooker", "why": "Cooks the chicken and holds dinner on warm." },
+    { "name": "Meat shredder claws", "amazon": "meat shredder claws", "why": "Shreds chicken in seconds." },
+    { "name": "Pasta pot with strainer insert", "amazon": "pasta pot with strainer insert", "why": "Keeps pasta water for loosening the sauce." }
+  ],
+  "nutrition": { "calories": 640, "protein": 42, "carbs": 45, "fat": 31, "saturatedFat": 18, "fiber": 2, "sugar": 3, "sodium": 690 },
+  "faqs": [
+    { "q": "Can I cook the pasta in the slow cooker?", "a": "You can, but it often turns mushy and absorbs too much sauce. Cooking it on the stove takes 10 minutes and gives a better texture." },
+    { "q": "Can I use frozen chicken?", "a": "The USDA advises thawing chicken before slow cooking so it does not stay in the unsafe temperature range too long. Thaw it in the fridge first." },
+    { "q": "How long does chicken take in a slow cooker?", "a": "Boneless breasts take about 4 hours on LOW or 2 to 2 1/2 hours on HIGH to reach 165°F (74°C)." },
+    { "q": "Can I make it lighter?", "a": "Use half-and-half instead of cream and light cream cheese. The sauce will be thinner but still creamy." }
+  ]
+}

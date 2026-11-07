@@ -1,0 +1,100 @@
+{
+  "slug": "fudgy-brownies",
+  "title": "Fudgy Brownies",
+  "seoTitle": "Fudgy Brownies from Scratch (Crackly Top, Rich and Chewy)",
+  "description": "Rich, dense, ultra-fudgy brownies with a shiny crackly top, made from scratch with real melted chocolate and cocoa. One bowl and an 8x8 pan.",
+  "category": "desserts",
+  "extraCategories": ["baking-bread"],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": ["fudgy brownies", "brownies from scratch", "homemade brownies", "chocolate brownies", "crackly top brownies"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "fudgy-brownies/hero.webp",
+    "alt": "Stack of three thick chocolate brownies against a warm orange background",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 30924034",
+    "creditUrl": "https://www.pexels.com/photo/30924034/",
+    "focusY": 0.6
+  },
+  "prepTime": 15,
+  "cookTime": 28,
+  "restTime": 90,
+  "servings": 16,
+  "servingLabel": "brownies",
+  "difficulty": "Easy",
+  "intro": [
+    "These are the brownies for people who like them dense and fudgy rather than cakey. Melted chocolate and butter give them a rich, truffle-like middle, and cocoa powder adds deep chocolate flavor.",
+    "Whisking the eggs and sugar well is what creates the shiny, paper-thin crackly top. Very little flour keeps them soft and chewy.",
+    "The hardest part is waiting for them to cool, which is what lets the centers set into clean, fudgy squares."
+  ],
+  "whyYoullLove": [
+    "Dense, fudgy centers",
+    "Shiny crackly top",
+    "One bowl, no mixer",
+    "Better than a box mix"
+  ],
+  "ingredientNotes": [
+    { "title": "Chocolate", "text": "Use a good bittersweet or semisweet baking bar (60 to 70% cacao), chopped. Chips contain stabilizers and do not melt as smoothly." },
+    { "title": "Cocoa powder", "text": "Natural or Dutch-process both work. Dutch-process gives darker, smoother brownies." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 0.5, "unit": "cup", "item": "unsalted butter", "note": "113 g" },
+        { "amount": 6, "unit": "oz", "item": "bittersweet chocolate", "note": "chopped (170 g)" },
+        { "amount": 1, "unit": "cup", "item": "granulated sugar", "note": "200 g" },
+        { "amount": 0.25, "unit": "cup", "item": "packed brown sugar" },
+        { "amount": 3, "item": "large eggs", "note": "room temperature" },
+        { "amount": 2, "unit": "tsp", "item": "vanilla extract" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 0.75, "unit": "cup", "item": "all-purpose flour", "note": "90 g" },
+        { "amount": 0.25, "unit": "cup", "item": "unsweetened cocoa powder", "note": "21 g" },
+        { "amount": 0.5, "unit": "cup", "item": "chocolate chips", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Prep", "text": "Heat the oven to 350°F (175°C). Line an 8x8 inch metal pan with parchment, leaving an overhang on two sides." },
+    { "title": "Melt", "text": "Melt the butter and chopped chocolate together in a heatproof bowl in the microwave in 30 second bursts, stirring between each, until smooth. Cool 5 minutes." },
+    { "title": "Whisk in the sugar and eggs", "text": "Whisk the granulated and brown sugar into the chocolate. Add the eggs one at a time, whisking well after each, then whisk hard for 1 minute until glossy and slightly thickened. Whisk in the vanilla and salt." },
+    { "title": "Add the dry ingredients", "text": "Sift the flour and cocoa over the bowl and fold gently with a spatula just until no streaks remain. Fold in the chocolate chips." },
+    { "title": "Bake", "text": "Spread the batter in the pan and bake 25 to 30 minutes, until the top is shiny and set and a toothpick in the center comes out with moist crumbs, not wet batter." },
+    { "title": "Cool and cut", "text": "Cool completely in the pan, about 1 1/2 hours, then lift out with the parchment and cut into 16 squares with a sharp knife wiped clean between cuts." }
+  ],
+  "tips": [
+    "Vigorous whisking after adding eggs creates the crackly top.",
+    "Metal pans bake brownies more evenly than glass. If using glass, lower the oven to 325°F and add a few minutes.",
+    "For extra-clean cuts, chill the cooled brownies for 30 minutes.",
+    "A sprinkle of flaky salt on top before baking balances the sweetness."
+  ],
+  "substitutions": [
+    { "swap": "Bittersweet chocolate", "with": "Semisweet chocolate for a sweeter brownie." },
+    { "swap": "Chocolate chips", "with": "Chopped walnuts, pecans or white chocolate chips." },
+    { "swap": "All-purpose flour", "with": "A 1:1 gluten-free flour blend." }
+  ],
+  "mistakes": [
+    { "mistake": "Overbaking", "fix": "Pull them when a toothpick shows moist crumbs; they firm up as they cool." },
+    { "mistake": "Cakey brownies", "fix": "Fold the flour in gently and do not overmix." },
+    { "mistake": "Cutting warm", "fix": "Let them cool completely for clean, fudgy squares." }
+  ],
+  "serveWith": ["Vanilla ice cream", "Rich homemade hot chocolate", "Cold milk", "Copycat iced brown sugar shaken espresso"],
+  "storage": {
+    "fridge": "Keep in an airtight container at room temperature for up to 4 days, or refrigerate up to 1 week for an even fudgier texture.",
+    "freezer": "Freeze individually wrapped brownies for up to 3 months.",
+    "reheat": "Microwave a brownie for 10 to 15 seconds for a warm, gooey treat."
+  },
+  "equipment": [
+    { "name": "8x8 inch metal baking pan", "amazon": "8x8 metal baking pan", "why": "Bakes brownies evenly with crisp edges." },
+    { "name": "Parchment paper sheets", "amazon": "parchment paper sheets precut", "why": "Lifts brownies out cleanly for neat squares." },
+    { "name": "Silicone spatula", "amazon": "silicone spatula set", "why": "Folds batter gently without overmixing." }
+  ],
+  "nutrition": { "calories": 210, "protein": 3, "carbs": 26, "fat": 11, "saturatedFat": 7, "fiber": 1, "sugar": 20, "sodium": 85 },
+  "faqs": [
+    { "q": "What makes brownies fudgy instead of cakey?", "a": "A higher ratio of fat and chocolate to flour, gentle mixing and slight underbaking. Cakey brownies use more flour and leavening." },
+    { "q": "How do I get a crackly top on brownies?", "a": "Dissolve the sugar well in the warm chocolate and whisk the eggs in vigorously until glossy. This forms a thin meringue-like layer on top." },
+    { "q": "How do I know when brownies are done?", "a": "The top looks set and shiny, the edges pull slightly from the pan, and a toothpick in the center comes out with moist crumbs." },
+    { "q": "Can I double the recipe?", "a": "Yes. Bake it in a 9x13 inch pan for about 30 to 35 minutes." }
+  ]
+}

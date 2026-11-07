@@ -1,0 +1,106 @@
+{
+  "slug": "tuna-green-bean-salad",
+  "title": "Tuna Salad with Green Beans and Eggs",
+  "seoTitle": "Tuna Salad with Green Beans, Eggs and Lemon Dressing (High Protein)",
+  "description": "A hearty, high-protein tuna salad with tender-crisp green beans, jammy boiled eggs, chickpeas and tomatoes in a bright lemon olive oil dressing. No mayo.",
+  "category": "salads",
+  "extraCategories": ["seafood"],
+  "cuisine": "Mediterranean",
+  "course": "Main Course",
+  "keywords": ["tuna salad", "tuna green bean salad", "nicoise style salad", "high protein salad", "no mayo tuna salad"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "tuna-green-bean-salad/hero.webp",
+    "alt": "Bowl of tuna salad with halved boiled eggs, green beans and chickpeas",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6544221",
+    "creditUrl": "https://www.pexels.com/photo/6544221/",
+    "focusY": 0.5
+  },
+  "prepTime": 15,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Easy",
+  "intro": [
+    "This is not the creamy tuna salad you put in a sandwich. It is a filling main dish salad inspired by the French Nicoise, with flaky tuna, green beans, boiled eggs and chickpeas over greens.",
+    "A lemon and olive oil dressing keeps it light and bright, and good quality tuna packed in olive oil makes it taste special with almost no cooking.",
+    "It is packed with protein and fiber, keeps well for lunches and comes together in about 30 minutes."
+  ],
+  "whyYoullLove": [
+    "High protein, no mayo",
+    "Uses pantry tuna and chickpeas",
+    "Great for meal prep lunches",
+    "Ready in 30 minutes"
+  ],
+  "ingredientNotes": [
+    { "title": "Tuna", "text": "Tuna packed in olive oil is richer and more tender than water-packed. Drain it and break it into chunks." },
+    { "title": "Eggs", "text": "Boil 9 minutes for jammy yolks or 11 minutes for fully set yolks." },
+    { "title": "Mustard", "text": "Pick a wine-free Dijon-style mustard or use yellow mustard." }
+  ],
+  "ingredients": [
+    {
+      "title": "Salad",
+      "items": [
+        { "amount": 4, "item": "large eggs" },
+        { "amount": 8, "unit": "oz", "item": "green beans", "note": "trimmed" },
+        { "amount": 2, "unit": "can", "item": "tuna in olive oil", "note": "5 oz each, drained" },
+        { "amount": 1, "unit": "can", "item": "chickpeas", "note": "15 oz, drained and rinsed" },
+        { "amount": 4, "unit": "cups", "item": "baby spinach or mixed greens" },
+        { "amount": 1, "unit": "cup", "item": "cherry tomatoes", "note": "halved" },
+        { "amount": 0.25, "item": "red onion", "note": "thinly sliced" }
+      ]
+    },
+    {
+      "title": "Lemon dressing",
+      "items": [
+        { "amount": 0.25, "unit": "cup", "item": "extra virgin olive oil" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh lemon juice" },
+        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "wine-free" },
+        { "amount": 1, "item": "small garlic clove", "note": "grated" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Boil the eggs", "text": "Lower the eggs into a pot of boiling water and cook 9 to 11 minutes. Move them to a bowl of ice water for 5 minutes, then peel and halve." },
+    { "title": "Cook the green beans", "text": "In the same boiling water, cook the green beans 3 to 4 minutes, until bright green and tender-crisp. Drain and plunge into ice water, then drain well." },
+    { "title": "Make the dressing", "text": "Shake or whisk the olive oil, lemon juice, mustard, garlic, salt and pepper together." },
+    { "title": "Assemble", "text": "Arrange the greens in a large shallow bowl. Add the green beans, chickpeas, tomatoes, red onion and tuna. Top with the eggs, drizzle with dressing and season the eggs with a pinch of salt and pepper." }
+  ],
+  "tips": [
+    "Ice water keeps the green beans bright and crunchy.",
+    "Toss the chickpeas with a spoonful of dressing first so they soak up flavor.",
+    "Add boiled baby potatoes for a more classic Nicoise-style salad.",
+    "Pack eggs and dressing separately for lunches."
+  ],
+  "substitutions": [
+    { "swap": "Canned tuna", "with": "Seared fresh tuna, canned salmon or flaked air fryer salmon." },
+    { "swap": "Chickpeas", "with": "White beans or boiled potatoes." },
+    { "swap": "Spinach", "with": "Romaine or arugula." }
+  ],
+  "mistakes": [
+    { "mistake": "Overcooked green beans", "fix": "Cook just 3 to 4 minutes and cool in ice water." },
+    { "mistake": "Green ring around yolks", "fix": "Do not boil eggs longer than 11 minutes and chill them right away." },
+    { "mistake": "Soggy greens", "fix": "Dress just before serving." }
+  ],
+  "serveWith": ["Soft dinner rolls", "Crusty bread", "Creamy butternut squash soup", "Mango lassi"],
+  "storage": {
+    "fridge": "Keep components separate for up to 3 days; peeled eggs keep 3 days.",
+    "freezer": "Not recommended.",
+    "reheat": "Serve cold."
+  },
+  "equipment": [
+    { "name": "Egg timer or kitchen timer", "amazon": "digital kitchen timer", "why": "Gets eggs exactly right every time." },
+    { "name": "Salad dressing shaker", "amazon": "salad dressing shaker bottle", "why": "Mixes and stores dressing in one jar." },
+    { "name": "Glass meal prep containers", "amazon": "glass meal prep containers with lids", "why": "Keeps lunch components fresh." }
+  ],
+  "nutrition": { "calories": 460, "protein": 32, "carbs": 22, "fat": 27, "saturatedFat": 5, "fiber": 7, "sugar": 4, "sodium": 620 },
+  "faqs": [
+    { "q": "Is this the same as a Nicoise salad?", "a": "It is inspired by it. A classic Nicoise also includes potatoes and olives, which you can add." },
+    { "q": "What tuna is best for salad?", "a": "Solid tuna packed in olive oil has the best texture and flavor. Water-packed tuna works if you add a little extra dressing." },
+    { "q": "Can I make it ahead?", "a": "Yes. Cook the eggs and green beans and make the dressing up to 3 days ahead; assemble when ready to eat." },
+    { "q": "Is canned tuna safe to eat often?", "a": "The FDA lists canned light tuna among its best choices for lower mercury; albacore has more mercury, so the FDA suggests eating it less often." }
+  ]
+}
