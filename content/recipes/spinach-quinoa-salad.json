@@ -1,0 +1,105 @@
+{
+  "slug": "spinach-quinoa-salad",
+  "title": "Spinach Quinoa Salad with Feta",
+  "seoTitle": "Spinach Quinoa Salad with Feta and Lemon Honey Dressing",
+  "description": "A hearty spinach quinoa salad with cucumber, feta, cranberries and toasted seeds in a lemon honey dressing. Filling enough for lunch and great for meal prep.",
+  "category": "salads",
+  "extraCategories": ["vegetarian"],
+  "cuisine": "American",
+  "course": "Salad",
+  "keywords": ["quinoa salad", "spinach salad", "feta salad", "healthy lunch", "meal prep salad"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "spinach-quinoa-salad/hero.webp",
+    "alt": "White bowl of spinach salad with quinoa, cubes of feta and seeds",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 396132",
+    "creditUrl": "https://www.pexels.com/photo/396132/"
+  },
+  "prepTime": 15,
+  "cookTime": 15,
+  "servings": 6,
+  "difficulty": "Easy",
+  "intro": [
+    "This spinach quinoa salad is the kind of lunch that keeps you full all afternoon. Fluffy quinoa adds protein and fiber, baby spinach and cucumber keep it fresh, and feta and toasted seeds add salty crunch.",
+    "A simple lemon honey dressing ties it together. It is bright enough to wake up the quinoa, with just enough sweetness to balance the feta and a handful of dried cranberries.",
+    "Cook the quinoa once and you have lunches ready for several days."
+  ],
+  "whyYoullLove": [
+    "Filling and full of protein",
+    "Fresh, crunchy and salty",
+    "Meal prep friendly",
+    "Ready in 30 minutes"
+  ],
+  "ingredientNotes": [
+    { "title": "Quinoa", "text": "Rinse it in a fine mesh strainer before cooking to remove the natural coating that can taste bitter. 1 cup dry makes about 3 cups cooked." },
+    { "title": "Mustard", "text": "Many Dijon mustards are made with white wine, so pick a wine-free brand, or use plain yellow mustard." }
+  ],
+  "ingredients": [
+    {
+      "title": "Salad",
+      "items": [
+        { "amount": 1, "unit": "cup", "item": "dry quinoa", "note": "rinsed" },
+        { "amount": 2, "unit": "cups", "item": "water or vegetable broth" },
+        { "amount": 5, "unit": "cups", "item": "baby spinach" },
+        { "amount": 1, "item": "English cucumber", "note": "diced" },
+        { "amount": 0.33, "unit": "cup", "item": "red onion", "note": "finely diced" },
+        { "amount": 0.75, "unit": "cup", "item": "feta", "note": "cubed or crumbled" },
+        { "amount": 0.33, "unit": "cup", "item": "dried cranberries" },
+        { "amount": 0.33, "unit": "cup", "item": "pumpkin or sunflower seeds", "note": "toasted" }
+      ]
+    },
+    {
+      "title": "Lemon honey dressing",
+      "items": [
+        { "amount": 0.25, "unit": "cup", "item": "extra virgin olive oil" },
+        { "amount": 3, "unit": "tbsp", "item": "fresh lemon juice" },
+        { "amount": 1, "unit": "tbsp", "item": "honey" },
+        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "wine-free" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Cook the quinoa", "text": "Bring the quinoa and water to a boil, cover, lower the heat and simmer 15 minutes, until the water is absorbed. Rest 5 minutes covered, then fluff with a fork and spread on a plate to cool." },
+    { "title": "Toast the seeds", "text": "Toast the seeds in a dry skillet over medium heat for 3 to 4 minutes, stirring, until fragrant and lightly golden." },
+    { "title": "Make the dressing", "text": "Whisk the olive oil, lemon juice, honey, mustard, salt and pepper together." },
+    { "title": "Assemble", "text": "In a large bowl, combine the cooled quinoa, spinach, cucumber and red onion. Toss with the dressing, then top with the feta, cranberries and toasted seeds." }
+  ],
+  "tips": [
+    "Cool the quinoa before mixing so it does not wilt the spinach.",
+    "For meal prep, keep the dressing and spinach separate until serving.",
+    "Add grilled chicken or chickpeas to make it a complete meal.",
+    "Taste the dressing on a spinach leaf and adjust the lemon and honey to your liking."
+  ],
+  "substitutions": [
+    { "swap": "Quinoa", "with": "Farro, couscous or brown rice." },
+    { "swap": "Feta", "with": "Goat cheese, or diced avocado for dairy-free." },
+    { "swap": "Dried cranberries", "with": "Raisins, chopped dried apricots or fresh pomegranate seeds." }
+  ],
+  "mistakes": [
+    { "mistake": "Bitter quinoa", "fix": "Rinse it well before cooking." },
+    { "mistake": "Mushy quinoa", "fix": "Use exactly 2 parts liquid to 1 part quinoa and let it rest off the heat." },
+    { "mistake": "Wilted salad", "fix": "Dress it just before serving." }
+  ],
+  "serveWith": ["Air fryer salmon", "Garlic butter baked chicken thighs", "Creamy butternut squash soup", "Black bean burgers"],
+  "storage": {
+    "fridge": "Store the quinoa mixture and dressing separately for up to 4 days. Add the spinach and seeds when serving.",
+    "freezer": "Cooked quinoa freezes well for up to 2 months; the assembled salad does not.",
+    "reheat": "Serve cold or at room temperature."
+  },
+  "equipment": [
+    { "name": "Fine mesh strainer", "amazon": "fine mesh strainer", "why": "Rinses quinoa without losing any grains." },
+    { "name": "Glass meal prep containers", "amazon": "glass meal prep containers with lids", "why": "Keeps salad portions fresh for lunches." },
+    { "name": "Citrus juicer", "amazon": "handheld citrus juicer", "why": "Fresh lemon juice in seconds, no seeds." }
+  ],
+  "nutrition": { "calories": 290, "protein": 9, "carbs": 30, "fat": 16, "saturatedFat": 4, "fiber": 4, "sugar": 9, "sodium": 380 },
+  "faqs": [
+    { "q": "Do I need to rinse quinoa?", "a": "Yes, unless the package says it is pre-rinsed. Rinsing removes saponin, a natural coating that tastes bitter and soapy." },
+    { "q": "How long does quinoa salad last?", "a": "Up to 4 days in the fridge when the spinach and dressing are stored separately." },
+    { "q": "Is quinoa salad healthy?", "a": "Quinoa provides protein and fiber, and spinach adds vitamins and minerals. The feta and dressing add fat, so watch portion sizes if you are counting calories." },
+    { "q": "Can I serve it warm?", "a": "Yes. Toss warm quinoa with the dressing and spinach; the spinach will wilt slightly, which is also delicious." }
+  ]
+}

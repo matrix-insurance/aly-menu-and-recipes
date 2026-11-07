@@ -1,0 +1,131 @@
+{
+  "slug": "copycat-chipotle-chicken-burrito",
+  "title": "Copycat Chipotle Chicken Burrito",
+  "seoTitle": "Copycat Chipotle Chicken Burrito (Chicken, Cilantro Lime Rice and Corn Salsa)",
+  "description": "A homemade take on the burrito chain favorite: smoky chipotle chicken, cilantro lime rice, black beans, corn salsa and cheese wrapped in a big flour tortilla.",
+  "category": "copycat-recipes",
+  "extraCategories": ["chicken"],
+  "cuisine": "Mexican-American",
+  "course": "Main Course",
+  "keywords": ["copycat chipotle", "chipotle chicken burrito", "cilantro lime rice", "corn salsa", "homemade burrito"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "copycat-chipotle-chicken-burrito/hero.webp",
+    "alt": "Burritos cut in half showing rice, beans and corn filling on a dark plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 27590340",
+    "creditUrl": "https://www.pexels.com/photo/27590340/"
+  },
+  "prepTime": 30,
+  "cookTime": 30,
+  "restTime": 30,
+  "servings": 6,
+  "servingLabel": "burritos",
+  "difficulty": "Medium",
+  "intro": [
+    "A big burrito from a fast-casual chain is easy to recreate at home, and you can make six for about the price of two. The heart of it is the chicken, marinated in chipotle peppers in adobo with garlic, cumin and oregano, then seared until charred at the edges.",
+    "Add cilantro lime rice, black beans, a quick fresh corn salsa and cheese, then roll it all up tight. Each part takes only a few minutes, and the leftovers make great burrito bowls.",
+    "Note: this is our own homemade copycat version, not the official recipe, and this site is not affiliated with or endorsed by Chipotle Mexican Grill."
+  ],
+  "whyYoullLove": [
+    "Smoky, juicy chipotle chicken",
+    "Feeds 6 for less than takeout",
+    "Freezer friendly for quick lunches",
+    "Works as burrito bowls too"
+  ],
+  "ingredientNotes": [
+    { "title": "Chipotle peppers in adobo", "text": "Sold in small cans in the Mexican aisle. They are smoky and spicy; use 1 pepper for mild and 3 for hot. Freeze the leftovers flat in a bag." },
+    { "title": "Chicken thighs", "text": "Boneless thighs stay juicy over high heat. Breasts work too; pound them to an even thickness." },
+    { "title": "Tortillas", "text": "Use large 12-inch burrito-size flour tortillas, warmed so they fold without cracking." }
+  ],
+  "ingredients": [
+    {
+      "title": "Chipotle chicken",
+      "items": [
+        { "amount": 1.5, "unit": "lb", "item": "boneless skinless chicken thighs" },
+        { "amount": 2, "item": "chipotle peppers in adobo", "note": "plus 1 tbsp adobo sauce" },
+        { "amount": 2, "unit": "tbsp", "item": "vegetable oil" },
+        { "amount": 3, "item": "garlic cloves" },
+        { "amount": 1, "unit": "tsp", "item": "ground cumin" },
+        { "amount": 1, "unit": "tsp", "item": "dried oregano" },
+        { "amount": 1, "unit": "tsp", "item": "salt" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" }
+      ]
+    },
+    {
+      "title": "Cilantro lime rice",
+      "items": [
+        { "amount": 1, "unit": "cup", "item": "long-grain white rice", "note": "rinsed" },
+        { "amount": 1.75, "unit": "cups", "item": "water" },
+        { "amount": 1, "item": "bay leaf" },
+        { "amount": 0.75, "unit": "tsp", "item": "salt" },
+        { "amount": 2, "unit": "tbsp", "item": "lime juice" },
+        { "amount": 0.25, "unit": "cup", "item": "chopped fresh cilantro" }
+      ]
+    },
+    {
+      "title": "Corn salsa",
+      "items": [
+        { "amount": 1.5, "unit": "cups", "item": "corn kernels", "note": "thawed frozen or drained canned" },
+        { "amount": 0.25, "unit": "cup", "item": "red onion", "note": "finely diced" },
+        { "amount": 1, "item": "jalapeño", "note": "seeded and minced" },
+        { "amount": 2, "unit": "tbsp", "item": "chopped fresh cilantro" },
+        { "amount": 1, "unit": "tbsp", "item": "lime juice" },
+        { "amount": 0.25, "unit": "tsp", "item": "salt" }
+      ]
+    },
+    {
+      "title": "To assemble",
+      "items": [
+        { "amount": 6, "item": "large flour tortillas", "note": "12 inch" },
+        { "amount": 1, "unit": "can", "item": "black beans", "note": "15 oz, drained, rinsed and warmed" },
+        { "amount": 1.5, "unit": "cups", "item": "shredded Monterey Jack cheese" },
+        { "amount": 1.5, "unit": "cups", "item": "shredded romaine lettuce" },
+        { "amount": 0.5, "unit": "cup", "item": "sour cream", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Marinate the chicken", "text": "Blend or finely chop the chipotle peppers, adobo sauce, oil, garlic, cumin, oregano, salt and pepper into a paste. Rub it over the chicken and refrigerate at least 30 minutes or up to 24 hours." },
+    { "title": "Cook the rice", "text": "Bring the rice, water, bay leaf and salt to a boil. Cover, lower the heat and simmer 15 minutes. Turn off the heat and rest 10 minutes covered. Remove the bay leaf and fluff with the lime juice and cilantro." },
+    { "title": "Make the corn salsa", "text": "Stir the corn, red onion, jalapeño, cilantro, lime juice and salt together in a bowl." },
+    { "title": "Cook the chicken", "text": "Heat a large cast iron skillet or grill pan over medium-high heat. Cook the chicken 5 to 6 minutes per side, until charred in spots and 165°F (74°C) inside. Rest 5 minutes, then chop into bite-size pieces." },
+    { "title": "Warm the tortillas", "text": "Warm each tortilla in a dry skillet for 15 to 20 seconds per side, or wrap the stack in a damp towel and microwave for 30 to 45 seconds." },
+    { "title": "Assemble and roll", "text": "Down the center of each tortilla, layer rice, beans, chicken, corn salsa, cheese, lettuce and sour cream, leaving 2 inches clear at the sides. Fold the sides in, then roll up tightly from the bottom. Toast seam side down in the skillet for 1 minute to seal." }
+  ],
+  "tips": [
+    "Do not overfill. About 1 1/2 cups of filling is the limit for a 12-inch tortilla.",
+    "Wrap each burrito in foil to keep it warm and together for packing.",
+    "For burrito bowls, skip the tortilla and layer everything over the rice.",
+    "Leftover chipotle chicken is great in quesadillas and salads."
+  ],
+  "substitutions": [
+    { "swap": "Chicken thighs", "with": "Chicken breasts or thinly sliced flank steak." },
+    { "swap": "Monterey Jack", "with": "Cheddar or a Mexican cheese blend." },
+    { "swap": "Black beans", "with": "Pinto beans." }
+  ],
+  "mistakes": [
+    { "mistake": "Burritos tearing", "fix": "Always warm the tortillas so they bend without cracking." },
+    { "mistake": "Soggy burritos", "fix": "Drain the beans and salsa well before assembling." },
+    { "mistake": "Bland rice", "fix": "Salt the cooking water and add the lime and cilantro while the rice is warm." }
+  ],
+  "serveWith": ["Easy homemade guacamole", "Tortilla chips", "Ground beef tacos", "Watermelon agua fresca"],
+  "storage": {
+    "fridge": "Keep the fillings in separate containers for up to 4 days, or refrigerate wrapped burritos for up to 3 days.",
+    "freezer": "Wrap burritos (without lettuce and sour cream) in foil and freeze in a bag for up to 3 months.",
+    "reheat": "Unwrap a frozen burrito, wrap it in a damp paper towel and microwave 2 to 3 minutes, turning once, then crisp in a skillet if you like."
+  },
+  "equipment": [
+    { "name": "Cast iron skillet", "amazon": "cast iron skillet 12 inch", "why": "Gives the chicken a charred, grill-style crust." },
+    { "name": "Rice cooker", "amazon": "rice cooker small", "why": "Makes fluffy rice while you cook everything else." },
+    { "name": "Tortilla warmer", "amazon": "tortilla warmer", "why": "Keeps tortillas soft and warm for rolling." }
+  ],
+  "nutrition": { "calories": 720, "protein": 42, "carbs": 78, "fat": 26, "saturatedFat": 10, "fiber": 9, "sugar": 4, "sodium": 1180 },
+  "faqs": [
+    { "q": "What is in a Chipotle chicken burrito?", "a": "A typical order is chicken, rice, beans, salsa, cheese, lettuce and sour cream in a large flour tortilla. This copycat uses the same building blocks. The restaurant's exact recipes are not public." },
+    { "q": "How do I roll a burrito so it does not fall apart?", "a": "Use a warm tortilla, keep the filling in the center, fold in both sides, then roll tightly away from you while tucking the filling in. Sear it seam side down to seal." },
+    { "q": "Is chipotle chicken spicy?", "a": "It has a medium, smoky heat. Use 1 chipotle pepper and skip the jalapeño for a milder version." },
+    { "q": "Can I freeze burritos?", "a": "Yes. Leave out the lettuce and sour cream, wrap each in foil and freeze for up to 3 months." }
+  ]
+}

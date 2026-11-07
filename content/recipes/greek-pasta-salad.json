@@ -1,0 +1,108 @@
+{
+  "slug": "greek-pasta-salad",
+  "title": "Greek Pasta Salad",
+  "seoTitle": "Greek Pasta Salad with Lemon Oregano Dressing (Easy Make Ahead)",
+  "description": "A bright, crunchy Greek pasta salad with cucumber, bell pepper, tomatoes, olives, spinach and feta in a zesty lemon oregano dressing. Great for potlucks and meal prep.",
+  "category": "salads",
+  "extraCategories": ["pasta", "vegetarian"],
+  "cuisine": "Greek-American",
+  "course": "Side Dish",
+  "keywords": ["greek pasta salad", "pasta salad", "potluck salad", "make ahead salad", "vegetarian pasta salad"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "greek-pasta-salad/hero.webp",
+    "alt": "Bowl of rotini pasta salad with red pepper, spinach, cucumber and feta being tossed with a fork",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 8385550",
+    "creditUrl": "https://www.pexels.com/photo/8385550/",
+    "focusY": 0.5
+  },
+  "prepTime": 20,
+  "cookTime": 10,
+  "servings": 8,
+  "servingLabel": "servings (about 1 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Greek pasta salad takes everything good about a classic Greek salad, the crisp cucumber, sweet peppers, salty olives and creamy feta, and tosses it with tender pasta so it becomes filling enough for lunch.",
+    "The dressing is simple: olive oil, fresh lemon juice, garlic and dried oregano. It soaks into the warm pasta and keeps the salad bright for days, so it is ideal for meal prep and potlucks.",
+    "It tastes even better after an hour in the fridge, and there is no mayonnaise, so it holds up well at picnics."
+  ],
+  "whyYoullLove": [
+    "Fresh, crunchy and colorful",
+    "No mayo, so it travels well",
+    "Better after resting in the fridge",
+    "Lasts 4 days for easy lunches"
+  ],
+  "ingredientNotes": [
+    { "title": "Pasta", "text": "Short shapes with ridges, like rotini, fusilli or penne, hold the dressing best." },
+    { "title": "Feta", "text": "Buy a block in brine and crumble it yourself. It is creamier and tangier than pre-crumbled feta." }
+  ],
+  "ingredients": [
+    {
+      "title": "Salad",
+      "items": [
+        { "amount": 12, "unit": "oz", "item": "rotini or fusilli pasta" },
+        { "amount": 1, "item": "English cucumber", "note": "diced" },
+        { "amount": 1, "item": "red bell pepper", "note": "diced" },
+        { "amount": 1, "unit": "cup", "item": "cherry tomatoes", "note": "halved" },
+        { "amount": 0.5, "item": "small red onion", "note": "thinly sliced" },
+        { "amount": 0.5, "unit": "cup", "item": "pitted Kalamata olives", "note": "halved" },
+        { "amount": 2, "unit": "cups", "item": "baby spinach", "note": "roughly chopped" },
+        { "amount": 0.75, "unit": "cup", "item": "crumbled feta" }
+      ]
+    },
+    {
+      "title": "Lemon oregano dressing",
+      "items": [
+        { "amount": 0.33, "unit": "cup", "item": "extra virgin olive oil" },
+        { "amount": 0.25, "unit": "cup", "item": "fresh lemon juice", "note": "about 2 lemons" },
+        { "amount": 1, "item": "garlic clove", "note": "finely grated" },
+        { "amount": 1.5, "unit": "tsp", "item": "dried oregano" },
+        { "amount": 1, "unit": "tsp", "item": "honey" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Cook the pasta", "text": "Cook the pasta in well-salted boiling water until just al dente, following the package time. Drain and rinse briefly under cold water to stop the cooking, then shake off as much water as you can." },
+    { "title": "Make the dressing", "text": "In a jar or bowl, shake or whisk the olive oil, lemon juice, garlic, oregano, honey, salt and pepper until combined." },
+    { "title": "Toss", "text": "In a large bowl, toss the pasta with about two thirds of the dressing. Add the cucumber, bell pepper, tomatoes, red onion, olives and spinach and toss again." },
+    { "title": "Finish", "text": "Fold in the feta. Chill at least 30 minutes. Just before serving, toss with the remaining dressing and taste for salt and lemon." }
+  ],
+  "tips": [
+    "Dress the pasta while it is still slightly warm; it absorbs more flavor.",
+    "Soak the sliced red onion in cold water for 10 minutes if you want a milder bite.",
+    "Pasta soaks up dressing as it sits, so keep a little back to refresh leftovers.",
+    "Add a can of drained chickpeas for extra protein."
+  ],
+  "substitutions": [
+    { "swap": "Kalamata olives", "with": "Green olives or capers." },
+    { "swap": "Feta", "with": "Diced fresh mozzarella or a dairy-free feta." },
+    { "swap": "Spinach", "with": "Chopped romaine or arugula." }
+  ],
+  "mistakes": [
+    { "mistake": "Overcooked pasta", "fix": "Cook it just al dente; it softens more as it sits in the dressing." },
+    { "mistake": "Watery salad", "fix": "Drain the pasta well and seed the tomatoes if they are very juicy." },
+    { "mistake": "Bland flavor after chilling", "fix": "Cold dulls seasoning. Taste and add salt and lemon before serving." }
+  ],
+  "serveWith": ["Garlic butter baked chicken thighs", "Air fryer salmon", "Black bean burgers", "Sheet pan steak bites with potatoes"],
+  "storage": {
+    "fridge": "Refrigerate in an airtight container for up to 4 days. Add the spinach on the day you serve it if you want it extra fresh.",
+    "freezer": "Not recommended; the vegetables turn watery.",
+    "reheat": "Serve cold or at room temperature. Stir in a splash of olive oil and lemon juice to refresh."
+  },
+  "equipment": [
+    { "name": "Glass meal prep containers", "amazon": "glass meal prep containers with lids", "why": "Portion the salad for lunches all week." },
+    { "name": "Salad dressing shaker", "amazon": "salad dressing shaker bottle", "why": "Mixes and stores the dressing in one jar." },
+    { "name": "Large serving bowl", "amazon": "large salad serving bowl", "why": "Room to toss a full batch without spilling." }
+  ],
+  "nutrition": { "calories": 300, "protein": 8, "carbs": 36, "fat": 14, "saturatedFat": 4, "fiber": 3, "sugar": 4, "sodium": 430 },
+  "faqs": [
+    { "q": "Can I make Greek pasta salad the day before?", "a": "Yes. It keeps well for up to 4 days. Keep a little dressing aside and toss it in just before serving." },
+    { "q": "Should I rinse pasta for pasta salad?", "a": "Yes, a quick rinse in cold water stops the cooking and removes surface starch so the pasta does not clump as it cools." },
+    { "q": "What pasta is best for pasta salad?", "a": "Short shapes with twists or ridges, such as rotini, fusilli, farfalle or penne, hold the dressing and vegetables best." },
+    { "q": "Is Greek pasta salad healthy?", "a": "It is packed with vegetables and uses an olive oil dressing instead of mayonnaise. Use whole wheat pasta for extra fiber." }
+  ]
+}

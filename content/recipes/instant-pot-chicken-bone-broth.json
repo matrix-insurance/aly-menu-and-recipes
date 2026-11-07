@@ -1,0 +1,100 @@
+{
+  "slug": "instant-pot-chicken-bone-broth",
+  "title": "Instant Pot Chicken Bone Broth",
+  "seoTitle": "Instant Pot Chicken Bone Broth (Rich, Golden, Slow Cooker Option)",
+  "description": "Rich, golden homemade chicken bone broth made in the Instant Pot in about 2 hours, with a slow cooker method too. Use it for soups, rice and sipping.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": ["soups-stews", "chicken"],
+  "cuisine": "American",
+  "course": "Soup",
+  "keywords": ["chicken bone broth", "instant pot bone broth", "homemade chicken stock", "slow cooker broth", "chicken broth"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "instant-pot-chicken-bone-broth/hero.webp",
+    "alt": "Bowl of clear golden chicken broth with a white and blue ceramic spoon",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 12077982",
+    "creditUrl": "https://www.pexels.com/photo/12077982/",
+    "focusY": 0.5
+  },
+  "prepTime": 10,
+  "cookTime": 150,
+  "restTime": 30,
+  "servings": 10,
+  "servingLabel": "cups",
+  "difficulty": "Easy",
+  "intro": [
+    "Homemade bone broth is richer and more flavorful than most store-bought cartons, and it costs very little when you make it from chicken bones, wings or a leftover roast chicken carcass.",
+    "Long cooking pulls collagen out of the bones, which is why a good broth turns slightly jiggly when chilled. The Instant Pot does in about 2 hours what takes a full day on the stove.",
+    "Season it lightly, so you can use it in soups, rice, gravy and sauces, or sip it warm from a mug with a pinch of salt."
+  ],
+  "whyYoullLove": [
+    "Rich, golden and full of flavor",
+    "Mostly hands-off in the Instant Pot",
+    "Uses bones you might throw away",
+    "Freezes for months"
+  ],
+  "ingredientNotes": [
+    { "title": "Bones", "text": "A mix of chicken backs, necks, wings and feet gives the most collagen. A leftover roast chicken carcass works well too. Use halal chicken if you keep halal." },
+    { "title": "Vinegar", "text": "A tablespoon of apple cider vinegar is a common addition in bone broth recipes. You will not taste it in the finished broth." },
+    { "title": "Salt", "text": "Leave the broth unsalted, or lightly salted, so you can season each dish you make with it." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 3, "unit": "lb", "item": "chicken bones", "note": "backs, wings, necks or a roast chicken carcass" },
+        { "amount": 1, "item": "large onion", "note": "quartered, skin on" },
+        { "amount": 2, "item": "carrots", "note": "cut in chunks" },
+        { "amount": 2, "item": "celery stalks", "note": "cut in chunks" },
+        { "amount": 4, "item": "garlic cloves", "note": "smashed" },
+        { "amount": 2, "item": "bay leaves" },
+        { "amount": 1, "unit": "tsp", "item": "whole black peppercorns" },
+        { "amount": 1, "unit": "tbsp", "item": "apple cider vinegar" },
+        { "amount": 10, "unit": "cups", "item": "cold water", "note": "do not pass the max fill line" },
+        { "item": "salt", "note": "to taste, when using" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Load the pot", "text": "Put the bones, onion, carrots, celery, garlic, bay leaves, peppercorns and vinegar in a 6 or 8 quart Instant Pot. Add cold water up to the max fill line, about 10 cups in a 6 quart pot." },
+    { "title": "Pressure cook", "text": "Lock the lid, set the valve to Sealing and cook on High Pressure for 120 minutes." },
+    { "title": "Release", "text": "Let the pressure release naturally, about 30 minutes. Do not quick release; the hot liquid can spray from the valve." },
+    { "title": "Strain", "text": "Carefully lift out the large bones with tongs, then pour the broth through a fine mesh strainer into a large bowl. Discard the solids." },
+    { "title": "Cool and skim", "text": "Cool the broth, then refrigerate it overnight. Lift off the layer of fat on top if you want a leaner broth. Season with salt when you use it." }
+  ],
+  "tips": [
+    "Roast raw bones at 425°F (220°C) for 30 minutes first for a darker, deeper flavor.",
+    "Save bones and vegetable scraps in a freezer bag until you have enough for a batch.",
+    "A broth that gels when cold is rich in collagen; a thinner broth still tastes great.",
+    "Cool large batches quickly by setting the bowl in a sink of ice water before refrigerating."
+  ],
+  "substitutions": [
+    { "swap": "Instant Pot", "with": "A slow cooker: cook on LOW for 12 to 24 hours, then strain." },
+    { "swap": "Stovetop", "with": "Simmer very gently, partly covered, for 6 to 8 hours, adding water to keep the bones covered." },
+    { "swap": "Apple cider vinegar", "with": "Lemon juice, or leave it out." }
+  ],
+  "mistakes": [
+    { "mistake": "Overfilling the pot", "fix": "Never pass the max fill line on a pressure cooker." },
+    { "mistake": "Quick releasing", "fix": "Let the pressure come down naturally for safety and a clearer broth." },
+    { "mistake": "Leaving it out to cool", "fix": "Cool it quickly and refrigerate within 2 hours." }
+  ],
+  "serveWith": ["Homemade chicken noodle soup", "Slow cooker minestrone soup", "Creamy butternut squash soup", "Soft dinner rolls"],
+  "storage": {
+    "fridge": "Refrigerate in jars for up to 4 days.",
+    "freezer": "Freeze in containers, leaving 1 inch of space at the top, or in silicone muffin trays for small portions, for up to 6 months.",
+    "reheat": "Thaw overnight in the fridge and bring to a boil on the stove before using or sipping."
+  },
+  "equipment": [
+    { "name": "6 quart Instant Pot", "amazon": "instant pot 6 quart", "why": "Makes rich broth in about 2 hours instead of all day." },
+    { "name": "Fine mesh strainer", "amazon": "fine mesh strainer large", "why": "Strains out small bones and herbs for a clear broth." },
+    { "name": "Freezer soup cubes trays", "amazon": "silicone freezer tray soup cubes", "why": "Freezes broth in ready-to-use portions." }
+  ],
+  "nutrition": { "calories": 45, "protein": 8, "carbs": 1, "fat": 1, "saturatedFat": 0, "fiber": 0, "sugar": 0, "sodium": 100 },
+  "faqs": [
+    { "q": "What is the difference between bone broth and stock?", "a": "They are very similar. Bone broth is usually cooked longer to pull more collagen from the bones, so it is richer and often gels when chilled." },
+    { "q": "Why didn't my bone broth gel?", "a": "Too much water or bones with little collagen. Add more wings, necks or feet next time, and fill the pot only to the max line." },
+    { "q": "How long do I cook bone broth in a slow cooker?", "a": "On LOW for 12 to 24 hours. Strain, cool quickly and refrigerate." },
+    { "q": "Can I reuse the bones?", "a": "You can make a second, lighter batch, but most of the flavor and collagen comes out in the first cooking." }
+  ]
+}

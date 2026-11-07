@@ -1,0 +1,104 @@
+{
+  "slug": "crispy-air-fryer-shrimp",
+  "title": "Crispy Air Fryer Shrimp",
+  "seoTitle": "Crispy Air Fryer Shrimp with Spicy Mayo (Panko Breaded)",
+  "description": "Golden, crunchy panko shrimp made in the air fryer with a fraction of the oil of deep frying. Ready in about 20 minutes with a quick spicy mayo for dipping.",
+  "category": "air-fryer",
+  "extraCategories": ["seafood", "appetizers-snacks"],
+  "cuisine": "American",
+  "course": "Appetizer",
+  "keywords": ["air fryer shrimp", "crispy shrimp", "panko shrimp", "breaded shrimp", "shrimp appetizer"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "crispy-air-fryer-shrimp/hero.webp",
+    "alt": "Golden crispy shrimp on a blue platter with a small bowl of dipping sauce",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 23645834",
+    "creditUrl": "https://www.pexels.com/photo/23645834/"
+  },
+  "prepTime": 15,
+  "cookTime": 9,
+  "servings": 4,
+  "difficulty": "Easy",
+  "intro": [
+    "Crispy breaded shrimp usually means a pot of hot oil, but the air fryer gets them golden and crunchy with just a light spray. The panko coating stays crisp, and the shrimp inside stay juicy.",
+    "The breading is the classic three steps: flour, egg, then seasoned panko. It takes about 10 minutes to coat a pound of shrimp, and they cook in under 10 minutes.",
+    "Serve them as an appetizer with spicy mayo, tuck them into tacos, or pile them over rice for an easy dinner."
+  ],
+  "whyYoullLove": [
+    "Crunchy without deep frying",
+    "Ready in about 20 minutes",
+    "Quick spicy mayo dip",
+    "Great for parties and game day"
+  ],
+  "ingredientNotes": [
+    { "title": "Shrimp", "text": "Large shrimp (21 to 25 per pound), peeled and deveined, with tails on for easy dipping. Thaw frozen shrimp completely and pat them very dry." },
+    { "title": "Panko", "text": "Japanese-style breadcrumbs are lighter and crunchier than regular breadcrumbs." }
+  ],
+  "ingredients": [
+    {
+      "title": "Shrimp",
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "large shrimp", "note": "peeled and deveined, tails on" },
+        { "amount": 0.5, "unit": "cup", "item": "all-purpose flour" },
+        { "amount": 2, "item": "large eggs" },
+        { "amount": 1.25, "unit": "cups", "item": "panko breadcrumbs" },
+        { "amount": 1, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 1, "unit": "tsp", "item": "smoked paprika" },
+        { "amount": 0.75, "unit": "tsp", "item": "salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "item": "olive oil or avocado oil spray" }
+      ]
+    },
+    {
+      "title": "Spicy mayo",
+      "items": [
+        { "amount": 0.33, "unit": "cup", "item": "mayonnaise" },
+        { "amount": 1, "amountMax": 2, "unit": "tbsp", "item": "sriracha" },
+        { "amount": 1, "unit": "tsp", "item": "lime juice" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Set up the breading", "text": "Pat the shrimp very dry. Put the flour in one shallow bowl, beat the eggs in a second, and mix the panko, garlic powder, paprika, salt and pepper in a third." },
+    { "title": "Bread the shrimp", "text": "Holding each shrimp by the tail, dredge it in flour, dip it in egg and let the excess drip off, then press it into the panko so it is fully coated. Place on a plate." },
+    { "title": "Preheat", "text": "Preheat the air fryer to 400°F (200°C) for 3 minutes." },
+    { "title": "Air fry", "text": "Spray the basket and arrange the shrimp in a single layer without touching; work in batches. Spray the tops with oil. Air fry 4 minutes, flip, spray again and cook 3 to 5 minutes more, until golden and the shrimp are pink and opaque inside." },
+    { "title": "Make the dip and serve", "text": "Stir the mayonnaise, sriracha and lime juice together. Serve the shrimp hot with the spicy mayo and lime wedges." }
+  ],
+  "tips": [
+    "Spraying the panko with oil is what makes it turn golden; dry spots stay pale.",
+    "Use one hand for the wet egg and the other for the dry coatings to avoid clumpy fingers.",
+    "Shrimp cook fast. Pull them as soon as they curl into a loose C and turn opaque.",
+    "For coconut shrimp, swap half the panko for unsweetened shredded coconut."
+  ],
+  "substitutions": [
+    { "swap": "Panko", "with": "Crushed cornflakes or regular breadcrumbs." },
+    { "swap": "All-purpose flour", "with": "Cornstarch or a gluten-free flour blend (use gluten-free panko too)." },
+    { "swap": "Spicy mayo", "with": "Cocktail sauce, sweet chili sauce or tartar sauce." }
+  ],
+  "mistakes": [
+    { "mistake": "Wet shrimp", "fix": "Pat them completely dry so the coating sticks." },
+    { "mistake": "Crowding the basket", "fix": "Cook in batches with space between the shrimp." },
+    { "mistake": "Overcooking", "fix": "Check at 7 minutes total. Tight O-shaped shrimp are overcooked." }
+  ],
+  "serveWith": ["Easy homemade guacamole", "Greek pasta salad", "Steamed rice", "Coleslaw"],
+  "storage": {
+    "fridge": "Refrigerate leftovers for up to 2 days.",
+    "freezer": "Freeze breaded, uncooked shrimp on a tray, then bag them for up to 2 months. Air fry from frozen, adding 2 to 3 minutes.",
+    "reheat": "Re-crisp in the air fryer at 375°F (190°C) for 3 to 4 minutes."
+  },
+  "equipment": [
+    { "name": "Basket air fryer (5 quart or larger)", "amazon": "5 quart basket air fryer", "why": "Fits a big batch of shrimp in one layer." },
+    { "name": "Oil sprayer bottle", "amazon": "olive oil sprayer for cooking", "why": "Even mist of oil for golden breading without aerosol cans." },
+    { "name": "Breading trays", "amazon": "breading station trays", "why": "Keeps flour, egg and panko neat and in order." }
+  ],
+  "nutrition": { "calories": 330, "protein": 27, "carbs": 25, "fat": 13, "saturatedFat": 2, "fiber": 1, "sugar": 2, "sodium": 820 },
+  "faqs": [
+    { "q": "How long do you cook shrimp in the air fryer?", "a": "Breaded large shrimp take about 7 to 9 minutes at 400°F (200°C), flipped halfway. Plain shrimp take 6 to 8 minutes." },
+    { "q": "Can I air fry frozen breaded shrimp?", "a": "Yes. Do not thaw them. Air fry at 400°F (200°C) for about 9 to 12 minutes, flipping halfway." },
+    { "q": "How do I know shrimp are done?", "a": "They turn pink and opaque and curl into a loose C shape. A tight O shape means they are overcooked." },
+    { "q": "Why is my breading falling off?", "a": "The shrimp were wet or the coating was not pressed on. Dry the shrimp well, shake off excess egg and press the panko on firmly." }
+  ]
+}

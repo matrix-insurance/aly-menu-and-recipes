@@ -1,0 +1,93 @@
+{
+  "slug": "watermelon-agua-fresca",
+  "title": "Watermelon Agua Fresca",
+  "seoTitle": "Watermelon Agua Fresca (3 Ingredients, 5 Minutes)",
+  "description": "A refreshing Mexican-style watermelon drink made by blending fresh watermelon with water and lime. Lightly sweet, naturally pink and ready in 5 minutes.",
+  "category": "drinks-smoothies",
+  "extraCategories": [],
+  "cuisine": "Mexican",
+  "course": "Drinks",
+  "keywords": ["watermelon agua fresca", "agua fresca", "watermelon juice", "summer drink", "non alcoholic drink"],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "watermelon-agua-fresca/hero.webp",
+    "alt": "Glass of bright pink watermelon drink seen from above on a white background",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 3615219",
+    "creditUrl": "https://www.pexels.com/photo/3615219/",
+    "focusY": 0.5
+  },
+  "prepTime": 5,
+  "cookTime": 0,
+  "servings": 4,
+  "servingLabel": "glasses (about 1 1/4 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Agua fresca means fresh water in Spanish, and it is one of the most refreshing drinks you can make. Fruit is blended with water, strained and brightened with lime, and that is it.",
+    "Watermelon is the classic choice because it is so juicy and naturally sweet. Most of the time it needs little or no sugar at all.",
+    "Serve it over plenty of ice with a sprig of mint. It is perfect for hot days, parties and alongside tacos or burritos."
+  ],
+  "whyYoullLove": [
+    "Just 3 main ingredients",
+    "Ready in 5 minutes",
+    "Little or no added sugar",
+    "Kid friendly and alcohol free"
+  ],
+  "ingredientNotes": [
+    { "title": "Watermelon", "text": "A ripe watermelon feels heavy for its size and has a creamy yellow spot where it rested on the ground. Seedless watermelon saves time." },
+    { "title": "Sweetener", "text": "Taste before adding any. A very sweet melon needs none." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 6, "unit": "cups", "item": "cubed seedless watermelon", "note": "about 1/4 of a large melon" },
+        { "amount": 1, "unit": "cup", "item": "cold water" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh lime juice", "note": "about 1 lime" },
+        { "amount": 1, "amountMax": 2, "unit": "tbsp", "item": "sugar or honey", "note": "optional" },
+        { "item": "ice cubes", "note": "for serving" },
+        { "item": "fresh mint and lime slices", "note": "for garnish" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Blend", "text": "Blend the watermelon, water and lime juice on high for 30 to 60 seconds, until completely smooth." },
+    { "title": "Strain", "text": "Pour through a fine mesh strainer into a pitcher, pressing gently with a spoon. Skip this step if you like a thicker, pulpy drink." },
+    { "title": "Sweeten", "text": "Taste and stir in sugar or honey only if needed, until dissolved." },
+    { "title": "Serve", "text": "Pour over ice and garnish with mint and lime slices. Stir before pouring, as it separates as it sits." }
+  ],
+  "tips": [
+    "Chill the watermelon first for the coldest drink with less ice.",
+    "Blend a few mint leaves with the fruit for extra freshness.",
+    "Freeze some in an ice cube tray so ice does not water it down.",
+    "A pinch of salt makes the watermelon taste even sweeter."
+  ],
+  "substitutions": [
+    { "swap": "Watermelon", "with": "Cantaloupe, strawberries, pineapple or mango." },
+    { "swap": "Water", "with": "Sparkling water, added after straining, for a fizzy version." },
+    { "swap": "Lime juice", "with": "Lemon juice." }
+  ],
+  "mistakes": [
+    { "mistake": "Over-sweetening", "fix": "Taste first; ripe watermelon is often sweet enough." },
+    { "mistake": "Using underripe melon", "fix": "Pale, bland melon makes a watery drink. Choose a heavy, deeply colored one." },
+    { "mistake": "Letting it sit unstirred", "fix": "The juice separates naturally; stir before serving." }
+  ],
+  "serveWith": ["Copycat Chipotle chicken burrito", "Ground beef tacos", "Easy homemade guacamole", "Crispy air fryer shrimp"],
+  "storage": {
+    "fridge": "Refrigerate in a covered pitcher for up to 2 days. Stir before serving.",
+    "freezer": "Freeze in ice cube trays or ice pop molds for up to 2 months.",
+    "reheat": "Serve cold. No reheating needed."
+  },
+  "equipment": [
+    { "name": "High speed blender", "amazon": "high speed blender", "why": "Blends watermelon perfectly smooth in seconds." },
+    { "name": "Glass pitcher with lid", "amazon": "glass pitcher with lid", "why": "Stores and serves the drink in the fridge." },
+    { "name": "Fine mesh strainer", "amazon": "fine mesh strainer", "why": "Removes pulp for a smooth, clear drink." }
+  ],
+  "nutrition": { "calories": 80, "protein": 1, "carbs": 20, "fat": 0, "saturatedFat": 0, "fiber": 1, "sugar": 17, "sodium": 5 },
+  "faqs": [
+    { "q": "What is agua fresca?", "a": "A light, non-alcoholic drink popular in Mexico and Central America, made by blending fresh fruit with water and a little lime and sweetener." },
+    { "q": "Do I have to strain agua fresca?", "a": "No. Straining gives a smooth, juice-like drink; skipping it keeps the fiber and makes it thicker." },
+    { "q": "How long does watermelon agua fresca last?", "a": "About 2 days in the fridge. It tastes best on the first day." },
+    { "q": "Can I make it without sugar?", "a": "Yes. Ripe watermelon is naturally sweet, so many people add no sugar at all." }
+  ]
+}
