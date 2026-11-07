@@ -466,5 +466,53 @@
   {
     "pin": "slow-cooker-minestrone-soup-3",
     "date": "2026-11-17T00:00:00"
+  },
+  {
+    "pin": "christmas-sugar-cookies-xmas",
+    "date": "2026-11-08T13:30:00"
+  },
+  {
+    "pin": "garlic-herb-roast-beef-xmas",
+    "date": "2026-11-09T13:30:00"
+  },
+  {
+    "pin": "soft-gingerbread-cookies-xmas",
+    "date": "2026-11-10T14:00:00"
+  },
+  {
+    "pin": "christmas-sugar-cookies-1",
+    "date": "2026-11-11T13:30:00"
+  },
+  {
+    "pin": "garlic-herb-roast-beef-1",
+    "date": "2026-11-12T13:30:00"
+  },
+  {
+    "pin": "soft-gingerbread-cookies-1",
+    "date": "2026-11-13T14:00:00"
+  },
+  {
+    "pin": "christmas-sugar-cookies-2",
+    "date": "2026-11-14T13:30:00"
+  },
+  {
+    "pin": "garlic-herb-roast-beef-2",
+    "date": "2026-11-15T13:30:00"
+  },
+  {
+    "pin": "soft-gingerbread-cookies-2",
+    "date": "2026-11-16T14:00:00"
+  },
+  {
+    "pin": "christmas-sugar-cookies-3",
+    "date": "2026-11-17T15:00:00"
+  },
+  {
+    "pin": "garlic-herb-roast-beef-3",
+    "date": "2026-11-19T01:00:00"
+  },
+  {
+    "pin": "soft-gingerbread-cookies-3",
+    "date": "2026-11-19T13:00:00"
   }
 ]

@@ -1,0 +1,97 @@
+{
+  "slug": "garlic-herb-roast-beef",
+  "title": "Garlic Herb Roast Beef",
+  "seoTitle": "Garlic Herb Roast Beef (Tender, Juicy, Easy Oven Method)",
+  "description": "A juicy, tender oven roast beef with a crust of garlic, rosemary and thyme. A simple centerpiece for Christmas or Sunday dinner, with a temperature chart for perfect doneness.",
+  "category": "beef",
+  "extraCategories": ["holiday"],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": ["roast beef", "garlic herb roast beef", "christmas dinner", "oven roast beef", "beef roast recipe"],
+  "datePublished": "2026-11-07",
+  "image": {
+    "src": "garlic-herb-roast-beef/hero.webp",
+    "alt": "Hands slicing browned beef into pink slices on a white cutting board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 8477294",
+    "creditUrl": "https://www.pexels.com/photo/8477294/"
+  },
+  "prepTime": 15,
+  "cookTime": 75,
+  "restTime": 75,
+  "servings": 8,
+  "difficulty": "Medium",
+  "intro": [
+    "A roast beef looks impressive on a holiday table, but it is mostly hands-off. You rub the meat with garlic, fresh herbs, salt and pepper, start it in a hot oven to build a browned crust, then lower the heat so the inside cooks gently and evenly.",
+    "The real secret is a meat thermometer. Roasts vary in shape and size, so cooking to temperature instead of the clock is the only reliable way to get the doneness you want.",
+    "Slice it thin against the grain for the most tender bites, and save any leftovers for sandwiches the next day."
+  ],
+  "whyYoullLove": [
+    "Simple garlic and herb crust",
+    "Mostly hands-off oven time",
+    "Cook to your exact doneness",
+    "Leftovers make great sandwiches"
+  ],
+  "ingredientNotes": [
+    { "title": "Which roast", "text": "Top sirloin roast is tender and flavorful. Eye of round is leaner and budget friendly, but it is best cooked no further than medium and sliced very thin. A boneless rib roast is the richest choice for a special occasion." },
+    { "title": "Salt", "text": "The amounts are for Diamond Crystal kosher salt. If you use table salt or Morton kosher salt, use about half." },
+    { "title": "Room temperature", "text": "Letting the roast sit out for about an hour before cooking helps it cook more evenly from edge to center." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 3, "unit": "lb", "item": "beef roast", "note": "top sirloin, eye of round or boneless rib roast" },
+        { "amount": 2, "unit": "tsp", "item": "kosher salt" },
+        { "amount": 1, "unit": "tsp", "item": "black pepper" },
+        { "amount": 4, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh rosemary", "note": "finely chopped" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh thyme leaves" },
+        { "amount": 2, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "wine-free, optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Season and rest", "text": "Pat the roast dry. Mix the salt, pepper, garlic, rosemary, thyme, olive oil and mustard into a paste and rub it all over the beef. Let it sit at room temperature for 1 hour. If the roast is loose or uneven, tie it with kitchen twine every 1 1/2 inches so it cooks evenly." },
+    { "title": "Heat the oven", "text": "Place a rack in the center of the oven and heat it to 450°F (230°C). Set the roast fat side up on a rack inside a roasting pan." },
+    { "title": "Sear in the oven", "text": "Roast at 450°F for 15 minutes to brown the outside." },
+    { "title": "Roast low", "text": "Without opening the door, lower the heat to 325°F (165°C). Roast 45 to 60 minutes more, until an instant-read thermometer in the thickest part reads 125°F (52°C) for medium-rare or 135°F (57°C) for medium. Start checking after 35 minutes." },
+    { "title": "Rest", "text": "Move the roast to a cutting board, tent loosely with foil and rest 15 minutes. The temperature will rise about 5 to 10°F as it rests." },
+    { "title": "Slice", "text": "Find the direction of the muscle fibers and slice thinly across them. Serve with the pan juices spooned over the top." }
+  ],
+  "tips": [
+    "Use the doneness chart: 125°F rare to medium-rare, 135°F medium, 145°F medium-well (temperatures before resting). The USDA recommends 145°F (63°C) with a 3 minute rest for whole cuts of beef.",
+    "A leave-in probe thermometer lets you track the roast without opening the oven.",
+    "Thin slices are more tender, especially for lean cuts like eye of round.",
+    "For an even deeper crust, season the roast and refrigerate it uncovered overnight."
+  ],
+  "substitutions": [
+    { "swap": "Fresh rosemary and thyme", "with": "1 teaspoon each of dried rosemary and dried thyme." },
+    { "swap": "Fresh garlic", "with": "1 1/2 teaspoons garlic powder." },
+    { "swap": "Olive oil", "with": "Melted butter or avocado oil." }
+  ],
+  "mistakes": [
+    { "mistake": "Cooking by time only", "fix": "Roasts differ in shape. Use a thermometer and pull it 5 to 10°F before your target." },
+    { "mistake": "Slicing right away", "fix": "Rest 15 minutes so the juices stay in the meat instead of on the board." },
+    { "mistake": "Slicing with the grain", "fix": "Cut across the muscle fibers for tender slices." }
+  ],
+  "serveWith": ["Creamy mashed potatoes", "Crispy air fryer Brussels sprouts", "Soft dinner rolls", "Classic green bean casserole"],
+  "storage": {
+    "fridge": "Refrigerate sliced or whole leftovers in an airtight container for up to 4 days.",
+    "freezer": "Freeze slices in a freezer bag for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Warm slices gently in a covered skillet with a splash of beef broth over low heat for 2 to 3 minutes, or enjoy cold in sandwiches."
+  },
+  "equipment": [
+    { "name": "Leave-in probe meat thermometer", "amazon": "leave in probe meat thermometer", "why": "Alerts you when the roast hits your target temperature." },
+    { "name": "Roasting pan with rack", "amazon": "roasting pan with rack", "why": "Lets hot air circulate under the roast for even browning." },
+    { "name": "Carving knife", "amazon": "carving knife slicing", "why": "A long, sharp blade gives thin, even slices." }
+  ],
+  "nutrition": { "calories": 260, "protein": 34, "carbs": 1, "fat": 13, "saturatedFat": 4, "fiber": 0, "sugar": 0, "sodium": 470 },
+  "faqs": [
+    { "q": "How long do I cook a 3 lb roast beef?", "a": "About 15 minutes at 450°F (230°C), then roughly 45 to 60 minutes at 325°F (165°C) for medium-rare to medium. Always confirm with a thermometer, because the shape of the roast changes the time." },
+    { "q": "What temperature should roast beef be?", "a": "Pull it at 125°F (52°C) for medium-rare or 135°F (57°C) for medium; it rises while resting. The USDA recommends cooking whole cuts of beef to 145°F (63°C) and resting 3 minutes." },
+    { "q": "What is the best cut for roast beef?", "a": "Top sirloin roast is a good balance of tenderness and price. A boneless rib roast is the most tender and rich, and eye of round is the leanest and most affordable." },
+    { "q": "Should I cover roast beef in the oven?", "a": "No. Roast it uncovered so the outside browns. Cover it loosely with foil only while it rests." }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "soft-gingerbread-cookies",
+  "title": "Soft Gingerbread Cookies",
+  "seoTitle": "Soft Gingerbread Cookies (Cut-Out Gingerbread Men and Shapes)",
+  "description": "Soft, chewy cut-out gingerbread cookies with warm ginger, cinnamon and molasses flavor. Great for gingerbread men, stars and Christmas cookie decorating.",
+  "category": "baking-bread",
+  "extraCategories": ["holiday", "desserts"],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": ["gingerbread cookies", "soft gingerbread", "gingerbread men", "christmas cookies", "molasses cookies"],
+  "datePublished": "2026-11-07",
+  "image": {
+    "src": "soft-gingerbread-cookies/hero.webp",
+    "alt": "Iced gingerbread cookies shaped like a reindeer, snowflakes, a tree and a heart on a wooden board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5623616",
+    "creditUrl": "https://www.pexels.com/photo/5623616/",
+    "focusY": 0.45
+  },
+  "prepTime": 30,
+  "cookTime": 9,
+  "restTime": 120,
+  "servings": 24,
+  "servingLabel": "cookies (3 to 4 inch)",
+  "difficulty": "Medium",
+  "intro": [
+    "Gingerbread cookies make the whole kitchen smell like Christmas. This version is soft and slightly chewy in the middle rather than hard and crunchy, with a deep molasses flavor and plenty of warm spice.",
+    "The dough is sticky at first, so it needs a couple of hours in the fridge. Once chilled it rolls out easily and holds its shape for gingerbread men, trees, stars and snowflakes.",
+    "Decorate them with simple white icing, royal icing or a few sprinkles, or leave them plain for a cookie that is still full of flavor."
+  ],
+  "whyYoullLove": [
+    "Soft and chewy, not hard",
+    "Warm ginger, cinnamon and molasses",
+    "Holds its shape for cut-outs",
+    "Fun to decorate with kids"
+  ],
+  "ingredientNotes": [
+    { "title": "Molasses", "text": "Use regular unsulphured molasses. Blackstrap molasses is much stronger and more bitter and will overpower the cookies." },
+    { "title": "Spices", "text": "Fresh ground spices make a big difference. If your ginger has been open for over a year, it may have lost much of its flavor." },
+    { "title": "Baking time", "text": "For soft cookies, bake just until the edges are set and the centers look slightly puffy. Longer baking makes crisp gingerbread." }
+  ],
+  "ingredients": [
+    {
+      "title": "Cookies",
+      "items": [
+        { "amount": 3, "unit": "cups", "item": "all-purpose flour", "note": "360 g, plus more for rolling" },
+        { "amount": 1, "unit": "tbsp", "item": "ground ginger" },
+        { "amount": 1.5, "unit": "tsp", "item": "ground cinnamon" },
+        { "amount": 0.25, "unit": "tsp", "item": "ground cloves" },
+        { "amount": 0.25, "unit": "tsp", "item": "ground nutmeg" },
+        { "amount": 1, "unit": "tsp", "item": "baking soda" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 0.75, "unit": "cup", "item": "unsalted butter", "note": "softened (170 g)" },
+        { "amount": 0.75, "unit": "cup", "item": "packed dark brown sugar" },
+        { "amount": 0.5, "unit": "cup", "item": "unsulphured molasses" },
+        { "amount": 1, "item": "large egg", "note": "room temperature" },
+        { "amount": 1, "unit": "tsp", "item": "vanilla extract" }
+      ]
+    },
+    {
+      "title": "Simple icing",
+      "items": [
+        { "amount": 1.5, "unit": "cups", "item": "powdered sugar", "note": "sifted" },
+        { "amount": 2, "amountMax": 3, "unit": "tbsp", "item": "milk" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Mix the dry ingredients", "text": "Whisk the flour, ginger, cinnamon, cloves, nutmeg, baking soda and salt in a bowl." },
+    { "title": "Make the dough", "text": "Beat the butter and brown sugar on medium speed for 2 minutes, until fluffy. Beat in the molasses, egg and vanilla. Add the dry ingredients on low speed just until combined. The dough will be soft and sticky." },
+    { "title": "Chill", "text": "Divide the dough in half, flatten each into a disk, wrap and refrigerate at least 2 hours or up to 3 days." },
+    { "title": "Roll and cut", "text": "Heat the oven to 350°F (175°C) and line baking sheets with parchment. Roll one disk on a lightly floured surface to 1/4 inch thick. Cut out shapes and place them 1 inch apart on the sheets. Re-roll the scraps once." },
+    { "title": "Bake", "text": "Bake 8 to 10 minutes, until the edges are set and the centers look slightly puffy. Bake smaller shapes closer to 8 minutes. Cool 5 minutes on the pan, then move to a wire rack." },
+    { "title": "Decorate", "text": "Stir the powdered sugar with the milk until thick but pipeable. Spoon into a piping bag or zip-top bag with a tiny corner snipped and decorate the completely cooled cookies. Let the icing set for 1 to 2 hours." }
+  ],
+  "tips": [
+    "Lightly flour the rolling pin too; this dough is softer than sugar cookie dough.",
+    "If the dough gets warm and sticky while you work, put it back in the fridge for 10 minutes.",
+    "For crisp gingerbread for ornaments or houses, roll it 1/8 inch thick and bake 2 to 3 minutes longer.",
+    "Raisins or small candies pressed into gingerbread men before baking make easy eyes and buttons."
+  ],
+  "substitutions": [
+    { "swap": "Dark brown sugar", "with": "Light brown sugar for a slightly milder flavor." },
+    { "swap": "Simple icing", "with": "Royal icing from our Christmas sugar cookies recipe for icing that dries hard." },
+    { "swap": "Ground cloves", "with": "Ground allspice." }
+  ],
+  "mistakes": [
+    { "mistake": "Skipping the chill", "fix": "Warm dough is too sticky to roll and the shapes spread." },
+    { "mistake": "Using too much flour while rolling", "fix": "Dust lightly; extra flour makes the cookies dry and pale." },
+    { "mistake": "Overbaking", "fix": "Take them out when the centers still look soft. They firm up as they cool." }
+  ],
+  "serveWith": ["Rich homemade hot chocolate", "Christmas sugar cookies with royal icing", "Cold milk", "Hot tea"],
+  "storage": {
+    "fridge": "Keep in an airtight container at room temperature for up to 1 week. A slice of bread in the container helps them stay soft.",
+    "freezer": "Freeze baked, undecorated cookies for up to 3 months, or the wrapped dough disks for up to 3 months.",
+    "reheat": "No reheating needed. Thaw frozen cookies at room temperature in their container."
+  },
+  "equipment": [
+    { "name": "Gingerbread man cookie cutter set", "amazon": "gingerbread man cookie cutter set", "why": "Classic shapes in several sizes." },
+    { "name": "Silicone baking mats", "amazon": "silicone baking mat half sheet", "why": "Cookies release cleanly and bake evenly." },
+    { "name": "Wire cooling rack", "amazon": "wire cooling rack baking", "why": "Cools cookies quickly so they are ready to decorate." }
+  ],
+  "nutrition": { "calories": 170, "protein": 2, "carbs": 28, "fat": 6, "saturatedFat": 4, "fiber": 0, "sugar": 16, "sodium": 110 },
+  "faqs": [
+    { "q": "How do I make gingerbread cookies soft?", "a": "Roll the dough a full 1/4 inch thick and bake only until the edges are set and the centers look slightly puffy, about 8 to 10 minutes. Store them airtight once cool." },
+    { "q": "Why is my gingerbread dough so sticky?", "a": "Molasses makes the dough soft. Chill it for at least 2 hours, and work with one disk at a time while the other stays cold." },
+    { "q": "Can I make gingerbread dough ahead?", "a": "Yes. Refrigerate the wrapped disks for up to 3 days or freeze them for up to 3 months. Thaw frozen dough overnight in the fridge." },
+    { "q": "What is the difference between gingerbread and molasses cookies?", "a": "They use similar ingredients, but gingerbread is a firmer dough that is rolled and cut into shapes, while molasses cookies are usually rolled into balls and are softer and crackled." }
+  ]
+}

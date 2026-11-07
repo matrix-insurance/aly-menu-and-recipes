@@ -1,0 +1,112 @@
+{
+  "slug": "christmas-sugar-cookies",
+  "title": "Christmas Sugar Cookies with Royal Icing",
+  "seoTitle": "Christmas Sugar Cookies with Royal Icing (Cut-Out Cookies That Hold Their Shape)",
+  "description": "Soft, buttery cut-out sugar cookies that keep their shape in the oven, decorated with easy royal icing. Perfect for Christmas cookie trays and decorating with kids.",
+  "category": "desserts",
+  "extraCategories": ["holiday", "baking-bread"],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": ["christmas sugar cookies", "cut out sugar cookies", "royal icing", "christmas cookies", "decorated cookies"],
+  "datePublished": "2026-11-07",
+  "image": {
+    "src": "christmas-sugar-cookies/hero.webp",
+    "alt": "Decorated Christmas sugar cookies shaped like Santa, a snowman and snowflakes with colorful icing",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6102513",
+    "creditUrl": "https://www.pexels.com/photo/6102513/"
+  },
+  "prepTime": 45,
+  "cookTime": 10,
+  "restTime": 60,
+  "servings": 24,
+  "servingLabel": "cookies (3 inch)",
+  "difficulty": "Medium",
+  "intro": [
+    "Decorated sugar cookies are a Christmas tradition in many homes. The best ones are soft and buttery, with flat tops and sharp edges that make decorating easy.",
+    "This dough has no extra leavening beyond a little baking powder, and it is chilled before baking, so Christmas trees still look like trees when they come out of the oven.",
+    "The royal icing uses meringue powder instead of raw egg whites. It pipes neatly, dries smooth and firm, and lets you stack and gift the cookies once it sets."
+  ],
+  "whyYoullLove": [
+    "Cookies keep their shape",
+    "Soft centers with crisp edges",
+    "Royal icing without raw eggs",
+    "Dough can be made days ahead"
+  ],
+  "ingredientNotes": [
+    { "title": "Butter", "text": "Softened but still cool, about 65°F (18°C). It should dent when pressed but not look greasy. Melty butter makes cookies spread." },
+    { "title": "Flour", "text": "Spoon and level, or weigh: 3 cups is 360 g. Too much flour makes dry, crumbly dough." },
+    { "title": "Meringue powder", "text": "Found in the baking aisle or craft stores. It makes royal icing that dries hard without using raw egg whites." },
+    { "title": "Food coloring", "text": "Gel food coloring gives bright colors without thinning the icing." }
+  ],
+  "ingredients": [
+    {
+      "title": "Cookies",
+      "items": [
+        { "amount": 3, "unit": "cups", "item": "all-purpose flour", "note": "360 g, plus more for rolling" },
+        { "amount": 0.5, "unit": "tsp", "item": "baking powder" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 1, "unit": "cup", "item": "unsalted butter", "note": "softened but cool" },
+        { "amount": 1, "unit": "cup", "item": "granulated sugar" },
+        { "amount": 1, "item": "large egg", "note": "room temperature" },
+        { "amount": 2, "unit": "tsp", "item": "vanilla extract" }
+      ]
+    },
+    {
+      "title": "Royal icing",
+      "items": [
+        { "amount": 4, "unit": "cups", "item": "powdered sugar", "note": "480 g, sifted" },
+        { "amount": 3, "unit": "tbsp", "item": "meringue powder" },
+        { "amount": 9, "amountMax": 10, "unit": "tbsp", "item": "warm water" },
+        { "item": "gel food coloring", "note": "as needed" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Mix the dry ingredients", "text": "Whisk the flour, baking powder and salt in a bowl and set aside." },
+    { "title": "Cream butter and sugar", "text": "Beat the butter and sugar with a mixer on medium speed for 2 minutes, until light and creamy. Beat in the egg and vanilla. Add the flour mixture on low speed just until a soft dough forms." },
+    { "title": "Roll and chill", "text": "Divide the dough in half. Roll each half between two sheets of parchment paper to 1/4 inch thick. Stack the sheets on a tray and refrigerate at least 1 hour, until firm." },
+    { "title": "Cut the cookies", "text": "Heat the oven to 350°F (175°C) and line baking sheets with parchment. Peel the top paper off one dough sheet, cut out shapes and move them to the baking sheets 1 inch apart. Re-roll scraps and chill again if the dough gets soft." },
+    { "title": "Bake", "text": "Bake one sheet at a time for 8 to 10 minutes, until the edges are set and just barely golden. Cool 5 minutes on the pan, then move to a wire rack to cool completely." },
+    { "title": "Make the royal icing", "text": "Beat the powdered sugar, meringue powder and 9 tablespoons of water on medium-high speed for 4 to 5 minutes, until glossy and stiff peaks form. This thick icing is for outlines and details." },
+    { "title": "Color and decorate", "text": "Divide the icing into bowls and tint with gel coloring. For flooding, thin some icing with water a few drops at a time until a ribbon drizzled on top disappears in about 10 seconds. Outline the cookies with thick icing, fill with the thinner icing and add details." },
+    { "title": "Let the icing set", "text": "Let the cookies dry uncovered at room temperature for 6 to 8 hours, or overnight, before stacking or packing." }
+  ],
+  "tips": [
+    "Rolling between parchment means you use less extra flour, so the cookies stay tender.",
+    "If cut shapes get soft, freeze the tray for 10 minutes before baking. Cold dough keeps sharp edges.",
+    "Keep icing covered with a damp towel while you work; it crusts quickly in the air.",
+    "Bake cookies of the same size together so they finish at the same time."
+  ],
+  "substitutions": [
+    { "swap": "Royal icing", "with": "A simple glaze of 2 cups powdered sugar and 3 to 4 tablespoons milk. It sets softer and is not stackable." },
+    { "swap": "Vanilla extract", "with": "Vanilla bean paste, same amount." },
+    { "swap": "Gel food coloring", "with": "Sprinkles or colored sanding sugar added before baking." }
+  ],
+  "mistakes": [
+    { "mistake": "Cookies spreading", "fix": "Use cool butter, do not over-cream, and chill the cut shapes if the kitchen is warm." },
+    { "mistake": "Overbaking", "fix": "Pull them when the edges are set but still pale. They firm up as they cool." },
+    { "mistake": "Icing too runny", "fix": "Add sifted powdered sugar a spoonful at a time until it holds a line." },
+    { "mistake": "Decorating warm cookies", "fix": "Wait until the cookies are completely cool or the icing will melt and slide." }
+  ],
+  "serveWith": ["Rich homemade hot chocolate", "Soft gingerbread cookies", "Cold milk", "Coffee or tea"],
+  "storage": {
+    "fridge": "Store iced, fully dried cookies in an airtight container at room temperature for up to 1 week. Refrigeration is not needed.",
+    "freezer": "Freeze undecorated baked cookies for up to 3 months, or the wrapped dough for up to 3 months. Thaw dough in the fridge overnight.",
+    "reheat": "No reheating needed. Bring frozen cookies to room temperature in their container so condensation does not form on them."
+  },
+  "equipment": [
+    { "name": "Christmas cookie cutter set", "amazon": "christmas cookie cutter set", "why": "Trees, stars, snowflakes and more in one set." },
+    { "name": "Adjustable rolling pin", "amazon": "adjustable rolling pin with thickness rings", "why": "Rolls the dough to an even 1/4 inch every time." },
+    { "name": "Piping bags and tips", "amazon": "piping bags and tips set", "why": "Makes outlining and decorating with royal icing easy." },
+    { "name": "Meringue powder", "amazon": "meringue powder", "why": "The key to royal icing that dries hard without raw eggs." }
+  ],
+  "nutrition": { "calories": 210, "protein": 2, "carbs": 34, "fat": 8, "saturatedFat": 5, "fiber": 0, "sugar": 24, "sodium": 70 },
+  "faqs": [
+    { "q": "How do I keep sugar cookies from spreading?", "a": "Use butter that is soft but still cool, measure the flour carefully, and chill the rolled dough before cutting. Chilling the cut shapes for 10 minutes before baking helps even more." },
+    { "q": "How long does royal icing take to dry?", "a": "The surface sets in about 1 to 2 hours, but allow 6 to 8 hours, or overnight, before stacking or packing the cookies." },
+    { "q": "Can I make the dough ahead?", "a": "Yes. Keep the rolled dough sheets wrapped in the fridge for up to 3 days or in the freezer for up to 3 months." },
+    { "q": "Can I make royal icing without meringue powder?", "a": "Traditional royal icing uses raw egg whites. If you do, use pasteurized egg whites for safety: about 2 egg whites for 4 cups of powdered sugar." }
+  ]
+}
