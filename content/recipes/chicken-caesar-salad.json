@@ -1,0 +1,124 @@
+{
+  "slug": "chicken-caesar-salad",
+  "title": "Chicken Caesar Salad",
+  "seoTitle": "Chicken Caesar Salad with Easy Homemade Dressing and Croutons",
+  "description": "Crisp romaine, juicy pan-seared chicken, crunchy homemade croutons and a creamy, garlicky Caesar dressing made in 5 minutes. A main dish salad for any night.",
+  "category": "salads",
+  "extraCategories": ["chicken"],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": ["chicken caesar salad", "caesar dressing", "homemade croutons", "salad recipe", "high protein salad"],
+  "datePublished": "2026-11-07",
+  "image": {
+    "src": "chicken-caesar-salad/hero.webp",
+    "alt": "Caesar salad with chicken pieces and shaved Parmesan on a bed of crisp lettuce",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 8251537",
+    "creditUrl": "https://www.pexels.com/photo/8251537/",
+    "focusY": 0.55
+  },
+  "prepTime": 15,
+  "cookTime": 20,
+  "restTime": 5,
+  "servings": 4,
+  "difficulty": "Easy",
+  "intro": [
+    "A good chicken Caesar salad is all about contrast: cold, crunchy romaine, warm and juicy chicken, crisp golden croutons and a dressing that is creamy, garlicky and full of Parmesan.",
+    "This version uses a quick dressing built on mayonnaise instead of raw egg yolks, so it is easy, safe and ready in 5 minutes. Lemon juice and a little mustard give it the classic tangy bite.",
+    "Make the croutons from day-old bread while the chicken cooks, and dinner comes together in about half an hour."
+  ],
+  "whyYoullLove": [
+    "Creamy dressing with no raw eggs",
+    "Crunchy homemade croutons",
+    "High protein and filling enough for dinner",
+    "Easy to prep ahead for lunches"
+  ],
+  "ingredientNotes": [
+    { "title": "Mustard", "text": "Dijon-style mustard gives the best flavor, but many Dijon brands are made with white wine. Check the label and pick a wine-free one, or use plain yellow mustard." },
+    { "title": "Anchovy paste", "text": "Optional, but it adds the deep, savory flavor of a classic Caesar without tasting fishy. Leave it out if you prefer." },
+    { "title": "Bread", "text": "Day-old crusty bread, like a baguette or Italian loaf, makes the crispiest croutons." }
+  ],
+  "ingredients": [
+    {
+      "title": "Chicken",
+      "items": [
+        { "amount": 2, "item": "boneless skinless chicken breasts", "note": "about 1 1/4 lb total" },
+        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 0.5, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" }
+      ]
+    },
+    {
+      "title": "Croutons",
+      "items": [
+        { "amount": 3, "unit": "cups", "item": "bread cubes", "note": "3/4 inch, from day-old bread" },
+        { "amount": 2, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 0.25, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 1, "unit": "pinch", "item": "salt" }
+      ]
+    },
+    {
+      "title": "Dressing",
+      "items": [
+        { "amount": 0.5, "unit": "cup", "item": "mayonnaise" },
+        { "amount": 0.33, "unit": "cup", "item": "finely grated Parmesan" },
+        { "amount": 2, "unit": "tbsp", "item": "lemon juice" },
+        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "wine-free" },
+        { "amount": 2, "item": "garlic cloves", "note": "finely grated" },
+        { "amount": 1, "unit": "tsp", "item": "anchovy paste", "note": "optional" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 1, "amountMax": 2, "unit": "tbsp", "item": "water", "note": "to thin" }
+      ]
+    },
+    {
+      "title": "Salad",
+      "items": [
+        { "amount": 2, "item": "romaine hearts", "note": "chopped, about 8 cups" },
+        { "amount": 0.25, "unit": "cup", "item": "shaved Parmesan" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Make the croutons", "text": "Heat the oven to 375°F (190°C). Toss the bread cubes with the olive oil, garlic powder and salt, spread on a sheet pan and bake 10 to 12 minutes, stirring once, until golden and crisp. Let them cool on the pan." },
+    { "title": "Season the chicken", "text": "If the breasts are thick, pound them to an even 3/4 inch thickness. Pat dry and season both sides with the salt, garlic powder and pepper." },
+    { "title": "Cook the chicken", "text": "Heat the olive oil in a large skillet over medium-high heat. Cook the chicken 5 to 7 minutes per side, until golden and the center reaches 165°F (74°C). Rest 5 minutes, then slice." },
+    { "title": "Make the dressing", "text": "Whisk the mayonnaise, grated Parmesan, lemon juice, mustard, garlic, anchovy paste and pepper together. Add water a tablespoon at a time until it is pourable but still creamy. Taste and add more lemon if you like it tangier." },
+    { "title": "Toss and serve", "text": "Toss the romaine with about two thirds of the dressing until every leaf is coated. Top with the sliced chicken, croutons and shaved Parmesan, and serve the rest of the dressing on the side." }
+  ],
+  "tips": [
+    "Dry the romaine well after washing; wet leaves water down the dressing.",
+    "Dress the salad right before serving so the lettuce and croutons stay crisp.",
+    "The dressing tastes even better after 30 minutes in the fridge, so make it first if you have time.",
+    "Grate the Parmesan on the small holes of a box grater or a microplane so it melts into the dressing."
+  ],
+  "substitutions": [
+    { "swap": "Chicken breasts", "with": "Boneless thighs, cooked 6 to 7 minutes per side, or grilled shrimp." },
+    { "swap": "Mayonnaise", "with": "Plain Greek yogurt for a lighter, tangier dressing." },
+    { "swap": "Homemade croutons", "with": "Store-bought croutons to save time." }
+  ],
+  "mistakes": [
+    { "mistake": "Dry chicken", "fix": "Pound it to an even thickness and pull it at 165°F (74°C)." },
+    { "mistake": "Soggy croutons", "fix": "Let them cool completely and add them at the very end." },
+    { "mistake": "Thick, clumpy dressing", "fix": "Thin it with water, a little at a time, until pourable." }
+  ],
+  "serveWith": ["Soft dinner rolls", "Creamy butternut squash soup", "Homemade chicken noodle soup", "Garlic bread"],
+  "storage": {
+    "fridge": "Store the chicken, dressing, croutons and lettuce separately. Chicken and dressing keep 4 days in the fridge; croutons keep 5 days in a sealed container at room temperature.",
+    "freezer": "Not recommended for the assembled salad or the dressing.",
+    "reheat": "Serve the chicken cold or warm it in a skillet for 2 to 3 minutes, then assemble the salad fresh."
+  },
+  "equipment": [
+    { "name": "Salad spinner", "amazon": "salad spinner", "why": "Gets romaine bone dry so the dressing clings." },
+    { "name": "Microplane grater", "amazon": "microplane zester grater", "why": "Grates garlic and Parmesan finely into the dressing." },
+    { "name": "Meat mallet", "amazon": "meat tenderizer mallet", "why": "Pounds chicken to an even thickness so it cooks evenly." }
+  ],
+  "nutrition": { "calories": 540, "protein": 38, "carbs": 17, "fat": 35, "saturatedFat": 7, "fiber": 2, "sugar": 2, "sodium": 790 },
+  "faqs": [
+    { "q": "Is Caesar dressing made with raw egg?", "a": "The traditional dressing uses raw egg yolk. This version uses mayonnaise instead, which gives the same creamy texture without raw egg." },
+    { "q": "Can I make chicken Caesar salad ahead?", "a": "Yes. Cook the chicken, make the dressing and bake the croutons up to 3 days ahead, store them separately and toss everything together just before eating." },
+    { "q": "What lettuce is used in Caesar salad?", "a": "Romaine. Its crisp, sturdy leaves hold up to the thick dressing without wilting." },
+    { "q": "Can I make it without anchovies?", "a": "Yes. Leave out the anchovy paste; the Parmesan, garlic and lemon still give plenty of flavor." }
+  ]
+}

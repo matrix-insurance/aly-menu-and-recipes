@@ -1,0 +1,113 @@
+{
+  "slug": "slow-cooker-minestrone-soup",
+  "title": "Slow Cooker Minestrone Soup",
+  "seoTitle": "Slow Cooker Minestrone Soup (Hearty Vegetable and Bean Soup)",
+  "description": "A hearty, budget-friendly minestrone loaded with vegetables, beans, tomatoes and small pasta. Load the slow cooker in 15 minutes and come back to dinner.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": ["soups-stews", "vegetarian"],
+  "cuisine": "Italian-American",
+  "course": "Soup",
+  "keywords": ["slow cooker minestrone", "minestrone soup", "crockpot soup", "vegetable bean soup", "vegetarian soup"],
+  "datePublished": "2026-11-07",
+  "image": {
+    "src": "slow-cooker-minestrone-soup/hero.webp",
+    "alt": "Blue pot of vegetable and bean minestrone soup topped with parsley, with bread and spoons",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 1703272",
+    "creditUrl": "https://www.pexels.com/photo/1703272/",
+    "focusY": 0.45
+  },
+  "prepTime": 15,
+  "cookTime": 420,
+  "servings": 8,
+  "servingLabel": "servings (about 1 1/2 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Minestrone is the Italian vegetable soup that uses whatever is in the kitchen: onion, carrots, celery, tomatoes, beans and a handful of small pasta. Made in the slow cooker, it simmers all day and fills the house with a warm, savory smell.",
+    "The trick for a slow cooker version is timing. The vegetables, beans and broth cook low and slow, but the pasta, zucchini and spinach go in near the end so they stay tender instead of mushy.",
+    "It makes a big pot, costs very little and tastes even better the next day, so it is perfect for meal prep and cold weeknights."
+  ],
+  "whyYoullLove": [
+    "15 minutes of hands-on prep",
+    "Packed with vegetables, beans and fiber",
+    "Budget friendly and makes 8 servings",
+    "Naturally vegetarian, easy to make vegan"
+  ],
+  "ingredientNotes": [
+    { "title": "Beans", "text": "Any mix of canned beans works. Kidney beans and cannellini (white kidney) beans hold up well over long cooking. Chickpeas or great northern beans also work." },
+    { "title": "Pasta", "text": "Use a small shape like ditalini, small shells or elbows. Add it only in the last 20 to 30 minutes." },
+    { "title": "Broth", "text": "Vegetable broth keeps the soup vegetarian. Salt levels vary a lot by brand, so taste before adding extra salt." }
+  ],
+  "ingredients": [
+    {
+      "title": "To start",
+      "items": [
+        { "amount": 1, "item": "medium onion", "note": "diced" },
+        { "amount": 2, "item": "carrots", "note": "diced" },
+        { "amount": 2, "item": "celery stalks", "note": "diced" },
+        { "amount": 3, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1, "unit": "can", "item": "diced tomatoes", "note": "28 oz, with juices" },
+        { "amount": 1, "unit": "can", "item": "kidney beans", "note": "15 oz, drained and rinsed" },
+        { "amount": 1, "unit": "can", "item": "cannellini beans", "note": "15 oz, drained and rinsed" },
+        { "amount": 6, "unit": "cups", "item": "vegetable broth" },
+        { "amount": 2, "unit": "tbsp", "item": "tomato paste" },
+        { "amount": 1, "unit": "tsp", "item": "dried oregano" },
+        { "amount": 1, "unit": "tsp", "item": "dried basil" },
+        { "amount": 1, "item": "bay leaf" },
+        { "amount": 1, "unit": "tsp", "item": "salt", "note": "plus more to taste" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" }
+      ]
+    },
+    {
+      "title": "To finish",
+      "items": [
+        { "amount": 1, "item": "medium zucchini", "note": "diced" },
+        { "amount": 1, "unit": "cup", "item": "small pasta", "note": "such as ditalini" },
+        { "amount": 2, "unit": "cups", "item": "baby spinach" },
+        { "amount": 2, "unit": "tbsp", "item": "chopped fresh parsley" },
+        { "item": "grated Parmesan", "note": "for serving, optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Load the slow cooker", "text": "Add the onion, carrots, celery, garlic, diced tomatoes, kidney beans, cannellini beans, broth, tomato paste, oregano, basil, bay leaf, salt and pepper to a 6 quart slow cooker. Stir until the tomato paste dissolves." },
+    { "title": "Slow cook", "text": "Cover and cook on LOW for 6 to 8 hours or HIGH for 3 to 4 hours, until the carrots are tender." },
+    { "title": "Add the pasta and zucchini", "text": "Remove the bay leaf. Turn the slow cooker to HIGH, stir in the zucchini and pasta, cover and cook 20 to 30 minutes, until the pasta is tender. Stir once halfway so the pasta does not stick." },
+    { "title": "Finish and serve", "text": "Stir in the spinach and parsley until the spinach wilts, about 2 minutes. Taste and adjust the salt and pepper. Ladle into bowls and top with Parmesan if you like." }
+  ],
+  "tips": [
+    "Cut the carrots and celery into small, even pieces so they cook through on LOW.",
+    "If the soup gets too thick after the pasta goes in, stir in an extra cup of hot broth or water.",
+    "For meal prep, cook the pasta separately and add it to each bowl so it does not soak up all the broth.",
+    "A squeeze of lemon juice at the end brightens the whole pot."
+  ],
+  "substitutions": [
+    { "swap": "Zucchini", "with": "Green beans, diced potato (add at the start) or frozen mixed vegetables (add with the pasta)." },
+    { "swap": "Spinach", "with": "Chopped kale, added with the pasta so it has time to soften." },
+    { "swap": "Small pasta", "with": "1/2 cup rice or quinoa, added with 1 extra cup of broth." }
+  ],
+  "mistakes": [
+    { "mistake": "Adding the pasta at the start", "fix": "Pasta turns mushy after hours of cooking. Add it in the last 20 to 30 minutes." },
+    { "mistake": "Opening the lid often", "fix": "Each peek lets heat escape and adds cooking time. Stir only when the recipe says." },
+    { "mistake": "Salting too early", "fix": "Broth brands vary, so taste at the end before adding more salt." }
+  ],
+  "serveWith": ["Soft dinner rolls", "Chicken Caesar salad", "Grilled cheese sandwiches", "Crusty bread"],
+  "storage": {
+    "fridge": "Refrigerate in airtight containers for up to 4 days. The pasta keeps absorbing broth, so the soup thickens.",
+    "freezer": "Freeze for up to 3 months, ideally without the pasta. Cook fresh pasta and stir it in when reheating.",
+    "reheat": "Reheat on the stove over medium heat, adding broth or water to loosen, or microwave individual bowls for 2 to 3 minutes, stirring halfway."
+  },
+  "equipment": [
+    { "name": "6 quart programmable slow cooker", "amazon": "6 quart programmable slow cooker", "why": "Holds the full batch and switches to warm when it is done." },
+    { "name": "Soup ladle", "amazon": "stainless steel soup ladle", "why": "Serves soup neatly without dripping." },
+    { "name": "Freezer soup containers", "amazon": "freezer soup containers with lids", "why": "Portion leftovers for easy lunches." }
+  ],
+  "nutrition": { "calories": 210, "protein": 9, "carbs": 38, "fat": 2, "saturatedFat": 0, "fiber": 9, "sugar": 7, "sodium": 820 },
+  "faqs": [
+    { "q": "Can I put dry pasta in a slow cooker soup?", "a": "Yes, but only near the end. Stir it in on HIGH for the last 20 to 30 minutes so it cooks through without turning mushy." },
+    { "q": "Is minestrone vegetarian?", "a": "This version is vegetarian when made with vegetable broth. Skip the Parmesan or use a plant-based cheese to make it vegan." },
+    { "q": "Can I use dried beans?", "a": "Yes. Soak 1 1/2 cups of dried beans overnight, drain, and add them at the start with 1 extra cup of broth. Kidney beans should be boiled for 10 minutes first, because slow cookers may not get hot enough to destroy their natural toxin." },
+    { "q": "Can I make this on the stovetop?", "a": "Yes. Simmer everything except the finishing ingredients for about 30 minutes, then add the pasta and zucchini and cook 10 minutes more." }
+  ]
+}

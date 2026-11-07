@@ -1,0 +1,95 @@
+{
+  "slug": "easy-homemade-guacamole",
+  "title": "Easy Homemade Guacamole",
+  "seoTitle": "Easy Homemade Guacamole (Fresh, Chunky, 10 Minutes)",
+  "description": "Fresh, chunky guacamole made with ripe avocados, lime, red onion, jalapeño, cilantro and tomato. Ready in 10 minutes for chips, tacos and game day.",
+  "category": "appetizers-snacks",
+  "extraCategories": ["vegetarian"],
+  "cuisine": "Mexican",
+  "course": "Appetizer",
+  "keywords": ["guacamole", "homemade guacamole", "avocado dip", "game day dip", "easy appetizer"],
+  "datePublished": "2026-11-07",
+  "image": {
+    "src": "easy-homemade-guacamole/hero.webp",
+    "alt": "Bowl of chunky guacamole with limes, tomato and avocado on a red cloth",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5737581",
+    "creditUrl": "https://www.pexels.com/photo/5737581/",
+    "focusY": 0.85
+  },
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 6,
+  "servingLabel": "servings (about 1/3 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Homemade guacamole takes about 10 minutes and tastes far better than any store-bought tub. It is just ripe avocados mashed with lime juice and salt, then mixed with crunchy onion, a little jalapeño heat, fresh cilantro and tomato.",
+    "The most important part is the avocados. Ripe ones yield to gentle pressure and mash easily, which gives you a creamy base with nice chunks left in.",
+    "Serve it with tortilla chips, spoon it onto tacos and burrito bowls, or spread it on toast and sandwiches."
+  ],
+  "whyYoullLove": [
+    "Ready in 10 minutes with no cooking",
+    "Fresh, chunky and full of flavor",
+    "Easy to make mild or spicy",
+    "Naturally vegan and gluten free"
+  ],
+  "ingredientNotes": [
+    { "title": "Avocados", "text": "Use Hass avocados that feel slightly soft when pressed gently, with dark, bumpy skin. Hard avocados will not mash; very mushy ones may be brown inside." },
+    { "title": "Lime juice", "text": "Fresh lime juice adds the tang and slows browning. Bottled juice works in a pinch but tastes flatter." },
+    { "title": "Jalapeño", "text": "Remove the seeds and white ribs for mild guacamole, or leave some in for more heat." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 3, "item": "ripe Hass avocados" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh lime juice", "note": "about 1 lime" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt", "note": "plus more to taste" },
+        { "amount": 0.25, "unit": "cup", "item": "red onion", "note": "finely diced" },
+        { "amount": 1, "item": "jalapeño", "note": "seeded and minced" },
+        { "amount": 2, "unit": "tbsp", "item": "chopped fresh cilantro" },
+        { "amount": 1, "item": "Roma tomato", "note": "seeded and diced" },
+        { "amount": 1, "item": "small garlic clove", "note": "minced, optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Mash the avocados", "text": "Halve the avocados, remove the pits and scoop the flesh into a bowl. Add the lime juice and salt and mash with a fork or potato masher, leaving it as chunky or smooth as you like." },
+    { "title": "Mix in the rest", "text": "Fold in the red onion, jalapeño, cilantro, tomato and garlic until evenly mixed." },
+    { "title": "Taste and serve", "text": "Taste and add more salt or lime juice if needed. Serve right away with tortilla chips, or cover and chill until serving." }
+  ],
+  "tips": [
+    "Rinse the diced red onion in cold water and pat dry if you want a milder onion flavor.",
+    "Seed the tomato so the guacamole does not get watery.",
+    "Mash the avocados with the lime and salt first; it seasons every bite.",
+    "To keep it green, press plastic wrap directly onto the surface so no air touches it."
+  ],
+  "substitutions": [
+    { "swap": "Red onion", "with": "White onion or 2 sliced green onions." },
+    { "swap": "Jalapeño", "with": "Serrano pepper for more heat, or a pinch of chili powder for no fresh pepper." },
+    { "swap": "Cilantro", "with": "Fresh parsley if cilantro tastes soapy to you." }
+  ],
+  "mistakes": [
+    { "mistake": "Using unripe avocados", "fix": "Let hard avocados ripen on the counter for 2 to 4 days, or in a paper bag with a banana to speed it up." },
+    { "mistake": "Watery guacamole", "fix": "Remove the tomato seeds and juice before dicing." },
+    { "mistake": "Bland flavor", "fix": "Add salt and lime a little at a time until the flavor pops." }
+  ],
+  "serveWith": ["Ground beef tacos", "Black bean burgers", "Tortilla chips", "Air fryer chicken wings"],
+  "storage": {
+    "fridge": "Press plastic wrap directly on the surface and refrigerate for up to 2 days. Scrape off any browned layer on top before serving.",
+    "freezer": "Freeze in a zip-top bag with the air pressed out for up to 3 months. The texture softens, so it is best for spreading or cooking.",
+    "reheat": "Serve cold or at room temperature. Stir well and add a squeeze of lime to refresh the flavor."
+  },
+  "equipment": [
+    { "name": "Molcajete or mortar and pestle", "amazon": "molcajete mortar and pestle", "why": "The traditional way to mash and serve guacamole." },
+    { "name": "Avocado slicer tool", "amazon": "3 in 1 avocado slicer", "why": "Splits, pits and scoops avocados safely." },
+    { "name": "Citrus squeezer", "amazon": "lime squeezer", "why": "Gets every drop of juice from the lime without seeds." }
+  ],
+  "nutrition": { "calories": 130, "protein": 2, "carbs": 9, "fat": 11, "saturatedFat": 2, "fiber": 5, "sugar": 1, "sodium": 200 },
+  "faqs": [
+    { "q": "How do I keep guacamole from turning brown?", "a": "Air causes browning. Press plastic wrap right onto the surface of the guacamole, or smooth the top and cover it with a thin layer of water, then pour it off before serving." },
+    { "q": "How do I know if an avocado is ripe?", "a": "A ripe Hass avocado has dark skin and yields to gentle pressure without feeling mushy. If the small stem cap flicks off and is green underneath, it is ready." },
+    { "q": "Can I make guacamole ahead of time?", "a": "Yes, up to a day ahead. Press plastic wrap onto the surface and refrigerate. Stir and add a squeeze of lime before serving." },
+    { "q": "Is guacamole healthy?", "a": "Avocados are rich in fiber and mostly unsaturated fat, so guacamole can be part of a balanced diet. Watch the portion size, since it is calorie dense." }
+  ]
+}

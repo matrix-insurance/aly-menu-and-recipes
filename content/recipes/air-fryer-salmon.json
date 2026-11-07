@@ -1,0 +1,96 @@
+{
+  "slug": "air-fryer-salmon",
+  "title": "Air Fryer Salmon",
+  "seoTitle": "Air Fryer Salmon (Crispy Outside, Juicy Inside, Ready in 15 Minutes)",
+  "description": "Juicy air fryer salmon with a lightly crisp, golden top, seasoned with garlic, paprika and a little brown sugar. Dinner in about 15 minutes with no flipping.",
+  "category": "air-fryer",
+  "extraCategories": ["seafood"],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": ["air fryer salmon", "salmon fillets", "easy salmon recipe", "healthy dinner", "15 minute dinner"],
+  "datePublished": "2026-11-07",
+  "image": {
+    "src": "air-fryer-salmon/hero.webp",
+    "alt": "Golden seared salmon fillet on a white plate with a lemon wedge",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 2374946",
+    "creditUrl": "https://www.pexels.com/photo/2374946/",
+    "focusY": 0.7
+  },
+  "prepTime": 5,
+  "cookTime": 9,
+  "servings": 4,
+  "servingLabel": "fillets",
+  "difficulty": "Easy",
+  "intro": [
+    "Air fryer salmon is one of the fastest healthy dinners you can make. The hot moving air browns the top of the fillet and gives it a slightly crisp edge, while the inside stays tender and flaky.",
+    "There is no flipping, no splattering pan and almost nothing to clean. A simple rub of garlic powder, smoked paprika and a little brown sugar caramelizes on top and tastes great with a squeeze of lemon.",
+    "Most fillets are done in 7 to 9 minutes, so start the rice or salad first and the salmon will be ready right when everything else is."
+  ],
+  "whyYoullLove": [
+    "Ready in about 15 minutes",
+    "No flipping and very little cleanup",
+    "Golden top with a juicy center",
+    "Works with fresh or thawed fillets"
+  ],
+  "ingredientNotes": [
+    { "title": "Salmon", "text": "Choose fillets that are about 1 inch thick and similar in size so they finish at the same time. Skin-on or skinless both work; the skin peels off easily after cooking." },
+    { "title": "Brown sugar", "text": "Just a teaspoon helps the top caramelize. Leave it out if you prefer a fully savory salmon." }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 4, "item": "salmon fillets", "note": "about 6 oz each and 1 inch thick" },
+        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 1, "unit": "tsp", "item": "brown sugar", "note": "optional" },
+        { "amount": 1, "unit": "tsp", "item": "smoked paprika" },
+        { "amount": 1, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 0.75, "unit": "tsp", "item": "salt" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
+        { "amount": 1, "item": "lemon", "note": "cut into wedges, for serving" },
+        { "amount": 1, "unit": "tbsp", "item": "chopped fresh parsley", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Preheat", "text": "Preheat the air fryer to 400°F (200°C) for 3 to 5 minutes." },
+    { "title": "Season", "text": "Pat the salmon dry with paper towels. Mix the brown sugar, smoked paprika, garlic powder, salt and pepper in a small bowl. Brush or rub the fillets all over with the olive oil, then sprinkle the spice mix evenly over the tops and sides." },
+    { "title": "Air fry", "text": "Lightly grease the basket and place the fillets skin side down in a single layer with space between them. Air fry 7 to 9 minutes without flipping, until the top is golden and the thickest part flakes easily with a fork." },
+    { "title": "Check and rest", "text": "The USDA recommends cooking fish to 145°F (63°C) in the thickest part. Let the salmon rest 2 minutes, then serve with lemon wedges and parsley." }
+  ],
+  "tips": [
+    "Thinner fillets (about 3/4 inch) usually need only 6 to 7 minutes; very thick ones may need 10 to 12.",
+    "Leave space between the fillets so the air can circulate and brown every side.",
+    "A small piece of parchment made for air fryers keeps the skin from sticking, but do not preheat with the parchment alone in the basket.",
+    "Salmon keeps cooking a little as it rests, so pull it as soon as it flakes."
+  ],
+  "substitutions": [
+    { "swap": "Smoked paprika", "with": "Sweet paprika or a teaspoon of Cajun seasoning." },
+    { "swap": "Brown sugar", "with": "A drizzle of honey brushed on after cooking." },
+    { "swap": "Olive oil", "with": "Avocado oil or melted butter." }
+  ],
+  "mistakes": [
+    { "mistake": "Cooking straight from the fridge with a wet surface", "fix": "Pat the fillets dry so the spices stick and the top browns." },
+    { "mistake": "Crowding the basket", "fix": "Cook in batches if the fillets touch each other." },
+    { "mistake": "Overcooking", "fix": "Start checking at 7 minutes. Dry salmon is almost always overcooked salmon." }
+  ],
+  "serveWith": ["Crispy air fryer Brussels sprouts", "Classic Greek salad", "Creamy mashed potatoes", "Steamed rice"],
+  "storage": {
+    "fridge": "Refrigerate leftovers in an airtight container for up to 3 days.",
+    "freezer": "Freeze cooked salmon for up to 2 months. Thaw overnight in the fridge.",
+    "reheat": "Reheat in the air fryer at 300°F (150°C) for 3 to 4 minutes, or flake it cold into salads and wraps."
+  },
+  "equipment": [
+    { "name": "Basket air fryer (5 quart or larger)", "amazon": "5 quart basket air fryer", "why": "Fits 4 fillets in one batch with room for air to move." },
+    { "name": "Instant-read thermometer", "amazon": "instant read meat thermometer", "why": "Shows the exact moment the salmon is done." },
+    { "name": "Air fryer parchment liners", "amazon": "air fryer parchment paper liners perforated", "why": "Stops the skin from sticking and makes cleanup faster." }
+  ],
+  "nutrition": { "calories": 370, "protein": 34, "carbs": 2, "fat": 24, "saturatedFat": 4, "fiber": 0, "sugar": 1, "sodium": 480 },
+  "faqs": [
+    { "q": "How long do you cook salmon in the air fryer?", "a": "About 7 to 9 minutes at 400°F (200°C) for 1 inch thick fillets. Thinner fillets take 6 to 7 minutes and thicker ones up to 12." },
+    { "q": "Do you flip salmon in the air fryer?", "a": "No. The hot air cooks it from all sides, so leave it skin side down for the whole time." },
+    { "q": "Can I air fry frozen salmon?", "a": "Yes. Rinse off any ice, pat dry, brush with oil and air fry at 390°F (200°C) for about 10 minutes, then season and cook 3 to 5 minutes more until it reaches 145°F (63°C)." },
+    { "q": "How do I know when salmon is done?", "a": "It turns opaque and flakes easily with a fork in the thickest part. For an exact check, the USDA recommends 145°F (63°C) on an instant-read thermometer." }
+  ]
+}

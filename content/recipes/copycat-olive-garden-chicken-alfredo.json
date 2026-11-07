@@ -1,0 +1,107 @@
+{
+  "slug": "copycat-olive-garden-chicken-alfredo",
+  "title": "Copycat Olive Garden Chicken Alfredo",
+  "seoTitle": "Copycat Olive Garden Chicken Alfredo (Creamy, 30 Minutes)",
+  "description": "A homemade take on the restaurant favorite: tender fettuccine and golden chicken in a rich, creamy garlic Parmesan Alfredo sauce, ready in about 30 minutes.",
+  "category": "copycat-recipes",
+  "extraCategories": ["pasta", "chicken"],
+  "cuisine": "Italian-American",
+  "course": "Main Course",
+  "keywords": ["copycat olive garden", "chicken alfredo", "fettuccine alfredo", "alfredo sauce", "creamy pasta"],
+  "datePublished": "2026-11-07",
+  "image": {
+    "src": "copycat-olive-garden-chicken-alfredo/hero.webp",
+    "alt": "Plate of creamy fettuccine Alfredo with chicken on a wooden table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 11220208",
+    "creditUrl": "https://www.pexels.com/photo/11220208/"
+  },
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 6,
+  "difficulty": "Easy",
+  "intro": [
+    "Chicken Alfredo is one of the most ordered pastas at Italian-American chain restaurants, and it is surprisingly easy to make at home. You need butter, garlic, heavy cream and plenty of Parmesan, plus pasta and chicken.",
+    "The key to a smooth, glossy sauce is grating the Parmesan finely and adding it off the heat, then loosening the sauce with a little starchy pasta water so it coats every strand without turning gluey.",
+    "Note: this is our own homemade copycat version. It is not the official recipe, and this site is not affiliated with or endorsed by Olive Garden."
+  ],
+  "whyYoullLove": [
+    "Restaurant-style dinner in about 30 minutes",
+    "Smooth sauce that does not break or clump",
+    "Feeds 6 for less than eating out",
+    "Kids and adults both love it"
+  ],
+  "ingredientNotes": [
+    { "title": "Parmesan", "text": "Buy a wedge and grate it yourself. Pre-shredded Parmesan has anti-caking powder that can make the sauce grainy." },
+    { "title": "Heavy cream", "text": "Use heavy cream or heavy whipping cream. Milk or half-and-half is too thin and more likely to curdle." },
+    { "title": "Pasta water", "text": "Save a cup before draining. The starch in it helps the sauce cling and lets you adjust the thickness." }
+  ],
+  "ingredients": [
+    {
+      "title": "Chicken and pasta",
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "fettuccine" },
+        { "amount": 2, "item": "large boneless skinless chicken breasts", "note": "about 1 1/2 lb" },
+        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 1, "unit": "tsp", "item": "Italian seasoning" },
+        { "amount": 0.75, "unit": "tsp", "item": "salt" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" }
+      ]
+    },
+    {
+      "title": "Alfredo sauce",
+      "items": [
+        { "amount": 0.5, "unit": "cup", "item": "unsalted butter", "note": "1 stick" },
+        { "amount": 4, "item": "garlic cloves", "note": "minced" },
+        { "amount": 2, "unit": "cups", "item": "heavy cream" },
+        { "amount": 1.5, "unit": "cups", "item": "finely grated Parmesan", "note": "about 4 oz, plus more for serving" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt", "note": "or to taste" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 0.5, "unit": "cup", "item": "reserved pasta water", "note": "as needed" },
+        { "amount": 2, "unit": "tbsp", "item": "chopped fresh parsley", "note": "for serving" }
+      ]
+    }
+  ],
+  "steps": [
+    { "title": "Cook the pasta", "text": "Bring a large pot of well-salted water to a boil. Cook the fettuccine 1 minute less than the package directions. Scoop out 1 cup of the pasta water, then drain." },
+    { "title": "Cook the chicken", "text": "While the water heats, slice each breast in half horizontally to make thinner cutlets and season with the Italian seasoning, salt and pepper. Heat the oil in a large skillet over medium-high heat and cook 4 to 5 minutes per side, until golden and 165°F (74°C) inside. Move to a board, rest 5 minutes and slice." },
+    { "title": "Start the sauce", "text": "Lower the heat to medium. In the same skillet, melt the butter and cook the garlic for 1 minute, until fragrant but not browned. Pour in the cream and simmer gently for 4 to 5 minutes, stirring often, until slightly thickened." },
+    { "title": "Add the Parmesan", "text": "Turn off the heat. Add the Parmesan a handful at a time, whisking until each addition melts and the sauce is smooth. Season with the salt and pepper." },
+    { "title": "Toss and serve", "text": "Add the drained fettuccine to the sauce and toss with tongs, adding pasta water a splash at a time until the sauce is glossy and coats the noodles. Top with the sliced chicken, parsley and extra Parmesan. Serve right away." }
+  ],
+  "tips": [
+    "Keep the cream at a gentle simmer. A hard boil can make the sauce separate.",
+    "Add the cheese off the heat so it melts smoothly instead of clumping.",
+    "The sauce thickens as it sits; loosen it with pasta water just before serving.",
+    "Season the pasta water well, about 1 tablespoon of salt per 4 quarts."
+  ],
+  "substitutions": [
+    { "swap": "Fettuccine", "with": "Penne, linguine or rotini." },
+    { "swap": "Chicken breasts", "with": "Boneless thighs or peeled shrimp (cook shrimp 1 to 2 minutes per side)." },
+    { "swap": "Fresh garlic", "with": "1 teaspoon garlic powder added with the cream." }
+  ],
+  "mistakes": [
+    { "mistake": "Grainy sauce", "fix": "Use freshly grated Parmesan and add it off the heat." },
+    { "mistake": "Sauce too thick or pasty", "fix": "Stir in hot pasta water, a splash at a time." },
+    { "mistake": "Overcooked noodles", "fix": "Cook 1 minute less than the package; they finish softening in the sauce." }
+  ],
+  "serveWith": ["Classic Greek salad", "Chicken Caesar salad", "Garlic bread", "Roasted broccoli"],
+  "storage": {
+    "fridge": "Refrigerate in an airtight container for up to 3 days.",
+    "freezer": "Not recommended. Cream sauces turn grainy after freezing.",
+    "reheat": "Reheat gently in a skillet over low heat with a splash of milk or cream, stirring until creamy. Microwave in 30 second bursts, stirring between each."
+  },
+  "equipment": [
+    { "name": "12-inch stainless steel skillet", "amazon": "12 inch stainless steel skillet", "why": "Big enough to sear the chicken and toss the pasta in one pan." },
+    { "name": "Rotary cheese grater", "amazon": "rotary cheese grater", "why": "Grates a wedge of Parmesan fine and fast." },
+    { "name": "Pasta pot with strainer insert", "amazon": "pasta pot with strainer insert", "why": "Lifts the noodles out so you keep the pasta water." }
+  ],
+  "nutrition": { "calories": 880, "protein": 45, "carbs": 59, "fat": 52, "saturatedFat": 30, "fiber": 3, "sugar": 4, "sodium": 760 },
+  "faqs": [
+    { "q": "What is in Olive Garden Alfredo sauce?", "a": "A classic Alfredo sauce is made from butter, cream, garlic and Parmesan cheese. This copycat uses those same basic ingredients. The restaurant's exact recipe is not public." },
+    { "q": "Why did my Alfredo sauce get grainy?", "a": "Usually the cheese was added over high heat or it was pre-shredded. Take the pan off the heat and use freshly grated Parmesan." },
+    { "q": "How do I thicken Alfredo sauce?", "a": "Simmer the cream a few minutes longer before adding the cheese, or add a little more Parmesan. It also thickens as it cools." },
+    { "q": "Can I make Alfredo sauce ahead?", "a": "It is best fresh. If needed, refrigerate it for up to 3 days and reheat slowly with a splash of milk, whisking until smooth." }
+  ]
+}
