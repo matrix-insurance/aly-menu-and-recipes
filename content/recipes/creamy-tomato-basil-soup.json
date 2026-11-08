@@ -1,0 +1,221 @@
+{
+  "slug": "creamy-tomato-basil-soup",
+  "title": "Creamy Tomato Basil Soup",
+  "seoTitle": "Creamy Tomato Basil Soup (30 Minutes, from Canned Tomatoes)",
+  "description": "A rich, velvety tomato basil soup made with canned whole tomatoes, garlic, fresh basil and a splash of cream. Ready in 30 minutes and perfect with grilled cheese.",
+  "category": "soups-stews",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Soup",
+  "keywords": [
+    "tomato basil soup",
+    "creamy tomato soup",
+    "homemade tomato soup",
+    "vegetarian soup",
+    "grilled cheese and tomato soup"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "creamy-tomato-basil-soup/hero.webp",
+    "alt": "Mug of creamy tomato soup with basil leaves, fresh tomatoes, garlic and bread on a checked cloth",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 17302314",
+    "creditUrl": "https://www.pexels.com/photo/17302314/",
+    "focusY": 0.5
+  },
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/4 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Homemade tomato soup tastes far brighter than the canned kind, and it takes just 30 minutes. Good canned whole tomatoes simmer with onion and garlic, then get blended with fresh basil and a little cream until velvety.",
+    "A teaspoon of sugar balances the acidity of the tomatoes, and the cream softens the flavor without making it heavy.",
+    "Serve it with a grilled cheese sandwich for the ultimate cozy lunch."
+  ],
+  "whyYoullLove": [
+    "Ready in 30 minutes",
+    "Pantry ingredients",
+    "Rich and velvety",
+    "Perfect with grilled cheese"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Canned tomatoes",
+      "text": "Whole peeled tomatoes, especially San Marzano style, have the best flavor. Crush them by hand as they go into the pot."
+    },
+    {
+      "title": "Basil",
+      "text": "Add fresh basil at the end so its flavor stays bright."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "butter or olive oil"
+        },
+        {
+          "amount": 1,
+          "item": "medium onion",
+          "note": "chopped"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 2,
+          "unit": "can",
+          "item": "whole peeled tomatoes",
+          "note": "28 oz each, with juices"
+        },
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "vegetable broth"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "fresh basil leaves",
+          "note": "packed, plus more for serving"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "heavy cream"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soften the onion",
+      "text": "Melt the butter in a large pot over medium heat. Cook the onion 5 to 6 minutes until soft, then add the garlic for 1 minute."
+    },
+    {
+      "title": "Simmer",
+      "text": "Add the tomatoes, crushing them with your hands or a spoon, plus the broth, sugar, salt and pepper. Bring to a boil, then simmer uncovered for 15 minutes."
+    },
+    {
+      "title": "Blend",
+      "text": "Add the basil and blend until smooth with an immersion blender, or carefully in batches with the blender lid vented."
+    },
+    {
+      "title": "Finish",
+      "text": "Stir in the cream and warm through without boiling. Taste and adjust salt. Serve topped with basil and a drizzle of cream."
+    }
+  ],
+  "tips": [
+    "Roast fresh tomatoes at 400°F (200°C) for 30 minutes in summer for an even deeper flavor.",
+    "Taste before adding all the sugar; some tomatoes are sweeter than others.",
+    "A pinch of red pepper flakes adds gentle warmth.",
+    "For a dairy-free version, use olive oil and coconut milk."
+  ],
+  "substitutions": [
+    {
+      "swap": "Heavy cream",
+      "with": "Half-and-half, milk or coconut milk."
+    },
+    {
+      "swap": "Vegetable broth",
+      "with": "Chicken broth."
+    },
+    {
+      "swap": "Fresh basil",
+      "with": "1 teaspoon dried basil added with the tomatoes."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Too acidic",
+      "fix": "Add a little more sugar or a pinch of baking soda."
+    },
+    {
+      "mistake": "Thin soup",
+      "fix": "Simmer a few minutes longer before blending."
+    },
+    {
+      "mistake": "Split cream",
+      "fix": "Warm gently after adding cream; do not boil."
+    }
+  ],
+  "serveWith": [
+    "Grilled cheese sandwiches",
+    "Soft dinner rolls",
+    "Chicken Caesar salad",
+    "Crusty bread"
+  ],
+  "storage": {
+    "fridge": "Refrigerate for up to 5 days.",
+    "freezer": "Freeze for up to 3 months, ideally before adding cream.",
+    "reheat": "Reheat on the stove over medium heat, stirring."
+  },
+  "equipment": [
+    {
+      "name": "Immersion blender",
+      "amazon": "immersion blender",
+      "why": "Blends soup smooth right in the pot."
+    },
+    {
+      "name": "Enameled Dutch oven",
+      "amazon": "enameled dutch oven 6 quart",
+      "why": "Simmers acidic tomatoes without reacting."
+    },
+    {
+      "name": "Soup mugs",
+      "amazon": "soup mugs with handles",
+      "why": "Easy for dunking grilled cheese."
+    }
+  ],
+  "nutrition": {
+    "calories": 180,
+    "protein": 4,
+    "carbs": 18,
+    "fat": 11,
+    "saturatedFat": 6,
+    "fiber": 4,
+    "sugar": 11,
+    "sodium": 780
+  },
+  "faqs": [
+    {
+      "q": "Can I use fresh tomatoes?",
+      "a": "Yes. Use about 4 pounds of ripe tomatoes, cored and quartered, and simmer 25 to 30 minutes before blending."
+    },
+    {
+      "q": "How do I make tomato soup less acidic?",
+      "a": "Add a teaspoon of sugar, a splash of cream, or a tiny pinch of baking soda."
+    },
+    {
+      "q": "Can I freeze tomato basil soup?",
+      "a": "Yes, for up to 3 months. Freeze it before adding the cream for the best texture."
+    },
+    {
+      "q": "What goes with tomato soup?",
+      "a": "Grilled cheese is the classic. Crusty bread, salad or a quesadilla also work."
+    }
+  ]
+}

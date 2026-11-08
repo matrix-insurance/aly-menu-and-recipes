@@ -1,0 +1,197 @@
+{
+  "slug": "frozen-strawberry-lemonade",
+  "title": "Frozen Strawberry Lemonade",
+  "seoTitle": "Frozen Strawberry Lemonade (5 Minutes, Blender Slush)",
+  "description": "A thick, icy strawberry lemonade slush made in the blender with frozen strawberries, fresh lemon juice and a little sugar. Refreshing, bright and ready in 5 minutes.",
+  "category": "drinks-smoothies",
+  "extraCategories": [],
+  "cuisine": "American",
+  "course": "Drinks",
+  "keywords": [
+    "frozen strawberry lemonade",
+    "strawberry lemonade slush",
+    "frozen lemonade",
+    "summer drink",
+    "non alcoholic drink"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "frozen-strawberry-lemonade/hero.webp",
+    "alt": "Cup of frozen strawberry slush topped with a strawberry on a white background",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 39536484",
+    "creditUrl": "https://www.pexels.com/photo/39536484/",
+    "focusY": 0.5
+  },
+  "prepTime": 5,
+  "cookTime": 0,
+  "servings": 4,
+  "servingLabel": "drinks (about 1 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Frozen strawberry lemonade is a sweet, tart slush that tastes like summer in a cup. Frozen strawberries make it thick and icy, while fresh lemon juice keeps it bright.",
+    "It takes about 5 minutes in the blender and needs only four ingredients. Adjust the sugar to how sweet your berries are.",
+    "Kids love it, and it is a great alcohol-free drink for parties and barbecues."
+  ],
+  "whyYoullLove": [
+    "Ready in 5 minutes",
+    "Only 4 ingredients",
+    "Thick and icy",
+    "Kid friendly and alcohol free"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Strawberries",
+      "text": "Frozen strawberries make the drink thick without watering it down. You can also freeze fresh hulled berries for a few hours."
+    },
+    {
+      "title": "Lemon juice",
+      "text": "Fresh lemon juice gives the best flavor. You need about 3 lemons."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        {
+          "amount": 3,
+          "unit": "cups",
+          "item": "frozen strawberries"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "fresh lemon juice"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "sugar or honey",
+          "note": "to taste"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "cold water"
+        },
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "ice"
+        },
+        {
+          "item": "fresh strawberries and lemon slices",
+          "note": "for garnish"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Blend",
+      "text": "Add the frozen strawberries, lemon juice, sugar and water to a blender. Blend until smooth."
+    },
+    {
+      "title": "Add ice",
+      "text": "Add the ice and blend again until thick and slushy."
+    },
+    {
+      "title": "Taste",
+      "text": "Taste and blend in a little more sugar or lemon juice if needed."
+    },
+    {
+      "title": "Serve",
+      "text": "Pour into glasses and garnish with fresh strawberries and lemon slices. Serve right away."
+    }
+  ],
+  "tips": [
+    "Dissolve the sugar in the lemon juice first for a smoother drink.",
+    "Add more ice for a thicker slush, or more water for a drinkable lemonade.",
+    "Blend in a few mint leaves for extra freshness.",
+    "Freeze leftovers in ice pop molds."
+  ],
+  "substitutions": [
+    {
+      "swap": "Sugar",
+      "with": "Honey, agave or a zero-calorie sweetener."
+    },
+    {
+      "swap": "Strawberries",
+      "with": "Frozen raspberries, mango or peaches."
+    },
+    {
+      "swap": "Water",
+      "with": "Sparkling water, stirred in after blending."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Watery drink",
+      "fix": "Use frozen berries and blend briefly."
+    },
+    {
+      "mistake": "Too tart",
+      "fix": "Add sugar a tablespoon at a time."
+    },
+    {
+      "mistake": "Chunky slush",
+      "fix": "Blend the berries with the liquid first, then add the ice."
+    }
+  ],
+  "serveWith": [
+    "Air fryer burgers",
+    "Copycat Chipotle chicken burrito",
+    "Crispy air fryer shrimp",
+    "Fudgy brownies"
+  ],
+  "storage": {
+    "fridge": "Best fresh. It separates and melts in the fridge.",
+    "freezer": "Freeze in ice pop molds or ice cube trays for up to 2 months; re-blend cubes for a quick slush.",
+    "reheat": "Serve cold."
+  },
+  "equipment": [
+    {
+      "name": "High speed blender",
+      "amazon": "high speed blender",
+      "why": "Crushes ice and frozen fruit smoothly."
+    },
+    {
+      "name": "Citrus juicer press",
+      "amazon": "citrus juicer press manual",
+      "why": "Squeezes lemons fast."
+    },
+    {
+      "name": "Reusable smoothie cups with straws",
+      "amazon": "reusable smoothie cups with lids and straws",
+      "why": "Easy to sip on the go."
+    }
+  ],
+  "nutrition": {
+    "calories": 110,
+    "protein": 1,
+    "carbs": 29,
+    "fat": 0,
+    "saturatedFat": 0,
+    "fiber": 2,
+    "sugar": 24,
+    "sodium": 5
+  },
+  "faqs": [
+    {
+      "q": "Can I use fresh strawberries?",
+      "a": "Yes, but add more ice to make it thick. Freezing the berries first gives the best slushy texture."
+    },
+    {
+      "q": "How do I make it less sweet?",
+      "a": "Start with 2 tablespoons of sugar and add more only if needed."
+    },
+    {
+      "q": "Can I make it ahead?",
+      "a": "It is best fresh, but you can freeze it in cubes and re-blend just before serving."
+    },
+    {
+      "q": "Is frozen lemonade the same as a slushie?",
+      "a": "They are similar. Frozen lemonade is blended with ice and fruit, while slushies are often made with syrup and shaved ice."
+    }
+  ]
+}

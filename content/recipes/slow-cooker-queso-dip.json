@@ -1,0 +1,218 @@
+{
+  "slug": "slow-cooker-queso-dip",
+  "title": "Slow Cooker Queso Dip",
+  "seoTitle": "Slow Cooker Queso Dip (Smooth, Cheesy and Easy)",
+  "description": "A smooth, creamy, slightly spicy queso dip made in the slow cooker with real cheese, diced tomatoes and green chiles. Stays warm and dippable for the whole party.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": [
+    "appetizers-snacks",
+    "vegetarian"
+  ],
+  "cuisine": "Tex-Mex",
+  "course": "Appetizer",
+  "keywords": [
+    "slow cooker queso",
+    "queso dip",
+    "crockpot queso",
+    "cheese dip",
+    "game day dip"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "slow-cooker-queso-dip/hero.webp",
+    "alt": "Wooden bowl of tortilla chips with cups of orange queso, salsa and green salsa",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6004783",
+    "creditUrl": "https://www.pexels.com/photo/6004783/",
+    "focusY": 0.5
+  },
+  "prepTime": 10,
+  "cookTime": 120,
+  "servings": 12,
+  "servingLabel": "servings (about 1/4 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Queso is the dip everyone hovers around at a party. This slow cooker version melts deli American cheese and Monterey Jack with a can of diced tomatoes and green chiles into a silky, scoopable dip.",
+    "American cheese from the deli counter contains emulsifying salts, so it melts smooth and stays smooth, while the Monterey Jack adds real cheese flavor.",
+    "Once it is melted, switch the slow cooker to WARM and it stays perfect for hours."
+  ],
+  "whyYoullLove": [
+    "Silky smooth, never grainy",
+    "Stays warm for hours",
+    "Only 10 minutes of prep",
+    "Vegetarian crowd-pleaser"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "American cheese",
+      "text": "Ask the deli counter for a 1 pound block or thick slices of white or yellow American cheese and cube it. It melts much smoother than shredded cheddar."
+    },
+    {
+      "title": "Diced tomatoes with green chiles",
+      "text": "Sold in 10 oz cans, often under the brand name Rotel. Use the mild or hot version to your taste."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "white or yellow American cheese",
+          "note": "from the deli, cubed"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "shredded Monterey Jack"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "diced tomatoes with green chiles",
+          "note": "10 oz, undrained"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "whole milk",
+          "note": "plus more as needed"
+        },
+        {
+          "amount": 1,
+          "item": "jalapeño",
+          "note": "seeded and minced, optional"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped fresh cilantro",
+          "note": "for serving"
+        },
+        {
+          "item": "tortilla chips",
+          "note": "for serving"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Load the slow cooker",
+      "text": "Add the American cheese, Monterey Jack, tomatoes with their juices, milk, jalapeño, cumin and garlic powder to a 3 or 4 quart slow cooker."
+    },
+    {
+      "title": "Melt",
+      "text": "Cover and cook on LOW for 1 1/2 to 2 hours, stirring every 30 minutes, until completely melted and smooth."
+    },
+    {
+      "title": "Adjust",
+      "text": "Stir well. If the dip is too thick, add milk a tablespoon at a time."
+    },
+    {
+      "title": "Keep warm and serve",
+      "text": "Switch to WARM, sprinkle with cilantro and serve with tortilla chips. Stir occasionally during the party."
+    }
+  ],
+  "tips": [
+    "Stir every 30 minutes so the cheese melts evenly and does not scorch at the edges.",
+    "Use LOW heat; high heat can make cheese tough.",
+    "Add a can of drained black beans for a heartier dip.",
+    "A small 2 quart slow cooker is perfect for serving."
+  ],
+  "substitutions": [
+    {
+      "swap": "Monterey Jack",
+      "with": "Pepper Jack for more heat."
+    },
+    {
+      "swap": "Diced tomatoes with green chiles",
+      "with": "1 cup salsa."
+    },
+    {
+      "swap": "Whole milk",
+      "with": "Evaporated milk for an extra creamy dip."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Grainy queso",
+      "fix": "Use deli American cheese and low heat."
+    },
+    {
+      "mistake": "Dip too thick",
+      "fix": "Stir in warm milk a little at a time."
+    },
+    {
+      "mistake": "Scorched edges",
+      "fix": "Stir regularly and keep it on WARM once melted."
+    }
+  ],
+  "serveWith": [
+    "Tortilla chips",
+    "Easy homemade guacamole",
+    "Air fryer jalapeño poppers",
+    "Ground beef tacos"
+  ],
+  "storage": {
+    "fridge": "Refrigerate for up to 4 days.",
+    "freezer": "Not recommended; the texture can turn grainy.",
+    "reheat": "Reheat in the microwave in 30 second bursts, stirring and adding a splash of milk, or on the stove over low heat."
+  },
+  "equipment": [
+    {
+      "name": "Small slow cooker",
+      "amazon": "small slow cooker 2 quart",
+      "why": "Keeps dip warm at the party."
+    },
+    {
+      "name": "Box grater",
+      "amazon": "box grater stainless steel",
+      "why": "Shreds Monterey Jack quickly."
+    },
+    {
+      "name": "Chip and dip bowl",
+      "amazon": "chip and dip serving bowl",
+      "why": "Serves queso and chips together."
+    }
+  ],
+  "nutrition": {
+    "calories": 160,
+    "protein": 8,
+    "carbs": 4,
+    "fat": 12,
+    "saturatedFat": 7,
+    "fiber": 0,
+    "sugar": 2,
+    "sodium": 560
+  },
+  "faqs": [
+    {
+      "q": "How do I keep queso from getting grainy?",
+      "a": "Use American cheese from the deli, which contains emulsifying salts, cook on LOW and stir often."
+    },
+    {
+      "q": "Can I make queso on the stove?",
+      "a": "Yes. Melt everything in a saucepan over medium-low heat, stirring constantly, about 8 to 10 minutes."
+    },
+    {
+      "q": "How long can queso stay on WARM?",
+      "a": "Up to about 4 hours. Stir occasionally and add a splash of milk if it thickens."
+    },
+    {
+      "q": "Can I add meat?",
+      "a": "Yes. Stir in 1/2 pound cooked, drained ground beef seasoned with taco seasoning."
+    }
+  ]
+}

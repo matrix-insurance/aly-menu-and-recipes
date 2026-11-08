@@ -1,0 +1,252 @@
+{
+  "slug": "air-fryer-churros",
+  "title": "Air Fryer Churros",
+  "seoTitle": "Air Fryer Churros with Chocolate Dipping Sauce",
+  "description": "Crispy outside, soft inside homemade churros made in the air fryer and rolled in cinnamon sugar, with a quick two-ingredient chocolate dipping sauce.",
+  "category": "air-fryer",
+  "extraCategories": [
+    "desserts"
+  ],
+  "cuisine": "Mexican-inspired",
+  "course": "Dessert",
+  "keywords": [
+    "air fryer churros",
+    "homemade churros",
+    "churros recipe",
+    "cinnamon sugar dessert",
+    "chocolate sauce"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "air-fryer-churros/hero.webp",
+    "alt": "Churros dusted with sugar in a newspaper cone on a dark surface with powdered sugar",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 372851",
+    "creditUrl": "https://www.pexels.com/photo/372851/",
+    "focusY": 0.5
+  },
+  "prepTime": 20,
+  "cookTime": 12,
+  "restTime": 20,
+  "servings": 6,
+  "servingLabel": "servings (3 churros each)",
+  "difficulty": "Medium",
+  "intro": [
+    "Churros are fried dough sticks rolled in cinnamon sugar, crisp on the outside and soft and tender inside. This air fryer version skips the pot of hot oil and still gets you that crunchy, sugary crust.",
+    "The dough is a simple choux-style paste of water, butter, flour and eggs, piped through a large star tip so the ridges crisp up. A short stay in the freezer helps the churros hold their shape in the air fryer.",
+    "Dip them in a warm, two-ingredient chocolate sauce for the full churro stand experience."
+  ],
+  "whyYoullLove": [
+    "No deep frying",
+    "Crisp ridges and soft centers",
+    "Easy chocolate dipping sauce",
+    "Fun to make with kids"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Piping tip",
+      "text": "A large open star tip (about 1/2 inch) creates the ridges that make churros crispy. A zip-top bag with the corner cut will work, but they will be smooth."
+    },
+    {
+      "title": "Eggs",
+      "text": "Add them one at a time to the slightly cooled dough so they do not scramble."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Churro dough",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "unsalted butter"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "all-purpose flour",
+          "note": "120 g"
+        },
+        {
+          "amount": 2,
+          "item": "large eggs",
+          "note": "room temperature"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        }
+      ]
+    },
+    {
+      "title": "Cinnamon sugar",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "unsalted butter",
+          "note": "melted"
+        }
+      ]
+    },
+    {
+      "title": "Chocolate sauce",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "amount": 4,
+          "unit": "oz",
+          "item": "semisweet chocolate",
+          "note": "finely chopped"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the dough",
+      "text": "Bring the water, butter, sugar and salt to a boil in a saucepan. Lower the heat, add the flour all at once and stir hard with a wooden spoon for 1 to 2 minutes, until a smooth ball forms and pulls away from the pan."
+    },
+    {
+      "title": "Add the eggs",
+      "text": "Move the dough to a bowl and cool 5 minutes. Beat in the eggs one at a time, then the vanilla, until smooth and glossy."
+    },
+    {
+      "title": "Pipe and chill",
+      "text": "Spoon the dough into a piping bag fitted with a large star tip. Pipe 4 inch lengths onto a parchment-lined tray and freeze 20 minutes, until firm."
+    },
+    {
+      "title": "Air fry",
+      "text": "Preheat the air fryer to 375°F (190°C). Place the churros in the basket on a piece of air fryer parchment, spaced apart, and spray with oil. Air fry 10 to 12 minutes, until deep golden and crisp."
+    },
+    {
+      "title": "Coat",
+      "text": "Brush the hot churros with melted butter and roll them in the cinnamon sugar."
+    },
+    {
+      "title": "Make the sauce and serve",
+      "text": "Heat the cream until steaming, pour it over the chopped chocolate, wait 2 minutes and stir until smooth. Serve the churros warm with the sauce."
+    }
+  ],
+  "tips": [
+    "Freezing the piped dough is the key to churros that keep their shape.",
+    "Cook in batches so they do not touch.",
+    "Coat them while hot so the sugar sticks.",
+    "Churros are best eaten within an hour."
+  ],
+  "substitutions": [
+    {
+      "swap": "Chocolate sauce",
+      "with": "Dulce de leche, caramel or Nutella."
+    },
+    {
+      "swap": "Cinnamon sugar",
+      "with": "Powdered sugar."
+    },
+    {
+      "swap": "Butter for brushing",
+      "with": "Coconut oil."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Raw centers",
+      "fix": "Pipe thinner churros, about 3/4 inch wide, and cook until deep golden."
+    },
+    {
+      "mistake": "Flat churros",
+      "fix": "Freeze the piped dough before air frying."
+    },
+    {
+      "mistake": "Sugar not sticking",
+      "fix": "Brush with melted butter right out of the air fryer."
+    }
+  ],
+  "serveWith": [
+    "Rich homemade hot chocolate",
+    "Vanilla ice cream",
+    "Copycat iced brown sugar shaken espresso",
+    "Fresh strawberries"
+  ],
+  "storage": {
+    "fridge": "Best eaten fresh. Keep leftovers in a container at room temperature for 1 day.",
+    "freezer": "Freeze piped, uncooked churros for up to 1 month and air fry from frozen.",
+    "reheat": "Re-crisp in the air fryer at 350°F (175°C) for 2 to 3 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Large star piping tip set",
+      "amazon": "large star piping tips",
+      "why": "Makes the classic ridged churro shape."
+    },
+    {
+      "name": "Reusable piping bags",
+      "amazon": "reusable piping bags",
+      "why": "Sturdy enough for thick churro dough."
+    },
+    {
+      "name": "Air fryer parchment liners",
+      "amazon": "air fryer parchment paper liners perforated",
+      "why": "Keeps soft dough from sticking to the basket."
+    }
+  ],
+  "nutrition": {
+    "calories": 380,
+    "protein": 5,
+    "carbs": 40,
+    "fat": 23,
+    "saturatedFat": 14,
+    "fiber": 1,
+    "sugar": 24,
+    "sodium": 140
+  },
+  "faqs": [
+    {
+      "q": "Can you make churros in an air fryer?",
+      "a": "Yes. Pipe and freeze the dough, spray with oil and air fry at 375°F (190°C) for 10 to 12 minutes. They are crisp outside and soft inside."
+    },
+    {
+      "q": "Why are my churros hollow or raw inside?",
+      "a": "They were too thick or not cooked long enough. Pipe them about 3/4 inch wide and cook until deep golden."
+    },
+    {
+      "q": "Can I make churro dough ahead?",
+      "a": "Yes. Pipe and freeze the churros on a tray, then bag them for up to 1 month. Air fry straight from frozen."
+    },
+    {
+      "q": "What sauce goes with churros?",
+      "a": "Chocolate sauce is classic. Dulce de leche and caramel are also popular."
+    }
+  ]
+}

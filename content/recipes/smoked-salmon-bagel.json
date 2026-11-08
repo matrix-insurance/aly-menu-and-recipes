@@ -1,0 +1,230 @@
+{
+  "slug": "smoked-salmon-bagel",
+  "title": "Smoked Salmon Bagel",
+  "seoTitle": "Smoked Salmon Bagel with Herb Cream Cheese (Lox Bagel)",
+  "description": "A classic smoked salmon bagel with lemony herb cream cheese, red onion, capers and fresh vegetables. A 10-minute breakfast or brunch that feels special.",
+  "category": "breakfast",
+  "extraCategories": [
+    "seafood"
+  ],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": [
+    "smoked salmon bagel",
+    "lox bagel",
+    "bagel and lox",
+    "brunch recipe",
+    "cream cheese bagel"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "smoked-salmon-bagel/hero.webp",
+    "alt": "Sesame bagels topped with cream cheese and smoked salmon on slate boards with radishes and chives",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 3957499",
+    "creditUrl": "https://www.pexels.com/photo/3957499/"
+  },
+  "prepTime": 10,
+  "cookTime": 3,
+  "servings": 4,
+  "servingLabel": "bagels",
+  "difficulty": "Easy",
+  "intro": [
+    "A smoked salmon bagel is one of the easiest ways to make breakfast feel like a weekend brunch. A toasted bagel gets a thick layer of herb cream cheese, silky smoked salmon, thin red onion and a few salty capers.",
+    "Mixing fresh dill or chives and a little lemon zest into the cream cheese makes it taste brighter and fresher than plain cream cheese.",
+    "Set out all the toppings and let everyone build their own."
+  ],
+  "whyYoullLove": [
+    "Ready in 10 minutes",
+    "No cooking beyond toasting",
+    "Great for brunch with guests",
+    "High in protein"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Smoked salmon",
+      "text": "Look for cold-smoked salmon or lox, sliced thin. It is ready to eat straight from the package."
+    },
+    {
+      "title": "Bagels",
+      "text": "Everything, sesame or plain bagels all work. Toast them lightly so they stay chewy."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Herb cream cheese",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "cream cheese",
+          "note": "softened"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "chopped fresh dill or chives"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "lemon zest"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "black pepper"
+        }
+      ]
+    },
+    {
+      "title": "Bagels",
+      "items": [
+        {
+          "amount": 4,
+          "item": "bagels",
+          "note": "halved"
+        },
+        {
+          "amount": 8,
+          "unit": "oz",
+          "item": "smoked salmon"
+        },
+        {
+          "amount": 0.25,
+          "item": "red onion",
+          "note": "very thinly sliced"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "capers",
+          "note": "drained"
+        },
+        {
+          "amount": 1,
+          "item": "tomato",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 0.5,
+          "item": "English cucumber",
+          "note": "thinly sliced"
+        },
+        {
+          "item": "everything bagel seasoning",
+          "note": "optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the herb cream cheese",
+      "text": "Stir the cream cheese, dill, lemon zest and pepper together until smooth."
+    },
+    {
+      "title": "Toast",
+      "text": "Toast the bagel halves until golden at the edges but still soft inside."
+    },
+    {
+      "title": "Assemble",
+      "text": "Spread each half with herb cream cheese. Layer with cucumber, tomato and smoked salmon, then top with red onion and capers."
+    },
+    {
+      "title": "Serve",
+      "text": "Sprinkle with everything seasoning and extra dill, and serve with lemon wedges."
+    }
+  ],
+  "tips": [
+    "Soak the sliced red onion in cold water for 5 minutes for a milder flavor.",
+    "Let the cream cheese soften so it spreads without tearing the bagel.",
+    "For a crowd, set up a bagel bar with all toppings in bowls.",
+    "Pat capers dry so they do not make the bagel soggy."
+  ],
+  "substitutions": [
+    {
+      "swap": "Smoked salmon",
+      "with": "Canned salmon mixed with a little mayo and lemon, or sliced hard boiled eggs."
+    },
+    {
+      "swap": "Cream cheese",
+      "with": "Whipped cream cheese or labneh."
+    },
+    {
+      "swap": "Bagels",
+      "with": "Toasted English muffins or rye bread."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy bagel",
+      "fix": "Toast it and add wet toppings just before eating."
+    },
+    {
+      "mistake": "Thick, harsh onion",
+      "fix": "Slice it paper thin and rinse it."
+    },
+    {
+      "mistake": "Cold, hard cream cheese",
+      "fix": "Soften it at room temperature for 20 minutes."
+    }
+  ],
+  "serveWith": [
+    "Banana oat breakfast smoothie",
+    "Fresh fruit salad",
+    "Hard boiled eggs",
+    "Coffee"
+  ],
+  "storage": {
+    "fridge": "Store opened smoked salmon tightly wrapped and use within the time on the package, usually 3 to 5 days. Herb cream cheese keeps 5 days.",
+    "freezer": "Unopened smoked salmon freezes for up to 3 months. Assembled bagels do not freeze well.",
+    "reheat": "Serve cold or at room temperature."
+  },
+  "equipment": [
+    {
+      "name": "Bagel slicer",
+      "amazon": "bagel slicer guillotine",
+      "why": "Cuts bagels evenly and safely."
+    },
+    {
+      "name": "Toaster with bagel setting",
+      "amazon": "toaster 2 slice bagel setting",
+      "why": "Toasts the cut side only."
+    },
+    {
+      "name": "Slate serving boards",
+      "amazon": "slate serving board",
+      "why": "Makes a beautiful brunch spread."
+    }
+  ],
+  "nutrition": {
+    "calories": 430,
+    "protein": 22,
+    "carbs": 52,
+    "fat": 15,
+    "saturatedFat": 7,
+    "fiber": 2,
+    "sugar": 7,
+    "sodium": 1300
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between lox and smoked salmon?",
+      "a": "Lox is salt-cured salmon that is not smoked. Smoked salmon is cured and then cold-smoked. Both are ready to eat and work on bagels."
+    },
+    {
+      "q": "Do you have to cook smoked salmon?",
+      "a": "No. Cold-smoked salmon and lox are ready to eat from the package."
+    },
+    {
+      "q": "Is smoked salmon safe during pregnancy?",
+      "a": "The FDA advises pregnant people to avoid refrigerated smoked seafood unless it is cooked, such as in a hot dish, because of the risk of Listeria."
+    },
+    {
+      "q": "What toppings go on a lox bagel?",
+      "a": "Cream cheese, red onion, capers, tomato, cucumber, dill and everything bagel seasoning are the classics."
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "slug": "shrimp-pasta-primavera",
+  "title": "Lemon Shrimp Pasta Primavera",
+  "seoTitle": "Lemon Shrimp Pasta Primavera with Spinach and Peppers",
+  "description": "Spaghetti tossed with garlicky shrimp, sweet bell peppers, spinach, lemon and Parmesan in a light olive oil sauce. A fresh weeknight dinner in about 25 minutes.",
+  "category": "pasta",
+  "extraCategories": [
+    "seafood"
+  ],
+  "cuisine": "Italian-American",
+  "course": "Main Course",
+  "keywords": [
+    "shrimp pasta",
+    "pasta primavera",
+    "lemon shrimp pasta",
+    "shrimp spaghetti",
+    "quick dinner"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "shrimp-pasta-primavera/hero.webp",
+    "alt": "Plate of spaghetti with shrimp, red bell pepper and spinach on a gray plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 2092906",
+    "creditUrl": "https://www.pexels.com/photo/2092906/",
+    "focusY": 0.5
+  },
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 4,
+  "difficulty": "Easy",
+  "intro": [
+    "This shrimp pasta is light, colorful and ready in about 25 minutes. Juicy shrimp, sweet red pepper and tender spinach are tossed with spaghetti in a simple sauce of olive oil, garlic, lemon and starchy pasta water.",
+    "It is brighter and lighter than a cream sauce, and the lemon and Parmesan make every bite fresh and savory.",
+    "Everything cooks in one skillet while the pasta boils, so cleanup is easy too."
+  ],
+  "whyYoullLove": [
+    "Ready in about 25 minutes",
+    "Light olive oil and lemon sauce",
+    "Lots of vegetables",
+    "One skillet plus a pot"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Shrimp",
+      "text": "Large shrimp (21 to 25 per pound), peeled and deveined. Thaw frozen shrimp and pat dry."
+    },
+    {
+      "title": "Pasta water",
+      "text": "The starchy water helps the oil, lemon and cheese form a silky sauce. Save a cup before draining."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        {
+          "amount": 12,
+          "unit": "oz",
+          "item": "spaghetti or linguine"
+        },
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "large shrimp",
+          "note": "peeled and deveined"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "salt",
+          "note": "divided"
+        },
+        {
+          "amount": 4,
+          "unit": "tbsp",
+          "item": "extra virgin olive oil",
+          "note": "divided"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "red pepper flakes"
+        },
+        {
+          "amount": 1,
+          "item": "red bell pepper",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 3,
+          "unit": "cups",
+          "item": "baby spinach"
+        },
+        {
+          "amount": 1,
+          "item": "lemon",
+          "note": "zested and juiced"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "reserved pasta water"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "grated Parmesan"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped fresh parsley or basil"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cook the pasta",
+      "text": "Cook the pasta in well-salted boiling water until al dente. Reserve 1 cup of the cooking water, then drain."
+    },
+    {
+      "title": "Sear the shrimp",
+      "text": "While the pasta cooks, season the shrimp with 1/4 teaspoon salt. Heat 1 tablespoon oil in a large skillet over medium-high heat and cook the shrimp 1 to 2 minutes per side until pink. Move to a plate."
+    },
+    {
+      "title": "Cook the vegetables",
+      "text": "Lower the heat to medium. Add the remaining oil, garlic and red pepper flakes and cook 1 minute. Add the bell pepper and cook 3 to 4 minutes until just tender. Stir in the spinach until wilted."
+    },
+    {
+      "title": "Toss",
+      "text": "Add the pasta, lemon zest, lemon juice, remaining salt and 1/2 cup pasta water. Toss for 1 minute, adding more water until glossy. Stir in the Parmesan and the shrimp."
+    },
+    {
+      "title": "Serve",
+      "text": "Top with parsley and extra Parmesan and serve right away."
+    }
+  ],
+  "tips": [
+    "Do not let the garlic brown; it turns bitter.",
+    "Add the shrimp back at the end so they stay tender.",
+    "A handful of cherry tomatoes or peas adds even more color.",
+    "Taste for lemon and salt before serving."
+  ],
+  "substitutions": [
+    {
+      "swap": "Shrimp",
+      "with": "Chicken breast strips, cooked through to 165°F (74°C)."
+    },
+    {
+      "swap": "Spaghetti",
+      "with": "Penne, fusilli or whole wheat pasta."
+    },
+    {
+      "swap": "Parmesan",
+      "with": "Pecorino, or leave it out for a dairy-free version."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Rubbery shrimp",
+      "fix": "Sear just until pink and finish them in the warm pasta."
+    },
+    {
+      "mistake": "Dry, oily pasta",
+      "fix": "Toss with enough pasta water to make it glossy."
+    },
+    {
+      "mistake": "Burnt garlic",
+      "fix": "Cook it over medium heat for only a minute."
+    }
+  ],
+  "serveWith": [
+    "Classic Greek salad",
+    "Chicken Caesar salad",
+    "Soft dinner rolls",
+    "Copycat Chick-fil-A lemonade"
+  ],
+  "storage": {
+    "fridge": "Refrigerate for up to 2 days.",
+    "freezer": "Not recommended; the shrimp and spinach turn watery.",
+    "reheat": "Reheat gently in a skillet with a splash of water over medium-low heat."
+  },
+  "equipment": [
+    {
+      "name": "12-inch stainless steel skillet",
+      "amazon": "12 inch stainless steel skillet",
+      "why": "Room to toss pasta, shrimp and vegetables together."
+    },
+    {
+      "name": "Pasta pot with strainer insert",
+      "amazon": "pasta pot with strainer insert",
+      "why": "Keeps pasta water for the sauce."
+    },
+    {
+      "name": "Microplane zester",
+      "amazon": "microplane zester grater",
+      "why": "Fine lemon zest and Parmesan."
+    }
+  ],
+  "nutrition": {
+    "calories": 560,
+    "protein": 34,
+    "carbs": 68,
+    "fat": 17,
+    "saturatedFat": 3,
+    "fiber": 4,
+    "sugar": 5,
+    "sodium": 820
+  },
+  "faqs": [
+    {
+      "q": "What is pasta primavera?",
+      "a": "An Italian-American pasta dish made with fresh spring vegetables, usually in a light olive oil or cream sauce."
+    },
+    {
+      "q": "Can I use frozen shrimp?",
+      "a": "Yes. Thaw them in the fridge or under cold running water and pat dry before cooking."
+    },
+    {
+      "q": "How do I keep shrimp from overcooking?",
+      "a": "Sear them briefly until just pink, remove them, and add them back at the very end."
+    },
+    {
+      "q": "Can I make it creamy?",
+      "a": "Yes. Stir in 1/2 cup heavy cream with the pasta and reduce the pasta water."
+    }
+  ]
+}

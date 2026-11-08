@@ -1,0 +1,272 @@
+{
+  "slug": "slow-cooker-beef-stroganoff",
+  "title": "Slow Cooker Beef Stroganoff",
+  "seoTitle": "Slow Cooker Beef Stroganoff (Creamy and Tender)",
+  "description": "Tender strips of beef and mushrooms slow cooked in a savory broth, finished with sour cream for a creamy sauce. Serve over buttered egg noodles.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": [
+    "beef",
+    "pasta"
+  ],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": [
+    "slow cooker beef stroganoff",
+    "beef stroganoff",
+    "crockpot stroganoff",
+    "egg noodles",
+    "comfort food"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "slow-cooker-beef-stroganoff/hero.webp",
+    "alt": "Pan of tender beef strips in a creamy sauce topped with green onions",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 1998918",
+    "creditUrl": "https://www.pexels.com/photo/1998918/",
+    "focusY": 0.55
+  },
+  "prepTime": 20,
+  "cookTime": 480,
+  "servings": 6,
+  "difficulty": "Easy",
+  "intro": [
+    "Beef stroganoff is pure comfort food: tender beef and mushrooms in a creamy, savory sauce over buttery egg noodles. The slow cooker makes the beef melt-in-your-mouth tender with almost no effort.",
+    "Browning the beef first adds deep flavor, and the sour cream goes in at the end with a little cornstarch so the sauce turns thick and silky instead of splitting.",
+    "It reheats beautifully, so it is a great make-ahead meal for busy weeks."
+  ],
+  "whyYoullLove": [
+    "Fall-apart tender beef",
+    "Creamy, savory sauce",
+    "Mostly hands-off",
+    "Great leftovers"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Beef",
+      "text": "Chuck roast or stew meat turns tender over long cooking. Sirloin works on LOW for 6 hours. Use halal beef if you keep halal."
+    },
+    {
+      "title": "Sour cream",
+      "text": "Full-fat sour cream is least likely to curdle. Let it come to room temperature and add it at the end."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Stroganoff",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "lb",
+          "item": "beef chuck",
+          "note": "cut into thin 2 inch strips"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "vegetable oil"
+        },
+        {
+          "amount": 1,
+          "item": "medium onion",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 8,
+          "unit": "oz",
+          "item": "cremini mushrooms",
+          "note": "sliced"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "beef broth"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "soy sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "paprika"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "dried thyme"
+        }
+      ]
+    },
+    {
+      "title": "To finish",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "cornstarch",
+          "note": "mixed with 2 tbsp cold water"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "sour cream",
+          "note": "room temperature"
+        },
+        {
+          "amount": 12,
+          "unit": "oz",
+          "item": "wide egg noodles"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "butter"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped fresh parsley or green onions"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Brown the beef",
+      "text": "Season the beef with salt and pepper and toss with the flour. Heat the oil in a large skillet over medium-high heat and brown the beef in batches, 2 to 3 minutes per batch. Transfer to a 6 quart slow cooker."
+    },
+    {
+      "title": "Load the slow cooker",
+      "text": "Add the onion, mushrooms, garlic, broth, soy sauce, paprika and thyme. Stir to combine."
+    },
+    {
+      "title": "Slow cook",
+      "text": "Cover and cook on LOW for 7 to 8 hours or HIGH for 4 to 5 hours, until the beef is fork tender."
+    },
+    {
+      "title": "Thicken",
+      "text": "Stir in the cornstarch slurry, cover and cook on HIGH for 15 to 20 minutes, until the sauce thickens."
+    },
+    {
+      "title": "Add sour cream",
+      "text": "Turn off the heat. Stir a ladle of the hot sauce into the sour cream, then stir the mixture back into the slow cooker."
+    },
+    {
+      "title": "Serve",
+      "text": "Cook the egg noodles according to the package, drain and toss with butter. Spoon the stroganoff over the noodles and top with parsley."
+    }
+  ],
+  "tips": [
+    "Browning the beef in batches gives the best flavor; crowding makes it steam.",
+    "Deglaze the skillet with a splash of broth and add it to the slow cooker.",
+    "Never boil the sauce after adding sour cream.",
+    "Cook the noodles fresh rather than in the slow cooker."
+  ],
+  "substitutions": [
+    {
+      "swap": "Beef chuck",
+      "with": "Ground beef, browned and drained (LOW 4 hours)."
+    },
+    {
+      "swap": "Egg noodles",
+      "with": "Mashed potatoes or rice."
+    },
+    {
+      "swap": "Sour cream",
+      "with": "Plain Greek yogurt, stirred in off the heat."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Curdled sauce",
+      "fix": "Temper the sour cream and add it off the heat."
+    },
+    {
+      "mistake": "Thin sauce",
+      "fix": "Add the cornstarch slurry and cook on HIGH until thickened."
+    },
+    {
+      "mistake": "Tough beef",
+      "fix": "Give it the full cooking time; chuck needs it to turn tender."
+    }
+  ],
+  "serveWith": [
+    "Honey roasted carrots",
+    "Steamed green beans",
+    "Chicken Caesar salad",
+    "Soft dinner rolls"
+  ],
+  "storage": {
+    "fridge": "Refrigerate the stroganoff and noodles separately for up to 4 days.",
+    "freezer": "Freeze the stroganoff before adding sour cream for up to 3 months. Add sour cream after reheating.",
+    "reheat": "Reheat gently on the stove over low heat; do not boil."
+  },
+  "equipment": [
+    {
+      "name": "6 quart programmable slow cooker",
+      "amazon": "6 quart programmable slow cooker",
+      "why": "Cooks stroganoff and holds it on warm."
+    },
+    {
+      "name": "12-inch cast iron skillet",
+      "amazon": "cast iron skillet 12 inch",
+      "why": "Browns the beef for deep flavor."
+    },
+    {
+      "name": "Pasta pot with strainer insert",
+      "amazon": "pasta pot with strainer insert",
+      "why": "Cooks egg noodles easily."
+    }
+  ],
+  "nutrition": {
+    "calories": 560,
+    "protein": 40,
+    "carbs": 42,
+    "fat": 25,
+    "saturatedFat": 11,
+    "fiber": 2,
+    "sugar": 4,
+    "sodium": 680
+  },
+  "faqs": [
+    {
+      "q": "Can I use ground beef?",
+      "a": "Yes. Brown and drain 2 pounds of ground beef and cook on LOW for about 4 hours before thickening and adding the sour cream."
+    },
+    {
+      "q": "Why did my sour cream curdle?",
+      "a": "It was added to a sauce that was too hot. Temper it with a little hot sauce first and stir it in off the heat."
+    },
+    {
+      "q": "What cut of beef is best for slow cooker stroganoff?",
+      "a": "Chuck roast or stew meat, cut into thin strips. They become tender over long cooking."
+    },
+    {
+      "q": "What do you serve with beef stroganoff?",
+      "a": "Buttered egg noodles are classic. Mashed potatoes or rice also work."
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "slug": "blueberry-muffins",
+  "title": "Bakery-Style Blueberry Muffins",
+  "seoTitle": "Bakery-Style Blueberry Muffins with Tall Domed Tops",
+  "description": "Soft, moist blueberry muffins with tall bakery-style domes and a crunchy sugar top, bursting with juicy berries. One bowl and about 30 minutes.",
+  "category": "breakfast",
+  "extraCategories": [
+    "baking-bread",
+    "desserts"
+  ],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": [
+    "blueberry muffins",
+    "bakery style muffins",
+    "homemade muffins",
+    "breakfast muffins",
+    "easy baking"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "blueberry-muffins/hero.webp",
+    "alt": "Golden blueberry muffins on a cooling rack with fresh blueberries",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 7935281",
+    "creditUrl": "https://www.pexels.com/photo/7935281/"
+  },
+  "prepTime": 15,
+  "cookTime": 20,
+  "servings": 12,
+  "servingLabel": "muffins",
+  "difficulty": "Easy",
+  "intro": [
+    "These blueberry muffins taste like the ones from a good bakery: tender and moist inside, packed with berries and topped with a crunchy sugar crust.",
+    "The secret to tall domed tops is starting the oven hot at 425°F for 5 minutes so the muffins rise fast, then lowering the heat to bake the centers through.",
+    "Sour cream keeps them soft for days, and you can use fresh or frozen blueberries."
+  ],
+  "whyYoullLove": [
+    "Tall bakery-style domes",
+    "Moist for days",
+    "Fresh or frozen berries",
+    "One bowl"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Blueberries",
+      "text": "If using frozen, do not thaw them. Toss them with a spoonful of the flour so they do not sink or turn the batter purple."
+    },
+    {
+      "title": "Sour cream",
+      "text": "Adds moisture and a slight tang. Plain Greek yogurt works the same way."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Muffins",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "all-purpose flour",
+          "note": "240 g, plus 1 tbsp for the berries"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "baking powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "unsalted butter",
+          "note": "melted and slightly cooled"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 2,
+          "item": "large eggs",
+          "note": "room temperature"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "sour cream"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "milk"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "blueberries",
+          "note": "fresh or frozen"
+        }
+      ]
+    },
+    {
+      "title": "Topping",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "coarse or granulated sugar"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prep",
+      "text": "Heat the oven to 425°F (220°C). Line a 12-cup muffin pan with paper liners or grease it well."
+    },
+    {
+      "title": "Mix the dry ingredients",
+      "text": "Whisk the flour, baking powder and salt in a bowl."
+    },
+    {
+      "title": "Mix the wet ingredients",
+      "text": "In a large bowl, whisk the melted butter and sugar, then the eggs, sour cream, milk and vanilla until smooth."
+    },
+    {
+      "title": "Combine",
+      "text": "Fold the dry ingredients into the wet just until a few streaks of flour remain. Toss the blueberries with 1 tablespoon flour and fold them in gently."
+    },
+    {
+      "title": "Fill and top",
+      "text": "Divide the batter among the cups, filling them to the top. Sprinkle with the coarse sugar."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake 5 minutes at 425°F, then without opening the door lower the heat to 350°F (175°C) and bake 15 to 18 minutes more, until golden and a toothpick comes out clean. Cool 5 minutes in the pan, then move to a rack."
+    }
+  ],
+  "tips": [
+    "Filling the cups to the top gives the tallest domes.",
+    "Do not overmix; a lumpy batter makes tender muffins.",
+    "Add 1 teaspoon lemon zest for blueberry lemon muffins.",
+    "Rest the batter 15 minutes before baking for even taller tops."
+  ],
+  "substitutions": [
+    {
+      "swap": "Sour cream",
+      "with": "Plain Greek yogurt or buttermilk."
+    },
+    {
+      "swap": "Butter",
+      "with": "Vegetable oil, same amount."
+    },
+    {
+      "swap": "Blueberries",
+      "with": "Raspberries, chopped strawberries or chocolate chips."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Berries sinking",
+      "fix": "Toss them in flour and fold in last."
+    },
+    {
+      "mistake": "Flat tops",
+      "fix": "Start at 425°F and fill the cups to the top."
+    },
+    {
+      "mistake": "Tough muffins",
+      "fix": "Mix only until just combined."
+    }
+  ],
+  "serveWith": [
+    "Banana oat breakfast smoothie",
+    "Copycat iced brown sugar shaken espresso",
+    "Strawberry banana smoothie",
+    "Coffee"
+  ],
+  "storage": {
+    "fridge": "Keep in an airtight container at room temperature for up to 3 days, with a paper towel inside to absorb moisture.",
+    "freezer": "Freeze for up to 3 months.",
+    "reheat": "Microwave a frozen muffin for 30 to 40 seconds, or warm at 300°F (150°C) for 10 minutes."
+  },
+  "equipment": [
+    {
+      "name": "12-cup muffin pan",
+      "amazon": "12 cup muffin pan nonstick",
+      "why": "Bakes muffins evenly with golden sides."
+    },
+    {
+      "name": "Large cookie scoop",
+      "amazon": "large cookie scoop 3 tablespoon",
+      "why": "Fills muffin cups evenly and cleanly."
+    },
+    {
+      "name": "Paper muffin liners",
+      "amazon": "muffin liners paper",
+      "why": "Easy release and cleanup."
+    }
+  ],
+  "nutrition": {
+    "calories": 250,
+    "protein": 4,
+    "carbs": 34,
+    "fat": 11,
+    "saturatedFat": 6,
+    "fiber": 1,
+    "sugar": 16,
+    "sodium": 210
+  },
+  "faqs": [
+    {
+      "q": "How do I get tall muffin tops?",
+      "a": "Fill the cups to the top and start baking at 425°F (220°C) for 5 minutes before lowering to 350°F (175°C)."
+    },
+    {
+      "q": "Can I use frozen blueberries?",
+      "a": "Yes. Do not thaw them. Toss them in a little flour and fold them in at the end."
+    },
+    {
+      "q": "Why are my muffins dry?",
+      "a": "They were overbaked or the flour was overmeasured. Spoon and level the flour, and start checking at 15 minutes total."
+    },
+    {
+      "q": "Can I freeze blueberry muffins?",
+      "a": "Yes, for up to 3 months. Wrap them individually or store in a freezer bag."
+    }
+  ]
+}
