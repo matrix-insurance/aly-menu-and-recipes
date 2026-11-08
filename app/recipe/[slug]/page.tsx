@@ -86,7 +86,7 @@ export default async function RecipePage({ params }: Props) {
         </header>
 
         <figure className="recipe__hero">
-          <img src={img(r.image.src)} alt={r.image.alt} width={r.image.width ?? 1200} height={r.image.height ?? 800} fetchPriority="high" />
+          <img src={img(r.image.src)} srcSet={`${cardImg(r.image.src)} 640w, ${img(r.image.src)} 1200w`} sizes="(max-width: 900px) 100vw, 900px" alt={r.image.alt} width={r.image.width ?? 1200} height={r.image.height ?? 800} fetchPriority="high" />
           {r.image.creditUrl && (
             <figcaption className="recipe__credit">Photo: <a href={r.image.creditUrl} rel="nofollow noopener" target="_blank">Pexels</a></figcaption>
           )}

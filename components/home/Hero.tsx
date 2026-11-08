@@ -31,10 +31,10 @@ export function Hero({ feature, side, menu }: { feature: Recipe; side: Recipe; m
 
         <div className="hero__art">
           <Link href={`/recipe/${feature.slug}/`} className="hero__photo">
-            <img src={img(feature.image.src)} alt={feature.image.alt} width={1200} height={800} fetchPriority="high" />
+            <img src={img(feature.image.src)} srcSet={`${cardImg(feature.image.src)} 640w, ${img(feature.image.src)} 1200w`} sizes="(max-width: 900px) 100vw, 55vw" alt={feature.image.alt} width={1200} height={800} fetchPriority="high" decoding="async" />
           </Link>
           <Link href={`/recipe/${side.slug}/`} className="hero__plate" aria-label={side.title}>
-            <img src={cardImg(side.image.src)} alt="" width={640} height={427} />
+            <img src={cardImg(side.image.src)} alt="" width={640} height={427} loading="lazy" decoding="async" />
           </Link>
           <div className="menucard hero__menu">
             <p className="menucard__title">Tonight&rsquo;s menu</p>

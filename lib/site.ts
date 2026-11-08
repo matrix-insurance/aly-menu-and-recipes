@@ -25,6 +25,7 @@ export const site = {
   // Pinterest "Claim website" code (the content value of p:domain_verify). Leave empty until claimed.
   pinterestUrl: "https://pin.it/36sC6Qvj0",
   pinterestVerify: "",
+  yandexVerify: "310b60ca3d5ef4df",
   monetagVerify: "ab7199b319dc05bc067935a297f8ed0d",
   monetagZone: "12214227",
   monetagSrc: "https://nap5k.com/tag.min.js",

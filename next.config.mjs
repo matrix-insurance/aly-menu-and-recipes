@@ -7,6 +7,8 @@ const nextConfig = {
     unoptimized: true,
   },
   poweredByHeader: false,
+  // Inline the CSS in the HTML so it does not block the first paint.
+  experimental: { inlineCss: true },
 };
 
 export default nextConfig;

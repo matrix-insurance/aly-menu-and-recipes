@@ -17,8 +17,8 @@
   --sage-soft: #e3e8d9;
   --line: #e5d9c6;
   --line-strong: #cdbba1;
-  --display: "Gloock", "Iowan Old Style", Georgia, serif;
-  --sans: "Instrument Sans Variable", "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: var(--font-gloock), "Iowan Old Style", Georgia, serif;
+  --sans: var(--font-instrument), system-ui, -apple-system, "Segoe UI", sans-serif;
   --r-photo: 26px;
   --r-ui: 12px;
   --gutter: 16px;
