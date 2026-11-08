@@ -27,6 +27,7 @@ export type ChainMenu = {
   combos: Combo[];
   comboNote: string;
   budget: { title: string; spend: string; picks: { items: string[]; why: string }[] }[];
+  alyPicks: { item: string; reason: string }[];
   makeAtHome: { recipe: string; for: string }[];
   hours: string[];
   faqs: { q: string; a: string }[];
@@ -140,6 +141,12 @@ export const menus: ChainMenu[] = [
           { items: ["Nuggets, 30 count", "Waffle Potato Fries, large", "Waffle Potato Fries, large", "Lemonade, large", "Lemonade, large"], why: "100 g of nuggets protein to share, two large fries and two large lemonades. Ask for a few sauces per person." },
         ],
       },
+    ],
+    alyPicks: [
+      { item: "Chick-n-Strips, 4 count", reason: "The best protein for the money on the whole menu: 39 g for $6.29." },
+      { item: "Grilled Nuggets, 12 count", reason: "The lightest way to get a lot of protein: 38 g for just 200 calories." },
+      { item: "Chicken Sandwich Meal", reason: "If you want fries and a drink anyway, the meal is about $1 cheaper than ordering them separately." },
+      { item: "Icedream Cone", reason: "The cheapest treat on the menu at about $1.39, and only 180 calories." },
     ],
     makeAtHome: [
       { recipe: "copycat-chick-fil-a-sauce", for: "Chick-fil-A Sauce" },

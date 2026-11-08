@@ -81,6 +81,25 @@ export default async function MenuPage({ params }: Props) {
         {m.intro.map((p, i) => <p key={i}>{p}</p>)}
       </div>
 
+      {m.alyPicks.length > 0 && (
+        <section className="alypicks" aria-labelledby="alypicks">
+          <h2 id="alypicks">Aly's picks at {m.name}</h2>
+          <p className="alypicks__how">Chosen for value and nutrition, using the prices and published nutrition on this page.</p>
+          <ol className="alypicks__list">
+            {m.alyPicks.map((p) => {
+              const it = m.items.find((x) => x.name === p.item) ?? m.combos.find((x) => x.name === p.item);
+              return (
+                <li key={p.item}>
+                  <p className="leader"><span className="leader__name">{p.item}</span><span className="leader__dots" /><span className="leader__value">{it ? money(it.price) : ""}</span></p>
+                  <p className="alypicks__why">{p.reason}</p>
+                </li>
+              );
+            })}
+          </ol>
+          <p className="alypicks__sig">Aly</p>
+        </section>
+      )}
+
       <section className="chain__block" aria-labelledby="budget">
         <h2 id="budget">Order by budget</h2>
         <div className="tickets">
