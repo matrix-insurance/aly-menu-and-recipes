@@ -18,7 +18,7 @@ export const site = {
   formEndpoint:
     process.env.NEXT_PUBLIC_FORM_ENDPOINT || "https://formsubmit.co/ajax/jb.fapl1988@gmail.com",
   mailingAddress: "7246 Washington Ave S, Eden Prairie, MN 55344, USA",
-  legalUpdated: "November 6, 2026",
+  legalUpdated: "November 8, 2026",
   // Head codes, all in one place.
   gscVerification: "J8B9aCr6gOcUb-2etsX_Zgv272ceOJHNQ0Ulgv-Yhdk",
   ga4Id: "G-8XX48NKMW9",
@@ -26,6 +26,8 @@ export const site = {
   pinterestUrl: "https://pin.it/36sC6Qvj0",
   pinterestVerify: "",
   monetagVerify: "ab7199b319dc05bc067935a297f8ed0d",
+  monetagZone: "12214227",
+  monetagSrc: "https://nap5k.com/tag.min.js",
 };
 
 export const legalLinks = [

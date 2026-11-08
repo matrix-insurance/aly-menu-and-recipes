@@ -21,7 +21,7 @@ export default function CookiePolicy() {
           <thead><tr><th scope="col">Type</th><th scope="col">Purpose</th><th scope="col">Set by</th></tr></thead>
           <tbody>
             <tr><td>Strictly necessary</td><td>Remember your cookie choice and keep the site secure. These cannot be switched off.</td><td>{site.domain}</td></tr>
-            <tr><td>Advertising</td><td>Show ads, limit how often you see the same ad, measure ad performance and, if you allow it, show personalized ads.</td><td>Google AdSense and its partners</td></tr>
+            <tr><td>Advertising</td><td>Show ads, limit how often you see the same ad, measure ad performance and, if you allow it, show personalized ads.</td><td>Google AdSense and its partners; Monetag (only after &ldquo;Accept all&rdquo;)</td></tr>
             <tr><td>Analytics</td><td>Count visits and see which recipes are popular, in aggregate.</td><td>Analytics provider, only after consent</td></tr>
             <tr><td>Affiliate</td><td>Record that you arrived at a retailer from our link.</td><td>Amazon, set on their site</td></tr>
           </tbody>

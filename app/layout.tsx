@@ -9,6 +9,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
 import { CookieConsent } from "@/components/CookieConsent";
 import { PinterestFollow } from "@/components/PinterestFollow";
+import { MonetagLoader } from "@/components/MonetagLoader";
 import { SelectToSpeak } from "@/components/SelectToSpeak";
 
 // Google Consent Mode v2: everything denied until the visitor chooses.
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
+        <link rel="dns-prefetch" href="https://nap5k.com" />
         <script dangerouslySetInnerHTML={{ __html: consentDefaults }} />
       </head>
       <body>
@@ -40,6 +42,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <CookieConsent />
         <SelectToSpeak />
         <PinterestFollow />
+        <MonetagLoader />
         {/* Google Analytics 4. Consent Mode defaults (in <head>) run first, so no analytics cookies are set until the visitor accepts. */}
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`} strategy="afterInteractive" />
         <Script id="ga4-config" strategy="afterInteractive">

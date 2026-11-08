@@ -29,7 +29,9 @@ export default function Privacy() {
       </ul>
       <p>We do not sell your personal information for money.</p>
 
-      <h2>Advertising and Google AdSense</h2>
+      <h2>Advertising</h2>
+      <p>We also work with the advertising network Monetag. Its ad script, and any cookies or similar technologies it uses, load only after you choose &ldquo;Accept all&rdquo; in our cookie banner. See <a href="https://monetag.com/privacy-policy/" rel="nofollow noopener" target="_blank">Monetag&rsquo;s privacy policy</a> for how it handles data.</p>
+      <h3>Google AdSense</h3>
       <p>We use Google AdSense to show ads. Google, as a third-party vendor, uses cookies to serve ads on this site. Google&rsquo;s use of advertising cookies enables it and its partners to serve ads to you based on your visits to this site and other sites on the internet.</p>
       <p>You can opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" rel="nofollow noopener" target="_blank">Google Ads Settings</a>. You can also opt out of some third-party vendors&rsquo; use of cookies for personalized advertising at <a href="https://www.aboutads.info/choices/" rel="nofollow noopener" target="_blank">aboutads.info</a>. To learn how Google uses information from sites that use its services, see <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener" target="_blank">How Google uses information from sites or apps that use our services</a>.</p>
       <p>Other third-party vendors and ad networks may also use cookies or web beacons to serve ads. Their use of information is governed by their own privacy policies.</p>
@@ -41,6 +43,7 @@ export default function Privacy() {
       <ul>
         <li><strong>Vercel</strong> to host the website</li>
         <li><strong>Google AdSense</strong> for advertising</li>
+        <li><strong>Monetag</strong> for advertising, loaded only if you choose &ldquo;Accept all&rdquo;</li>
         <li><strong>FormSubmit</strong> to deliver contact form messages to our inbox</li>
         <li><strong>Pinterest</strong> when you choose to save a recipe with the Pinterest button</li>
         <li><strong>Amazon Associates</strong> for product affiliate links</li>
