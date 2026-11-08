@@ -22,6 +22,7 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image" },
   alternates: { canonical: "/" },
   verification: { google: site.gscVerification, ...(site.pinterestVerify ? { other: { "p:domain_verify": site.pinterestVerify } } : {}) },
+  other: { monetag: site.monetagVerify },
 };
 
 export const viewport: Viewport = { themeColor: "#FBF7F0", width: "device-width", initialScale: 1 };
