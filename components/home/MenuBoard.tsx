@@ -1,37 +1,62 @@
 import Link from "next/link";
 import type { Restaurant } from "@/lib/restaurants";
+import { menus, proteinValue, priceOf, money } from "@/lib/menus";
 import { SectionHead } from "../SectionHead";
 
-function MenuTile({ r }: { r: Restaurant }) {
-  const inner = (
-    <>
-      <span className="mtile__monogram" aria-hidden="true">{r.name.replace(/[^A-Za-z]/g, "").slice(0, 1)}</span>
-      <span className="mtile__name">{r.name}</span>
-      <span className="mtile__cuisine">{r.cuisine}</span>
-      <ul className="mtile__items">
-        {r.known.map((k) => <li key={k}>{k}</li>)}
-      </ul>
-      <span className={`mtile__status${r.live ? " is-live" : ""}`}>{r.live ? "See full menu" : "Menu and prices coming soon"}</span>
-    </>
-  );
-  return r.live ? (
-    <Link href={`/menu/${r.slug}/`} className="mtile">{inner}</Link>
-  ) : (
-    <div className="mtile">{inner}</div>
-  );
-}
-
+// Homepage restaurant section: a live "order ticket" for each published guide,
+// then the chains coming next as a short list.
 export function MenuBoard({ items }: { items: Restaurant[] }) {
+  const live = items.map((r) => ({ r, m: menus.find((m) => m.slug === r.slug) })).filter((x) => x.m);
+  const next = items.filter((r) => !menus.some((m) => m.slug === r.slug));
+
   return (
     <section className="band band--crust" aria-labelledby="menus-title">
       <div className="container">
         <SectionHead
           id="menus-title"
-          title="Popular restaurant menus"
-          intro="Full menus with current prices from the chains people order from most, so you can compare eating out with cooking at home."
+          title="Eating out? Order smarter"
+          intro="Aly's restaurant guides show what to order on a budget, which items give the most protein for your money, and how to make the favorites at home."
+          link={{ href: "/menu/", label: "All restaurant guides" }}
         />
-        <div className="mboard">
-          {items.map((r) => <MenuTile key={r.slug} r={r} />)}
+        <div className="mboard2">
+          {live.map(({ r, m }) => {
+            const best = proteinValue(m!, 1)[0];
+            const meal = m!.budget[1]?.picks[0];
+            return (
+              <Link key={r.slug} href={`/menu/${r.slug}/`} className="ticket ticket--link">
+                <header className="ticket__head">
+                  <p className="ticket__spend">{r.name}</p>
+                  <p className="ticket__what">Prices checked {m!.checked}</p>
+                </header>
+                {best && (
+                  <div className="ticket__order">
+                    <p className="ticket__label">Most protein per dollar</p>
+                    <p className="leader"><span className="leader__name">{best.name}</span><span className="leader__dots" /><span className="leader__value">{money(best.price)}</span></p>
+                    <p className="ticket__why">{best.protein} g protein, {best.perDollar.toFixed(1)} g per $1</p>
+                  </div>
+                )}
+                {meal && (
+                  <div className="ticket__order">
+                    <p className="ticket__label">Best full meal around $10</p>
+                    <p className="leader"><span className="leader__name">{meal.items.join(" + ")}</span><span className="leader__dots" /><span className="leader__value">{money(priceOf(m!, meal.items))}</span></p>
+                  </div>
+                )}
+                <span className="ticket__cta">Open the {r.name} guide</span>
+              </Link>
+            );
+          })}
+          <div className="mnext">
+            <h3 className="mnext__h">Guides on the way</h3>
+            <ul>
+              {next.map((r) => (
+                <li key={r.slug} className="leader">
+                  <span className="leader__name">{r.name}</span>
+                  <span className="leader__dots" />
+                  <span className="leader__value">{r.cuisine}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </section>

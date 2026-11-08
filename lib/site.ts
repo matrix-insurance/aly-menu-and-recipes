@@ -42,6 +42,7 @@ export const legalLinks = [
 export const nav = [
   { label: "Recipes", href: "/recipes/" },
   { label: "Categories", href: "/categories/" },
+  { label: "Menus", href: "/menu/" },
   { label: "Tools", href: "/tools/" },
   { label: "About", href: "/about/" },
   { label: "Contact", href: "/contact/" },
