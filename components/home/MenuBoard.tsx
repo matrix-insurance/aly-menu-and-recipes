@@ -37,7 +37,7 @@ export function MenuBoard({ items }: { items: Restaurant[] }) {
                 )}
                 {meal && (
                   <div className="ticket__order">
-                    <p className="ticket__label">Best full meal around $10</p>
+                    <p className="ticket__label">Best full meal {m!.budget[1].title.toLowerCase()}</p>
                     <p className="leader"><span className="leader__name">{meal.items.join(" + ")}</span><span className="leader__dots" /><span className="leader__value">{money(priceOf(m!, meal.items))}</span></p>
                   </div>
                 )}

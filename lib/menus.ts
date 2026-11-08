@@ -440,6 +440,244 @@ export const menus: ChainMenu[] = [
       { q: "Is the Crunchwrap Supreme Combo worth it?", a: "Yes, if you want a drink. At about $8.99 it costs less than the Crunchwrap and a small drink ordered separately." },
     ],
   },
+  {
+    slug: "mcdonalds",
+    name: "McDonald's",
+    tagline: "What to order at McDonald's for the most food per dollar, the best value meal, a cheap family dinner and lighter picks.",
+    checked: "November 2026",
+    valueMode: "calories",
+    nutritionSource: { label: "McDonald's nutrition information", url: "https://www.mcdonalds.com/us/en-us/about-our-food/nutrition-calculator.html" },
+    nutritionNote: "Calories are approximate, compiled in November 2026 from published nutrition information. Use McDonald's nutrition calculator for exact figures, especially if you customize your order.",
+    intro: [
+      "McDonald's prices have climbed, but the menu still has real bargains if you know where to look. The $5 Meal Deal and the plain Cheeseburger give you far more food per dollar than a Quarter Pounder, and Extra Value Meals save around $2 compared with buying the same items separately.",
+      "Below are picks by budget, the items that fill you up for the least money, lighter orders under 400 calories and the full menu with prices you can filter.",
+    ],
+    sections: ["Burgers", "Chicken and fish", "McNuggets and wraps", "Breakfast", "Sides", "Desserts", "Drinks"],
+    items: [
+      { section: "Burgers", name: "Hamburger", price: 2.39, cal: 250 },
+      { section: "Burgers", name: "Cheeseburger", price: 2.49, cal: 300 },
+      { section: "Burgers", name: "Double Hamburger", price: 3.89, cal: 350 },
+      { section: "Burgers", name: "McDouble", price: 3.99, cal: 400 },
+      { section: "Burgers", name: "Double Cheeseburger", price: 4.29, cal: 450 },
+      { section: "Burgers", name: "Daily Double", price: 4.69, cal: 430 },
+      { section: "Burgers", name: "Triple Cheeseburger", price: 5.49, cal: 520 },
+      { section: "Burgers", name: "Big Mac", price: 6.19, cal: 590 },
+      { section: "Burgers", name: "Quarter Pounder with Cheese", price: 6.29, cal: 520 },
+      { section: "Burgers", name: "Quarter Pounder with Cheese Deluxe", price: 7.29, cal: 610 },
+      { section: "Burgers", name: "Double Quarter Pounder with Cheese", price: 9.19, cal: 740 },
+
+      { section: "Chicken and fish", name: "McChicken", price: 3.49, cal: 400 },
+      { section: "Chicken and fish", name: "McCrispy", price: 5.29, cal: 470 },
+      { section: "Chicken and fish", name: "Spicy McCrispy", price: 5.59, cal: 530 },
+      { section: "Chicken and fish", name: "Filet-O-Fish", price: 5.69, cal: 390 },
+      { section: "Chicken and fish", name: "Deluxe McCrispy", price: 6.39, cal: 530 },
+      { section: "Chicken and fish", name: "McCrispy Strips, 3 piece", price: 6.39, cal: 400 },
+      { section: "Chicken and fish", name: "McCrispy Strips, 4 piece", price: 7.59, cal: 530 },
+      { section: "Chicken and fish", name: "Double Filet-O-Fish", price: 7.59, cal: 620 },
+
+      { section: "McNuggets and wraps", name: "McNuggets, 4 piece", price: 3.89, cal: 170 },
+      { section: "McNuggets and wraps", name: "McNuggets, 6 piece", price: 4.69, cal: 250 },
+      { section: "McNuggets and wraps", name: "McNuggets, 10 piece", price: 6.39, cal: 410 },
+      { section: "McNuggets and wraps", name: "McNuggets, 20 piece", price: 10.29, cal: 830 },
+      { section: "McNuggets and wraps", name: "McNuggets, 40 piece", price: 17.19, cal: 1670 },
+      { section: "McNuggets and wraps", name: "Ranch Snack Wrap", price: 3.89, cal: 320 },
+      { section: "McNuggets and wraps", name: "Spicy Snack Wrap", price: 3.89, cal: 330 },
+
+      { section: "Breakfast", name: "Fruit and Maple Oatmeal", price: 3.29, cal: 320, veg: true },
+      { section: "Breakfast", name: "Hotcakes", price: 3.99, cal: 590, veg: true },
+      { section: "Breakfast", name: "Steak, Egg and Cheese McMuffin", price: 5.49, cal: 430 },
+      { section: "Breakfast", name: "Steak, Egg and Cheese Bagel", price: 6.29, cal: 660 },
+
+      { section: "Sides", name: "Apple Slices", price: 1.39, cal: 15, veg: true },
+      { section: "Sides", name: "Hash Browns", price: 2.19, cal: 150, veg: true },
+      { section: "Sides", name: "French Fries, small", price: 2.79, cal: 230, veg: true },
+      { section: "Sides", name: "French Fries, medium", price: 3.99, cal: 320, veg: true },
+      { section: "Sides", name: "French Fries, large", price: 4.49, cal: 480, veg: true },
+
+      { section: "Desserts", name: "Cookie", price: 1.79, cal: 160, veg: true },
+      { section: "Desserts", name: "Apple Pie", price: 2.79, cal: 230, veg: true },
+      { section: "Desserts", name: "Plain Sundae", price: 3.59, cal: 280, veg: true },
+      { section: "Desserts", name: "Hot Fudge Sundae", price: 4.29, cal: 330, veg: true },
+      { section: "Desserts", name: "Shake, medium", price: 4.69, cal: 530, veg: true },
+      { section: "Desserts", name: "Oreo McFlurry", price: 5.19, cal: 510, veg: true },
+
+      { section: "Drinks", name: "Premium Roast Coffee, small", price: 1.89, cal: 0, veg: true },
+      { section: "Drinks", name: "Soft drink, medium", price: 2.79, veg: true, note: "0 to 210 cal" },
+      { section: "Drinks", name: "Unsweetened Iced Tea, medium", price: 2.79, cal: 0, veg: true },
+      { section: "Drinks", name: "Iced Coffee, medium", price: 2.89, cal: 180, veg: true },
+      { section: "Drinks", name: "Lemonade, medium", price: 2.99, cal: 190, veg: true },
+      { section: "Drinks", name: "Iced Latte, medium", price: 3.79, cal: 140, veg: true },
+      { section: "Drinks", name: "Strawberry Banana Smoothie, medium", price: 4.49, cal: 250, veg: true },
+    ],
+    combos: [
+      { name: "$5 Meal Deal", price: 5.0, note: "McDouble or McChicken, 4 piece McNuggets, small fries and a small drink" },
+      { name: "6 Piece McNuggets Meal", price: 9.19 },
+      { name: "McCrispy Meal", price: 9.99 },
+      { name: "Triple Cheeseburger Meal", price: 9.99 },
+      { name: "Filet-O-Fish Meal", price: 10.19 },
+      { name: "Big Mac Meal", price: 10.49 },
+      { name: "10 Piece McNuggets Meal", price: 10.49 },
+      { name: "Quarter Pounder with Cheese Meal", price: 11.19 },
+    ],
+    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant, and the app often has extra offers.",
+    budget: [
+      {
+        title: "Around $5",
+        spend: "A cheap, filling meal",
+        picks: [
+          { items: ["$5 Meal Deal"], why: "A sandwich, 4 McNuggets, small fries and a drink for $5, the best value on the menu." },
+          { items: ["Hamburger", "Cheeseburger"], why: "$4.88 for 550 calories if you only want burgers." },
+        ],
+      },
+      {
+        title: "Around $10",
+        spend: "A full meal",
+        picks: [
+          { items: ["Big Mac Meal"], why: "$10.49. Bought separately with medium fries and a medium soft drink, it costs $12.97, so the meal saves about $2.48." },
+          { items: ["McCrispy Meal"], why: "$9.99, about $2.08 less than the sandwich, medium fries and a medium drink on their own." },
+        ],
+      },
+      {
+        title: "About $26",
+        spend: "Feed a family of four",
+        picks: [
+          { items: ["McNuggets, 40 piece", "French Fries, large", "French Fries, large"], why: "40 McNuggets to share, ten per person, plus two large fries. Sauces are free with nuggets." },
+        ],
+      },
+    ],
+    alyPicks: [
+      { item: "$5 Meal Deal", reason: "Four items for $5. On a budget, nothing else on the menu comes close." },
+      { item: "Cheeseburger", reason: "The most food per dollar among the regular menu items, about 300 calories for $2.49." },
+      { item: "Big Mac Meal", reason: "If you want the classic, the meal saves about $2.48 over ordering everything separately." },
+      { item: "Ranch Snack Wrap", reason: "A lighter pick at about 320 calories for $3.89." },
+    ],
+    makeAtHome: [
+      { recipe: "fluffy-buttermilk-pancakes", for: "Fluffy hotcakes at home" },
+      { recipe: "chewy-chocolate-chip-cookies", for: "Warm chocolate chip cookies" },
+      { recipe: "strawberry-banana-smoothie", for: "A fresh strawberry banana smoothie" },
+    ],
+    hours: [
+      "Breakfast usually runs from 5 to 10:30 AM on weekdays and until 11 AM on weekends.",
+      "The full menu starts when breakfast ends.",
+      "Many drive-thrus stay open until midnight or later, and some restaurants are open 24 hours.",
+      "Hours vary by location, so check your local restaurant before you go.",
+    ],
+    faqs: [
+      { q: "What is the cheapest thing at McDonald's?", a: "Apple Slices at about $1.39. The cheapest hot item is the Hamburger at about $2.39." },
+      { q: "What comes in the McDonald's $5 Meal Deal?", a: "A McDouble or McChicken, a 4 piece McNuggets, small fries and a small drink. Availability and price can vary by restaurant." },
+      { q: "Is a McDonald's meal cheaper than ordering separately?", a: "Yes. A Big Mac Meal is about $2.48 cheaper than buying the Big Mac, medium fries and a medium drink on their own." },
+      { q: "Does McDonald's serve breakfast all day?", a: "No. Most restaurants serve breakfast until 10:30 AM on weekdays and 11 AM on weekends." },
+      { q: "What is a lighter option at McDonald's?", a: "A Hamburger (about 250 calories) or a Ranch Snack Wrap (about 320 calories), with Apple Slices instead of fries." },
+    ],
+  },
+  {
+    slug: "panda-express",
+    name: "Panda Express",
+    tagline: "How to order at Panda Express for the best value, which entrees fill you up most, lighter Wok Smart picks and a family meal.",
+    checked: "November 2026",
+    valueMode: "calories",
+    nutritionSource: { label: "Panda Express nutrition information", url: "https://www.pandaexpress.com/nutritioninformation" },
+    nutritionNote: "Calories are approximate, compiled in November 2026 from published nutrition information, per standard entree or side serving. Use Panda Express's nutrition calculator for exact figures.",
+    intro: [
+      "At Panda Express the price depends on the format, not the entree. A Bowl, Plate or Bigger Plate costs the same whether you pick Orange Chicken or Broccoli Beef, so the smart move is choosing the right format and the entrees that suit you.",
+      "The biggest value tip: a Plate adds a second entree for only $1.80 more than a Bowl. Below are picks by budget, the most filling entrees, lighter Wok Smart choices and the full menu.",
+    ],
+    sections: ["Chicken entrees", "Beef entrees", "Shrimp entrees", "Vegetarian entrees", "Sides", "Appetizers", "Drinks and desserts"],
+    items: [
+      { section: "Chicken entrees", name: "String Bean Chicken Breast", price: 5.4, cal: 210, note: "small a la carte" },
+      { section: "Chicken entrees", name: "Mushroom Chicken", price: 5.4, cal: 220, note: "small a la carte" },
+      { section: "Chicken entrees", name: "Black Pepper Chicken", price: 5.4, cal: 280, note: "small a la carte" },
+      { section: "Chicken entrees", name: "Grilled Teriyaki Chicken", price: 5.4, cal: 300, note: "small a la carte" },
+      { section: "Chicken entrees", name: "Kung Pao Chicken", price: 5.4, cal: 320, note: "small a la carte" },
+      { section: "Chicken entrees", name: "Honey Sesame Chicken Breast", price: 5.4, cal: 340, note: "small a la carte" },
+      { section: "Chicken entrees", name: "SweetFire Chicken Breast", price: 5.4, cal: 380, note: "small a la carte" },
+      { section: "Chicken entrees", name: "The Original Orange Chicken", price: 5.4, cal: 510, note: "small a la carte" },
+      { section: "Beef entrees", name: "Broccoli Beef", price: 5.4, cal: 150, note: "small a la carte" },
+      { section: "Beef entrees", name: "Mongolian Beef", price: 5.4, cal: 260, note: "small a la carte" },
+      { section: "Beef entrees", name: "Beijing Beef", price: 5.4, cal: 470, note: "small a la carte" },
+      { section: "Beef entrees", name: "Black Pepper Angus Steak", price: 6.9, cal: 180, note: "premium, about $1.50 extra" },
+      { section: "Shrimp entrees", name: "Firecracker Shrimp", price: 6.9, cal: 220, note: "premium, about $1.50 extra" },
+      { section: "Shrimp entrees", name: "Honey Walnut Shrimp", price: 6.9, cal: 430, note: "premium, about $1.50 extra" },
+      { section: "Vegetarian entrees", name: "Eggplant Tofu", price: 5.4, cal: 340, veg: true, note: "availability varies" },
+
+      { section: "Sides", name: "Super Greens", price: 4.6, cal: 90, veg: true, note: "medium" },
+      { section: "Sides", name: "White Steamed Rice", price: 4.6, cal: 380, veg: true, note: "medium" },
+      { section: "Sides", name: "Brown Steamed Rice", price: 4.6, cal: 420, veg: true, note: "medium" },
+      { section: "Sides", name: "Chow Mein", price: 4.6, cal: 510, veg: true, note: "medium" },
+      { section: "Sides", name: "Fried Rice", price: 4.6, cal: 520, veg: true, note: "medium" },
+
+      { section: "Appetizers", name: "Chicken Egg Roll, 1 piece", price: 2.3, cal: 200 },
+      { section: "Appetizers", name: "Veggie Spring Rolls, 2 piece", price: 2.3, cal: 240, veg: true },
+      { section: "Appetizers", name: "Cream Cheese Rangoon, 3 piece", price: 2.5, cal: 190, veg: true },
+      { section: "Appetizers", name: "Chicken Potstickers, 3 piece", price: 2.5, cal: 160 },
+      { section: "Appetizers", name: "Hot and Sour Soup", price: 2.5, cal: 90 },
+
+      { section: "Drinks and desserts", name: "Apple Pie Roll", price: 1.9, cal: 150, veg: true },
+      { section: "Drinks and desserts", name: "Bottled Water", price: 2.5, cal: 0, veg: true },
+      { section: "Drinks and desserts", name: "Fountain drink, small", price: 2.5, veg: true, note: "0 to 200 cal" },
+      { section: "Drinks and desserts", name: "Lemon Iced Tea, medium", price: 2.8, cal: 120, veg: true },
+      { section: "Drinks and desserts", name: "Mango Guava Tea", price: 3.5, cal: 195, veg: true },
+      { section: "Drinks and desserts", name: "Pomegranate Pineapple Lemonade", price: 3.6, cal: 230, veg: true },
+    ],
+    combos: [
+      { name: "Panda Cub Meal", price: 7.3, note: "Junior entree, junior side, fruit side and a small drink" },
+      { name: "Bowl", price: 9.4, note: "1 side and 1 entree" },
+      { name: "Panda Bundle Bowl", price: 10.9, note: "Bowl with a drink; bundle extras vary by restaurant" },
+      { name: "Plate", price: 11.2, note: "1 side and 2 entrees" },
+      { name: "Bigger Plate", price: 12.8, note: "1 side and 3 entrees" },
+      { name: "Panda Bundle Plate", price: 12.9, note: "Plate with a drink; bundle extras vary by restaurant" },
+      { name: "Family Meal", price: 45.0, note: "3 large entrees and 2 large sides, feeds 4 to 5" },
+    ],
+    comboNote: "Premium entrees such as Honey Walnut Shrimp and Black Pepper Angus Steak cost about $1.50 extra in any format. Prices vary by restaurant.",
+    budget: [
+      {
+        title: "Around $9",
+        spend: "One person, one entree",
+        picks: [
+          { items: ["Bowl"], why: "$9.40 for a side and an entree. Choose Super Greens or half greens, half rice for a lighter bowl." },
+          { items: ["Panda Cub Meal"], why: "$7.30 for a smaller appetite: junior entree and side, fruit and a drink." },
+        ],
+      },
+      {
+        title: "Around $11",
+        spend: "The best value meal",
+        picks: [
+          { items: ["Plate"], why: "$11.20 for a side and two entrees. The second entree costs only $1.80 more than a Bowl, far less than a $5.40 a la carte entree." },
+          { items: ["Bigger Plate"], why: "$12.80 with a third entree for just $1.60 more. Great for sharing or saving half for lunch." },
+        ],
+      },
+      {
+        title: "$45",
+        spend: "Feed a family of four or five",
+        picks: [
+          { items: ["Family Meal"], why: "Three large entrees and two large sides, about $9 to $11.25 per person." },
+        ],
+      },
+    ],
+    alyPicks: [
+      { item: "Plate", reason: "The best value at Panda: the second entree costs only $1.80 more than a Bowl." },
+      { item: "Super Greens", reason: "Just 90 calories. Swap it in for rice or noodles, or go half and half." },
+      { item: "Broccoli Beef", reason: "The lightest entree on the menu at about 150 calories." },
+      { item: "The Original Orange Chicken", reason: "Panda's best-known entree, and our copycat recipe lets you make it at home." },
+    ],
+    makeAtHome: [
+      { recipe: "copycat-panda-express-orange-chicken", for: "Orange Chicken at home" },
+      { recipe: "garlic-butter-shrimp-spaghetti", for: "A garlicky shrimp dinner" },
+    ],
+    hours: [
+      "Most standalone restaurants open between 10 and 10:30 AM and close between 9:30 and 10 PM.",
+      "Mall and campus locations follow the building's hours.",
+      "Airport locations often open early and close late.",
+      "Hours vary by location, so check your local restaurant before you go.",
+    ],
+    faqs: [
+      { q: "What is the difference between a Bowl and a Plate at Panda Express?", a: "A Bowl is one side and one entree, about $9.40. A Plate is one side and two entrees, about $11.20. A Bigger Plate adds a third entree for about $12.80." },
+      { q: "What is the best value at Panda Express?", a: "The Plate. The second entree costs only about $1.80 more than a Bowl, while a small a la carte entree costs about $5.40." },
+      { q: "What is the lowest calorie meal at Panda Express?", a: "A Bowl with Super Greens (about 90 calories) and Broccoli Beef (about 150 calories) comes to roughly 240 calories." },
+      { q: "Can I get half and half sides?", a: "Yes. You can ask for half of one side and half of another, such as half Super Greens and half rice." },
+      { q: "How many people does a Panda Express Family Meal feed?", a: "About 4 to 5 people. It includes three large entrees and two large sides for about $45." },
+    ],
+  },
 ];
 
 export const getMenu = (slug: string) => menus.find((m) => m.slug === slug);
@@ -447,7 +685,7 @@ export const getMenu = (slug: string) => menus.find((m) => m.slug === slug);
 export const priceOf = (m: ChainMenu, names: string[]) =>
   names.reduce((sum, n) => sum + (m.items.find((i) => i.name === n)?.price ?? m.combos.find((c) => c.name === n)?.price ?? 0), 0);
 
-const notMains = new Set(["Sides", "Treats", "Drinks", "Desserts", "Sweets", "Frosty and desserts", "Nachos and sides"]);
+const notMains = new Set(["Sides", "Treats", "Drinks", "Desserts", "Sweets", "Frosty and desserts", "Nachos and sides", "Appetizers", "Drinks and desserts"]);
 export const isMain = (i: MenuItem) => !notMains.has(i.section);
 export const modeOf = (m: ChainMenu) => m.valueMode ?? "protein";
 
