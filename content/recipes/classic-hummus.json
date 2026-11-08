@@ -1,0 +1,221 @@
+{
+  "slug": "classic-hummus",
+  "title": "Classic Creamy Hummus",
+  "seoTitle": "Classic Creamy Hummus (Smoother Than Store-Bought)",
+  "description": "Silky smooth homemade hummus made with chickpeas, tahini, lemon and garlic in about 10 minutes. A healthy dip for pita, vegetables and sandwiches.",
+  "category": "appetizers-snacks",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "Middle Eastern",
+  "course": "Appetizer",
+  "keywords": [
+    "hummus",
+    "homemade hummus",
+    "hummus recipe",
+    "chickpea dip",
+    "healthy snacks"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "classic-hummus/hero.webp",
+    "alt": "Bowl of hummus with olive oil and chickpeas on a wooden board with pita",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 11842140",
+    "creditUrl": "https://www.pexels.com/photo/11842140/"
+  },
+  "prepTime": 10,
+  "cookTime": 0,
+  "servings": 8,
+  "servingLabel": "servings (1/4 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Homemade hummus is creamier, fresher and cheaper than store-bought. All you need is a can of chickpeas, tahini, lemon, garlic and a food processor.",
+    "The secret to extra smooth hummus is blending the tahini and lemon first until it is fluffy, then adding the chickpeas with a few spoonfuls of ice water.",
+    "Finish it with a swirl of olive oil, a sprinkle of paprika and a few whole chickpeas."
+  ],
+  "whyYoullLove": [
+    "Ready in 10 minutes",
+    "Naturally vegan and gluten-free",
+    "Smoother than store-bought",
+    "Lasts a week in the fridge"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Tahini",
+      "text": "Tahini is sesame seed paste. Use a good, runny brand and stir it well before measuring, since the oil separates."
+    },
+    {
+      "title": "Chickpeas",
+      "text": "Canned chickpeas are quick and easy. For the smoothest hummus, simmer them in water with 1/2 teaspoon baking soda for 15 minutes and rub off the loose skins."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Hummus",
+      "items": [
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "tahini",
+          "note": "well stirred"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "fresh lemon juice"
+        },
+        {
+          "amount": 1,
+          "item": "garlic clove",
+          "note": "or 2 for more garlic"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "chickpeas",
+          "note": "15 oz, drained and rinsed"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "ice water",
+          "note": "plus more as needed"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil",
+          "note": "plus more for serving"
+        },
+        {
+          "item": "paprika and chopped parsley",
+          "note": "for garnish"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Blend the tahini",
+      "text": "Process the tahini, lemon juice, garlic, salt and cumin for 1 minute, scraping the bowl, until thick and pale."
+    },
+    {
+      "title": "Add the chickpeas",
+      "text": "Add the chickpeas and process 1 minute."
+    },
+    {
+      "title": "Make it smooth",
+      "text": "With the machine running, add the ice water and olive oil. Process 2 to 3 minutes more, until very smooth. Add more water, 1 tablespoon at a time, if it is too thick."
+    },
+    {
+      "title": "Taste",
+      "text": "Adjust with more salt, lemon or garlic."
+    },
+    {
+      "title": "Serve",
+      "text": "Spread in a shallow bowl, make a swirl with a spoon and top with olive oil, paprika, parsley and a few chickpeas."
+    }
+  ],
+  "tips": [
+    "Ice water makes the hummus lighter and fluffier.",
+    "Blend longer than you think, a full 4 to 5 minutes total.",
+    "Save a few chickpeas for the topping.",
+    "Serve at room temperature for the best flavor."
+  ],
+  "substitutions": [
+    {
+      "swap": "Tahini",
+      "with": "Sunflower seed butter, though the flavor will change."
+    },
+    {
+      "swap": "Lemon juice",
+      "with": "Lime juice."
+    },
+    {
+      "swap": "Chickpeas",
+      "with": "White beans for a milder dip."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Grainy hummus",
+      "fix": "Blend longer and peel the chickpeas if you want it silky."
+    },
+    {
+      "mistake": "Bitter flavor",
+      "fix": "Use fresh, good-quality tahini."
+    },
+    {
+      "mistake": "Too thick",
+      "fix": "Add ice water, 1 tablespoon at a time."
+    }
+  ],
+  "serveWith": [
+    "Warm pita bread",
+    "Sliced cucumbers and carrots",
+    "Greek pasta salad",
+    "Spinach quinoa salad"
+  ],
+  "storage": {
+    "fridge": "Keep in a sealed container for up to 1 week. Top with a thin layer of olive oil to keep it fresh.",
+    "freezer": "Freeze for up to 4 months. Stir well after thawing.",
+    "reheat": "Serve cold or at room temperature."
+  },
+  "equipment": [
+    {
+      "name": "Food processor",
+      "amazon": "food processor 8 cup",
+      "why": "Blends hummus silky smooth."
+    },
+    {
+      "name": "Citrus juicer",
+      "amazon": "handheld citrus juicer press",
+      "why": "Gets every drop from your lemons."
+    },
+    {
+      "name": "Glass storage containers",
+      "amazon": "glass food storage containers with lids",
+      "why": "Keeps hummus fresh all week."
+    }
+  ],
+  "nutrition": {
+    "calories": 170,
+    "protein": 5,
+    "carbs": 12,
+    "fat": 12,
+    "saturatedFat": 2,
+    "fiber": 3,
+    "sugar": 1,
+    "sodium": 290
+  },
+  "faqs": [
+    {
+      "q": "How do you make hummus extra smooth?",
+      "a": "Blend the tahini and lemon first, add ice water and blend 4 to 5 minutes total. Peeling the chickpeas makes it even smoother."
+    },
+    {
+      "q": "Can I make hummus without tahini?",
+      "a": "Yes, but the flavor will be less rich. Use extra olive oil, or a little sunflower seed butter."
+    },
+    {
+      "q": "How long does homemade hummus last?",
+      "a": "About 1 week in a sealed container in the fridge."
+    },
+    {
+      "q": "Is hummus healthy?",
+      "a": "Hummus has plant protein, fiber and healthy fats. Portion size matters, since it is calorie dense."
+    }
+  ]
+}

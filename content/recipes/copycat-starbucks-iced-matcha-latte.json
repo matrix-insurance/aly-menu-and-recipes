@@ -1,0 +1,197 @@
+{
+  "slug": "copycat-starbucks-iced-matcha-latte",
+  "title": "Copycat Starbucks Iced Matcha Latte",
+  "seoTitle": "Copycat Starbucks Iced Matcha Latte (3 Ingredients)",
+  "description": "A creamy, lightly sweet iced matcha latte like the Starbucks favorite, made at home with matcha powder, milk and simple syrup in 5 minutes for a fraction of the price.",
+  "category": "drinks-smoothies",
+  "extraCategories": [
+    "copycat-recipes"
+  ],
+  "cuisine": "American",
+  "course": "Drinks",
+  "keywords": [
+    "iced matcha latte",
+    "starbucks matcha latte",
+    "copycat starbucks",
+    "matcha recipe",
+    "green tea latte"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "copycat-starbucks-iced-matcha-latte/hero.webp",
+    "alt": "Iced green matcha latte in a glass with a black straw",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 32599371",
+    "creditUrl": "https://www.pexels.com/photo/32599371/"
+  },
+  "prepTime": 5,
+  "cookTime": 0,
+  "servings": 1,
+  "servingLabel": "drink (16 oz)",
+  "difficulty": "Easy",
+  "intro": [
+    "An iced matcha latte is smooth, creamy and gently sweet with an earthy green tea flavor. It is one of the most popular non-coffee drinks at Starbucks.",
+    "At home you only need three things: good matcha powder, milk and a little simple syrup. The key is whisking the matcha with a splash of water first so there are no clumps.",
+    "Matcha has caffeine, about as much as a small cup of coffee or a little less, depending on how much you use."
+  ],
+  "whyYoullLove": [
+    "Ready in 5 minutes",
+    "Costs far less than a cafe drink",
+    "Sweetness is up to you",
+    "Works with any milk"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Matcha",
+      "text": "Culinary or latte grade matcha is fine for lattes. A bright green color usually means fresher, better tasting matcha."
+    },
+    {
+      "title": "Sweetener",
+      "text": "Starbucks sweetens its matcha drinks. Simple syrup mixes easily into cold drinks. Honey or vanilla syrup also work."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Latte",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "matcha powder"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "hot water",
+          "note": "about 175°F (80°C)"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "simple syrup",
+          "note": "or to taste"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "milk",
+          "note": "2% or oat milk"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "ice"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Whisk the matcha",
+      "text": "Sift the matcha into a small bowl. Add the hot water and whisk in a zigzag motion for 20 to 30 seconds, until smooth and frothy with no lumps."
+    },
+    {
+      "title": "Sweeten",
+      "text": "Stir the simple syrup into the matcha."
+    },
+    {
+      "title": "Assemble",
+      "text": "Fill a 16 oz glass with ice and pour in the milk."
+    },
+    {
+      "title": "Pour and serve",
+      "text": "Pour the matcha over the milk, stir and enjoy."
+    }
+  ],
+  "tips": [
+    "Sifting the matcha is the best way to avoid clumps.",
+    "Do not use boiling water. It makes matcha taste bitter.",
+    "Shake everything in a jar with ice for an extra frothy drink.",
+    "Make simple syrup by dissolving equal parts sugar and water."
+  ],
+  "substitutions": [
+    {
+      "swap": "Simple syrup",
+      "with": "Honey, maple syrup or vanilla syrup."
+    },
+    {
+      "swap": "Dairy milk",
+      "with": "Oat, almond or coconut milk."
+    },
+    {
+      "swap": "Bamboo whisk",
+      "with": "A handheld milk frother or a shaken jar."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Clumpy matcha",
+      "fix": "Sift it and whisk with a little water before adding milk."
+    },
+    {
+      "mistake": "Bitter taste",
+      "fix": "Use water below boiling and good, fresh matcha."
+    },
+    {
+      "mistake": "Too weak",
+      "fix": "Add another 1/2 teaspoon of matcha."
+    }
+  ],
+  "serveWith": [
+    "Copycat Starbucks lemon loaf",
+    "Bakery-style blueberry muffins",
+    "Easy banana bread",
+    "Smoked salmon bagel"
+  ],
+  "storage": {
+    "fridge": "Best made fresh. Whisked matcha keeps 1 day in the fridge.",
+    "freezer": "Freeze leftover matcha in an ice cube tray to add to future lattes.",
+    "reheat": "For a hot latte, whisk the matcha and pour it into steamed milk."
+  },
+  "equipment": [
+    {
+      "name": "Bamboo matcha whisk",
+      "amazon": "bamboo matcha whisk chasen",
+      "why": "Whisks matcha smooth and frothy."
+    },
+    {
+      "name": "Handheld milk frother",
+      "amazon": "handheld milk frother",
+      "why": "A quick alternative to a bamboo whisk."
+    },
+    {
+      "name": "Fine mesh sieve",
+      "amazon": "small fine mesh sieve",
+      "why": "Sifts matcha so there are no lumps."
+    }
+  ],
+  "nutrition": {
+    "calories": 190,
+    "protein": 9,
+    "carbs": 27,
+    "fat": 5,
+    "saturatedFat": 3,
+    "fiber": 1,
+    "sugar": 25,
+    "sodium": 110
+  },
+  "faqs": [
+    {
+      "q": "What is in a Starbucks iced matcha latte?",
+      "a": "Matcha, milk, sweetener and ice. This copycat uses the same simple combination."
+    },
+    {
+      "q": "Does an iced matcha latte have caffeine?",
+      "a": "Yes. A teaspoon and a half of matcha has a moderate amount of caffeine, usually a bit less than a regular cup of coffee."
+    },
+    {
+      "q": "What milk is best for a matcha latte?",
+      "a": "Oat milk is creamy and slightly sweet. 2 percent dairy milk is the classic choice."
+    },
+    {
+      "q": "Why is my matcha lumpy?",
+      "a": "Matcha clumps easily. Sift it first and whisk it with a little warm water before adding milk."
+    }
+  ]
+}

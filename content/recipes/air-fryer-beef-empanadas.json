@@ -1,0 +1,260 @@
+{
+  "slug": "air-fryer-beef-empanadas",
+  "title": "Air Fryer Beef Empanadas",
+  "seoTitle": "Air Fryer Beef Empanadas (Crispy and Easy)",
+  "description": "Golden, flaky beef empanadas filled with seasoned ground beef, potato and peppers, made in the air fryer with store-bought dough discs. Great for parties and lunches.",
+  "category": "air-fryer",
+  "extraCategories": [
+    "beef",
+    "appetizers-snacks"
+  ],
+  "cuisine": "Latin American",
+  "course": "Appetizer",
+  "keywords": [
+    "air fryer empanadas",
+    "beef empanadas",
+    "empanada recipe",
+    "ground beef empanadas",
+    "party appetizers"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "air-fryer-beef-empanadas/hero.webp",
+    "alt": "Golden baked empanadas piled on a plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6535195",
+    "creditUrl": "https://www.pexels.com/photo/6535195/",
+    "focusY": 0.45
+  },
+  "prepTime": 25,
+  "cookTime": 20,
+  "servings": 12,
+  "servingLabel": "empanadas",
+  "difficulty": "Medium",
+  "intro": [
+    "Empanadas are hand pies with a flaky crust and a savory filling. This beef version is seasoned with cumin, paprika and oregano and has small cubes of potato and pepper, a style loved across Latin America.",
+    "Store-bought empanada discs make them easy enough for a weeknight, and the air fryer gives a crisp, golden crust without deep frying.",
+    "Make a double batch and freeze half. They air fry straight from frozen."
+  ],
+  "whyYoullLove": [
+    "Crispy without deep frying",
+    "Freezer friendly",
+    "Great party food",
+    "Kids love them"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Empanada discs",
+      "text": "Look for frozen discs labeled for baking in the freezer aisle, often near Latin foods. Thaw them in the fridge. Check the ingredient list and choose one made with vegetable shortening or butter."
+    },
+    {
+      "title": "Filling",
+      "text": "Cool the filling completely before filling the discs, or the dough gets soft and tears."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Beef filling",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "ground beef"
+        },
+        {
+          "amount": 1,
+          "item": "small onion",
+          "note": "finely diced"
+        },
+        {
+          "amount": 0.5,
+          "item": "red bell pepper",
+          "note": "finely diced"
+        },
+        {
+          "amount": 1,
+          "item": "small potato",
+          "note": "peeled and cut in 1/4 inch cubes"
+        },
+        {
+          "amount": 2,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "paprika"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "sliced green olives",
+          "note": "optional"
+        }
+      ]
+    },
+    {
+      "title": "To assemble",
+      "items": [
+        {
+          "amount": 12,
+          "item": "empanada dough discs",
+          "note": "thawed"
+        },
+        {
+          "amount": 1,
+          "item": "large egg",
+          "note": "beaten"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Brown the beef",
+      "text": "Heat the oil in a skillet over medium-high. Cook the beef, onion, pepper and potato for 8 minutes, breaking up the meat, until browned. Drain extra fat."
+    },
+    {
+      "title": "Season and simmer",
+      "text": "Stir in the garlic, cumin, paprika, oregano and salt for 1 minute. Add the tomato paste and water, cover and cook 5 minutes until the potato is tender. Stir in the olives."
+    },
+    {
+      "title": "Cool",
+      "text": "Spread the filling on a plate and cool completely, about 20 minutes."
+    },
+    {
+      "title": "Fill",
+      "text": "Place 2 heaping tablespoons of filling on one half of each disc. Brush the edge with water, fold over and press to seal. Crimp with a fork."
+    },
+    {
+      "title": "Air fry",
+      "text": "Preheat the air fryer to 370°F (188°C). Brush the empanadas with egg and arrange in a single layer. Air fry 9 to 10 minutes, flipping halfway, until deep golden."
+    },
+    {
+      "title": "Serve",
+      "text": "Cool 5 minutes, since the filling is very hot. Serve with salsa, chimichurri or sour cream."
+    }
+  ],
+  "tips": [
+    "Do not overfill or the empanadas will burst.",
+    "Brush the edges with water for a tight seal.",
+    "Cook in batches with space between each one.",
+    "Freeze uncooked empanadas on a tray, then bag them."
+  ],
+  "substitutions": [
+    {
+      "swap": "Ground beef",
+      "with": "Ground chicken or turkey."
+    },
+    {
+      "swap": "Potato",
+      "with": "Corn or peas."
+    },
+    {
+      "swap": "Empanada discs",
+      "with": "Refrigerated pie crust cut into 5 inch circles."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Empanadas burst open",
+      "fix": "Use less filling and seal the edges well."
+    },
+    {
+      "mistake": "Soggy bottoms",
+      "fix": "Cool the filling fully and do not crowd the basket."
+    },
+    {
+      "mistake": "Pale crust",
+      "fix": "Brush with egg wash before cooking."
+    }
+  ],
+  "serveWith": [
+    "Easy homemade guacamole",
+    "Watermelon agua fresca",
+    "Shrimp avocado salad",
+    "Slow cooker queso dip"
+  ],
+  "storage": {
+    "fridge": "Store cooked empanadas for up to 4 days.",
+    "freezer": "Freeze cooked or uncooked empanadas for up to 3 months.",
+    "reheat": "Air fry cooked empanadas at 350°F (175°C) for 4 to 5 minutes. Cook frozen uncooked ones at 360°F (182°C) for 14 to 16 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Air fryer",
+      "amazon": "air fryer 6 quart",
+      "why": "Crisps empanadas without deep frying."
+    },
+    {
+      "name": "Empanada press",
+      "amazon": "empanada dumpling press mold",
+      "why": "Seals and crimps in one step."
+    },
+    {
+      "name": "Pastry brush",
+      "amazon": "silicone pastry brush",
+      "why": "For egg wash and sealing edges."
+    }
+  ],
+  "nutrition": {
+    "calories": 250,
+    "protein": 11,
+    "carbs": 22,
+    "fat": 13,
+    "saturatedFat": 5,
+    "fiber": 1,
+    "sugar": 1,
+    "sodium": 420
+  },
+  "faqs": [
+    {
+      "q": "Can you cook empanadas in an air fryer?",
+      "a": "Yes. Brush them with egg and air fry at 370°F (188°C) for 9 to 10 minutes, flipping halfway."
+    },
+    {
+      "q": "Can I air fry frozen empanadas?",
+      "a": "Yes. Cook frozen uncooked empanadas at 360°F (182°C) for 14 to 16 minutes without thawing."
+    },
+    {
+      "q": "What dough is best for empanadas?",
+      "a": "Frozen empanada discs for baking are the easiest. Refrigerated pie crust also works."
+    },
+    {
+      "q": "What sauce goes with beef empanadas?",
+      "a": "Chimichurri, salsa, guacamole and sour cream are all popular."
+    }
+  ]
+}

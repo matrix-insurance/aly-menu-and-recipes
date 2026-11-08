@@ -288,6 +288,7 @@ export const menus: ChainMenu[] = [
       { item: "Junior Frosty", reason: "Under a dollar, the cheapest item on the whole menu." },
     ],
     makeAtHome: [
+      { recipe: "copycat-wendys-taco-salad", for: "Taco Salad with chili" },
       { recipe: "chicken-caesar-salad", for: "A bigger Caesar salad at home" },
       { recipe: "slow-cooker-vegetable-beef-soup", for: "A hearty bowl like Wendy's chili" },
     ],
@@ -795,6 +796,7 @@ export const menus: ChainMenu[] = [
     ],
     makeAtHome: [
       { recipe: "copycat-olive-garden-chicken-alfredo", for: "Chicken Alfredo at home" },
+      { recipe: "copycat-olive-garden-salad", for: "Famous House Salad and dressing" },
       { recipe: "slow-cooker-minestrone-soup", for: "A big pot of minestrone" },
       { recipe: "classic-baked-ziti", for: "A baked ziti for the family" },
     ],
@@ -914,6 +916,7 @@ export const menus: ChainMenu[] = [
     ],
     makeAtHome: [
       { recipe: "copycat-brown-sugar-shaken-espresso", for: "Iced Brown Sugar Oatmilk Shaken Espresso" },
+      { recipe: "copycat-starbucks-iced-matcha-latte", for: "Iced Matcha Latte" },
       { recipe: "easy-banana-bread", for: "A loaf like the Banana Nut Loaf" },
       { recipe: "homemade-hot-chocolate", for: "Rich hot chocolate" },
     ],

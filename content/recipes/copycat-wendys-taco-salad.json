@@ -1,0 +1,265 @@
+{
+  "slug": "copycat-wendys-taco-salad",
+  "title": "Copycat Wendy's Taco Salad",
+  "seoTitle": "Copycat Wendy's Taco Salad with Homemade Beef Chili",
+  "description": "A hearty taco salad like the Wendy's classic: crisp lettuce topped with warm beef chili, cheddar, tortilla chips, pico de gallo and sour cream. Ready in about 35 minutes.",
+  "category": "copycat-recipes",
+  "extraCategories": [
+    "salads",
+    "beef"
+  ],
+  "cuisine": "Tex-Mex",
+  "course": "Main Course",
+  "keywords": [
+    "wendys taco salad",
+    "copycat wendys",
+    "taco salad recipe",
+    "chili taco salad",
+    "ground beef salad"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "copycat-wendys-taco-salad/hero.webp",
+    "alt": "Bowl of salad with greens, cheese, sour cream and tortilla chips on the side",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 10497788",
+    "creditUrl": "https://www.pexels.com/photo/10497788/"
+  },
+  "prepTime": 15,
+  "cookTime": 25,
+  "servings": 4,
+  "servingLabel": "salads",
+  "difficulty": "Easy",
+  "intro": [
+    "Wendy's taco salad is a fast food favorite because it uses the chain's chili instead of plain taco meat. The warm chili on cold lettuce, with melty cheese and crunchy chips, is what makes it so good.",
+    "This version starts with a quick homemade beef chili that simmers for about 20 minutes. Spoon it over the lettuce, then pile on cheddar, pico de gallo, sour cream and tortilla chips.",
+    "Leftover chili makes the next salad come together in 5 minutes."
+  ],
+  "whyYoullLove": [
+    "Big, filling main dish salad",
+    "Quick 20 minute chili",
+    "Warm and cold, crunchy and creamy",
+    "Leftover chili for later"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Ground beef",
+      "text": "Use 85 to 90 percent lean beef so the chili is rich but not greasy."
+    },
+    {
+      "title": "Tortilla chips",
+      "text": "Sturdy restaurant-style chips hold up best. Crush a few over the top and serve the rest on the side."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Quick beef chili",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "ground beef"
+        },
+        {
+          "amount": 1,
+          "item": "small onion",
+          "note": "diced"
+        },
+        {
+          "amount": 0.5,
+          "item": "green bell pepper",
+          "note": "diced"
+        },
+        {
+          "amount": 2,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tbsp",
+          "item": "chili powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "diced tomatoes",
+          "note": "14.5 oz"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "kidney beans",
+          "note": "15 oz, drained and rinsed"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "tomato sauce"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "water"
+        }
+      ]
+    },
+    {
+      "title": "Salad",
+      "items": [
+        {
+          "amount": 8,
+          "unit": "cups",
+          "item": "chopped iceberg and romaine"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "shredded cheddar"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "pico de gallo"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "sour cream"
+        },
+        {
+          "amount": 3,
+          "unit": "cups",
+          "item": "tortilla chips"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Brown the beef",
+      "text": "Cook the beef, onion and bell pepper in a large pot over medium-high heat for 7 to 8 minutes, breaking up the meat, until browned. Drain extra fat."
+    },
+    {
+      "title": "Season",
+      "text": "Stir in the garlic, chili powder, cumin and salt and cook 1 minute."
+    },
+    {
+      "title": "Simmer",
+      "text": "Add the tomatoes, beans, tomato sauce and water. Simmer uncovered for 15 to 20 minutes, stirring now and then, until thick."
+    },
+    {
+      "title": "Build the base",
+      "text": "Divide the lettuce between four large bowls."
+    },
+    {
+      "title": "Top",
+      "text": "Spoon about 1 cup of hot chili over each salad. Add cheddar, pico de gallo and a spoonful of sour cream."
+    },
+    {
+      "title": "Serve",
+      "text": "Crush a handful of chips over each salad and serve the rest on the side."
+    }
+  ],
+  "tips": [
+    "Let the chili cool 5 minutes so it does not wilt the lettuce completely.",
+    "Make the chili a day ahead. It tastes even better.",
+    "Add salsa or hot sauce if you like it spicy.",
+    "Use the leftover chili for chili cheese fries or baked potatoes."
+  ],
+  "substitutions": [
+    {
+      "swap": "Ground beef",
+      "with": "Ground turkey or chicken."
+    },
+    {
+      "swap": "Kidney beans",
+      "with": "Pinto or black beans."
+    },
+    {
+      "swap": "Sour cream",
+      "with": "Plain Greek yogurt."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Watery chili",
+      "fix": "Simmer uncovered until it is thick enough to mound on a spoon."
+    },
+    {
+      "mistake": "Soggy chips",
+      "fix": "Add the chips at the table."
+    },
+    {
+      "mistake": "Bland chili",
+      "fix": "Toast the spices in the pan for a minute before adding the tomatoes."
+    }
+  ],
+  "serveWith": [
+    "Easy homemade guacamole",
+    "Watermelon agua fresca",
+    "Frozen strawberry lemonade",
+    "Ground beef tacos"
+  ],
+  "storage": {
+    "fridge": "Keep the chili for up to 4 days. Store the lettuce and toppings separately.",
+    "freezer": "Freeze the chili for up to 3 months.",
+    "reheat": "Warm the chili on the stove or in the microwave until steaming before topping the salad."
+  },
+  "equipment": [
+    {
+      "name": "Dutch oven",
+      "amazon": "enameled dutch oven 5 quart",
+      "why": "Even heat for browning and simmering chili."
+    },
+    {
+      "name": "Meat chopper",
+      "amazon": "ground meat chopper tool",
+      "why": "Breaks up ground beef evenly."
+    },
+    {
+      "name": "Large salad bowls",
+      "amazon": "large salad bowls set",
+      "why": "Room for a big main dish salad."
+    }
+  ],
+  "nutrition": {
+    "calories": 640,
+    "protein": 36,
+    "carbs": 38,
+    "fat": 38,
+    "saturatedFat": 15,
+    "fiber": 9,
+    "sugar": 8,
+    "sodium": 1180
+  },
+  "faqs": [
+    {
+      "q": "What is on a Wendy's taco salad?",
+      "a": "Lettuce, chili, shredded cheddar, pico de gallo, sour cream and tortilla chips. This homemade version uses the same toppings."
+    },
+    {
+      "q": "Can I use canned chili?",
+      "a": "Yes. Use about 3 cups of warmed canned beef chili. Choose an all-beef chili and check the label."
+    },
+    {
+      "q": "Is taco salad healthy?",
+      "a": "It is high in protein and fiber. To make it lighter, use lean beef, less cheese, Greek yogurt and fewer chips."
+    },
+    {
+      "q": "Can I make it ahead?",
+      "a": "Make the chili up to 4 days ahead. Reheat it and assemble the salads just before eating."
+    }
+  ]
+}

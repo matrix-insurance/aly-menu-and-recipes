@@ -1,0 +1,204 @@
+{
+  "slug": "mixed-berry-smoothie",
+  "title": "Mixed Berry Smoothie",
+  "seoTitle": "Mixed Berry Smoothie (Thick, Creamy, 5 Minutes)",
+  "description": "A thick, creamy mixed berry smoothie made with frozen berries, banana, Greek yogurt and milk. A quick breakfast or snack with no added sugar needed.",
+  "category": "drinks-smoothies",
+  "extraCategories": [
+    "breakfast",
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": [
+    "mixed berry smoothie",
+    "berry smoothie",
+    "healthy smoothie",
+    "breakfast smoothie",
+    "greek yogurt smoothie"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "mixed-berry-smoothie/hero.webp",
+    "alt": "Mixed berry smoothie in a mason jar surrounded by fresh berries",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 34870046",
+    "creditUrl": "https://www.pexels.com/photo/34870046/",
+    "focusY": 0.5
+  },
+  "prepTime": 5,
+  "cookTime": 0,
+  "servings": 2,
+  "servingLabel": "smoothies (12 oz)",
+  "difficulty": "Easy",
+  "intro": [
+    "A mixed berry smoothie is one of the fastest breakfasts you can make. Frozen strawberries, blueberries and raspberries blend with banana and Greek yogurt into a thick, creamy drink.",
+    "Using frozen fruit means you do not need ice, so the flavor stays bold instead of watery. The banana adds natural sweetness, so most people will not need any sugar.",
+    "Greek yogurt adds protein to keep you full until lunch."
+  ],
+  "whyYoullLove": [
+    "Ready in 5 minutes",
+    "No added sugar needed",
+    "About 15 g of protein per glass",
+    "Uses freezer staples"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Berries",
+      "text": "A frozen mixed berry bag is the easiest option. Any mix of strawberries, blueberries, raspberries and blackberries works."
+    },
+    {
+      "title": "Banana",
+      "text": "A ripe banana adds sweetness. A frozen banana makes the smoothie even thicker."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Smoothie",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "frozen mixed berries"
+        },
+        {
+          "amount": 1,
+          "item": "ripe banana",
+          "note": "fresh or frozen"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "plain Greek yogurt"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "milk",
+          "note": "any kind"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "honey",
+          "note": "optional"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "chia seeds or ground flaxseed",
+          "note": "optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Add liquid first",
+      "text": "Pour the milk into the blender, then add the yogurt and banana."
+    },
+    {
+      "title": "Add the berries",
+      "text": "Add the frozen berries and chia seeds."
+    },
+    {
+      "title": "Blend",
+      "text": "Blend on low, then high, for 45 to 60 seconds until completely smooth. Add a splash more milk if the blender gets stuck."
+    },
+    {
+      "title": "Taste and serve",
+      "text": "Taste and add honey if you want it sweeter. Pour into glasses and serve right away."
+    }
+  ],
+  "tips": [
+    "Liquid goes in first so the blades spin freely.",
+    "Add a handful of spinach. You will not taste it.",
+    "Freeze overripe bananas in chunks for smoothies.",
+    "For a smoothie bowl, use half the milk and add toppings."
+  ],
+  "substitutions": [
+    {
+      "swap": "Greek yogurt",
+      "with": "Vanilla yogurt, or a scoop of protein powder plus extra milk."
+    },
+    {
+      "swap": "Milk",
+      "with": "Almond, oat or coconut milk, or orange juice."
+    },
+    {
+      "swap": "Banana",
+      "with": "1/2 cup frozen mango or 1/4 avocado."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Too thin",
+      "fix": "Use frozen fruit and less milk."
+    },
+    {
+      "mistake": "Blender stuck",
+      "fix": "Add liquid first and a splash more milk."
+    },
+    {
+      "mistake": "Gritty seeds",
+      "fix": "Blend longer, or use seedless berries like blueberries and strawberries."
+    }
+  ],
+  "serveWith": [
+    "Bakery-style blueberry muffins",
+    "Fluffy buttermilk pancakes",
+    "Smoked salmon bagel",
+    "Easy banana bread"
+  ],
+  "storage": {
+    "fridge": "Best fresh. Keep up to 24 hours in a sealed jar and shake before drinking.",
+    "freezer": "Freeze in ice pop molds, or pre-pack smoothie bags with the fruit for up to 3 months.",
+    "reheat": "Not needed. Re-blend if it separates."
+  },
+  "equipment": [
+    {
+      "name": "High-speed blender",
+      "amazon": "high speed blender",
+      "why": "Blends frozen fruit smooth."
+    },
+    {
+      "name": "Personal blender",
+      "amazon": "personal blender with to go cups",
+      "why": "Blend and go in one cup."
+    },
+    {
+      "name": "Reusable smoothie straws",
+      "amazon": "wide reusable smoothie straws",
+      "why": "Wide enough for thick smoothies."
+    }
+  ],
+  "nutrition": {
+    "calories": 230,
+    "protein": 14,
+    "carbs": 38,
+    "fat": 4,
+    "saturatedFat": 2,
+    "fiber": 7,
+    "sugar": 24,
+    "sodium": 80
+  },
+  "faqs": [
+    {
+      "q": "Can I make a berry smoothie without banana?",
+      "a": "Yes. Use 1/2 cup frozen mango or a little avocado for creaminess, and a touch of honey for sweetness."
+    },
+    {
+      "q": "Do I need ice in a smoothie?",
+      "a": "No. Frozen fruit makes it cold and thick without watering it down."
+    },
+    {
+      "q": "Is a berry smoothie good for breakfast?",
+      "a": "Yes. With Greek yogurt it has protein, fiber and fruit to keep you full."
+    },
+    {
+      "q": "Can I make smoothies ahead?",
+      "a": "Pack the fruit in freezer bags ahead of time. Blended smoothies are best within 24 hours."
+    }
+  ]
+}

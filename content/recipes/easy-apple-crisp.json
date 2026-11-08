@@ -1,0 +1,251 @@
+{
+  "slug": "easy-apple-crisp",
+  "title": "Easy Apple Crisp",
+  "seoTitle": "Easy Apple Crisp with Oat Crumble Topping",
+  "description": "Warm, cinnamon-spiced apples under a buttery, crunchy oat topping. An easy fall dessert that takes 15 minutes to prep and is perfect with vanilla ice cream.",
+  "category": "desserts",
+  "extraCategories": [
+    "baking-bread"
+  ],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": [
+    "apple crisp",
+    "apple crisp recipe",
+    "oat crumble",
+    "fall dessert",
+    "easy apple dessert"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "easy-apple-crisp/hero.webp",
+    "alt": "Baked apple crisp in a black skillet on a wooden table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5495055",
+    "creditUrl": "https://www.pexels.com/photo/5495055/",
+    "focusY": 0.9
+  },
+  "prepTime": 15,
+  "cookTime": 45,
+  "restTime": 15,
+  "servings": 8,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Apple crisp gives you the flavor of apple pie without making a crust. Sliced apples are tossed with cinnamon and a little sugar, then covered in a crumbly topping of oats, brown sugar, flour and butter.",
+    "In the oven, the apples turn soft and syrupy and the topping bakes up golden and crunchy.",
+    "Serve it warm with vanilla ice cream or whipped cream."
+  ],
+  "whyYoullLove": [
+    "No pie crust needed",
+    "15 minutes of prep",
+    "Crunchy oat topping",
+    "Make-ahead friendly"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Apples",
+      "text": "Use firm apples that hold their shape, like Honeycrisp, Granny Smith, Pink Lady or Braeburn. A mix of sweet and tart is best."
+    },
+    {
+      "title": "Oats",
+      "text": "Old-fashioned rolled oats give the best texture. Quick oats work but the topping is less crunchy."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Apple filling",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "lb",
+          "item": "apples",
+          "note": "about 6, peeled and sliced 1/4 inch thick"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lemon juice"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "ground nutmeg"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "salt"
+        }
+      ]
+    },
+    {
+      "title": "Oat topping",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "old-fashioned rolled oats"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "packed brown sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "cold unsalted butter",
+          "note": "cubed"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Preheat the oven to 350°F (175°C) and butter a 9 x 13 inch baking dish or a 12 inch skillet."
+    },
+    {
+      "title": "Toss the apples",
+      "text": "Toss the apples with the sugar, flour, lemon juice, cinnamon, nutmeg and salt. Spread them in the dish."
+    },
+    {
+      "title": "Make the topping",
+      "text": "Mix the oats, flour, brown sugar, cinnamon and salt. Work in the cold butter with your fingers or a pastry cutter until it forms clumps."
+    },
+    {
+      "title": "Top",
+      "text": "Scatter the topping evenly over the apples."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake 40 to 45 minutes, until the topping is golden and the juices bubble around the edges."
+    },
+    {
+      "title": "Rest and serve",
+      "text": "Cool 15 minutes so the juices thicken. Serve warm with ice cream."
+    }
+  ],
+  "tips": [
+    "Slice the apples evenly so they cook at the same rate.",
+    "Squeeze the topping into clumps for more crunch.",
+    "Add 1/2 cup chopped pecans or walnuts to the topping.",
+    "Put a sheet pan on the rack below to catch drips."
+  ],
+  "substitutions": [
+    {
+      "swap": "Apples",
+      "with": "Pears, peaches or mixed berries."
+    },
+    {
+      "swap": "Butter",
+      "with": "Cold coconut oil for a dairy-free version."
+    },
+    {
+      "swap": "All-purpose flour",
+      "with": "Almond flour in the topping."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy topping",
+      "fix": "Use cold butter and bake until deep golden."
+    },
+    {
+      "mistake": "Watery filling",
+      "fix": "Let it rest 15 minutes before serving so the juices thicken."
+    },
+    {
+      "mistake": "Mushy apples",
+      "fix": "Choose firm baking apples, not soft ones like Red Delicious."
+    }
+  ],
+  "serveWith": [
+    "Vanilla ice cream",
+    "Homemade hot chocolate",
+    "Whipped cream",
+    "Copycat brown sugar shaken espresso"
+  ],
+  "storage": {
+    "fridge": "Cover and keep for up to 4 days.",
+    "freezer": "Freeze baked crisp for up to 3 months.",
+    "reheat": "Warm in a 350°F (175°C) oven for 15 minutes to re-crisp the topping, or microwave single servings for 30 seconds."
+  },
+  "equipment": [
+    {
+      "name": "9 x 13 inch baking dish",
+      "amazon": "9x13 ceramic baking dish",
+      "why": "The right size for a family crisp."
+    },
+    {
+      "name": "Apple peeler corer",
+      "amazon": "apple peeler corer slicer",
+      "why": "Peels and slices apples in seconds."
+    },
+    {
+      "name": "Pastry cutter",
+      "amazon": "pastry cutter dough blender",
+      "why": "Cuts butter into the topping."
+    }
+  ],
+  "nutrition": {
+    "calories": 360,
+    "protein": 3,
+    "carbs": 62,
+    "fat": 13,
+    "saturatedFat": 8,
+    "fiber": 5,
+    "sugar": 42,
+    "sodium": 110
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between apple crisp and apple crumble?",
+      "a": "They are very similar. In the US, a crisp usually has oats in the topping and a crumble often does not."
+    },
+    {
+      "q": "What are the best apples for apple crisp?",
+      "a": "Firm apples like Honeycrisp, Granny Smith, Pink Lady and Braeburn hold their shape. A mix of sweet and tart tastes best."
+    },
+    {
+      "q": "Can I make apple crisp ahead?",
+      "a": "Yes. Assemble it, cover and refrigerate up to 1 day, then add 5 to 10 minutes to the baking time."
+    },
+    {
+      "q": "Do I have to peel the apples?",
+      "a": "No. The peel softens in the oven. Peeling gives a smoother texture."
+    }
+  ]
+}

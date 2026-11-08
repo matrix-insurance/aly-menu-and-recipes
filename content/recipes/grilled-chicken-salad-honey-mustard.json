@@ -1,0 +1,285 @@
+{
+  "slug": "grilled-chicken-salad-honey-mustard",
+  "title": "Grilled Chicken Salad with Honey Mustard",
+  "seoTitle": "Grilled Chicken Salad with Honey Mustard Dressing",
+  "description": "Juicy grilled chicken over crisp greens with cherry tomatoes, cucumber, avocado and a creamy honey mustard dressing. A filling, high protein salad in 30 minutes.",
+  "category": "salads",
+  "extraCategories": [
+    "chicken"
+  ],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": [
+    "grilled chicken salad",
+    "honey mustard dressing",
+    "chicken salad recipe",
+    "high protein salad",
+    "healthy dinner"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "grilled-chicken-salad-honey-mustard/hero.webp",
+    "alt": "Sliced grilled chicken on a plate of mixed greens with cherry tomatoes",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 28647073",
+    "creditUrl": "https://www.pexels.com/photo/28647073/"
+  },
+  "prepTime": 15,
+  "cookTime": 12,
+  "restTime": 5,
+  "servings": 4,
+  "servingLabel": "salads",
+  "difficulty": "Easy",
+  "intro": [
+    "A grilled chicken salad is the kind of dinner that feels light but still keeps you full. Juicy, well seasoned chicken breast is sliced over crisp lettuce with tomatoes, cucumber, avocado and a little cheese.",
+    "The honey mustard dressing takes two minutes to whisk together and doubles as a marinade, so the chicken and the salad taste like they belong together.",
+    "Cook the chicken on an outdoor grill, a grill pan or a regular skillet. All three work."
+  ],
+  "whyYoullLove": [
+    "About 40 g of protein per salad",
+    "Dressing doubles as a marinade",
+    "Works on a grill pan or skillet",
+    "Great for meal prep"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken",
+      "text": "Pound the breasts to an even 3/4 inch so they cook through before the outside dries out. Boneless thighs also work and stay extra juicy."
+    },
+    {
+      "title": "Mustard",
+      "text": "Choose a Dijon mustard labeled alcohol-free and check the ingredient list."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Honey mustard dressing",
+      "items": [
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "Dijon mustard",
+          "note": "alcohol-free"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "honey"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "mayonnaise"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh lemon juice"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "black pepper"
+        }
+      ]
+    },
+    {
+      "title": "Chicken",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "lb",
+          "item": "boneless skinless chicken breasts"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    },
+    {
+      "title": "Salad",
+      "items": [
+        {
+          "amount": 8,
+          "unit": "cups",
+          "item": "chopped romaine or mixed greens"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "cherry tomatoes",
+          "note": "halved"
+        },
+        {
+          "amount": 1,
+          "item": "English cucumber",
+          "note": "sliced"
+        },
+        {
+          "amount": 1,
+          "item": "avocado",
+          "note": "sliced"
+        },
+        {
+          "amount": 0.25,
+          "item": "red onion",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "shredded cheddar or crumbled feta"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the dressing",
+      "text": "Whisk the mustard, honey, mayonnaise, lemon juice, olive oil, salt and pepper until smooth. Set aside 3 tablespoons to brush on the chicken."
+    },
+    {
+      "title": "Season the chicken",
+      "text": "Pound the chicken to an even 3/4 inch. Rub with oil, garlic powder, paprika, salt and pepper, then brush with the reserved dressing."
+    },
+    {
+      "title": "Grill",
+      "text": "Heat a grill or grill pan over medium-high. Cook the chicken 5 to 6 minutes per side, until it reaches 165°F (74°C) in the thickest part."
+    },
+    {
+      "title": "Rest and slice",
+      "text": "Rest the chicken 5 minutes so the juices settle, then slice it against the grain."
+    },
+    {
+      "title": "Build the salads",
+      "text": "Divide the greens between four plates. Top with tomatoes, cucumber, onion, avocado, cheese and the sliced chicken."
+    },
+    {
+      "title": "Dress and serve",
+      "text": "Drizzle with honey mustard dressing and serve the rest on the side."
+    }
+  ],
+  "tips": [
+    "An instant-read thermometer is the easiest way to avoid dry chicken.",
+    "Make extra chicken for wraps and lunches during the week.",
+    "Slice the avocado last so it stays green.",
+    "Thin the dressing with 1 teaspoon of water if it gets thick in the fridge."
+  ],
+  "substitutions": [
+    {
+      "swap": "Chicken breasts",
+      "with": "Boneless thighs, grilled shrimp or salmon."
+    },
+    {
+      "swap": "Mayonnaise",
+      "with": "Plain Greek yogurt."
+    },
+    {
+      "swap": "Honey",
+      "with": "Maple syrup."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Dry, tough chicken",
+      "fix": "Pound it evenly and pull it at 165°F (74°C)."
+    },
+    {
+      "mistake": "Soggy salad",
+      "fix": "Dress it right before eating."
+    },
+    {
+      "mistake": "Chicken sticking to the grill",
+      "fix": "Oil the chicken, not just the grates, and let it release before flipping."
+    }
+  ],
+  "serveWith": [
+    "Soft dinner rolls",
+    "Creamy tomato basil soup",
+    "Frozen strawberry lemonade",
+    "Garlic bread"
+  ],
+  "storage": {
+    "fridge": "Store the chicken, salad and dressing separately for up to 4 days.",
+    "freezer": "Freeze cooked sliced chicken for up to 3 months. The salad does not freeze.",
+    "reheat": "Serve the chicken cold or warm it in a skillet for 2 to 3 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Cast iron grill pan",
+      "amazon": "cast iron grill pan",
+      "why": "Gives grill marks on the stovetop."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Tells you exactly when the chicken is done."
+    },
+    {
+      "name": "Salad dressing shaker",
+      "amazon": "salad dressing shaker bottle",
+      "why": "Mixes and stores the dressing."
+    }
+  ],
+  "nutrition": {
+    "calories": 470,
+    "protein": 40,
+    "carbs": 18,
+    "fat": 27,
+    "saturatedFat": 6,
+    "fiber": 6,
+    "sugar": 13,
+    "sodium": 780
+  },
+  "faqs": [
+    {
+      "q": "How long do you grill chicken breast for a salad?",
+      "a": "About 5 to 6 minutes per side over medium-high heat for a 3/4 inch thick breast, until it reaches 165°F (74°C)."
+    },
+    {
+      "q": "Can I make this salad ahead?",
+      "a": "Yes. Cook the chicken and make the dressing up to 4 days ahead. Keep everything separate and assemble when you are ready to eat."
+    },
+    {
+      "q": "Is honey mustard dressing healthy?",
+      "a": "It has more sugar than a vinaigrette but less fat than most creamy dressings. Use Greek yogurt in place of mayo to make it lighter."
+    },
+    {
+      "q": "What lettuce is best for grilled chicken salad?",
+      "a": "Romaine is crisp and holds up to creamy dressing. Mixed greens or spinach also work."
+    }
+  ]
+}

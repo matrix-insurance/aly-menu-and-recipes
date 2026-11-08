@@ -1,0 +1,254 @@
+{
+  "slug": "shrimp-corn-chowder",
+  "title": "Creamy Shrimp and Corn Chowder",
+  "seoTitle": "Creamy Shrimp and Corn Chowder (Ready in 30 Minutes)",
+  "description": "A rich, creamy chowder full of sweet corn, tender potatoes and juicy shrimp, with smoked paprika for a gentle smoky flavor. Ready in about 30 minutes.",
+  "category": "soups-stews",
+  "extraCategories": [
+    "seafood"
+  ],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": [
+    "shrimp corn chowder",
+    "shrimp chowder",
+    "corn chowder",
+    "seafood chowder",
+    "creamy soup"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "shrimp-corn-chowder/hero.webp",
+    "alt": "Spoon lifting a shrimp from a bowl of creamy chowder",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 688802",
+    "creditUrl": "https://www.pexels.com/photo/688802/"
+  },
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 6,
+  "servingLabel": "bowls",
+  "difficulty": "Easy",
+  "intro": [
+    "Shrimp and corn chowder is creamy, sweet and savory, and it comes together in about half an hour. Potatoes give it body, corn adds sweetness and the shrimp go in at the very end so they stay tender.",
+    "Smoked paprika and a little butter give it a gentle, smoky depth, so it tastes rich without being heavy.",
+    "Serve it with crusty bread or oyster crackers."
+  ],
+  "whyYoullLove": [
+    "Ready in 30 minutes",
+    "Gentle smoky flavor from paprika",
+    "Works with frozen corn and shrimp",
+    "Thick and creamy"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Shrimp",
+      "text": "Medium or large raw shrimp, peeled and deveined. Frozen shrimp are fine; thaw them in cold water for 10 minutes."
+    },
+    {
+      "title": "Corn",
+      "text": "Fresh, frozen or canned corn all work. Frozen sweet corn is great year round."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Chowder",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "butter"
+        },
+        {
+          "amount": 1,
+          "item": "onion",
+          "note": "diced"
+        },
+        {
+          "amount": 2,
+          "item": "celery stalks",
+          "note": "diced"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "dried thyme"
+        },
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "chicken or seafood broth"
+        },
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "Yukon gold potatoes",
+          "note": "cut in 1/2 inch cubes"
+        },
+        {
+          "amount": 3,
+          "unit": "cups",
+          "item": "corn kernels"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "raw shrimp",
+          "note": "peeled and deveined"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped chives or parsley"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soften the vegetables",
+      "text": "Melt the butter in a large pot over medium heat. Cook the onion and celery for 5 minutes until soft. Add the garlic for 30 seconds."
+    },
+    {
+      "title": "Make the base",
+      "text": "Sprinkle in the flour, smoked paprika and thyme and stir for 1 minute. Slowly whisk in the broth until smooth."
+    },
+    {
+      "title": "Simmer the potatoes",
+      "text": "Add the potatoes and bring to a boil. Lower the heat and simmer 10 to 12 minutes until tender."
+    },
+    {
+      "title": "Add corn and cream",
+      "text": "Stir in the corn and cream. For a thicker chowder, mash some of the potatoes against the side of the pot. Simmer 5 minutes."
+    },
+    {
+      "title": "Cook the shrimp",
+      "text": "Add the shrimp and simmer 3 to 4 minutes, just until pink and opaque. Season with salt and pepper."
+    },
+    {
+      "title": "Serve",
+      "text": "Top with chives and serve hot."
+    }
+  ],
+  "tips": [
+    "Add the shrimp last so they do not get rubbery.",
+    "Cut large shrimp in half for easier eating.",
+    "Blend 1 cup of the soup and stir it back in for an extra creamy texture.",
+    "A pinch of cayenne adds gentle heat."
+  ],
+  "substitutions": [
+    {
+      "swap": "Shrimp",
+      "with": "Cubed cod, crab meat or cooked chicken."
+    },
+    {
+      "swap": "Heavy cream",
+      "with": "Half and half or whole milk, for a lighter soup."
+    },
+    {
+      "swap": "Yukon gold potatoes",
+      "with": "Red potatoes."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Rubbery shrimp",
+      "fix": "Cook them only 3 to 4 minutes at the end."
+    },
+    {
+      "mistake": "Lumpy soup",
+      "fix": "Whisk the broth in slowly after the flour."
+    },
+    {
+      "mistake": "Thin chowder",
+      "fix": "Mash some potatoes or simmer a few minutes longer."
+    }
+  ],
+  "serveWith": [
+    "Soft dinner rolls",
+    "Copycat Olive Garden salad",
+    "Grilled chicken salad",
+    "Garlic bread"
+  ],
+  "storage": {
+    "fridge": "Keep for up to 3 days.",
+    "freezer": "Not recommended. Cream and potatoes can turn grainy when frozen.",
+    "reheat": "Warm gently over medium-low heat. Do not boil, or the shrimp will toughen."
+  },
+  "equipment": [
+    {
+      "name": "Dutch oven",
+      "amazon": "enameled dutch oven 6 quart",
+      "why": "Even heat for soups."
+    },
+    {
+      "name": "Potato masher",
+      "amazon": "stainless steel potato masher",
+      "why": "Thickens the chowder."
+    },
+    {
+      "name": "Soup bowls",
+      "amazon": "large soup bowls set",
+      "why": "Generous size for chowder."
+    }
+  ],
+  "nutrition": {
+    "calories": 410,
+    "protein": 22,
+    "carbs": 34,
+    "fat": 21,
+    "saturatedFat": 12,
+    "fiber": 3,
+    "sugar": 7,
+    "sodium": 980
+  },
+  "faqs": [
+    {
+      "q": "What gives this chowder its smoky flavor?",
+      "a": "Smoked paprika. It adds a gentle, smoky depth along with the butter."
+    },
+    {
+      "q": "Can I use frozen shrimp?",
+      "a": "Yes. Thaw them in a bowl of cold water for about 10 minutes, then pat dry and add at the end."
+    },
+    {
+      "q": "How do I thicken corn chowder?",
+      "a": "Mash some of the potatoes, blend a cup of soup, or simmer uncovered a few minutes longer."
+    },
+    {
+      "q": "Can I make it ahead?",
+      "a": "Make the base without shrimp up to 2 days ahead. Reheat it and add the shrimp just before serving."
+    }
+  ]
+}
