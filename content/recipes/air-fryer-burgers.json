@@ -1,0 +1,209 @@
+{
+  "slug": "air-fryer-burgers",
+  "title": "Air Fryer Burgers",
+  "seoTitle": "Air Fryer Burgers (Juicy Cheeseburgers in 10 Minutes)",
+  "description": "Juicy, perfectly cooked air fryer cheeseburgers in about 10 minutes, with no grill and no splattering pan. Includes cooking times for every doneness.",
+  "category": "air-fryer",
+  "extraCategories": [
+    "beef"
+  ],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": [
+    "air fryer burgers",
+    "air fryer cheeseburger",
+    "hamburgers",
+    "quick dinner",
+    "ground beef"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "air-fryer-burgers/hero.webp",
+    "alt": "Cheeseburger with lettuce and tomato on a sesame bun on a wooden board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 2271099",
+    "creditUrl": "https://www.pexels.com/photo/2271099/"
+  },
+  "prepTime": 10,
+  "cookTime": 10,
+  "servings": 4,
+  "servingLabel": "burgers",
+  "difficulty": "Easy",
+  "intro": [
+    "When the grill is not an option, the air fryer makes a great burger. The hot circulating air browns the outside of the patty while the inside stays juicy, and there is no grease splattering across the stove.",
+    "The keys are using 80/20 ground beef, pressing a small dent in the center of each patty so it stays flat, and adding the cheese for the last minute.",
+    "Toast the buns in the air fryer while the burgers rest, and dinner is ready in about 20 minutes."
+  ],
+  "whyYoullLove": [
+    "Ready in about 20 minutes",
+    "Juicy with a browned crust",
+    "No grill or greasy stovetop",
+    "Easy cleanup"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Ground beef",
+      "text": "80/20 ground beef (80% lean) has enough fat to stay juicy. Leaner beef makes drier burgers. Use halal beef if you keep halal."
+    },
+    {
+      "title": "Patty size",
+      "text": "Shape patties slightly wider than your buns and about 1/2 inch thick; they shrink as they cook."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Burgers",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "lb",
+          "item": "80/20 ground beef"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 4,
+          "item": "slices American or cheddar cheese"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        {
+          "amount": 4,
+          "item": "burger buns"
+        },
+        {
+          "item": "lettuce, tomato, onion, pickles and your favorite sauces"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Shape the patties",
+      "text": "Divide the beef into 4 equal portions and gently shape into patties about 1/2 inch thick and a little wider than the buns. Press a shallow dent in the center of each with your thumb."
+    },
+    {
+      "title": "Season",
+      "text": "Mix the salt, pepper and garlic powder and season both sides of the patties right before cooking."
+    },
+    {
+      "title": "Air fry",
+      "text": "Preheat the air fryer to 375°F (190°C). Place the patties in a single layer. Air fry 8 to 10 minutes, flipping halfway, until the center reaches 160°F (71°C)."
+    },
+    {
+      "title": "Add cheese",
+      "text": "Top each patty with cheese and air fry 1 minute more to melt it. Rest the burgers 3 minutes."
+    },
+    {
+      "title": "Toast and build",
+      "text": "Toast the buns cut side up in the air fryer for 1 to 2 minutes. Build the burgers with your favorite toppings."
+    }
+  ],
+  "tips": [
+    "Handle the beef gently; overworking makes tough burgers.",
+    "Season just before cooking. Salting the mix early can make the texture dense.",
+    "Put a slice of bread under the basket tray to catch drips and reduce smoke.",
+    "Cook in batches if the patties would touch."
+  ],
+  "substitutions": [
+    {
+      "swap": "Ground beef",
+      "with": "Ground turkey or chicken, cooked to 165°F (74°C)."
+    },
+    {
+      "swap": "American cheese",
+      "with": "Pepper Jack, Swiss or provolone."
+    },
+    {
+      "swap": "Burger buns",
+      "with": "Lettuce wraps for a low-carb burger."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Puffy, domed patties",
+      "fix": "Press a dent in the center before cooking."
+    },
+    {
+      "mistake": "Dry burgers",
+      "fix": "Use 80/20 beef and do not press down on the patties while cooking."
+    },
+    {
+      "mistake": "Smoke from the air fryer",
+      "fix": "Clean grease from the drawer and add a little water or bread underneath."
+    }
+  ],
+  "serveWith": [
+    "French fries",
+    "Air fryer mozzarella sticks",
+    "Greek pasta salad",
+    "Copycat Chick-fil-A lemonade"
+  ],
+  "storage": {
+    "fridge": "Refrigerate cooked patties for up to 3 days.",
+    "freezer": "Freeze raw patties separated by parchment for up to 3 months. Air fry from frozen at 375°F (190°C) for 13 to 15 minutes.",
+    "reheat": "Reheat patties in the air fryer at 350°F (175°C) for 3 to 4 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Basket air fryer (5 quart or larger)",
+      "amazon": "5 quart basket air fryer",
+      "why": "Fits 2 to 4 patties at once."
+    },
+    {
+      "name": "Burger press",
+      "amazon": "burger patty press",
+      "why": "Makes even patties that cook at the same rate."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Confirms burgers reach a safe 160°F."
+    }
+  ],
+  "nutrition": {
+    "calories": 620,
+    "protein": 38,
+    "carbs": 28,
+    "fat": 38,
+    "saturatedFat": 15,
+    "fiber": 1,
+    "sugar": 5,
+    "sodium": 720
+  },
+  "faqs": [
+    {
+      "q": "How long do you cook burgers in the air fryer?",
+      "a": "About 8 to 10 minutes at 375°F (190°C) for 1/2 inch thick patties, flipped halfway. Thicker patties need a few minutes more."
+    },
+    {
+      "q": "What temperature should a burger be?",
+      "a": "The USDA recommends cooking ground beef to 160°F (71°C)."
+    },
+    {
+      "q": "Can I cook frozen burgers in the air fryer?",
+      "a": "Yes. Air fry frozen patties at 375°F (190°C) for about 13 to 15 minutes, flipping halfway, until 160°F inside."
+    },
+    {
+      "q": "Do I need to flip burgers in the air fryer?",
+      "a": "Flipping halfway gives both sides an even brown crust, so it is recommended."
+    }
+  ]
+}

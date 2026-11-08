@@ -1,0 +1,266 @@
+{
+  "slug": "slow-cooker-butter-chicken",
+  "title": "Slow Cooker Butter Chicken",
+  "seoTitle": "Slow Cooker Butter Chicken (Creamy, Easy Crockpot Curry)",
+  "description": "Tender chicken in a rich, creamy tomato and spice sauce, made easy in the slow cooker. Serve this mild, family-friendly curry with rice or naan.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": [
+    "chicken"
+  ],
+  "cuisine": "Indian",
+  "course": "Main Course",
+  "keywords": [
+    "slow cooker butter chicken",
+    "butter chicken",
+    "crockpot curry",
+    "murgh makhani",
+    "easy indian chicken"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "slow-cooker-butter-chicken/hero.webp",
+    "alt": "Four bowls of Indian curries including a creamy orange butter chicken on a dark wooden table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 10508207",
+    "creditUrl": "https://www.pexels.com/photo/10508207/"
+  },
+  "prepTime": 15,
+  "cookTime": 360,
+  "servings": 6,
+  "difficulty": "Easy",
+  "intro": [
+    "Butter chicken, or murgh makhani, is one of the most loved curries in the world: tender pieces of chicken in a velvety tomato sauce with butter, cream and warm spices. It is mild, slightly sweet and rich, so kids and adults both love it.",
+    "The slow cooker makes it almost hands-off. The chicken simmers in a spiced tomato base for hours, and cream is stirred in at the end so the sauce stays smooth.",
+    "Serve it over basmati rice or with warm naan to scoop up every bit of sauce."
+  ],
+  "whyYoullLove": [
+    "Rich, creamy and mild",
+    "About 15 minutes of prep",
+    "Family friendly",
+    "Tastes even better the next day"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Garam masala",
+      "text": "A warm spice blend found in most grocery stores. It is the main flavor of the sauce, so use a fresh jar."
+    },
+    {
+      "title": "Chicken thighs",
+      "text": "Thighs stay juicy during long cooking. Breasts work but are best cooked on LOW for no more than 4 hours. Use halal chicken if you keep halal."
+    },
+    {
+      "title": "Kasuri methi",
+      "text": "Dried fenugreek leaves add the classic restaurant aroma. They are optional but worth finding at Indian grocery stores."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Butter chicken",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "lb",
+          "item": "boneless skinless chicken thighs",
+          "note": "cut into bite-size pieces"
+        },
+        {
+          "amount": 1,
+          "item": "medium onion",
+          "note": "finely diced"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh ginger",
+          "note": "grated"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "tomato sauce",
+          "note": "15 oz"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "garam masala"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground turmeric"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "paprika"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "cayenne pepper",
+          "note": "more for heat"
+        },
+        {
+          "amount": 1.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        }
+      ]
+    },
+    {
+      "title": "To finish",
+      "items": [
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "kasuri methi (dried fenugreek leaves)",
+          "note": "optional"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped fresh cilantro"
+        },
+        {
+          "item": "basmati rice or naan",
+          "note": "for serving"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Load the slow cooker",
+      "text": "Add the chicken, onion, garlic, ginger, tomato sauce, tomato paste, garam masala, cumin, turmeric, paprika, cayenne and salt to a 6 quart slow cooker. Stir well and dot the butter on top."
+    },
+    {
+      "title": "Slow cook",
+      "text": "Cover and cook on LOW for 6 hours or HIGH for 3 to 4 hours, until the chicken is tender and 165°F (74°C)."
+    },
+    {
+      "title": "Add the cream",
+      "text": "Stir in the cream and kasuri methi, crushing the leaves between your fingers. Cover and cook 10 to 15 minutes more on HIGH."
+    },
+    {
+      "title": "Serve",
+      "text": "Taste and adjust salt and heat. Sprinkle with cilantro and serve over rice or with naan."
+    }
+  ],
+  "tips": [
+    "For a smoother restaurant-style sauce, blend the sauce with an immersion blender before adding the cream, then return the chicken.",
+    "Toast the spices in the butter in a skillet for 1 minute first for deeper flavor.",
+    "Add the cream at the end so it does not split during long cooking.",
+    "Leftovers make great wraps with naan and lettuce."
+  ],
+  "substitutions": [
+    {
+      "swap": "Heavy cream",
+      "with": "Full-fat coconut milk for a dairy-free sauce (use oil instead of butter)."
+    },
+    {
+      "swap": "Chicken thighs",
+      "with": "Paneer cubes, added with the cream for the last 30 minutes."
+    },
+    {
+      "swap": "Cayenne",
+      "with": "Kashmiri chili powder for color with less heat."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Watery sauce",
+      "fix": "Cook uncovered on HIGH for the last 20 to 30 minutes to thicken."
+    },
+    {
+      "mistake": "Split cream",
+      "fix": "Add cream only at the end and do not boil it."
+    },
+    {
+      "mistake": "Dry chicken",
+      "fix": "Use thighs, or shorten the time for breasts."
+    }
+  ],
+  "serveWith": [
+    "Steamed basmati rice",
+    "Naan bread",
+    "Mango lassi",
+    "Cucumber salad"
+  ],
+  "storage": {
+    "fridge": "Refrigerate for up to 4 days.",
+    "freezer": "Freeze for up to 3 months.",
+    "reheat": "Reheat gently on the stove over medium-low heat, adding a splash of water or cream."
+  },
+  "equipment": [
+    {
+      "name": "6 quart programmable slow cooker",
+      "amazon": "6 quart programmable slow cooker",
+      "why": "Cooks the curry and keeps it warm until dinner."
+    },
+    {
+      "name": "Rice cooker",
+      "amazon": "rice cooker small",
+      "why": "Perfect basmati rice while the curry finishes."
+    },
+    {
+      "name": "Spice storage jars",
+      "amazon": "glass spice jars with labels",
+      "why": "Keeps garam masala and other spices fresh."
+    }
+  ],
+  "nutrition": {
+    "calories": 420,
+    "protein": 32,
+    "carbs": 12,
+    "fat": 27,
+    "saturatedFat": 13,
+    "fiber": 2,
+    "sugar": 6,
+    "sodium": 780
+  },
+  "faqs": [
+    {
+      "q": "Is butter chicken spicy?",
+      "a": "No, butter chicken is one of the mildest curries. This version has a little cayenne, which you can leave out for kids."
+    },
+    {
+      "q": "What is the difference between butter chicken and tikka masala?",
+      "a": "They are similar. Butter chicken is usually milder, richer and more buttery, while tikka masala has a bolder, more tomato-forward and spiced sauce."
+    },
+    {
+      "q": "Can I use chicken breast?",
+      "a": "Yes, but cook it on LOW for 3 to 4 hours so it does not dry out."
+    },
+    {
+      "q": "What do you serve with butter chicken?",
+      "a": "Basmati rice, naan, a simple cucumber salad and a cooling drink like mango lassi."
+    }
+  ]
+}

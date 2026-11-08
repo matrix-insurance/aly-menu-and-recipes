@@ -1,0 +1,203 @@
+{
+  "slug": "banana-oat-smoothie",
+  "title": "Banana Oat Breakfast Smoothie",
+  "seoTitle": "Banana Oat Breakfast Smoothie (Filling, 5 Minutes)",
+  "description": "A thick, creamy banana oat smoothie with Greek yogurt, peanut butter and cinnamon. A filling breakfast in a glass that takes 5 minutes.",
+  "category": "drinks-smoothies",
+  "extraCategories": [
+    "breakfast",
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": [
+    "banana oat smoothie",
+    "breakfast smoothie",
+    "oatmeal smoothie",
+    "peanut butter banana smoothie",
+    "healthy breakfast"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "banana-oat-smoothie/hero.webp",
+    "alt": "Creamy banana smoothie being poured from a blender jar into a glass",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5946800",
+    "creditUrl": "https://www.pexels.com/photo/5946800/",
+    "focusY": 0.55
+  },
+  "prepTime": 5,
+  "cookTime": 0,
+  "servings": 2,
+  "servingLabel": "glasses",
+  "difficulty": "Easy",
+  "intro": [
+    "When there is no time to sit down for breakfast, this smoothie keeps you full until lunch. Rolled oats add fiber and body, Greek yogurt adds protein, and a frozen banana makes it thick and cold without ice.",
+    "A spoonful of peanut butter, a little honey and a pinch of cinnamon make it taste like a bowl of banana oatmeal in a glass.",
+    "Everything goes into the blender at once, and it takes about 5 minutes from start to finish."
+  ],
+  "whyYoullLove": [
+    "Filling enough for breakfast",
+    "Ready in 5 minutes",
+    "No added ice, naturally thick",
+    "Kid friendly"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Banana",
+      "text": "Use a ripe banana with brown spots, peeled, sliced and frozen. It makes the smoothie sweet and thick."
+    },
+    {
+      "title": "Oats",
+      "text": "Old-fashioned rolled oats blend smoothly in most blenders. Blend them with the milk first if your blender is not very strong."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        {
+          "amount": 1,
+          "item": "large ripe banana",
+          "note": "sliced and frozen"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "old-fashioned rolled oats"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "milk",
+          "note": "dairy or plant-based"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "plain Greek yogurt"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "peanut butter"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "honey",
+          "note": "optional"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Blend the oats",
+      "text": "Add the oats and milk to the blender and blend for 20 seconds to break down the oats."
+    },
+    {
+      "title": "Add the rest",
+      "text": "Add the frozen banana, Greek yogurt, peanut butter, honey and cinnamon."
+    },
+    {
+      "title": "Blend and serve",
+      "text": "Blend on high for 45 to 60 seconds, until completely smooth. Add a splash more milk if it is too thick, then pour and serve right away."
+    }
+  ],
+  "tips": [
+    "Soak the oats in the milk overnight in the fridge for an extra smooth texture.",
+    "Add a handful of spinach; the banana hides the taste.",
+    "Freeze bananas in slices so they blend easily.",
+    "Use a straw-sized glass jar to take it on the go."
+  ],
+  "substitutions": [
+    {
+      "swap": "Peanut butter",
+      "with": "Almond butter, or sunflower seed butter for nut-free."
+    },
+    {
+      "swap": "Greek yogurt",
+      "with": "Silken tofu or more banana for dairy-free."
+    },
+    {
+      "swap": "Honey",
+      "with": "Maple syrup or 1 pitted date."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Gritty texture",
+      "fix": "Blend the oats with the milk first."
+    },
+    {
+      "mistake": "Thin smoothie",
+      "fix": "Use a frozen banana and add milk a little at a time."
+    },
+    {
+      "mistake": "Too thick to blend",
+      "fix": "Stop, stir and add a splash of milk."
+    }
+  ],
+  "serveWith": [
+    "Easy banana bread",
+    "Fluffy buttermilk pancakes",
+    "Overnight French toast casserole",
+    "Hard boiled eggs"
+  ],
+  "storage": {
+    "fridge": "Best fresh. Refrigerate up to 24 hours in a sealed jar; it thickens, so shake and add milk.",
+    "freezer": "Freeze in ice cube trays and re-blend with a splash of milk.",
+    "reheat": "Serve cold."
+  },
+  "equipment": [
+    {
+      "name": "High speed blender",
+      "amazon": "high speed blender",
+      "why": "Blends oats completely smooth."
+    },
+    {
+      "name": "Personal blender with travel cups",
+      "amazon": "personal blender with travel cups",
+      "why": "Blend and take it to go in the same cup."
+    },
+    {
+      "name": "Glass straws",
+      "amazon": "glass drinking straws",
+      "why": "Reusable straws for thick smoothies."
+    }
+  ],
+  "nutrition": {
+    "calories": 260,
+    "protein": 13,
+    "carbs": 38,
+    "fat": 7,
+    "saturatedFat": 3,
+    "fiber": 4,
+    "sugar": 20,
+    "sodium": 90
+  },
+  "faqs": [
+    {
+      "q": "Can you put raw oats in a smoothie?",
+      "a": "Yes. Rolled oats are safe to eat without cooking and blend smoothly, adding fiber and body."
+    },
+    {
+      "q": "Is a banana oat smoothie a good breakfast?",
+      "a": "It combines carbohydrates, fiber and protein from yogurt and peanut butter, which makes it more filling than a fruit-only smoothie."
+    },
+    {
+      "q": "Can I make it the night before?",
+      "a": "Yes. Blend it, store it in a sealed jar in the fridge and shake well before drinking. Or soak the oats in milk overnight and blend in the morning."
+    },
+    {
+      "q": "How do I make it without yogurt?",
+      "a": "Use more milk and add half a frozen banana or a scoop of protein powder for thickness."
+    }
+  ]
+}

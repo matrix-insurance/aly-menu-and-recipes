@@ -1,0 +1,226 @@
+{
+  "slug": "creamy-cauliflower-soup",
+  "title": "Creamy Cauliflower Soup",
+  "seoTitle": "Creamy Cauliflower Soup (Easy, Velvety, Vegetarian)",
+  "description": "A smooth, velvety cauliflower soup with garlic, a little potato for body and a splash of cream. Light, comforting and ready in about 35 minutes.",
+  "category": "soups-stews",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Soup",
+  "keywords": [
+    "cauliflower soup",
+    "creamy cauliflower soup",
+    "vegetarian soup",
+    "healthy soup",
+    "easy soup"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "creamy-cauliflower-soup/hero.webp",
+    "alt": "Two bowls of smooth white cauliflower soup with herbs and colorful toppings",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 19367737",
+    "creditUrl": "https://www.pexels.com/photo/19367737/",
+    "focusY": 0.5
+  },
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/4 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "This cauliflower soup is silky and creamy but surprisingly light. A whole head of cauliflower simmers with onion, garlic and one potato, then gets blended until velvety smooth.",
+    "The potato adds body so you only need a splash of cream, and a pinch of nutmeg brings out the cauliflower's mild, nutty flavor.",
+    "Top it with chives, a drizzle of olive oil or a few toasted seeds, and serve it with crusty bread."
+  ],
+  "whyYoullLove": [
+    "Silky without much cream",
+    "Ready in about 35 minutes",
+    "Budget friendly",
+    "Easy to make vegan"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Cauliflower",
+      "text": "One large head, about 2 pounds, gives about 8 cups of florets. Chop the core too; it blends smoothly."
+    },
+    {
+      "title": "Potato",
+      "text": "A Yukon gold potato makes the soup creamy and thick without needing flour."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "unsalted butter or olive oil"
+        },
+        {
+          "amount": 1,
+          "item": "medium onion",
+          "note": "chopped"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "item": "large head cauliflower",
+          "note": "about 2 lb, chopped"
+        },
+        {
+          "amount": 1,
+          "item": "medium Yukon gold potato",
+          "note": "peeled and diced"
+        },
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "vegetable broth"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt",
+          "note": "plus more to taste"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "ground nutmeg"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "heavy cream or whole milk"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped chives",
+          "note": "for serving"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soften the onion",
+      "text": "Melt the butter in a large pot over medium heat. Cook the onion for 5 minutes until soft, then add the garlic for 1 minute."
+    },
+    {
+      "title": "Simmer",
+      "text": "Add the cauliflower, potato, broth, salt and pepper. Bring to a boil, then cover and simmer 18 to 20 minutes, until the cauliflower and potato are very tender."
+    },
+    {
+      "title": "Blend",
+      "text": "Blend with an immersion blender until completely smooth, or carefully in batches in a blender with the lid vented."
+    },
+    {
+      "title": "Finish",
+      "text": "Stir in the nutmeg and cream and warm through without boiling. Taste and adjust salt. Serve topped with chives and a drizzle of olive oil."
+    }
+  ],
+  "tips": [
+    "Roast the cauliflower at 425°F (220°C) for 25 minutes first for a deeper, nutty flavor.",
+    "Thin the soup with a little broth if it gets too thick.",
+    "A squeeze of lemon brightens the flavor.",
+    "Top with crispy roasted chickpeas for crunch."
+  ],
+  "substitutions": [
+    {
+      "swap": "Heavy cream",
+      "with": "Coconut milk or unsweetened oat milk for vegan soup (use olive oil)."
+    },
+    {
+      "swap": "Potato",
+      "with": "1/2 cup cooked white beans."
+    },
+    {
+      "swap": "Vegetable broth",
+      "with": "Chicken broth."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Grainy soup",
+      "fix": "Cook until the cauliflower is very soft and blend longer."
+    },
+    {
+      "mistake": "Blender explosion",
+      "fix": "Never fill a blender more than halfway with hot soup, and vent the lid."
+    },
+    {
+      "mistake": "Bland soup",
+      "fix": "Season well at the end with salt, pepper and a little lemon."
+    }
+  ],
+  "serveWith": [
+    "Soft dinner rolls",
+    "Chicken Caesar salad",
+    "Grilled cheese sandwiches",
+    "Crusty bread"
+  ],
+  "storage": {
+    "fridge": "Refrigerate for up to 4 days.",
+    "freezer": "Freeze for up to 3 months, ideally before adding the cream.",
+    "reheat": "Reheat gently on the stove, stirring, and add the cream if you froze it without."
+  },
+  "equipment": [
+    {
+      "name": "Immersion blender",
+      "amazon": "immersion blender",
+      "why": "Purees soup right in the pot."
+    },
+    {
+      "name": "Dutch oven",
+      "amazon": "enameled dutch oven 6 quart",
+      "why": "Heavy pot that simmers soup evenly."
+    },
+    {
+      "name": "Soup bowls",
+      "amazon": "soup bowls set ceramic",
+      "why": "Warm, deep bowls for serving."
+    }
+  ],
+  "nutrition": {
+    "calories": 160,
+    "protein": 4,
+    "carbs": 17,
+    "fat": 9,
+    "saturatedFat": 5,
+    "fiber": 4,
+    "sugar": 5,
+    "sodium": 620
+  },
+  "faqs": [
+    {
+      "q": "How do I make cauliflower soup creamy without cream?",
+      "a": "The potato already makes it creamy. Use milk, oat milk or coconut milk instead of cream, or leave it out and blend longer."
+    },
+    {
+      "q": "Can I freeze cauliflower soup?",
+      "a": "Yes, for up to 3 months. Freeze it before adding cream for the best texture."
+    },
+    {
+      "q": "Is cauliflower soup healthy?",
+      "a": "It is low in calories and carbs and a good source of vitamin C and fiber. Using milk instead of cream makes it lighter still."
+    },
+    {
+      "q": "Can I use frozen cauliflower?",
+      "a": "Yes. Use about 8 cups of frozen florets and simmer until very tender."
+    }
+  ]
+}

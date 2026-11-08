@@ -1,0 +1,249 @@
+{
+  "slug": "copycat-starbucks-lemon-loaf",
+  "title": "Copycat Starbucks Lemon Loaf",
+  "seoTitle": "Copycat Starbucks Lemon Loaf (Moist, with Lemon Glaze)",
+  "description": "A moist, tender lemon pound cake with a thick, sweet-tart lemon glaze, inspired by the coffee shop favorite. Made with fresh lemon juice and zest.",
+  "category": "copycat-recipes",
+  "extraCategories": [
+    "desserts",
+    "baking-bread"
+  ],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": [
+    "copycat starbucks lemon loaf",
+    "lemon loaf",
+    "lemon pound cake",
+    "lemon glaze",
+    "lemon bread"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "copycat-starbucks-lemon-loaf/hero.webp",
+    "alt": "Slices of glazed lemon loaf cake on a white marble board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 4529010",
+    "creditUrl": "https://www.pexels.com/photo/4529010/",
+    "focusY": 0.5
+  },
+  "prepTime": 15,
+  "cookTime": 50,
+  "restTime": 60,
+  "servings": 10,
+  "servingLabel": "slices",
+  "difficulty": "Easy",
+  "intro": [
+    "The iced lemon loaf is one of the most popular items in the coffee shop bakery case, and it is easy to recreate at home. It is a soft, moist lemon cake with a thick layer of sweet lemon glaze on top.",
+    "Oil instead of butter keeps the crumb tender for days, and a generous amount of fresh lemon zest gives a bright lemon flavor without any extract.",
+    "Note: this is our own homemade copycat version, not the official recipe, and this site is not affiliated with or endorsed by Starbucks."
+  ],
+  "whyYoullLove": [
+    "Moist and tender for days",
+    "Fresh lemon flavor, no extract",
+    "Thick sweet-tart glaze",
+    "One bowl, no mixer needed"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Lemons",
+      "text": "You need about 3 lemons for the zest and juice. Zest before juicing, and rub the zest into the sugar to release its oils."
+    },
+    {
+      "title": "Oil",
+      "text": "A neutral oil like vegetable or canola keeps the cake soft even after chilling."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Lemon loaf",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "all-purpose flour",
+          "note": "180 g"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "baking powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "baking soda"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "lemon zest",
+          "note": "about 2 lemons"
+        },
+        {
+          "amount": 3,
+          "item": "large eggs",
+          "note": "room temperature"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "vegetable oil"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "sour cream or plain Greek yogurt"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "fresh lemon juice"
+        }
+      ]
+    },
+    {
+      "title": "Lemon glaze",
+      "items": [
+        {
+          "amount": 1.25,
+          "unit": "cups",
+          "item": "powdered sugar",
+          "note": "sifted"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh lemon juice",
+          "note": "plus more as needed"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Prep",
+      "text": "Heat the oven to 350°F (175°C). Grease a 9x5 inch loaf pan and line it with parchment, leaving an overhang."
+    },
+    {
+      "title": "Mix the dry ingredients",
+      "text": "Whisk the flour, baking powder, baking soda and salt in a bowl."
+    },
+    {
+      "title": "Mix the wet ingredients",
+      "text": "In a large bowl, rub the sugar and lemon zest together with your fingers until fragrant. Whisk in the eggs, oil, sour cream and lemon juice until smooth."
+    },
+    {
+      "title": "Combine",
+      "text": "Fold the dry ingredients into the wet ingredients just until no streaks of flour remain."
+    },
+    {
+      "title": "Bake",
+      "text": "Pour into the pan and bake 45 to 50 minutes, until golden and a toothpick in the center comes out clean. Tent with foil after 30 minutes if the top browns quickly."
+    },
+    {
+      "title": "Cool and glaze",
+      "text": "Cool 15 minutes in the pan, then lift out and cool completely on a rack. Whisk the powdered sugar and lemon juice until thick but pourable, spread over the top and let it set 20 minutes before slicing."
+    }
+  ],
+  "tips": [
+    "Rubbing zest into the sugar gives the strongest lemon flavor.",
+    "Let the cake cool completely before glazing, or the glaze will melt and run off.",
+    "For a thicker glaze like the bakery version, add powdered sugar until it barely drips from a spoon.",
+    "Wrap slices individually for grab-and-go breakfasts."
+  ],
+  "substitutions": [
+    {
+      "swap": "Sour cream",
+      "with": "Plain Greek yogurt or buttermilk."
+    },
+    {
+      "swap": "Vegetable oil",
+      "with": "Melted butter, cooled (the cake will be a little firmer when chilled)."
+    },
+    {
+      "swap": "Lemon",
+      "with": "Orange zest and juice for an orange loaf."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Dense cake",
+      "fix": "Measure flour by spooning it into the cup and leveling, and do not overmix."
+    },
+    {
+      "mistake": "Sunken middle",
+      "fix": "Bake until a toothpick comes out clean and avoid opening the oven early."
+    },
+    {
+      "mistake": "Runny glaze",
+      "fix": "Add more powdered sugar a spoonful at a time."
+    }
+  ],
+  "serveWith": [
+    "Copycat iced brown sugar shaken espresso",
+    "Hot tea",
+    "Fresh berries",
+    "Coffee"
+  ],
+  "storage": {
+    "fridge": "Keep covered at room temperature for 3 days or refrigerate up to 1 week.",
+    "freezer": "Freeze the unglazed loaf or slices for up to 3 months. Thaw, then glaze.",
+    "reheat": "Serve at room temperature. Bring chilled slices out 20 minutes before eating."
+  },
+  "equipment": [
+    {
+      "name": "9x5 inch loaf pan",
+      "amazon": "9x5 loaf pan nonstick",
+      "why": "The right size for a tall, even loaf."
+    },
+    {
+      "name": "Microplane zester",
+      "amazon": "microplane zester grater",
+      "why": "Fine zest with no bitter pith."
+    },
+    {
+      "name": "Citrus juicer",
+      "amazon": "handheld citrus juicer",
+      "why": "Gets every drop of lemon juice."
+    }
+  ],
+  "nutrition": {
+    "calories": 330,
+    "protein": 4,
+    "carbs": 46,
+    "fat": 15,
+    "saturatedFat": 3,
+    "fiber": 1,
+    "sugar": 33,
+    "sodium": 190
+  },
+  "faqs": [
+    {
+      "q": "What is in the Starbucks lemon loaf?",
+      "a": "It is a lemon pound cake with a lemon icing. The exact recipe is not public; this copycat uses fresh lemon juice and zest, oil, eggs and sour cream for a similar moist texture."
+    },
+    {
+      "q": "Why is my lemon loaf dense?",
+      "a": "Usually too much flour or overmixing. Spoon and level the flour, or weigh it, and fold the batter just until combined."
+    },
+    {
+      "q": "Can I make lemon loaf ahead?",
+      "a": "Yes. It keeps 3 days at room temperature and actually gets moister on day two."
+    },
+    {
+      "q": "Can I make muffins instead?",
+      "a": "Yes. Fill 12 lined muffin cups and bake about 18 to 22 minutes at 350°F (175°C)."
+    }
+  ]
+}

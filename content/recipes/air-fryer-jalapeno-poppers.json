@@ -1,0 +1,228 @@
+{
+  "slug": "air-fryer-jalapeno-poppers",
+  "title": "Air Fryer Jalapeño Poppers",
+  "seoTitle": "Crispy Air Fryer Jalapeño Poppers with Cream Cheese",
+  "description": "Crispy, golden breaded jalapeño poppers stuffed with creamy cream cheese and cheddar, made in the air fryer in about 10 minutes. A perfect party appetizer.",
+  "category": "air-fryer",
+  "extraCategories": [
+    "appetizers-snacks",
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Appetizer",
+  "keywords": [
+    "air fryer jalapeno poppers",
+    "jalapeno poppers",
+    "cream cheese poppers",
+    "game day appetizer",
+    "party snacks"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "air-fryer-jalapeno-poppers/hero.webp",
+    "alt": "Golden breaded jalapeño poppers on a wooden board dusted with crumbs",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 4096902",
+    "creditUrl": "https://www.pexels.com/photo/4096902/"
+  },
+  "prepTime": 20,
+  "cookTime": 10,
+  "servings": 6,
+  "servingLabel": "servings (about 3 poppers each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Jalapeño poppers are a classic game day snack: mild green peppers filled with a creamy, cheesy center and coated in a crunchy crust. Made in the air fryer, they turn golden with just a spray of oil.",
+    "Scraping out the seeds and white ribs keeps the heat gentle, so most people find them more cheesy than spicy.",
+    "They are easy to make ahead: stuff and bread them earlier in the day, then air fry right before guests arrive."
+  ],
+  "whyYoullLove": [
+    "Crispy outside, creamy inside",
+    "Mild enough for a crowd",
+    "Make ahead for parties",
+    "Vegetarian"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Jalapeños",
+      "text": "Choose large, straight peppers so they are easy to fill. Wear gloves while seeding them, and avoid touching your eyes."
+    },
+    {
+      "title": "Cream cheese",
+      "text": "Softened cream cheese mixes smoothly with the cheddar. Full-fat holds up best in the air fryer."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Poppers",
+      "items": [
+        {
+          "amount": 10,
+          "item": "large jalapeños",
+          "note": "halved lengthwise, seeds and ribs removed"
+        },
+        {
+          "amount": 6,
+          "unit": "oz",
+          "item": "cream cheese",
+          "note": "softened"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "shredded sharp cheddar"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        }
+      ]
+    },
+    {
+      "title": "Coating",
+      "items": [
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 2,
+          "item": "large eggs",
+          "note": "beaten"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "panko breadcrumbs"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "item": "olive oil spray"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the filling",
+      "text": "Mix the cream cheese, cheddar, garlic powder and smoked paprika until smooth."
+    },
+    {
+      "title": "Stuff",
+      "text": "Spoon or pipe the filling into each jalapeño half, smoothing the top level with the edges."
+    },
+    {
+      "title": "Bread",
+      "text": "Dip each popper in flour, then in egg, then press the filled side and the outside into the panko mixed with salt."
+    },
+    {
+      "title": "Air fry",
+      "text": "Preheat the air fryer to 370°F (190°C). Arrange the poppers filling side up in a single layer and spray with oil. Air fry 8 to 10 minutes, until golden and the peppers are tender."
+    },
+    {
+      "title": "Cool slightly",
+      "text": "Let them cool 5 minutes; the filling is very hot. Serve with ranch or your favorite dip."
+    }
+  ],
+  "tips": [
+    "Chill the stuffed poppers for 15 minutes before breading so the filling stays put.",
+    "Leave a few seeds in for more heat.",
+    "Spray the panko well so it turns golden.",
+    "Use a small piping bag or zip-top bag to fill the peppers quickly."
+  ],
+  "substitutions": [
+    {
+      "swap": "Cheddar",
+      "with": "Monterey Jack, pepper Jack or mozzarella."
+    },
+    {
+      "swap": "Panko",
+      "with": "Crushed tortilla chips for a crunchy, Tex-Mex style coating."
+    },
+    {
+      "swap": "Breading",
+      "with": "Skip it and top with shredded cheese for a quicker, lower-carb popper."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Filling melting out",
+      "fix": "Do not overfill, and chill before breading."
+    },
+    {
+      "mistake": "Too spicy",
+      "fix": "Scrape out every seed and all the white ribs."
+    },
+    {
+      "mistake": "Pale coating",
+      "fix": "Spray generously with oil before cooking."
+    }
+  ],
+  "serveWith": [
+    "Air fryer burgers",
+    "Easy homemade guacamole",
+    "Crispy air fryer wings",
+    "Watermelon agua fresca"
+  ],
+  "storage": {
+    "fridge": "Refrigerate cooked poppers for up to 3 days.",
+    "freezer": "Freeze breaded, uncooked poppers on a tray, then bag them for up to 2 months. Air fry from frozen, adding 3 to 4 minutes.",
+    "reheat": "Re-crisp in the air fryer at 350°F (175°C) for 3 to 4 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Basket air fryer (5 quart or larger)",
+      "amazon": "5 quart basket air fryer",
+      "why": "Fits a full tray of poppers at once."
+    },
+    {
+      "name": "Disposable kitchen gloves",
+      "amazon": "disposable nitrile gloves kitchen",
+      "why": "Protects your hands from jalapeño oils."
+    },
+    {
+      "name": "Jalapeño corer",
+      "amazon": "jalapeno corer tool",
+      "why": "Removes seeds and ribs quickly."
+    }
+  ],
+  "nutrition": {
+    "calories": 220,
+    "protein": 7,
+    "carbs": 12,
+    "fat": 16,
+    "saturatedFat": 8,
+    "fiber": 1,
+    "sugar": 2,
+    "sodium": 300
+  },
+  "faqs": [
+    {
+      "q": "Are jalapeño poppers spicy?",
+      "a": "With the seeds and ribs removed, they are mild to medium. The cream cheese filling cools the heat further."
+    },
+    {
+      "q": "How long do jalapeño poppers take in the air fryer?",
+      "a": "About 8 to 10 minutes at 370°F (190°C), until golden and the peppers are tender."
+    },
+    {
+      "q": "Can I make them ahead?",
+      "a": "Yes. Stuff and bread them up to 8 hours ahead and keep them covered in the fridge, or freeze them for up to 2 months."
+    },
+    {
+      "q": "How do I keep my hands from burning?",
+      "a": "Wear gloves while cutting and seeding the jalapeños, and wash knives and boards right after."
+    }
+  ]
+}

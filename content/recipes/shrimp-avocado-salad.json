@@ -1,0 +1,261 @@
+{
+  "slug": "shrimp-avocado-salad",
+  "title": "Shrimp Avocado Salad",
+  "seoTitle": "Shrimp Avocado Salad with Chili Lime Dressing",
+  "description": "A fresh, filling salad with juicy seared shrimp, creamy avocado, cucumber and tomatoes in a zesty chili lime dressing. Ready in about 20 minutes.",
+  "category": "salads",
+  "extraCategories": [
+    "seafood"
+  ],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": [
+    "shrimp avocado salad",
+    "shrimp salad",
+    "avocado salad",
+    "healthy lunch",
+    "high protein salad"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "shrimp-avocado-salad/hero.webp",
+    "alt": "Bowl of salad with seared shrimp, avocado, cucumber and tomato next to coconuts",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 11351365",
+    "creditUrl": "https://www.pexels.com/photo/11351365/",
+    "focusY": 0.6
+  },
+  "prepTime": 15,
+  "cookTime": 5,
+  "servings": 4,
+  "difficulty": "Easy",
+  "intro": [
+    "This shrimp avocado salad is bright, colorful and filling. Shrimp seasoned with chili powder and garlic sear in about 3 minutes, then go on top of crisp greens with avocado, cucumber, cherry tomatoes and red onion.",
+    "The chili lime dressing ties it all together with tang, a little sweetness and gentle warmth.",
+    "It is high in protein and healthy fats, and it makes a light lunch or an easy dinner on a busy night."
+  ],
+  "whyYoullLove": [
+    "Ready in about 20 minutes",
+    "High protein, low carb",
+    "Fresh, zesty flavors",
+    "Great for warm days"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Shrimp",
+      "text": "Use large shrimp (21 to 25 per pound), peeled and deveined. Thaw frozen shrimp completely and pat them very dry for a good sear."
+    },
+    {
+      "title": "Avocados",
+      "text": "Ripe but still firm avocados hold their shape when tossed. Cut them last so they stay green."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Shrimp",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "large shrimp",
+          "note": "peeled and deveined"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "chili powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    },
+    {
+      "title": "Salad",
+      "items": [
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "mixed greens or chopped romaine"
+        },
+        {
+          "amount": 2,
+          "item": "avocados",
+          "note": "diced"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "cherry tomatoes",
+          "note": "halved"
+        },
+        {
+          "amount": 1,
+          "item": "English cucumber",
+          "note": "diced"
+        },
+        {
+          "amount": 0.25,
+          "item": "red onion",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped fresh cilantro"
+        }
+      ]
+    },
+    {
+      "title": "Chili lime dressing",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "extra virgin olive oil"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "fresh lime juice"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "honey"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "chili powder"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Season the shrimp",
+      "text": "Pat the shrimp dry and toss with the oil, chili powder, garlic powder and salt."
+    },
+    {
+      "title": "Sear",
+      "text": "Heat a large skillet over medium-high heat. Cook the shrimp in a single layer 1 to 2 minutes per side, until pink and opaque. Transfer to a plate."
+    },
+    {
+      "title": "Make the dressing",
+      "text": "Whisk the olive oil, lime juice, honey, chili powder and salt."
+    },
+    {
+      "title": "Assemble",
+      "text": "Arrange the greens, tomatoes, cucumber and red onion in a bowl. Add the avocado and shrimp, drizzle with dressing and sprinkle with cilantro. Serve right away."
+    }
+  ],
+  "tips": [
+    "Do not crowd the pan; crowded shrimp steam instead of sear.",
+    "Squeeze a little lime over the avocado to keep it from browning.",
+    "Serve the shrimp warm or chilled; both are delicious.",
+    "Add black beans or corn for a heartier Tex-Mex salad."
+  ],
+  "substitutions": [
+    {
+      "swap": "Shrimp",
+      "with": "Grilled chicken, salmon or chickpeas."
+    },
+    {
+      "swap": "Mixed greens",
+      "with": "Shredded cabbage for more crunch."
+    },
+    {
+      "swap": "Honey",
+      "with": "Maple syrup or a pinch of sugar."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Rubbery shrimp",
+      "fix": "Cook just until pink, 1 to 2 minutes per side."
+    },
+    {
+      "mistake": "Brown avocado",
+      "fix": "Cut it last and toss with lime juice."
+    },
+    {
+      "mistake": "Soggy salad",
+      "fix": "Dress right before serving."
+    }
+  ],
+  "serveWith": [
+    "Watermelon agua fresca",
+    "Tortilla chips",
+    "Easy homemade guacamole",
+    "Mango lassi"
+  ],
+  "storage": {
+    "fridge": "Store shrimp, vegetables and dressing separately for up to 2 days. Add avocado when serving.",
+    "freezer": "Not recommended.",
+    "reheat": "Serve cold or with the shrimp briefly warmed in a skillet."
+  },
+  "equipment": [
+    {
+      "name": "12-inch nonstick skillet",
+      "amazon": "12 inch nonstick skillet",
+      "why": "Sears a full pound of shrimp in one layer."
+    },
+    {
+      "name": "Salad dressing shaker",
+      "amazon": "salad dressing shaker bottle",
+      "why": "Mixes and stores dressing."
+    },
+    {
+      "name": "Avocado slicer tool",
+      "amazon": "3 in 1 avocado slicer",
+      "why": "Pits and dices avocados quickly."
+    }
+  ],
+  "nutrition": {
+    "calories": 380,
+    "protein": 26,
+    "carbs": 15,
+    "fat": 25,
+    "saturatedFat": 4,
+    "fiber": 8,
+    "sugar": 5,
+    "sodium": 620
+  },
+  "faqs": [
+    {
+      "q": "Can I use precooked shrimp?",
+      "a": "Yes. Thaw it, pat dry and toss with the seasoning; skip the cooking or warm it for 1 minute in a skillet."
+    },
+    {
+      "q": "How do I keep avocado from turning brown?",
+      "a": "Cut it just before serving and toss it with a little lime juice."
+    },
+    {
+      "q": "Is shrimp avocado salad healthy?",
+      "a": "It is high in protein from shrimp and healthy fats from avocado and olive oil, and low in carbs."
+    },
+    {
+      "q": "Can I make it ahead?",
+      "a": "Cook the shrimp and make the dressing up to 2 days ahead. Assemble with fresh avocado when ready to eat."
+    }
+  ]
+}

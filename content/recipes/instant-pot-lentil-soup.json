@@ -1,0 +1,253 @@
+{
+  "slug": "instant-pot-lentil-soup",
+  "title": "Instant Pot Lentil Soup",
+  "seoTitle": "Instant Pot Lentil Soup (Hearty, Vegan, Slow Cooker Option)",
+  "description": "A hearty, budget-friendly lentil soup with carrots, celery, tomatoes, warm cumin and a squeeze of lemon. Ready in about 40 minutes in the Instant Pot, with slow cooker directions.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": [
+    "soups-stews",
+    "vegetarian"
+  ],
+  "cuisine": "Mediterranean",
+  "course": "Soup",
+  "keywords": [
+    "instant pot lentil soup",
+    "lentil soup",
+    "vegan soup",
+    "slow cooker lentil soup",
+    "healthy soup"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "instant-pot-lentil-soup/hero.webp",
+    "alt": "Bowl of thick lentil and vegetable soup with a spoon lifting a bite",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6120506",
+    "creditUrl": "https://www.pexels.com/photo/6120506/",
+    "focusY": 0.55
+  },
+  "prepTime": 10,
+  "cookTime": 30,
+  "restTime": 10,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/2 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Lentil soup is one of the most satisfying meals you can make from pantry staples. Brown or green lentils simmer with onion, carrots, celery, garlic and tomatoes until tender, and a little cumin and smoked paprika give the broth a warm, savory flavor.",
+    "The Instant Pot cooks the lentils in 15 minutes under pressure, so dinner is ready in about 40 minutes from start to finish. A handful of spinach and a squeeze of lemon at the end make it taste bright and fresh.",
+    "It is naturally vegan, packed with fiber and plant protein, and it tastes even better the next day."
+  ],
+  "whyYoullLove": [
+    "Pantry ingredients, very budget friendly",
+    "High in fiber and plant protein",
+    "Naturally vegan and gluten free",
+    "Freezes well for easy lunches"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Lentils",
+      "text": "Use brown or green lentils; they hold their shape. Red lentils break down into a smoother, thicker soup and need only 6 minutes at pressure."
+    },
+    {
+      "title": "Lemon",
+      "text": "The squeeze of lemon at the end is what makes the soup taste finished. Do not skip it."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "item": "medium onion",
+          "note": "diced"
+        },
+        {
+          "amount": 2,
+          "item": "carrots",
+          "note": "diced"
+        },
+        {
+          "amount": 2,
+          "item": "celery stalks",
+          "note": "diced"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground turmeric"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "brown or green lentils",
+          "note": "rinsed and picked over"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "diced tomatoes",
+          "note": "14.5 oz, with juices"
+        },
+        {
+          "amount": 6,
+          "unit": "cups",
+          "item": "vegetable broth"
+        },
+        {
+          "amount": 1,
+          "item": "bay leaf"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt",
+          "note": "plus more to taste"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "baby spinach"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lemon juice"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Saute",
+      "text": "Set the Instant Pot to Saute. Heat the oil and cook the onion, carrots and celery for 5 minutes, until softened. Add the garlic, cumin, smoked paprika and turmeric and stir for 30 seconds."
+    },
+    {
+      "title": "Add the rest",
+      "text": "Press Cancel. Stir in the lentils, tomatoes, broth, bay leaf, salt and pepper, scraping the bottom of the pot so nothing sticks."
+    },
+    {
+      "title": "Pressure cook",
+      "text": "Lock the lid, set the valve to Sealing and cook on High Pressure for 15 minutes. Let the pressure release naturally for 10 minutes, then quick release the rest."
+    },
+    {
+      "title": "Finish",
+      "text": "Remove the bay leaf. Stir in the spinach until wilted and add the lemon juice. Taste and adjust salt. For a thicker soup, blend about a quarter of it with an immersion blender."
+    }
+  ],
+  "tips": [
+    "Scrape the pot well after sauteing to avoid a burn warning.",
+    "Pick through the lentils for small stones before rinsing.",
+    "Add a pinch of red pepper flakes for gentle heat.",
+    "The soup thickens as it sits; add a splash of broth when reheating."
+  ],
+  "substitutions": [
+    {
+      "swap": "Instant Pot",
+      "with": "Slow cooker: skip the saute, add everything except the spinach and lemon, and cook on LOW 7 to 8 hours or HIGH 4 hours."
+    },
+    {
+      "swap": "Stovetop",
+      "with": "Simmer covered for 30 to 35 minutes, until the lentils are tender."
+    },
+    {
+      "swap": "Spinach",
+      "with": "Chopped kale, stirred in 5 minutes before serving."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Burn warning",
+      "fix": "Deglaze the pot well and add tomatoes on top of the broth, not straight onto the bottom."
+    },
+    {
+      "mistake": "Mushy lentils",
+      "fix": "Use brown or green lentils and stick to 15 minutes at pressure."
+    },
+    {
+      "mistake": "Flat flavor",
+      "fix": "Finish with salt and lemon juice; they wake the soup up."
+    }
+  ],
+  "serveWith": [
+    "Soft dinner rolls",
+    "Spinach quinoa salad with feta",
+    "Crusty bread",
+    "Classic Greek salad"
+  ],
+  "storage": {
+    "fridge": "Refrigerate for up to 5 days.",
+    "freezer": "Freeze for up to 3 months.",
+    "reheat": "Reheat on the stove or in the microwave, adding broth or water to loosen."
+  },
+  "equipment": [
+    {
+      "name": "6 quart Instant Pot",
+      "amazon": "instant pot 6 quart",
+      "why": "Cooks lentil soup in about 40 minutes."
+    },
+    {
+      "name": "Immersion blender",
+      "amazon": "immersion blender",
+      "why": "Blends part of the soup right in the pot for a creamier texture."
+    },
+    {
+      "name": "Freezer soup containers",
+      "amazon": "freezer soup containers with lids",
+      "why": "Portions leftovers for lunches."
+    }
+  ],
+  "nutrition": {
+    "calories": 250,
+    "protein": 15,
+    "carbs": 40,
+    "fat": 3,
+    "saturatedFat": 0,
+    "fiber": 15,
+    "sugar": 7,
+    "sodium": 760
+  },
+  "faqs": [
+    {
+      "q": "Do I need to soak lentils?",
+      "a": "No. Brown, green and red lentils cook without soaking. Just rinse them and pick out any small stones."
+    },
+    {
+      "q": "How long do lentils take in the Instant Pot?",
+      "a": "Brown or green lentils take 15 minutes at High Pressure with a 10 minute natural release. Red lentils need about 6 minutes."
+    },
+    {
+      "q": "Is lentil soup healthy?",
+      "a": "Lentils are rich in fiber, plant protein, iron and folate, and this soup is low in fat. Use low-sodium broth if you are watching salt."
+    },
+    {
+      "q": "Can I freeze lentil soup?",
+      "a": "Yes, for up to 3 months. Thaw overnight in the fridge and reheat with a little extra broth."
+    }
+  ]
+}
