@@ -678,6 +678,259 @@ export const menus: ChainMenu[] = [
       { q: "How many people does a Panda Express Family Meal feed?", a: "About 4 to 5 people. It includes three large entrees and two large sides for about $45." },
     ],
   },
+  {
+    slug: "olive-garden",
+    name: "Olive Garden",
+    tagline: "How to get the most out of Olive Garden: unlimited soup, salad and breadsticks, the $6 take-home entree, lighter portions and family meals.",
+    checked: "November 2026",
+    valueMode: "calories",
+    nutritionSource: { label: "Olive Garden nutrition information", url: "https://www.olivegarden.com/nutrition" },
+    nutritionNote: "Calories are approximate, compiled in November 2026 from published nutrition information, and do not include soup, salad or breadsticks. Use Olive Garden's nutrition guide for exact figures.",
+    intro: [
+      "Olive Garden is a sit-down restaurant, so value works differently than at a drive-thru. Every dinner entree comes with unlimited soup or salad and breadsticks, and you can add a Take Home Entree for $6 to turn one visit into two meals.",
+      "Below are picks by budget, the dishes with the most food for the price, lighter choices and the full menu with prices.",
+    ],
+    sections: ["Soups and salads", "Appetizers", "Pasta and classics", "Lighter portions", "Grill and seafood", "Kids", "Desserts", "Drinks"],
+    items: [
+      { section: "Soups and salads", name: "Unlimited Soup, Salad and Breadsticks", price: 10.99, note: "all you can eat" },
+      { section: "Soups and salads", name: "Minestrone", price: 8.79, cal: 110, veg: true, note: "bowl" },
+      { section: "Soups and salads", name: "Famous House Salad", price: 8.79, cal: 150, veg: true },
+      { section: "Soups and salads", name: "Pasta e Fagioli", price: 8.79, cal: 170, note: "bowl" },
+      { section: "Soups and salads", name: "Chicken Tortellini Soup", price: 8.79, cal: 220, note: "bowl" },
+      { section: "Soups and salads", name: "Chicken and Gnocchi Soup", price: 8.79, cal: 250, note: "bowl" },
+
+      { section: "Appetizers", name: "Tomato Dip with Breadsticks", price: 8.29, cal: 320, veg: true },
+      { section: "Appetizers", name: "Bruschetta al Pomodoro", price: 9.29, cal: 580, veg: true },
+      { section: "Appetizers", name: "Fried Mozzarella", price: 10.79, cal: 760, veg: true },
+      { section: "Appetizers", name: "Smoked Mozzarella Fonduta", price: 11.29, cal: 900, veg: true },
+      { section: "Appetizers", name: "Calamari", price: 12.79, cal: 570 },
+      { section: "Appetizers", name: "Shrimp Fritto Misto", price: 13.29, cal: 590 },
+
+      { section: "Pasta and classics", name: "Cheese Ravioli", price: 15.29, cal: 740, veg: true },
+      { section: "Pasta and classics", name: "Four Cheese Manicotti", price: 15.79, cal: 880, veg: true },
+      { section: "Pasta and classics", name: "Fettuccine Alfredo", price: 16.29, cal: 1310, veg: true },
+      { section: "Pasta and classics", name: "Ravioli di Portobello", price: 16.29, cal: 830, veg: true },
+      { section: "Pasta and classics", name: "Five Cheese Ziti al Forno", price: 16.79, cal: 1180, veg: true },
+      { section: "Pasta and classics", name: "Eggplant Parmigiana", price: 16.79, cal: 890, veg: true },
+      { section: "Pasta and classics", name: "Chicken Parmigiana", price: 18.79, cal: 1060 },
+      { section: "Pasta and classics", name: "Grilled Chicken Parmigiana", price: 18.79, cal: 790 },
+      { section: "Pasta and classics", name: "Chicken Alfredo", price: 18.79, cal: 1560 },
+      { section: "Pasta and classics", name: "Chicken Tortelloni Alfredo", price: 18.79, cal: 1410 },
+      { section: "Pasta and classics", name: "Shrimp Alfredo", price: 19.79, cal: 1380 },
+      { section: "Pasta and classics", name: "Seafood Alfredo", price: 22.79, cal: 1440 },
+      { section: "Pasta and classics", name: "Fettuccine Alfredo, large", price: 19.79, cal: 1660, veg: true },
+      { section: "Pasta and classics", name: "Chicken Alfredo, large", price: 22.79, cal: 1980 },
+
+      { section: "Lighter portions", name: "Fettuccine Alfredo, lighter portion", price: 11.79, cal: 530, veg: true },
+      { section: "Lighter portions", name: "Five Cheese Ziti al Forno, lighter portion", price: 12.29, cal: 620, veg: true },
+      { section: "Lighter portions", name: "Chicken Parmigiana, lighter portion", price: 13.79, cal: 580 },
+
+      { section: "Grill and seafood", name: "6 oz Sirloin", price: 17.79, cal: 280 },
+      { section: "Grill and seafood", name: "Herb-Grilled Salmon", price: 20.79, cal: 460 },
+      { section: "Grill and seafood", name: "Sicilian Scallops", price: 22.79, cal: 380 },
+
+      { section: "Kids", name: "Kids Spaghetti with Marinara", price: 7.29, cal: 300, veg: true },
+      { section: "Kids", name: "Kids Macaroni and Cheese", price: 7.49, cal: 390, veg: true },
+      { section: "Kids", name: "Kids Cheese Ravioli", price: 7.49, cal: 340, veg: true },
+      { section: "Kids", name: "Kids Fettuccine Alfredo", price: 7.99, cal: 560, veg: true },
+      { section: "Kids", name: "Kids Cheese Pizza", price: 8.29, cal: 510, veg: true },
+      { section: "Kids", name: "Kids Chicken Fingers", price: 8.49, cal: 480 },
+      { section: "Kids", name: "Kids Grilled Chicken", price: 8.79, cal: 250 },
+
+      { section: "Desserts", name: "Warm Italian Doughnuts (Zeppoli)", price: 7.29, cal: 580, veg: true },
+      { section: "Desserts", name: "Warm Brownie Fonduta", price: 8.79, cal: 720, veg: true },
+      { section: "Desserts", name: "Lemon Cream Cake", price: 8.79, cal: 480, veg: true },
+      { section: "Desserts", name: "Sicilian Cheesecake", price: 8.79, cal: 540, veg: true },
+      { section: "Desserts", name: "Chocolate Lasagna", price: 9.29, cal: 780, veg: true },
+      { section: "Desserts", name: "Black Tie Mousse Cake", price: 9.79, cal: 640, veg: true },
+
+      { section: "Drinks", name: "Hot Tea", price: 2.79, cal: 0, veg: true },
+      { section: "Drinks", name: "Coffee", price: 2.99, cal: 5, veg: true },
+      { section: "Drinks", name: "Soft drinks, free refills", price: 3.29, veg: true, note: "0 to 250 cal" },
+      { section: "Drinks", name: "Iced Tea, free refills", price: 3.29, veg: true, note: "0 to 120 cal" },
+      { section: "Drinks", name: "Lemonade", price: 3.49, cal: 180, veg: true },
+      { section: "Drinks", name: "Italian Soda", price: 3.99, cal: 130, veg: true },
+    ],
+    combos: [
+      { name: "Take Home Entree", price: 6.0, note: "Added to a dine-in entree order, for one person" },
+      { name: "Family Meal: Spaghetti with Marinara", price: 34.99, note: "Serves 4 to 6" },
+      { name: "Family Meal: Fettuccine Alfredo", price: 38.99, note: "Serves 4 to 6" },
+      { name: "Family Meal: Five Cheese Ziti al Forno", price: 44.99, note: "Serves 4 to 6" },
+      { name: "Family Meal: Chicken Alfredo", price: 48.99, note: "Serves 4 to 6" },
+      { name: "Family Meal: Chicken Parmigiana", price: 48.99, note: "Serves 4 to 6" },
+      { name: "Family Meal: Chicken Tortelloni Alfredo", price: 52.99, note: "Serves 4 to 6" },
+      { name: "Family Meal: Shrimp Alfredo", price: 52.99, note: "Serves 4 to 6" },
+    ],
+    comboNote: "Dinner entrees include unlimited soup or salad and breadsticks. Prices vary by restaurant and do not include tax or tip.",
+    budget: [
+      {
+        title: "Around $11",
+        spend: "Lunch or a light dinner",
+        picks: [
+          { items: ["Unlimited Soup, Salad and Breadsticks"], why: "$10.99 for as much soup, salad and breadsticks as you want, at lunch or dinner." },
+          { items: ["Fettuccine Alfredo, lighter portion"], why: "$11.79 for a smaller plate of the classic, about 530 calories." },
+        ],
+      },
+      {
+        title: "Around $25",
+        spend: "Dinner plus tomorrow's meal",
+        picks: [
+          { items: ["Chicken Parmigiana", "Take Home Entree"], why: "$24.79 for dinner with unlimited soup or salad and breadsticks, plus a second entree to take home for $6." },
+          { items: ["Fettuccine Alfredo", "Take Home Entree"], why: "$22.29 for two meals, the cheapest way to get the take-home deal with a classic pasta." },
+        ],
+      },
+      {
+        title: "Around $39",
+        spend: "Feed a family at home",
+        picks: [
+          { items: ["Family Meal: Fettuccine Alfredo"], why: "$38.99 for 4 to 6 people, about $6.50 to $9.75 per person." },
+        ],
+      },
+    ],
+    alyPicks: [
+      { item: "Unlimited Soup, Salad and Breadsticks", reason: "$10.99 and all you can eat. The cheapest way to fill up at Olive Garden." },
+      { item: "Take Home Entree", reason: "Add it to any dine-in entree for $6 and tomorrow's dinner is sorted." },
+      { item: "Chicken Parmigiana, lighter portion", reason: "The favorite in a smaller size, about 580 calories for $13.79." },
+      { item: "Herb-Grilled Salmon", reason: "One of the lightest full entrees, about 460 calories." },
+    ],
+    makeAtHome: [
+      { recipe: "copycat-olive-garden-chicken-alfredo", for: "Chicken Alfredo at home" },
+      { recipe: "slow-cooker-minestrone-soup", for: "A big pot of minestrone" },
+      { recipe: "classic-baked-ziti", for: "A baked ziti for the family" },
+    ],
+    hours: [
+      "Most restaurants open at 11 AM and close around 10 PM, a little later on Fridays and Saturdays.",
+      "Lunch portions and prices are usually offered until 3 PM on weekdays.",
+      "Hours vary by location, so check your local restaurant before you go.",
+    ],
+    faqs: [
+      { q: "Do Olive Garden entrees come with unlimited soup, salad and breadsticks?", a: "Yes. Dinner entrees include unlimited soup or salad and breadsticks. You can also order Unlimited Soup, Salad and Breadsticks on its own for about $10.99." },
+      { q: "What is the Olive Garden Take Home Entree?", a: "When you order a dine-in entree, you can add a second entree to take home for about $6. Choices vary by restaurant." },
+      { q: "What is the cheapest meal at Olive Garden?", a: "Unlimited Soup, Salad and Breadsticks at about $10.99, or a lighter portion such as Fettuccine Alfredo for about $11.79." },
+      { q: "What are the lighter options at Olive Garden?", a: "The 6 oz Sirloin (about 280 calories), Sicilian Scallops (about 380 calories), Herb-Grilled Salmon (about 460 calories) and the lighter portions menu." },
+      { q: "How many people does an Olive Garden family meal feed?", a: "Most family meals serve 4 to 6 people. Prices start at about $34.99." },
+    ],
+  },
+  {
+    slug: "starbucks",
+    name: "Starbucks",
+    tagline: "What to order at Starbucks for less: the cheapest drinks, lighter picks, filling breakfasts and lunches, and how to save with refills.",
+    checked: "November 2026",
+    valueMode: "calories",
+    nutritionSource: { label: "Starbucks nutrition information", url: "https://www.starbucks.com/menu" },
+    nutritionNote: "Calories are approximate, compiled in November 2026 from published nutrition information. Drink calories are for a Grande with the standard milk; drink prices shown are for a Tall. Use the Starbucks app for exact figures when you customize.",
+    intro: [
+      "A Starbucks run can cost anywhere from $2.65 to over $12, and most of the difference comes from the drink, not the food. Brewed coffee and iced tea cost about half as much as a latte, and Rewards members get free refills of brewed coffee and tea when they stay in the cafe.",
+      "Below are picks by budget, the most filling food for the money, lighter choices and the full menu with prices.",
+    ],
+    sections: ["Breakfast sandwiches and wraps", "Egg bites and oatmeal", "Lunch", "Bakery", "Hot coffee and espresso", "Cold coffee", "Frappuccino", "Tea, refreshers and hot chocolate"],
+    items: [
+      { section: "Breakfast sandwiches and wraps", name: "Spinach, Feta and Egg White Wrap", price: 4.45, cal: 290, veg: true },
+      { section: "Breakfast sandwiches and wraps", name: "Impossible Breakfast Sandwich", price: 6.25, cal: 420, veg: true },
+
+      { section: "Egg bites and oatmeal", name: "Rolled and Steel-Cut Oatmeal", price: 4.45, cal: 160, veg: true },
+      { section: "Egg bites and oatmeal", name: "Egg White and Roasted Red Pepper Egg Bites", price: 5.75, cal: 170, veg: true },
+      { section: "Egg bites and oatmeal", name: "Kale and Mushroom Egg Bites", price: 5.75, cal: 230, veg: true },
+
+      { section: "Lunch", name: "Spicy Falafel Pocket", price: 3.95, cal: 300, veg: true },
+      { section: "Lunch", name: "Jalapeno Chicken Pocket", price: 3.95, cal: 290 },
+      { section: "Lunch", name: "Crispy Grilled Cheese on Sourdough", price: 7.25, cal: 520, veg: true },
+      { section: "Lunch", name: "Tomato and Mozzarella on Focaccia", price: 7.25, cal: 350, veg: true },
+      { section: "Lunch", name: "Eggs and Cheddar Protein Box", price: 7.45, cal: 460, veg: true },
+      { section: "Lunch", name: "Cheese and Fruit Protein Box", price: 7.45, cal: 480, veg: true },
+      { section: "Lunch", name: "Turkey, Provolone and Pesto on Ciabatta", price: 7.45, cal: 540 },
+      { section: "Lunch", name: "Chickpea Bites and Avocado Protein Box", price: 7.95, cal: 450, veg: true },
+
+      { section: "Bakery", name: "Petite Vanilla Bean Scone", price: 2.15, cal: 130, veg: true },
+      { section: "Bakery", name: "Cake Pop", price: 3.25, cal: 160, veg: true },
+      { section: "Bakery", name: "Butter Croissant", price: 3.45, cal: 260, veg: true },
+      { section: "Bakery", name: "Chocolate Chip Cookie", price: 3.45, cal: 370, veg: true },
+      { section: "Bakery", name: "Blueberry Muffin", price: 3.65, cal: 360, veg: true },
+      { section: "Bakery", name: "Chocolate Croissant", price: 3.95, cal: 340, veg: true },
+      { section: "Bakery", name: "Banana Nut Loaf", price: 4.15, cal: 420, veg: true },
+      { section: "Bakery", name: "Iced Lemon Loaf", price: 4.15, cal: 490, veg: true },
+
+      { section: "Hot coffee and espresso", name: "Espresso, solo", price: 2.45, cal: 5, veg: true },
+      { section: "Hot coffee and espresso", name: "Pike Place Roast", price: 2.65, cal: 5, veg: true },
+      { section: "Hot coffee and espresso", name: "Caffe Americano", price: 3.75, cal: 15, veg: true },
+      { section: "Hot coffee and espresso", name: "Cappuccino", price: 4.75, cal: 140, veg: true },
+      { section: "Hot coffee and espresso", name: "Caffe Latte", price: 4.75, cal: 190, veg: true },
+      { section: "Hot coffee and espresso", name: "Caramel Macchiato", price: 5.45, cal: 250, veg: true },
+      { section: "Hot coffee and espresso", name: "White Chocolate Mocha", price: 5.45, cal: 430, veg: true },
+
+      { section: "Cold coffee", name: "Iced Coffee", price: 3.45, cal: 5, veg: true },
+      { section: "Cold coffee", name: "Cold Brew", price: 4.45, cal: 5, veg: true },
+      { section: "Cold coffee", name: "Iced Caffe Latte", price: 4.75, cal: 130, veg: true },
+      { section: "Cold coffee", name: "Vanilla Sweet Cream Cold Brew", price: 4.95, cal: 110, veg: true },
+      { section: "Cold coffee", name: "Iced Brown Sugar Oatmilk Shaken Espresso", price: 5.45, cal: 120, veg: true },
+      { section: "Cold coffee", name: "Iced Caramel Macchiato", price: 5.75, cal: 250, veg: true },
+
+      { section: "Frappuccino", name: "Coffee Frappuccino", price: 4.95, cal: 230, veg: true },
+      { section: "Frappuccino", name: "Caramel Frappuccino", price: 5.45, cal: 380, veg: true },
+      { section: "Frappuccino", name: "Mocha Frappuccino", price: 5.45, cal: 370, veg: true },
+      { section: "Frappuccino", name: "Java Chip Frappuccino", price: 5.75, cal: 440, veg: true },
+
+      { section: "Tea, refreshers and hot chocolate", name: "Hot Tea", price: 3.35, cal: 0, veg: true },
+      { section: "Tea, refreshers and hot chocolate", name: "Iced Black or Green Tea", price: 3.45, cal: 0, veg: true },
+      { section: "Tea, refreshers and hot chocolate", name: "Chai Tea Latte", price: 4.95, cal: 240, veg: true },
+      { section: "Tea, refreshers and hot chocolate", name: "Hot Chocolate", price: 4.45, cal: 370, veg: true },
+      { section: "Tea, refreshers and hot chocolate", name: "Strawberry Acai Refresher", price: 4.45, cal: 90, veg: true },
+      { section: "Tea, refreshers and hot chocolate", name: "Mango Dragonfruit Refresher", price: 4.45, cal: 90, veg: true },
+      { section: "Tea, refreshers and hot chocolate", name: "Pink Drink", price: 5.25, cal: 140, veg: true },
+    ],
+    combos: [],
+    comboNote: "",
+    budget: [
+      {
+        title: "Under $5",
+        spend: "Coffee and a bite",
+        picks: [
+          { items: ["Pike Place Roast", "Petite Vanilla Bean Scone"], why: "$4.80 for a Tall brewed coffee and a small treat." },
+          { items: ["Iced Coffee"], why: "$3.45 for a Tall, about a dollar less than cold brew." },
+        ],
+      },
+      {
+        title: "Around $10",
+        spend: "Breakfast with a latte",
+        picks: [
+          { items: ["Spinach, Feta and Egg White Wrap", "Caffe Latte"], why: "$9.20 for a filling, lighter breakfast and a Tall latte." },
+          { items: ["Kale and Mushroom Egg Bites", "Pike Place Roast"], why: "$8.40 for a vegetarian breakfast with a Tall brewed coffee." },
+        ],
+      },
+      {
+        title: "About $11",
+        spend: "Lunch on the go",
+        picks: [
+          { items: ["Eggs and Cheddar Protein Box", "Iced Coffee"], why: "$10.90 for a protein box and a Tall iced coffee." },
+          { items: ["Spicy Falafel Pocket", "Iced Black or Green Tea"], why: "$7.40 for a quick vegetarian lunch and an unsweetened iced tea." },
+        ],
+      },
+    ],
+    alyPicks: [
+      { item: "Pike Place Roast", reason: "The cheapest regular coffee at about $2.65 for a Tall, and Rewards members get free refills in the cafe." },
+      { item: "Spinach, Feta and Egg White Wrap", reason: "A lighter breakfast that still fills you up, about 290 calories for $4.45." },
+      { item: "Spicy Falafel Pocket", reason: "The cheapest lunch item at about $3.95, and vegetarian." },
+      { item: "Iced Brown Sugar Oatmilk Shaken Espresso", reason: "Only about 120 calories for a Grande, and our copycat recipe makes it at home for much less." },
+    ],
+    makeAtHome: [
+      { recipe: "copycat-brown-sugar-shaken-espresso", for: "Iced Brown Sugar Oatmilk Shaken Espresso" },
+      { recipe: "easy-banana-bread", for: "A loaf like the Banana Nut Loaf" },
+      { recipe: "homemade-hot-chocolate", for: "Rich hot chocolate" },
+    ],
+    hours: [
+      "Most cafes open between 5:30 and 6 AM and close around 8 PM.",
+      "Drive-thru locations often stay open until about 10 PM.",
+      "Stores inside supermarkets and airports follow their building's hours.",
+      "Hours vary by location, so check the Starbucks app before you go.",
+    ],
+    faqs: [
+      { q: "What is the cheapest drink at Starbucks?", a: "A solo espresso at about $2.45, or a Tall brewed coffee such as Pike Place Roast at about $2.65." },
+      { q: "Does Starbucks offer free refills?", a: "Starbucks Rewards members can get free refills of brewed coffee and tea during the same visit when they stay in the cafe." },
+      { q: "What are the Starbucks cup sizes?", a: "Short is 8 oz, Tall 12 oz, Grande 16 oz, Venti 20 oz hot or 24 oz cold, and Trenta 30 oz for some cold drinks." },
+      { q: "What is a low calorie drink at Starbucks?", a: "Brewed coffee, Americano, cold brew and unsweetened iced tea are close to zero calories. Refreshers are about 90 calories for a Grande." },
+      { q: "What is a healthy breakfast at Starbucks?", a: "The Spinach, Feta and Egg White Wrap (about 290 calories), Egg White and Roasted Red Pepper Egg Bites (about 170 calories) or the oatmeal (about 160 calories)." },
+    ],
+  },
 ];
 
 export const getMenu = (slug: string) => menus.find((m) => m.slug === slug);
@@ -685,7 +938,7 @@ export const getMenu = (slug: string) => menus.find((m) => m.slug === slug);
 export const priceOf = (m: ChainMenu, names: string[]) =>
   names.reduce((sum, n) => sum + (m.items.find((i) => i.name === n)?.price ?? m.combos.find((c) => c.name === n)?.price ?? 0), 0);
 
-const notMains = new Set(["Sides", "Treats", "Drinks", "Desserts", "Sweets", "Frosty and desserts", "Nachos and sides", "Appetizers", "Drinks and desserts"]);
+const notMains = new Set(["Sides", "Treats", "Drinks", "Desserts", "Sweets", "Frosty and desserts", "Nachos and sides", "Appetizers", "Drinks and desserts", "Hot coffee and espresso", "Cold coffee", "Frappuccino", "Tea, refreshers and hot chocolate", "Bakery", "Kids"]);
 export const isMain = (i: MenuItem) => !notMains.has(i.section);
 export const modeOf = (m: ChainMenu) => m.valueMode ?? "protein";
 

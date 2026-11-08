@@ -54,7 +54,7 @@ export function FullMenu({ sections, items, combos, comboNote }: { sections: str
             </ul>
           </section>
         ))}
-        {f === "all" && (
+        {f === "all" && combos.length > 0 && (
           <section className="fmenu__sec">
             <h3>Meals and deals</h3>
             <ul>
