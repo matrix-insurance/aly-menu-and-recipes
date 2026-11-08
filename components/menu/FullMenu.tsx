@@ -20,13 +20,15 @@ function keep(i: MenuItem, f: Filter) {
 
 export function FullMenu({ sections, items, combos, comboNote }: { sections: string[]; items: MenuItem[]; combos: Combo[]; comboNote: string }) {
   const [f, setF] = useState<Filter>("all");
+  const hasProtein = items.some((i) => i.protein !== undefined);
+  const opts = filters.filter(([k]) => k !== "protein" || hasProtein);
   const shown = sections.map((s) => ({ s, list: items.filter((i) => i.section === s && keep(i, f)) })).filter((g) => g.list.length);
   const count = shown.reduce((n, g) => n + g.list.length, 0);
 
   return (
     <div className="fmenu">
       <div className="quick fmenu__filters" role="group" aria-label="Filter the menu">
-        {filters.map(([k, l]) => (
+        {opts.map(([k, l]) => (
           <button key={k} type="button" className={f === k ? "on" : ""} aria-pressed={f === k} onClick={() => setF(k)}>{l}</button>
         ))}
       </div>
@@ -54,7 +56,7 @@ export function FullMenu({ sections, items, combos, comboNote }: { sections: str
         ))}
         {f === "all" && (
           <section className="fmenu__sec">
-            <h3>Meals</h3>
+            <h3>Meals and deals</h3>
             <ul>
               {combos.map((c) => (
                 <li key={c.name} className="fmenu__row">
@@ -63,6 +65,7 @@ export function FullMenu({ sections, items, combos, comboNote }: { sections: str
                     <span className="leader__dots" />
                     <span className="leader__value">{money(c.price)}</span>
                   </div>
+                  {c.note && <span className="fmenu__facts">{c.note}</span>}
                 </li>
               ))}
             </ul>

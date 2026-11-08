@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { restaurants } from "@/lib/restaurants";
-import { menus, proteinValue, money } from "@/lib/menus";
+import { menus, proteinValue, modeOf, money } from "@/lib/menus";
 
 export const metadata: Metadata = {
   title: "Restaurant Menus: What to Order and Best Value",
@@ -29,7 +29,7 @@ export default function MenuHub() {
                 <p className="hubrow__cuisine">{r.cuisine}</p>
               </div>
               <p className="hubrow__fact">
-                {m && best ? <>Best protein value: {best.name}, {best.protein} g for {money(best.price)}</> : "Ordering guide coming soon"}
+                {m && best ? (modeOf(m) === "protein" ? <>Best protein value: {best.name}, {best.protein} g for {money(best.price)}</> : <>Most food for the money: {best.name}, {best.cal} calories for {money(best.price)}</>) : "Ordering guide coming soon"}
               </p>
             </li>
           );

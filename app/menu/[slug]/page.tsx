@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { menus, getMenu, priceOf, proteinValue, lighterPicks, money, type ChainMenu } from "@/lib/menus";
+import { menus, getMenu, priceOf, proteinValue, lighterPicks, modeOf, money, type ChainMenu } from "@/lib/menus";
 import { getRecipe, cardImg } from "@/lib/recipes";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
@@ -62,6 +62,7 @@ export default async function MenuPage({ params }: Props) {
   const m = getMenu((await params).slug);
   if (!m) notFound();
   const value = proteinValue(m);
+  const byProtein = modeOf(m) === "protein";
   const top = value[0]?.perDollar ?? 1;
   const light = lighterPicks(m);
   const home = m.makeAtHome.map((h) => ({ ...h, r: getRecipe(h.recipe) })).filter((h) => h.r);
@@ -109,17 +110,19 @@ export default async function MenuPage({ params }: Props) {
       </section>
 
       <section className="chain__block" aria-labelledby="value">
-        <h2 id="value">Most protein for your money</h2>
-        <p>Grams of protein you get for every dollar, using the chain's published nutrition and current prices.</p>
+        <h2 id="value">{byProtein ? "Most protein for your money" : "Most food for your money"}</h2>
+        <p>{byProtein
+          ? "Grams of protein you get for every dollar, using the chain's published nutrition and current prices."
+          : `Calories you get for every dollar on the main items, a simple way to see which orders fill you up for the least money. We could not verify ${m.name}'s protein figures, so this guide ranks by calories instead. Breakfast items are left out of this list.`}</p>
         <ol className="valuebars">
           {value.map((v) => (
             <li key={v.name} className="valuebar">
               <div className="valuebar__top">
                 <span className="valuebar__name">{v.name}</span>
-                <span className="valuebar__score">{v.perDollar.toFixed(1)} g per $1</span>
+                <span className="valuebar__score">{byProtein ? `${v.perDollar.toFixed(1)} g per $1` : `${Math.round(v.perDollar)} cal per $1`}</span>
               </div>
               <div className="valuebar__track" aria-hidden="true"><span style={{ width: `${(v.perDollar / top) * 100}%` }} /></div>
-              <span className="valuebar__facts">{v.protein} g protein for {money(v.price)}</span>
+              <span className="valuebar__facts">{byProtein ? `${v.protein} g protein` : `${v.cal} calories`} for {money(v.price)}</span>
             </li>
           ))}
         </ol>
@@ -128,13 +131,13 @@ export default async function MenuPage({ params }: Props) {
       <div className="chain__split">
         <section className="chain__block" aria-labelledby="light">
           <h2 id="light">Lighter orders</h2>
-          <p>Under 400 calories with at least 25 g of protein.</p>
+          <p>{byProtein ? "Under 400 calories with at least 25 g of protein." : "Main items under 400 calories."}</p>
           <ul className="lightlist">
             {light.map((i) => (
               <li key={i.name} className="leader">
                 <span className="leader__name">{i.name}</span>
                 <span className="leader__dots" />
-                <span className="leader__value">{i.cal} cal, {i.protein} g</span>
+                <span className="leader__value">{i.cal} cal{byProtein ? `, ${i.protein} g` : ""}</span>
               </li>
             ))}
           </ul>
@@ -182,7 +185,7 @@ export default async function MenuPage({ params }: Props) {
       </section>
 
       <p className="small chain__source">
-        Calories and protein come from <a href={m.nutritionSource.url} rel="nofollow noopener" target="_blank">{m.nutritionSource.label}</a>. Prices were checked in {m.checked} and differ between restaurants. {site.name} is an independent site and is not affiliated with or endorsed by {m.name}. Restaurant names are trademarks of their owners.
+        {m.nutritionNote ?? <>{byProtein ? "Calories and protein come from" : "Calories come from"} <a href={m.nutritionSource.url} rel="nofollow noopener" target="_blank">{m.nutritionSource.label}</a>.</>} Prices were checked in {m.checked} and differ between restaurants. {site.name} is an independent site and is not affiliated with or endorsed by {m.name}. Restaurant names are trademarks of their owners.
       </p>
 
       <JsonLd

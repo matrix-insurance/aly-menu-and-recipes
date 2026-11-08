@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Restaurant } from "@/lib/restaurants";
-import { menus, proteinValue, priceOf, money } from "@/lib/menus";
+import { menus, proteinValue, priceOf, modeOf, money } from "@/lib/menus";
 import { SectionHead } from "../SectionHead";
 
 // Homepage restaurant section: a live "order ticket" for each published guide,
@@ -30,9 +30,9 @@ export function MenuBoard({ items }: { items: Restaurant[] }) {
                 </header>
                 {best && (
                   <div className="ticket__order">
-                    <p className="ticket__label">Most protein per dollar</p>
+                    <p className="ticket__label">{modeOf(m!) === "protein" ? "Most protein per dollar" : "Most food per dollar"}</p>
                     <p className="leader"><span className="leader__name">{best.name}</span><span className="leader__dots" /><span className="leader__value">{money(best.price)}</span></p>
-                    <p className="ticket__why">{best.protein} g protein, {best.perDollar.toFixed(1)} g per $1</p>
+                    <p className="ticket__why">{modeOf(m!) === "protein" ? `${best.protein} g protein, ${best.perDollar.toFixed(1)} g per $1` : `${best.cal} calories, ${Math.round(best.perDollar)} per $1`}</p>
                   </div>
                 )}
                 {meal && (

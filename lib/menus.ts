@@ -21,6 +21,10 @@ export type ChainMenu = {
   tagline: string;
   checked: string; // when prices were checked
   nutritionSource: { label: string; url: string };
+  /** "protein" when the chain's official protein data is available; otherwise rank by calories per dollar. */
+  valueMode?: "protein" | "calories";
+  /** Replaces the default nutrition source sentence at the bottom of the page. */
+  nutritionNote?: string;
   intro: string[];
   sections: string[];
   items: MenuItem[];
@@ -167,6 +171,275 @@ export const menus: ChainMenu[] = [
       { q: "Is Chick-fil-A open on Sunday?", a: "No. Chick-fil-A restaurants are closed on Sundays." },
     ],
   },
+  {
+    slug: "wendys",
+    name: "Wendy's",
+    tagline: "What to order at Wendy's when you want the most food for your money, a full meal around $10 or something lighter.",
+    checked: "November 2026",
+    valueMode: "calories",
+    nutritionSource: { label: "Wendy's nutrition information", url: "https://www.wendys.com/" },
+    nutritionNote: "Calories are approximate, compiled in November 2026 from published nutrition information. Use Wendy's nutrition calculator for exact figures, especially if you customize your order.",
+    intro: [
+      "Wendy's has one of the strongest value menus in fast food, and the cheapest way to eat there is usually not the combo you see first. The Biggie Bag deals and the Jr. menu fill you up for a fraction of the price of a Dave's Double meal.",
+      "Below are picks by budget, the items that give you the most food per dollar, lighter orders under 400 calories and the full menu with prices you can filter.",
+    ],
+    sections: ["Burgers", "Chicken sandwiches and wraps", "Nuggets and tenders", "Salads", "Breakfast", "Sides", "Frosty and desserts", "Drinks"],
+    items: [
+      { section: "Burgers", name: "Jr. Hamburger", price: 1.59, cal: 230 },
+      { section: "Burgers", name: "Jr. Cheeseburger", price: 1.99, cal: 280 },
+      { section: "Burgers", name: "Jr. Cheeseburger Deluxe", price: 2.79, cal: 330 },
+      { section: "Burgers", name: "Double Stack", price: 3.29, cal: 400 },
+      { section: "Burgers", name: "Dave's Single", price: 5.49, cal: 560 },
+      { section: "Burgers", name: "Dave's Double", price: 7.29, cal: 810 },
+      { section: "Burgers", name: "Dave's Triple", price: 9.29, cal: 1090 },
+
+      { section: "Chicken sandwiches and wraps", name: "Crispy Chicken Sandwich", price: 2.99, cal: 340 },
+      { section: "Chicken sandwiches and wraps", name: "Grilled Chicken Wrap", price: 2.99, cal: 260 },
+      { section: "Chicken sandwiches and wraps", name: "Spicy Chicken Wrap", price: 2.99, cal: 250 },
+      { section: "Chicken sandwiches and wraps", name: "Classic Chicken Sandwich", price: 4.89, cal: 490 },
+      { section: "Chicken sandwiches and wraps", name: "Homestyle Chicken Sandwich", price: 4.89, cal: 500 },
+      { section: "Chicken sandwiches and wraps", name: "Spicy Chicken Sandwich", price: 4.89, cal: 560 },
+      { section: "Chicken sandwiches and wraps", name: "Grilled Chicken Sandwich", price: 5.99, cal: 370 },
+
+      { section: "Nuggets and tenders", name: "Nuggets, 4 piece", price: 2.19, cal: 170 },
+      { section: "Nuggets and tenders", name: "Nuggets, 6 piece", price: 3.19, cal: 250 },
+      { section: "Nuggets and tenders", name: "Nuggets, 10 piece", price: 4.89, cal: 430 },
+      { section: "Nuggets and tenders", name: "Chicken Tenders, 3 piece", price: 4.99, cal: 380 },
+      { section: "Nuggets and tenders", name: "Chicken Tenders, 4 piece", price: 6.29, cal: 500 },
+      { section: "Nuggets and tenders", name: "Nuggets, 20 piece", price: 8.99, cal: 860 },
+
+      { section: "Salads", name: "Parmesan Caesar Salad", price: 7.99, cal: 520 },
+      { section: "Salads", name: "Taco Salad", price: 7.99, cal: 690 },
+      { section: "Salads", name: "Apple Pecan Salad", price: 8.19, cal: 510 },
+
+      { section: "Breakfast", name: "Honey Butter Biscuit", price: 1.19, cal: 270, veg: true },
+      { section: "Breakfast", name: "Egg and Cheese Biscuit", price: 2.49, cal: 300, veg: true },
+      { section: "Breakfast", name: "Egg and Cheese English Muffin", price: 2.99, cal: 280, veg: true },
+      { section: "Breakfast", name: "French Toast Sticks, 4 piece", price: 2.99, cal: 360, veg: true },
+      { section: "Breakfast", name: "French Toast Sticks, 6 piece", price: 3.49, cal: 540, veg: true },
+
+      { section: "Sides", name: "Apple Bites", price: 1.49, cal: 35, veg: true },
+      { section: "Sides", name: "French Fries, small", price: 2.19, cal: 210, veg: true },
+      { section: "Sides", name: "Plain Baked Potato", price: 2.49, cal: 270, veg: true },
+      { section: "Sides", name: "French Fries, medium", price: 2.79, cal: 320, veg: true },
+      { section: "Sides", name: "Small Chili", price: 2.99, cal: 240 },
+      { section: "Sides", name: "Sour Cream and Chive Baked Potato", price: 2.99, cal: 310, veg: true },
+      { section: "Sides", name: "French Fries, large", price: 3.29, cal: 430, veg: true },
+      { section: "Sides", name: "Cheese Fries", price: 3.49, cal: 460, veg: true },
+      { section: "Sides", name: "Large Chili", price: 3.99, cal: 370 },
+      { section: "Sides", name: "Chili Cheese Fries", price: 3.99, cal: 460 },
+      { section: "Sides", name: "Chili and Cheese Baked Potato", price: 4.39, cal: 490 },
+
+      { section: "Frosty and desserts", name: "Junior Frosty", price: 0.99, cal: 190, veg: true },
+      { section: "Frosty and desserts", name: "Chocolate Chunk Cookie", price: 1.79, cal: 340, veg: true },
+      { section: "Frosty and desserts", name: "Sugar Cookie", price: 1.79, cal: 330, veg: true },
+      { section: "Frosty and desserts", name: "Small Frosty", price: 2.29, cal: 350, veg: true },
+      { section: "Frosty and desserts", name: "Medium Frosty", price: 2.79, cal: 450, veg: true },
+      { section: "Frosty and desserts", name: "Large Frosty", price: 3.19, cal: 510, veg: true },
+
+      { section: "Drinks", name: "Hot Coffee", price: 1.99, cal: 5, veg: true },
+      { section: "Drinks", name: "Soft Drink, small", price: 2.29, veg: true, note: "0 to 210 cal" },
+      { section: "Drinks", name: "Soft Drink, medium", price: 2.79, veg: true, note: "0 to 290 cal" },
+      { section: "Drinks", name: "Simply Orange Juice", price: 2.79, cal: 160, veg: true },
+      { section: "Drinks", name: "Cold Brew Coffee", price: 2.99, cal: 10, veg: true },
+      { section: "Drinks", name: "Strawberry Lemonade", price: 3.29, cal: 250, veg: true },
+    ],
+    combos: [
+      { name: "$4 Biggie Bites", price: 4.0, note: "Crispy Chicken Sandwich, Jr. Cheeseburger, 4 pc nuggets or Jr. fry, plus a second small item" },
+      { name: "$6 Biggie Bag", price: 6.0, note: "Crispy Chicken Sandwich, Jr. Cheeseburger or Double Stack, with 4 pc nuggets, Jr. fry and a small drink" },
+      { name: "$8 Biggie Bundle", price: 8.0, note: "Two sandwiches from the Biggie list, a Jr. fry and a small drink" },
+      { name: "10 pc Nuggets Combo", price: 8.49 },
+      { name: "Dave's Single Combo", price: 9.29 },
+      { name: "3 pc Chicken Tenders Combo", price: 9.49 },
+      { name: "Spicy Chicken Sandwich Combo", price: 9.69 },
+      { name: "Dave's Double Combo", price: 11.09 },
+    ],
+    comboNote: "Combos come with medium fries and a medium drink. Biggie deals and their choices vary by restaurant.",
+    budget: [
+      {
+        title: "Around $6",
+        spend: "Lunch on a budget",
+        picks: [
+          { items: ["$6 Biggie Bag"], why: "A sandwich, 4 nuggets, fries and a drink for $6. The most food for the money on the menu." },
+          { items: ["Crispy Chicken Sandwich", "Nuggets, 4 piece"], why: "$5.18 for 510 calories if you do not need fries or a drink." },
+          { items: ["Grilled Chicken Wrap", "Apple Bites", "Junior Frosty"], why: "$5.47 for a lighter lunch of about 485 calories, dessert included." },
+        ],
+      },
+      {
+        title: "Around $10",
+        spend: "A full meal",
+        picks: [
+          { items: ["Dave's Single Combo"], why: "$9.29. Ordered separately with medium fries and a medium drink, it costs $11.07, so the combo saves about $1.78." },
+          { items: ["10 pc Nuggets Combo"], why: "$8.49, the cheapest of the classic combos." },
+        ],
+      },
+      {
+        title: "About $26",
+        spend: "Feed a family of four",
+        picks: [
+          { items: ["Nuggets, 20 piece", "Crispy Chicken Sandwich", "Crispy Chicken Sandwich", "French Fries, large", "French Fries, large", "Junior Frosty", "Junior Frosty", "Junior Frosty", "Junior Frosty"], why: "20 nuggets and two chicken sandwiches to share, two large fries and a Junior Frosty for everyone." },
+        ],
+      },
+    ],
+    alyPicks: [
+      { item: "$6 Biggie Bag", reason: "Four items for $6. If you are hungry and on a budget, nothing else on the menu comes close." },
+      { item: "Dave's Single Combo", reason: "If you want the classic burger meal, the combo saves about $1.78 over ordering everything separately." },
+      { item: "Grilled Chicken Wrap", reason: "Only 260 calories for $2.99, an easy light lunch or add-on." },
+      { item: "Junior Frosty", reason: "Under a dollar, the cheapest item on the whole menu." },
+    ],
+    makeAtHome: [
+      { recipe: "chicken-caesar-salad", for: "A bigger Caesar salad at home" },
+      { recipe: "slow-cooker-vegetable-beef-soup", for: "A hearty bowl like Wendy's chili" },
+    ],
+    hours: [
+      "Breakfast is served from about 6:30 to 10:30 AM at most restaurants.",
+      "Dining rooms usually close between 10 and 11 PM.",
+      "Many drive-thrus stay open later, some until midnight or 1 AM on weekends.",
+      "Hours vary by location, so check your local restaurant before you go.",
+    ],
+    faqs: [
+      { q: "What is the cheapest thing at Wendy's?", a: "The Junior Frosty at about $0.99. The cheapest savory item is the Jr. Hamburger at about $1.59." },
+      { q: "Is the Wendy's Biggie Bag worth it?", a: "Yes, if you want a full meal on a budget. The $6 Biggie Bag gives you a sandwich, 4 nuggets, a Jr. fry and a small drink. Choices and prices vary by restaurant." },
+      { q: "What is the lowest calorie meal at Wendy's?", a: "A Grilled Chicken Wrap (about 260 calories) with Apple Bites (35 calories) comes in under 300 calories." },
+      { q: "What time does Wendy's stop serving breakfast?", a: "Most restaurants serve breakfast until 10:30 AM. Mobile app orders may end a little earlier." },
+      { q: "Is a Wendy's combo cheaper than ordering separately?", a: "Usually. A Dave's Single Combo is about $1.78 cheaper than buying the burger, medium fries and a medium drink on their own." },
+    ],
+  },
+  {
+    slug: "taco-bell",
+    name: "Taco Bell",
+    tagline: "What to order at Taco Bell for the most food per dollar, a full meal around $10, vegetarian picks and lighter orders.",
+    checked: "November 2026",
+    valueMode: "calories",
+    nutritionSource: { label: "Taco Bell nutrition information", url: "https://www.tacobell.com/nutrition/info" },
+    nutritionNote: "Calories are approximate, compiled in November 2026 from published nutrition information. Use Taco Bell's nutrition calculator for exact figures, especially if you customize your order.",
+    intro: [
+      "Taco Bell is still the cheapest way to fill up at a big fast food chain. A Cheesy Bean and Rice Burrito costs about the same as a soda and gives you 400 calories, and the Cravings Value Menu covers a full meal for under $6.",
+      "It is also one of the easiest chains for vegetarians, since beans can replace the meat in almost anything. Below are picks by budget, the most food per dollar, lighter orders and the full menu with prices.",
+    ],
+    sections: ["Tacos", "Burritos", "Specialties", "Quesadillas", "Bowls", "Breakfast", "Nachos and sides", "Sweets", "Drinks"],
+    items: [
+      { section: "Tacos", name: "Spicy Potato Soft Taco", price: 1.39, cal: 240, veg: true },
+      { section: "Tacos", name: "Crunchy Taco", price: 1.99, cal: 170 },
+      { section: "Tacos", name: "Soft Taco", price: 1.99, cal: 180 },
+      { section: "Tacos", name: "Crunchy Taco Supreme", price: 2.79, cal: 190 },
+      { section: "Tacos", name: "Soft Taco Supreme", price: 2.79, cal: 210 },
+      { section: "Tacos", name: "Nacho Cheese Doritos Locos Taco", price: 2.89, cal: 170 },
+      { section: "Tacos", name: "Cantina Chicken Soft Taco", price: 3.19, cal: 300 },
+      { section: "Tacos", name: "Cantina Chicken Crispy Taco", price: 3.19, cal: 360 },
+      { section: "Tacos", name: "Chalupa Supreme", price: 5.69, cal: 350 },
+      { section: "Tacos", name: "Cheesy Gordita Crunch", price: 5.69, cal: 480 },
+
+      { section: "Burritos", name: "Cheesy Bean and Rice Burrito", price: 1.49, cal: 400, veg: true },
+      { section: "Burritos", name: "Bean Burrito", price: 1.99, cal: 360, veg: true },
+      { section: "Burritos", name: "Chili Cheese Burrito", price: 2.99, cal: 380 },
+      { section: "Burritos", name: "Cheesy Double Beef Burrito", price: 2.99, cal: 560 },
+      { section: "Burritos", name: "Beefy 5-Layer Burrito", price: 4.19, cal: 490 },
+      { section: "Burritos", name: "Burrito Supreme", price: 5.69, cal: 390 },
+      { section: "Burritos", name: "Cantina Chicken Burrito", price: 6.29, cal: 620 },
+      { section: "Burritos", name: "Grilled Cheese Burrito", price: 6.19, cal: 690 },
+
+      { section: "Specialties", name: "Cheesy Roll Up", price: 1.39, cal: 170, veg: true },
+      { section: "Specialties", name: "Beefy Potato Loaded Griller", price: 2.79, cal: 500 },
+      { section: "Specialties", name: "Enchirito", price: 4.29, cal: 350 },
+      { section: "Specialties", name: "Mexican Pizza", price: 5.69, cal: 530 },
+      { section: "Specialties", name: "Black Bean Crunchwrap Supreme", price: 5.99, cal: 520, veg: true },
+      { section: "Specialties", name: "Cantina Chicken Mexican Pizza", price: 6.49, cal: 520 },
+      { section: "Specialties", name: "Crunchwrap Supreme", price: 6.89, cal: 530 },
+
+      { section: "Quesadillas", name: "Cheese Quesadilla", price: 4.79, cal: 450, veg: true },
+      { section: "Quesadillas", name: "Chicken Quesadilla", price: 6.49, cal: 490 },
+      { section: "Quesadillas", name: "Steak Quesadilla", price: 6.79, cal: 520 },
+      { section: "Quesadillas", name: "Cantina Chicken Rolled Quesadilla", price: 6.99, cal: 700 },
+
+      { section: "Bowls", name: "Cantina Chicken Bowl", price: 8.39, cal: 530 },
+      { section: "Bowls", name: "Veggie Bowl", price: 8.69, cal: 510, veg: true },
+
+      { section: "Breakfast", name: "Hash Brown", price: 1.99, cal: 170, veg: true },
+      { section: "Breakfast", name: "Cheesy Toasted Breakfast Burrito, Potato", price: 1.99, cal: 340, veg: true },
+      { section: "Breakfast", name: "Breakfast Quesadilla, Steak", price: 4.79, cal: 500 },
+      { section: "Breakfast", name: "Grande Toasted Breakfast Burrito, Steak", price: 4.99, cal: 560 },
+
+      { section: "Nachos and sides", name: "Black Beans and Rice", price: 1.99, cal: 170, veg: true },
+      { section: "Nachos and sides", name: "Cheesy Fiesta Potatoes", price: 2.79, cal: 240, veg: true },
+      { section: "Nachos and sides", name: "Nacho Fries", price: 2.89, cal: 350, veg: true },
+      { section: "Nachos and sides", name: "Chips and Nacho Cheese Sauce", price: 2.99, cal: 220, veg: true },
+      { section: "Nachos and sides", name: "Large Nacho Fries", price: 3.89, cal: 500, veg: true },
+      { section: "Nachos and sides", name: "Nachos BellGrande", price: 6.99, cal: 730 },
+
+      { section: "Sweets", name: "Cinnamon Twists", price: 1.69, cal: 170, veg: true },
+      { section: "Sweets", name: "Cinnamon Sugar Churros, 3 pack", price: 1.99, cal: 190, veg: true },
+      { section: "Sweets", name: "Cinnabon Delights, 2 pack", price: 2.89, cal: 170, veg: true },
+      { section: "Sweets", name: "Cinnabon Delights, 12 pack", price: 7.39, cal: 1010, veg: true },
+
+      { section: "Drinks", name: "Tropicana Orange Juice", price: 2.29, cal: 140, veg: true },
+      { section: "Drinks", name: "Aquafina Bottled Water", price: 2.49, cal: 0, veg: true },
+      { section: "Drinks", name: "Fountain drink, small", price: 2.99, veg: true, note: "0 to 280 cal" },
+      { section: "Drinks", name: "Lipton Unsweetened Iced Tea, small", price: 2.99, cal: 0, veg: true },
+      { section: "Drinks", name: "Baja Blast Freeze, regular", price: 3.99, cal: 150, veg: true },
+      { section: "Drinks", name: "Mango Peach Agua Refresca", price: 3.99, cal: 170, veg: true },
+      { section: "Drinks", name: "Mexican Mocha, hot", price: 3.99, cal: 160, veg: true },
+    ],
+    combos: [
+      { name: "3 Crunchy Tacos Combo", price: 7.99 },
+      { name: "Burrito Supreme Combo", price: 8.49 },
+      { name: "Crunchwrap Supreme Combo", price: 8.99 },
+      { name: "Chalupa Supreme Combo", price: 9.29 },
+      { name: "Chicken Quesadilla Combo", price: 9.49 },
+      { name: "Taco Party Pack, 12 tacos", price: 23.99 },
+      { name: "Supreme Taco Party Pack, 12 tacos", price: 26.49 },
+    ],
+    comboNote: "Combos include a drink. Exact combo items vary by restaurant.",
+    budget: [
+      {
+        title: "Under $5",
+        spend: "A cheap, filling meal",
+        picks: [
+          { items: ["Cheesy Double Beef Burrito", "Cinnamon Twists"], why: "$4.68 for about 730 calories, dessert included." },
+          { items: ["Cheesy Bean and Rice Burrito", "Spicy Potato Soft Taco", "Cheesy Roll Up"], why: "$4.27 for about 810 calories, fully vegetarian." },
+        ],
+      },
+      {
+        title: "Around $10",
+        spend: "A full meal",
+        picks: [
+          { items: ["Crunchwrap Supreme Combo"], why: "$8.99. That is less than a Crunchwrap Supreme and a small drink bought separately ($9.88)." },
+          { items: ["Black Bean Crunchwrap Supreme", "Nacho Fries"], why: "$8.88 for a vegetarian meal of about 870 calories." },
+        ],
+      },
+      {
+        title: "About $32",
+        spend: "Feed a family of four",
+        picks: [
+          { items: ["Taco Party Pack, 12 tacos", "Large Nacho Fries", "Large Nacho Fries"], why: "12 tacos to share plus two large Nacho Fries, three tacos and half an order of fries for each person." },
+        ],
+      },
+    ],
+    alyPicks: [
+      { item: "Cheesy Bean and Rice Burrito", reason: "400 calories for $1.49, the most food per dollar on the whole menu, and vegetarian." },
+      { item: "Crunchwrap Supreme Combo", reason: "The best value full meal: it costs less than the Crunchwrap and a drink bought on their own." },
+      { item: "Black Bean Crunchwrap Supreme", reason: "The most filling vegetarian main, about 520 calories for $5.99." },
+      { item: "Cantina Chicken Soft Taco", reason: "A lighter chicken option at about 300 calories for $3.19." },
+    ],
+    makeAtHome: [
+      { recipe: "ground-beef-tacos", for: "Seasoned beef tacos at home" },
+      { recipe: "easy-homemade-guacamole", for: "Fresh guacamole for tacos and nachos" },
+      { recipe: "copycat-chipotle-chicken-burrito", for: "A big chicken burrito at home" },
+    ],
+    hours: [
+      "Breakfast is served from about 7 to 11 AM at participating restaurants.",
+      "Lunch and dinner start at 11 AM.",
+      "Many restaurants stay open late, and some are open 24 hours.",
+      "Hours vary by location, so check your local restaurant before you go.",
+    ],
+    faqs: [
+      { q: "What is the cheapest thing at Taco Bell?", a: "The Cheesy Roll Up and the Spicy Potato Soft Taco at about $1.39 each. The Cheesy Bean and Rice Burrito is about $1.49." },
+      { q: "What is the most filling cheap item at Taco Bell?", a: "The Cheesy Bean and Rice Burrito: about 400 calories for $1.49. The Cheesy Double Beef Burrito gives about 560 calories for $2.99." },
+      { q: "What is good at Taco Bell for vegetarians?", a: "The Bean Burrito, Cheesy Bean and Rice Burrito, Spicy Potato Soft Taco, Black Bean Crunchwrap Supreme, Veggie Bowl and Cheese Quesadilla are all meat-free. You can swap beans for meat in most items." },
+      { q: "What time does Taco Bell stop serving breakfast?", a: "At most participating restaurants, breakfast ends at 11 AM." },
+      { q: "Is the Crunchwrap Supreme Combo worth it?", a: "Yes, if you want a drink. At about $8.99 it costs less than the Crunchwrap and a small drink ordered separately." },
+    ],
+  },
 ];
 
 export const getMenu = (slug: string) => menus.find((m) => m.slug === slug);
@@ -174,18 +447,24 @@ export const getMenu = (slug: string) => menus.find((m) => m.slug === slug);
 export const priceOf = (m: ChainMenu, names: string[]) =>
   names.reduce((sum, n) => sum + (m.items.find((i) => i.name === n)?.price ?? m.combos.find((c) => c.name === n)?.price ?? 0), 0);
 
+const notMains = new Set(["Sides", "Treats", "Drinks", "Desserts", "Sweets", "Frosty and desserts", "Nachos and sides"]);
+export const isMain = (i: MenuItem) => !notMains.has(i.section);
+export const modeOf = (m: ChainMenu) => m.valueMode ?? "protein";
+
+/** Best value mains: protein per dollar, or calories per dollar when protein data is not available. */
 export function proteinValue(m: ChainMenu, limit = 6) {
-  const mains = new Set(["Sandwiches and wraps", "Nuggets and strips", "Salads", "Breakfast"]);
+  const mode = modeOf(m);
   return m.items
-    .filter((i) => i.protein && mains.has(i.section))
-    .map((i) => ({ ...i, perDollar: (i.protein as number) / i.price }))
+    .filter((i) => isMain(i) && (mode === "protein" ? i.protein : i.cal && i.section !== "Breakfast"))
+    .map((i) => ({ ...i, perDollar: ((mode === "protein" ? i.protein : i.cal) as number) / i.price }))
     .sort((a, b) => b.perDollar - a.perDollar)
     .slice(0, limit);
 }
 
 export function lighterPicks(m: ChainMenu, limit = 5) {
+  const mode = modeOf(m);
   return m.items
-    .filter((i) => i.cal !== undefined && i.cal <= 400 && (i.protein ?? 0) >= 25)
+    .filter((i) => isMain(i) && i.cal !== undefined && i.cal <= 400 && (mode === "protein" ? (i.protein ?? 0) >= 25 : i.cal >= 150 && i.section !== "Breakfast"))
     .sort((a, b) => (a.cal as number) - (b.cal as number))
     .slice(0, limit);
 }
