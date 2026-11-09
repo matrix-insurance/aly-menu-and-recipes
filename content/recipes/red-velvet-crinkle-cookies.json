@@ -1,0 +1,256 @@
+{
+  "slug": "red-velvet-crinkle-cookies",
+  "title": "Red Velvet Crinkle Cookies",
+  "seoTitle": "Red Velvet Crinkle Cookies (Soft Christmas Cookies)",
+  "description": "Soft, fudgy red velvet cookies rolled in powdered sugar so they bake up with a snowy, crackled top. A festive Christmas cookie that is easy to make ahead.",
+  "category": "baking-bread",
+  "extraCategories": [
+    "holiday",
+    "desserts"
+  ],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": [
+    "red velvet crinkle cookies",
+    "crinkle cookies",
+    "christmas cookies",
+    "red velvet cookies",
+    "holiday baking"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "red-velvet-crinkle-cookies/hero.webp",
+    "alt": "Red velvet crinkle cookies arranged in a Christmas tree shape on green",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 10491317",
+    "creditUrl": "https://www.pexels.com/photo/10491317/",
+    "focusY": 0.5
+  },
+  "prepTime": 20,
+  "cookTime": 11,
+  "restTime": 60,
+  "servings": 24,
+  "servingLabel": "cookies",
+  "difficulty": "Easy",
+  "intro": [
+    "Crinkle cookies are made for the holidays. Balls of dough are rolled in powdered sugar, and as they bake the tops crack to show the color underneath.",
+    "These are red velvet: a hint of cocoa, a bright red color and a soft, fudgy center.",
+    "Chill the dough for an hour so it is easy to roll and the cookies keep their shape."
+  ],
+  "whyYoullLove": [
+    "Soft and fudgy",
+    "Festive red and white",
+    "Dough can be made ahead",
+    "No mixer needed"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Food coloring",
+      "text": "Gel food coloring gives a bold red without making the dough wet. Choose a plant-based coloring if you prefer one."
+    },
+    {
+      "title": "Powdered sugar",
+      "text": "Roll in granulated sugar first, then powdered sugar. The first layer helps the white coating stay bright after baking."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Cookies",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "unsweetened cocoa powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "baking powder"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "baking soda"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "unsalted butter",
+          "note": "melted"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 1,
+          "item": "large egg"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "milk"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "white vinegar"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "red gel food coloring",
+          "note": "about"
+        }
+      ]
+    },
+    {
+      "title": "For rolling",
+      "items": [
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "powdered sugar"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Mix the dry ingredients",
+      "text": "Whisk the flour, cocoa, baking powder, baking soda and salt in a bowl."
+    },
+    {
+      "title": "Mix the wet ingredients",
+      "text": "In another bowl, whisk the melted butter and sugar. Whisk in the egg, milk, vanilla, vinegar and food coloring until bright red."
+    },
+    {
+      "title": "Make the dough",
+      "text": "Stir the dry ingredients into the wet until no flour remains. The dough will be soft."
+    },
+    {
+      "title": "Chill",
+      "text": "Cover and refrigerate for at least 1 hour, until firm enough to roll."
+    },
+    {
+      "title": "Roll",
+      "text": "Preheat the oven to 350°F (175°C) and line two sheet pans. Scoop 1 tablespoon balls, roll each in granulated sugar, then coat thickly in powdered sugar."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake 10 to 11 minutes, until the tops crack and the edges are set. Cool 5 minutes on the pan, then move to a rack."
+    }
+  ],
+  "tips": [
+    "Coat the dough balls generously in powdered sugar for a snowy look.",
+    "Do not overbake. The centers should look slightly soft.",
+    "Wear gloves when rolling to keep your hands from turning red.",
+    "Add white chocolate chips to the dough for extra sweetness."
+  ],
+  "substitutions": [
+    {
+      "swap": "Gel food coloring",
+      "with": "Beet powder for a natural, deeper red."
+    },
+    {
+      "swap": "Milk",
+      "with": "Buttermilk for a classic red velvet tang."
+    },
+    {
+      "swap": "All-purpose flour",
+      "with": "A 1:1 gluten-free baking flour."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Cookies spread flat",
+      "fix": "Chill the dough at least 1 hour."
+    },
+    {
+      "mistake": "Coating disappears",
+      "fix": "Roll in granulated sugar first, then use a thick layer of powdered sugar."
+    },
+    {
+      "mistake": "Dry cookies",
+      "fix": "Pull them when the centers still look soft."
+    }
+  ],
+  "serveWith": [
+    "Homemade hot chocolate",
+    "Christmas sugar cookies",
+    "Soft gingerbread cookies",
+    "Copycat brown sugar shaken espresso"
+  ],
+  "storage": {
+    "fridge": "Not needed. Keep in an airtight tin at room temperature for up to 5 days.",
+    "freezer": "Freeze dough balls before rolling in sugar for 3 months, or baked cookies for 2 months.",
+    "reheat": "Bake frozen dough balls straight from the freezer, after rolling, adding 1 to 2 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Cookie scoop",
+      "amazon": "1 tablespoon cookie scoop",
+      "why": "Makes even cookies."
+    },
+    {
+      "name": "Gel food coloring",
+      "amazon": "gel food coloring red",
+      "why": "Bright color without thinning the dough."
+    },
+    {
+      "name": "Cooling rack",
+      "amazon": "wire cooling rack",
+      "why": "Cools cookies evenly."
+    }
+  ],
+  "nutrition": {
+    "calories": 120,
+    "protein": 1,
+    "carbs": 19,
+    "fat": 4,
+    "saturatedFat": 3,
+    "fiber": 0,
+    "sugar": 13,
+    "sodium": 60
+  },
+  "faqs": [
+    {
+      "q": "Why do crinkle cookies crack?",
+      "a": "The outside dries and sets quickly under the sugar coating while the inside keeps rising, which makes the cracks."
+    },
+    {
+      "q": "Do I have to chill the dough?",
+      "a": "Yes. The dough is soft. Chilling for an hour makes it easy to roll and stops the cookies from spreading."
+    },
+    {
+      "q": "How do I keep the powdered sugar from melting?",
+      "a": "Roll in granulated sugar first, then use a thick coat of powdered sugar."
+    },
+    {
+      "q": "Can I make these ahead for Christmas?",
+      "a": "Yes. Freeze the dough balls for up to 3 months, or bake and store cookies in a tin for 5 days."
+    }
+  ]
+}

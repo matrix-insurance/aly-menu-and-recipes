@@ -1,0 +1,219 @@
+{
+  "slug": "classic-pecan-pie",
+  "title": "Classic Pecan Pie",
+  "seoTitle": "Classic Pecan Pie (Easy and Gooey)",
+  "description": "A rich, gooey pecan pie with a caramel-like filling and toasted pecans in a flaky crust. An easy holiday dessert for Thanksgiving and Christmas.",
+  "category": "desserts",
+  "extraCategories": [
+    "holiday",
+    "baking-bread"
+  ],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": [
+    "pecan pie",
+    "pecan pie recipe",
+    "thanksgiving pie",
+    "holiday dessert",
+    "easy pecan pie"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "classic-pecan-pie/hero.webp",
+    "alt": "Pecan pie with one slice cut and served on a plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 30146194",
+    "creditUrl": "https://www.pexels.com/photo/30146194/"
+  },
+  "prepTime": 15,
+  "cookTime": 60,
+  "restTime": 180,
+  "servings": 8,
+  "servingLabel": "slices",
+  "difficulty": "Easy",
+  "intro": [
+    "Pecan pie is a Southern holiday classic. The filling is sweet and gooey, like soft caramel, and the toasted pecans on top turn crunchy in the oven.",
+    "It takes just 15 minutes to mix. The hard part is waiting for it to cool so the filling sets and slices cleanly.",
+    "Bake it a day or two ahead. Pecan pie keeps well and frees up your oven on the holiday."
+  ],
+  "whyYoullLove": [
+    "15 minutes of prep",
+    "Make it 2 days ahead",
+    "Gooey filling, crunchy top",
+    "Works with store-bought crust"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Corn syrup",
+      "text": "Light corn syrup gives the classic smooth, gooey filling. Dark corn syrup gives a deeper, more caramel taste."
+    },
+    {
+      "title": "Pecans",
+      "text": "Toasting the pecans for 5 minutes before adding them deepens their flavor."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Pie",
+      "items": [
+        {
+          "amount": 1,
+          "item": "9 inch unbaked pie crust",
+          "note": "homemade or store-bought"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "pecan halves"
+        },
+        {
+          "amount": 3,
+          "item": "large eggs"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "light corn syrup"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "packed brown sugar"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "unsalted butter",
+          "note": "melted and slightly cooled"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Preheat the oven to 350°F (175°C). Fit the crust into a 9 inch pie plate and crimp the edges. Chill while you make the filling."
+    },
+    {
+      "title": "Toast the pecans",
+      "text": "Toast the pecans on a sheet pan for 5 to 6 minutes until fragrant. Cool slightly and roughly chop half of them."
+    },
+    {
+      "title": "Mix the filling",
+      "text": "Whisk the eggs, corn syrup, brown sugar, melted butter, vanilla and salt until smooth."
+    },
+    {
+      "title": "Fill",
+      "text": "Scatter the chopped pecans in the crust, pour in the filling and arrange the pecan halves on top."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake on the lower rack for 55 to 60 minutes, until the edges are set and the center jiggles slightly. Cover the crust edges with foil after 30 minutes if they brown too fast."
+    },
+    {
+      "title": "Cool",
+      "text": "Cool completely on a rack, at least 3 hours, before slicing."
+    }
+  ],
+  "tips": [
+    "Set the pie on a sheet pan to catch drips.",
+    "The center should wobble a little when you nudge the pan. It firms as it cools.",
+    "Use a pie shield or foil ring to stop the crust from burning.",
+    "Serve with whipped cream or vanilla ice cream."
+  ],
+  "substitutions": [
+    {
+      "swap": "Corn syrup",
+      "with": "Maple syrup, though the filling will be softer."
+    },
+    {
+      "swap": "Pecans",
+      "with": "Walnuts."
+    },
+    {
+      "swap": "Pie crust",
+      "with": "A frozen deep dish crust; add 5 minutes to the baking time."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Runny filling",
+      "fix": "Bake until only the very center wobbles and cool fully before cutting."
+    },
+    {
+      "mistake": "Burnt crust",
+      "fix": "Cover the edges with foil halfway through."
+    },
+    {
+      "mistake": "Cracked top",
+      "fix": "Do not overbake. Take it out when the center still jiggles."
+    }
+  ],
+  "serveWith": [
+    "Whipped cream",
+    "Vanilla ice cream",
+    "Homemade hot chocolate",
+    "Copycat brown sugar shaken espresso"
+  ],
+  "storage": {
+    "fridge": "Cover and refrigerate for up to 4 days.",
+    "freezer": "Wrap well and freeze for up to 2 months. Thaw overnight in the fridge.",
+    "reheat": "Serve at room temperature or warm slices in a 300°F (150°C) oven for 10 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Glass pie plate",
+      "amazon": "9 inch glass pie plate",
+      "why": "Lets you see the bottom crust browning."
+    },
+    {
+      "name": "Pie crust shield",
+      "amazon": "adjustable pie crust shield",
+      "why": "Keeps the edges from burning."
+    },
+    {
+      "name": "Pie server",
+      "amazon": "stainless steel pie server",
+      "why": "For clean slices."
+    }
+  ],
+  "nutrition": {
+    "calories": 520,
+    "protein": 6,
+    "carbs": 64,
+    "fat": 29,
+    "saturatedFat": 8,
+    "fiber": 3,
+    "sugar": 46,
+    "sodium": 260
+  },
+  "faqs": [
+    {
+      "q": "How do I know when pecan pie is done?",
+      "a": "The edges are set and puffed and the center jiggles slightly when you nudge the pan. It sets as it cools."
+    },
+    {
+      "q": "Why is my pecan pie runny?",
+      "a": "It was underbaked or cut while warm. Bake until the center barely wobbles and cool at least 3 hours."
+    },
+    {
+      "q": "Can I make pecan pie ahead?",
+      "a": "Yes. Bake it up to 2 days ahead and keep it covered in the fridge."
+    },
+    {
+      "q": "Does pecan pie need to be refrigerated?",
+      "a": "Yes, because the filling has eggs. Cool it at room temperature, then refrigerate."
+    }
+  ]
+}

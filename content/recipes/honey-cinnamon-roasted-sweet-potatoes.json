@@ -1,0 +1,217 @@
+{
+  "slug": "honey-cinnamon-roasted-sweet-potatoes",
+  "title": "Honey Cinnamon Roasted Sweet Potatoes",
+  "seoTitle": "Honey Cinnamon Roasted Sweet Potatoes (Caramelized and Easy)",
+  "description": "Sweet potato slices roasted with butter, honey, cinnamon and a pinch of salt until caramelized and tender. An easy holiday side that also works for weeknights.",
+  "category": "holiday",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": [
+    "roasted sweet potatoes",
+    "honey cinnamon sweet potatoes",
+    "sweet potato side dish",
+    "thanksgiving sides",
+    "holiday vegetables"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "honey-cinnamon-roasted-sweet-potatoes/hero.webp",
+    "alt": "Bowl of caramelized roasted sweet potatoes with a wooden fork",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5612346",
+    "creditUrl": "https://www.pexels.com/photo/5612346/"
+  },
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 6,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Roasting brings out the natural sweetness of sweet potatoes. A drizzle of honey and butter with cinnamon turns the edges golden and caramelized while the insides stay soft.",
+    "It is a lighter, quicker option than a sweet potato casserole and needs only one sheet pan.",
+    "Make it for Thanksgiving, Christmas or any night of the week."
+  ],
+  "whyYoullLove": [
+    "One sheet pan",
+    "Caramelized edges",
+    "Ready in 40 minutes",
+    "Kid-friendly"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Sweet potatoes",
+      "text": "Choose firm sweet potatoes with smooth skin. Cut them into even 1/2 inch thick half-moons so they roast at the same rate."
+    },
+    {
+      "title": "Honey",
+      "text": "Add the honey near the end so it caramelizes without burning."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Sweet potatoes",
+      "items": [
+        {
+          "amount": 2.5,
+          "unit": "lb",
+          "item": "sweet potatoes",
+          "note": "about 3 large, peeled and cut in 1/2 inch half-moons"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "butter",
+          "note": "melted"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "honey"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "cayenne pepper",
+          "note": "optional"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "chopped fresh parsley",
+          "note": "optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Preheat the oven to 425°F (220°C) and line a large sheet pan with parchment."
+    },
+    {
+      "title": "Season",
+      "text": "Toss the sweet potatoes with olive oil, cinnamon, salt and cayenne. Spread in a single layer with space between the pieces."
+    },
+    {
+      "title": "Roast",
+      "text": "Roast 20 minutes, then flip with a spatula."
+    },
+    {
+      "title": "Glaze",
+      "text": "Whisk the melted butter and honey and drizzle over the potatoes. Toss and roast 8 to 10 minutes more until caramelized and tender."
+    },
+    {
+      "title": "Serve",
+      "text": "Sprinkle with parsley and serve warm."
+    }
+  ],
+  "tips": [
+    "Do not crowd the pan or the potatoes will steam instead of roast.",
+    "Use two pans for a double batch.",
+    "Add a handful of pecans with the honey for crunch.",
+    "A squeeze of orange juice at the end brightens the flavor."
+  ],
+  "substitutions": [
+    {
+      "swap": "Honey",
+      "with": "Maple syrup."
+    },
+    {
+      "swap": "Butter",
+      "with": "More olive oil for a dairy-free side."
+    },
+    {
+      "swap": "Cinnamon",
+      "with": "Pumpkin pie spice."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy potatoes",
+      "fix": "Spread them out and roast at high heat."
+    },
+    {
+      "mistake": "Burnt honey",
+      "fix": "Add the glaze only for the last 10 minutes."
+    },
+    {
+      "mistake": "Uneven cooking",
+      "fix": "Cut the slices the same thickness."
+    }
+  ],
+  "serveWith": [
+    "Easy roast turkey",
+    "Garlic herb roast beef",
+    "Easy bread stuffing with ground beef",
+    "Homemade cranberry sauce"
+  ],
+  "storage": {
+    "fridge": "Keep for up to 4 days.",
+    "freezer": "Freeze for up to 2 months, though they will be softer.",
+    "reheat": "Roast at 400°F (200°C) for 8 to 10 minutes to re-crisp."
+  },
+  "equipment": [
+    {
+      "name": "Large sheet pan",
+      "amazon": "half sheet pan aluminum",
+      "why": "Room to roast in a single layer."
+    },
+    {
+      "name": "Parchment paper",
+      "amazon": "unbleached parchment paper sheets",
+      "why": "Prevents sticking and easy cleanup."
+    },
+    {
+      "name": "Chef's knife",
+      "amazon": "8 inch chef knife",
+      "why": "Cuts sweet potatoes safely and evenly."
+    }
+  ],
+  "nutrition": {
+    "calories": 230,
+    "protein": 3,
+    "carbs": 38,
+    "fat": 8,
+    "saturatedFat": 3,
+    "fiber": 6,
+    "sugar": 15,
+    "sodium": 370
+  },
+  "faqs": [
+    {
+      "q": "Do I need to peel sweet potatoes before roasting?",
+      "a": "No. The skin gets slightly crisp and adds fiber. Peeling gives a softer, more classic holiday side."
+    },
+    {
+      "q": "What temperature is best for roasting sweet potatoes?",
+      "a": "425°F (220°C) gives caramelized edges and a tender center in about 30 minutes."
+    },
+    {
+      "q": "Can I make these ahead?",
+      "a": "Roast them up to 2 days ahead and reheat in a hot oven before serving."
+    },
+    {
+      "q": "How do I keep the honey from burning?",
+      "a": "Add the honey and butter glaze only for the last 8 to 10 minutes of roasting."
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "slug": "bread-stuffing-with-ground-beef",
+  "title": "Easy Bread Stuffing with Ground Beef",
+  "seoTitle": "Easy Bread Stuffing with Ground Beef and Herbs (Thanksgiving Side)",
+  "description": "Classic herb bread stuffing made heartier with seasoned ground beef, celery, onion and carrots, baked until golden and crisp on top. A make-ahead Thanksgiving and Christmas side.",
+  "category": "holiday",
+  "extraCategories": [
+    "beef"
+  ],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": [
+    "bread stuffing",
+    "stuffing with ground beef",
+    "thanksgiving stuffing",
+    "beef stuffing",
+    "holiday side dish"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "bread-stuffing-with-ground-beef/hero.webp",
+    "alt": "Pot of bread stuffing with celery, carrots, onion and herbs",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 29923782",
+    "creditUrl": "https://www.pexels.com/photo/29923782/"
+  },
+  "prepTime": 20,
+  "cookTime": 45,
+  "servings": 10,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Stuffing is the side dish many people look forward to most at Thanksgiving. This version keeps the classic flavors of toasted bread, butter, celery, onion, sage and thyme, and adds browned ground beef to make it hearty and savory.",
+    "It bakes in a dish instead of inside the turkey, so it gets a crisp, golden top and soft, moist middle, and it is safer and easier to time.",
+    "Assemble it the day before and bake it while the turkey rests."
+  ],
+  "whyYoullLove": [
+    "Crisp top, soft center",
+    "Hearty with ground beef",
+    "Make it a day ahead",
+    "Bakes in a dish, not the bird"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Bread",
+      "text": "Use a sturdy white or sourdough loaf, cut into cubes and dried overnight or toasted in the oven. Soft fresh bread turns mushy."
+    },
+    {
+      "title": "Broth",
+      "text": "Chicken or beef broth both work. Add it a little at a time so the bread is moist but not soggy."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Stuffing",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "sturdy white or sourdough bread",
+          "note": "cut in 3/4 inch cubes, about 12 cups"
+        },
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "ground beef"
+        },
+        {
+          "amount": 6,
+          "unit": "tbsp",
+          "item": "butter",
+          "note": "divided"
+        },
+        {
+          "amount": 1,
+          "item": "large onion",
+          "note": "diced"
+        },
+        {
+          "amount": 3,
+          "item": "celery stalks",
+          "note": "diced"
+        },
+        {
+          "amount": 2,
+          "item": "carrots",
+          "note": "diced"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "chopped fresh sage",
+          "note": "or 1 tsp dried"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "fresh thyme leaves",
+          "note": "or 3/4 tsp dried"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "chopped fresh parsley"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 2,
+          "item": "large eggs"
+        },
+        {
+          "amount": 2.5,
+          "unit": "cups",
+          "item": "chicken or beef broth",
+          "note": "plus more as needed"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Dry the bread",
+      "text": "Heat the oven to 300°F (150°C). Spread the bread cubes on two sheet pans and bake 20 to 25 minutes, stirring once, until dry and lightly toasted. Raise the oven to 350°F (175°C)."
+    },
+    {
+      "title": "Brown the beef",
+      "text": "In a large skillet over medium-high heat, cook the beef for 6 to 7 minutes, breaking it up, until browned. Drain the fat and move the beef to a large bowl."
+    },
+    {
+      "title": "Cook the vegetables",
+      "text": "Melt 4 tablespoons of butter in the same skillet. Cook the onion, celery and carrots for 8 minutes until soft. Add the garlic, sage and thyme for 1 minute."
+    },
+    {
+      "title": "Combine",
+      "text": "Add the vegetables, bread, parsley, salt and pepper to the beef and toss well."
+    },
+    {
+      "title": "Moisten",
+      "text": "Whisk the eggs with 2 cups of broth and pour over the bread, tossing gently. Add more broth until the bread is moist but not soaked."
+    },
+    {
+      "title": "Bake",
+      "text": "Spread in a buttered 9 x 13 inch dish and dot with the remaining butter. Cover with foil and bake 25 minutes. Uncover and bake 20 minutes more until golden and crisp on top."
+    }
+  ],
+  "tips": [
+    "Dry the bread well. It soaks up flavor without going mushy.",
+    "Taste the beef and vegetable mix before adding eggs and adjust the salt.",
+    "Drizzle a little extra broth over the top if it looks dry before baking.",
+    "Bake it while the turkey rests."
+  ],
+  "substitutions": [
+    {
+      "swap": "Ground beef",
+      "with": "Ground turkey or chicken, or leave it out for a classic vegetarian stuffing with vegetable broth."
+    },
+    {
+      "swap": "White bread",
+      "with": "Cornbread for a Southern-style dressing."
+    },
+    {
+      "swap": "Fresh herbs",
+      "with": "Dried herbs, using one third of the amount."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Mushy stuffing",
+      "fix": "Use dried bread and add broth a little at a time."
+    },
+    {
+      "mistake": "Dry stuffing",
+      "fix": "Cover for the first 25 minutes and add more broth if needed."
+    },
+    {
+      "mistake": "Bland flavor",
+      "fix": "Season the vegetables well and use plenty of herbs."
+    }
+  ],
+  "serveWith": [
+    "Easy roast turkey",
+    "Creamy mashed potatoes",
+    "Homemade cranberry sauce",
+    "Classic green bean casserole"
+  ],
+  "storage": {
+    "fridge": "Assemble up to 1 day ahead and refrigerate unbaked, or keep baked stuffing for 4 days.",
+    "freezer": "Freeze baked stuffing for up to 3 months.",
+    "reheat": "Cover and warm at 350°F (175°C) for 20 to 25 minutes, adding a splash of broth."
+  },
+  "equipment": [
+    {
+      "name": "9 x 13 inch baking dish",
+      "amazon": "9x13 ceramic baking dish",
+      "why": "The right size for 10 servings."
+    },
+    {
+      "name": "Rimmed sheet pans",
+      "amazon": "rimmed half sheet pans",
+      "why": "Dries the bread evenly."
+    },
+    {
+      "name": "Large mixing bowl",
+      "amazon": "extra large stainless mixing bowl",
+      "why": "Room to toss the stuffing."
+    }
+  ],
+  "nutrition": {
+    "calories": 320,
+    "protein": 15,
+    "carbs": 29,
+    "fat": 15,
+    "saturatedFat": 7,
+    "fiber": 2,
+    "sugar": 4,
+    "sodium": 720
+  },
+  "faqs": [
+    {
+      "q": "Can I make stuffing the day before?",
+      "a": "Yes. Assemble it, cover and refrigerate. Add 10 minutes to the covered baking time if it goes into the oven cold."
+    },
+    {
+      "q": "Is it better to bake stuffing in the turkey or in a dish?",
+      "a": "Baking in a dish is easier and safer, since the stuffing reaches a safe temperature without overcooking the turkey, and the top gets crisp."
+    },
+    {
+      "q": "What is the difference between stuffing and dressing?",
+      "a": "They are the same dish. Stuffing traditionally cooks inside the bird and dressing cooks in a pan, but many people use the words interchangeably."
+    },
+    {
+      "q": "Can I make it without meat?",
+      "a": "Yes. Leave out the beef, add 1 more tablespoon of butter and use vegetable broth."
+    }
+  ]
+}
