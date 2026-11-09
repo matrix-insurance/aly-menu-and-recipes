@@ -1,4 +1,4 @@
-// Restaurant ordering guides. Different from a price directory: items are
+// Restaurant menus. Different from a price directory: items are
 // organized by budget and value. Halal rule: pork items are never listed.
 // Nutrition: the chain's published nutrition information. Prices: checked
 // November 2026; they vary by location.
@@ -933,6 +933,129 @@ export const menus: ChainMenu[] = [
       { q: "What are the Starbucks cup sizes?", a: "Short is 8 oz, Tall 12 oz, Grande 16 oz, Venti 20 oz hot or 24 oz cold, and Trenta 30 oz for some cold drinks." },
       { q: "What is a low calorie drink at Starbucks?", a: "Brewed coffee, Americano, cold brew and unsweetened iced tea are close to zero calories. Refreshers are about 90 calories for a Grande." },
       { q: "What is a healthy breakfast at Starbucks?", a: "The Spinach, Feta and Egg White Wrap (about 290 calories), Egg White and Roasted Red Pepper Egg Bites (about 170 calories) or the oatmeal (about 160 calories)." },
+    ],
+  },
+  {
+    slug: "chipotle",
+    name: "Chipotle",
+    tagline: "Chipotle menu with prices and calories, a bowl builder that adds up your order, and the best things to order on a budget.",
+    checked: "November 2026",
+    valueMode: "calories",
+    nutritionSource: { label: "Chipotle nutrition calculator", url: "https://www.chipotle.com/nutrition-calculator" },
+    nutritionNote: "Calories are approximate, compiled in November 2026 from published ingredient nutrition. Bowl and burrito calories assume white rice, black beans, fresh tomato salsa, cheese and lettuce. Use Chipotle's nutrition calculator for exact figures.",
+    intro: [
+      "At Chipotle the price is set by the protein you choose. A bowl, burrito or salad costs the same, and rice, beans, salsas, fajita veggies, cheese, sour cream and lettuce are included. Guacamole and queso cost extra, except on the Veggie bowl or burrito, where guacamole is included.",
+      "That makes Chipotle easy to plan. Use the bowl builder below to add up your order before you get to the counter, then see the best orders by budget, the most food for your money and the full menu with prices.",
+    ],
+    sections: ["Bowls, burritos and salads", "Tacos", "Quesadillas", "Sides", "Drinks", "Kids"],
+    items: [
+      { section: "Bowls, burritos and salads", name: "Chicken Bowl", price: 9.79, cal: 660 },
+      { section: "Bowls, burritos and salads", name: "Chicken Burrito", price: 9.79, cal: 980 },
+      { section: "Bowls, burritos and salads", name: "Sofritas Bowl", price: 9.79, cal: 630, veg: true },
+      { section: "Bowls, burritos and salads", name: "Sofritas Burrito", price: 9.79, cal: 950, veg: true },
+      { section: "Bowls, burritos and salads", name: "Veggie Bowl", price: 9.79, cal: 710, veg: true, note: "guacamole included" },
+      { section: "Bowls, burritos and salads", name: "Veggie Burrito", price: 9.79, cal: 1030, veg: true, note: "guacamole included" },
+      { section: "Bowls, burritos and salads", name: "Chicken Salad", price: 9.79, cal: 245, note: "romaine, fajita veggies, two salsas, no dressing" },
+      { section: "Bowls, burritos and salads", name: "Sofritas Salad", price: 9.79, cal: 215, veg: true, note: "romaine, fajita veggies, two salsas, no dressing" },
+      { section: "Bowls, burritos and salads", name: "Chicken al Pastor Bowl", price: 10.15, cal: 660 },
+      { section: "Bowls, burritos and salads", name: "Honey Chicken Bowl", price: 10.39, cal: 680 },
+      { section: "Bowls, burritos and salads", name: "Steak Bowl", price: 11.68, cal: 630 },
+      { section: "Bowls, burritos and salads", name: "Steak Burrito", price: 11.68, cal: 950 },
+      { section: "Bowls, burritos and salads", name: "Barbacoa Bowl", price: 11.68, cal: 650 },
+      { section: "Bowls, burritos and salads", name: "Barbacoa Burrito", price: 11.68, cal: 970 },
+
+      { section: "Tacos", name: "Veggie Tacos", price: 10.35, cal: 530, veg: true, note: "order of 3" },
+      { section: "Tacos", name: "Sofritas Tacos", price: 10.35, cal: 560, veg: true, note: "order of 3" },
+      { section: "Tacos", name: "Chicken Tacos", price: 10.6, cal: 600, note: "order of 3" },
+      { section: "Tacos", name: "Steak Tacos", price: 13.53, cal: 580, note: "order of 3" },
+      { section: "Tacos", name: "Barbacoa Tacos", price: 13.65, cal: 590, note: "order of 3" },
+
+      { section: "Quesadillas", name: "Cheese Quesadilla", price: 9.55, cal: 820, veg: true },
+      { section: "Quesadillas", name: "Chicken Quesadilla", price: 10.34, cal: 1000 },
+      { section: "Quesadillas", name: "Sofritas Quesadilla", price: 10.34, cal: 970, veg: true },
+      { section: "Quesadillas", name: "Steak Quesadilla", price: 12.1, cal: 970 },
+      { section: "Quesadillas", name: "Barbacoa Quesadilla", price: 12.1, cal: 990 },
+
+      { section: "Sides", name: "Tortilla on the Side", price: 0.65, cal: 320, veg: true },
+      { section: "Sides", name: "Chips", price: 2.35, cal: 540, veg: true },
+      { section: "Sides", name: "Side of Guacamole", price: 2.95, cal: 230, veg: true },
+      { section: "Sides", name: "Side of Queso Blanco", price: 2.95, cal: 240, veg: true },
+      { section: "Sides", name: "Large Chips", price: 3.6, cal: 810, veg: true },
+      { section: "Sides", name: "Chips and Guacamole", price: 4.95, cal: 770, veg: true },
+      { section: "Sides", name: "Chips and Queso Blanco", price: 4.95, cal: 780, veg: true },
+      { section: "Sides", name: "Side of Chicken", price: 4.95, cal: 180 },
+      { section: "Sides", name: "Side of Steak or Barbacoa", price: 6.55, cal: 160 },
+
+      { section: "Drinks", name: "Bottled Water", price: 3.1, cal: 0, veg: true },
+      { section: "Drinks", name: "Fountain Drink, 22 oz", price: 3.15, veg: true, note: "0 to 240 calories" },
+      { section: "Drinks", name: "Agua Fresca", price: 3.25, cal: 140, veg: true },
+      { section: "Drinks", name: "Mexican Coca-Cola", price: 3.55, cal: 150, veg: true },
+      { section: "Drinks", name: "Jarritos", price: 3.55, cal: 180, veg: true },
+      { section: "Drinks", name: "Tractor Organic Lemonade", price: 3.65, cal: 110, veg: true },
+      { section: "Drinks", name: "Poppi Soda", price: 3.95, cal: 25, veg: true },
+
+      { section: "Kids", name: "Kids Quesadilla", price: 4.95, veg: true, note: "cheese quesadilla, side and drink" },
+      { section: "Kids", name: "Kids Build Your Own", price: 5.95, note: "two small tacos or a mini bowl, side and drink" },
+    ],
+    combos: [],
+    comboNote: "",
+    budget: [
+      {
+        title: "About $5",
+        spend: "A snack or a tiny meal",
+        picks: [
+          { items: ["Chips and Guacamole"], why: "$4.95 for a shareable snack, about 770 calories." },
+          { items: ["Side of Chicken", "Tortilla on the Side"], why: "$5.60 for a simple chicken wrap you put together yourself, about 500 calories." },
+        ],
+      },
+      {
+        title: "About $10",
+        spend: "One full meal",
+        picks: [
+          { items: ["Veggie Bowl"], why: "$9.79 with guacamole already included, the only entree where guac costs nothing extra." },
+          { items: ["Chicken Burrito"], why: "$9.79 for close to 1,000 calories. Ask for extra rice, beans and salsa at no charge." },
+        ],
+      },
+      {
+        title: "About $15",
+        spend: "Meal with chips or a drink",
+        picks: [
+          { items: ["Chicken Bowl", "Chips and Guacamole"], why: "$14.74 for a bowl and a side of chips and guac to share." },
+          { items: ["Steak Bowl", "Agua Fresca"], why: "$14.93 for the steak bowl and a fruit agua fresca." },
+        ],
+      },
+      {
+        title: "About $50",
+        spend: "Family of four",
+        picks: [
+          { items: ["Chicken Bowl", "Chicken Bowl", "Sofritas Bowl", "Steak Burrito", "Large Chips", "Side of Guacamole"], why: "$47.60 for four entrees plus large chips and guacamole to share." },
+        ],
+      },
+    ],
+    alyPicks: [
+      { item: "Veggie Bowl", reason: "Guacamole is included at no extra charge, so it is the cheapest way to get guac at Chipotle." },
+      { item: "Chicken Burrito", reason: "One of the most filling orders, close to 1,000 calories for $9.79, and extra rice and beans are free." },
+      { item: "Chicken Salad", reason: "The lightest full order, about 245 calories when you skip the vinaigrette and use salsa as the dressing." },
+      { item: "Chips and Guacamole", reason: "Cheaper than buying chips and a side of guacamole separately, which costs $5.30." },
+    ],
+    makeAtHome: [
+      { recipe: "copycat-chipotle-chicken-burrito", for: "Chicken Burrito and bowl" },
+      { recipe: "easy-homemade-guacamole", for: "Chips and Guacamole" },
+      { recipe: "watermelon-agua-fresca", for: "Agua Fresca" },
+      { recipe: "slow-cooker-queso-dip", for: "Queso Blanco style dip" },
+    ],
+    hours: [
+      "Monday to Thursday and Sunday: about 10:45 AM to 10 PM.",
+      "Friday and Saturday: about 10:45 AM to 11 PM.",
+      "Chipotlane drive-thru pickup follows the store hours.",
+      "Hours vary by location, so check the Chipotle app before you go.",
+    ],
+    faqs: [
+      { q: "Is a bowl or a burrito cheaper at Chipotle?", a: "They cost the same. The price depends on the protein, so a chicken bowl and a chicken burrito are both about $9.79." },
+      { q: "Does guacamole cost extra at Chipotle?", a: "Yes, on most entrees. It is included at no extra charge when you order the Veggie bowl, burrito, salad or tacos." },
+      { q: "What toppings are free at Chipotle?", a: "Rice, beans, all the salsas, fajita veggies, cheese, sour cream and lettuce are included. You can also ask for extra rice, beans and salsa at no charge." },
+      { q: "How many calories are in a Chipotle chicken bowl?", a: "About 660 calories with white rice, black beans, fresh tomato salsa, cheese and lettuce. The same fillings in a burrito are about 980 calories because the tortilla adds 320." },
+      { q: "What is the cheapest thing at Chipotle?", a: "A tortilla on the side at $0.65 or chips at $2.35. The cheapest entrees are the chicken, sofritas and veggie bowls or burritos at about $9.79." },
     ],
   },
 ];

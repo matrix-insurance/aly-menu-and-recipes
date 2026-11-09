@@ -703,3 +703,15 @@ body { font-size: 1.25rem; line-height: 1.7; }            /* 20px body text */
 .alypicks__list .leader { padding: .1rem 0; margin: 0; }
 .alypicks__why { margin: .1rem 0 0; font-size: 1rem; color: var(--ink-2); }
 .alypicks__sig { margin: .6rem 0 0; text-align: right; font-family: var(--display); font-size: 1.5rem; color: var(--sage-ink); }
+
+/* Chipotle bowl builder */
+.bb { display: grid; gap: 1.5rem; align-items: start; }
+@media (min-width: 900px) { .bb { grid-template-columns: 1fr 360px; } .bb__ticket { position: sticky; top: 1rem; } }
+.bb__step { border: 0; padding: 0; margin: 0 0 1.1rem; min-width: 0; }
+.bb__step legend { font: 600 1.05rem var(--sans); margin-bottom: .5rem; padding: 0; }
+.bb__step .quick button { font-size: .95rem; }
+.bb__step .quick button:disabled { opacity: 1; cursor: default; }
+.bb__check { display: inline-flex; gap: .5rem; align-items: center; min-height: 44px; margin: -.4rem 0 1rem; font-weight: 600; }
+.bb__check input { width: 20px; height: 20px; accent-color: var(--ink); }
+.bb__ticket .ticket__what { font-weight: 700; }
+.bb__note { margin: .5rem 0 0; }

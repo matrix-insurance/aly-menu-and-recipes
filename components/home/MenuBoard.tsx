@@ -3,7 +3,7 @@ import type { Restaurant } from "@/lib/restaurants";
 import { menus, proteinValue, priceOf, modeOf, money } from "@/lib/menus";
 import { SectionHead } from "../SectionHead";
 
-// Homepage restaurant section: a live "order ticket" for each published guide,
+// Homepage restaurant section: a live "order ticket" for each published menu,
 // then the chains coming next as a short list.
 export function MenuBoard({ items }: { items: Restaurant[] }) {
   const live = items.map((r) => ({ r, m: menus.find((m) => m.slug === r.slug) })).filter((x) => x.m);
@@ -15,8 +15,8 @@ export function MenuBoard({ items }: { items: Restaurant[] }) {
         <SectionHead
           id="menus-title"
           title="Eating out? Order smarter"
-          intro="Aly's restaurant guides show what to order on a budget, which items give the most protein for your money, and how to make the favorites at home."
-          link={{ href: "/menu/", label: "All restaurant guides" }}
+          intro="Aly's restaurant menus show what to order on a budget, which items give the most protein for your money, and how to make the favorites at home."
+          link={{ href: "/menu/", label: "All restaurant menus" }}
         />
         <div className="mboard2">
           {live.map(({ r, m }) => {
@@ -41,12 +41,12 @@ export function MenuBoard({ items }: { items: Restaurant[] }) {
                     <p className="leader"><span className="leader__name">{meal.items.join(" + ")}</span><span className="leader__dots" /><span className="leader__value">{money(priceOf(m!, meal.items))}</span></p>
                   </div>
                 )}
-                <span className="ticket__cta">Open the {r.name} guide</span>
+                <span className="ticket__cta">See the {r.name} menu</span>
               </Link>
             );
           })}
           <div className="mnext">
-            <h3 className="mnext__h">Guides on the way</h3>
+            <h3 className="mnext__h">Menus on the way</h3>
             <ul>
               {next.map((r) => (
                 <li key={r.slug} className="leader">

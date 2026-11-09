@@ -6,6 +6,7 @@ import { getRecipe, cardImg } from "@/lib/recipes";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { JsonLd } from "@/components/JsonLd";
 import { FullMenu } from "@/components/menu/FullMenu";
+import { ChipotleBuilder } from "@/components/menu/ChipotleBuilder";
 import { site } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -72,7 +73,7 @@ export default async function MenuPage({ params }: Props) {
       <Breadcrumbs items={[{ name: "Restaurant menus", href: "/menu/" }, { name: m.name, href: `/menu/${m.slug}/` }]} />
 
       <header className="chain__head">
-        <p className="chain__kicker">Aly's ordering guide</p>
+        <p className="chain__kicker">Aly's menu</p>
         <h1>{m.name} menu: what to order</h1>
         <p className="lead">{m.tagline}</p>
         <p className="chain__meta">Prices checked {m.checked}. Prices vary by location and may include local adjustments.</p>
@@ -101,6 +102,14 @@ export default async function MenuPage({ params }: Props) {
         </section>
       )}
 
+      {m.slug === "chipotle" && (
+        <section className="chain__block" aria-labelledby="builder">
+          <h2 id="builder">Build your bowl and see the total</h2>
+          <p>Pick your format, protein and toppings to see what your order costs and roughly how many calories it has before you get to the counter.</p>
+          <ChipotleBuilder />
+        </section>
+      )}
+
       <section className="chain__block" aria-labelledby="budget">
         <h2 id="budget">Order by budget</h2>
         <div className="tickets">
@@ -113,7 +122,7 @@ export default async function MenuPage({ params }: Props) {
         <h2 id="value">{byProtein ? "Most protein for your money" : "Most food for your money"}</h2>
         <p>{byProtein
           ? "Grams of protein you get for every dollar, using the chain's published nutrition and current prices."
-          : `Calories you get for every dollar on the main items, a simple way to see which orders fill you up for the least money. We could not verify ${m.name}'s protein figures, so this guide ranks by calories instead. Breakfast items are left out of this list.`}</p>
+          : `Calories you get for every dollar on the main items, a simple way to see which orders fill you up for the least money. We could not verify ${m.name}'s protein figures, so this menu ranks by calories instead. Breakfast items are left out of this list.`}</p>
         <ol className="valuebars">
           {value.map((v) => (
             <li key={v.name} className="valuebar">
@@ -129,7 +138,7 @@ export default async function MenuPage({ params }: Props) {
       </section>
 
       <div className="chain__split">
-        <section className="chain__block" aria-labelledby="light">
+        {light.length > 0 && <section className="chain__block" aria-labelledby="light">
           <h2 id="light">Lighter orders</h2>
           <p>{byProtein ? "Under 400 calories with at least 25 g of protein." : "Main items under 400 calories."}</p>
           <ul className="lightlist">
@@ -141,7 +150,7 @@ export default async function MenuPage({ params }: Props) {
               </li>
             ))}
           </ul>
-        </section>
+        </section>}
 
         {home.length > 0 && (
           <section className="chain__block" aria-labelledby="home">
