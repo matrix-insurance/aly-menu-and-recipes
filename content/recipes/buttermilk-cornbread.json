@@ -1,0 +1,224 @@
+{
+  "slug": "buttermilk-cornbread",
+  "title": "Buttermilk Cornbread",
+  "seoTitle": "Moist Buttermilk Cornbread (Easy, 30 Minutes)",
+  "description": "Soft, moist buttermilk cornbread with a golden top and a hint of sweetness. Mixes in one bowl and bakes in about 25 minutes. Perfect with chili and holiday dinners.",
+  "category": "baking-bread",
+  "extraCategories": [
+    "holiday",
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": [
+    "cornbread",
+    "buttermilk cornbread",
+    "moist cornbread",
+    "easy cornbread recipe",
+    "cornbread for chili"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "buttermilk-cornbread/hero.webp",
+    "alt": "Squares of golden buttermilk cornbread on a plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 18852480",
+    "creditUrl": "https://www.pexels.com/photo/18852480/"
+  },
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 12,
+  "servingLabel": "squares",
+  "difficulty": "Easy",
+  "intro": [
+    "Good cornbread is moist, tender and golden, with a little sweetness to balance the corn flavor. Buttermilk keeps it soft and gives a gentle tang.",
+    "Everything mixes in one bowl, so it is easy to make while the chili simmers.",
+    "Bake it in a square pan for neat squares or a cast iron skillet for crisp edges."
+  ],
+  "whyYoullLove": [
+    "One bowl",
+    "Moist, not crumbly",
+    "Ready in 35 minutes",
+    "Great with chili and holiday meals"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Cornmeal",
+      "text": "Use fine or medium yellow cornmeal. Coarse cornmeal gives a grittier texture."
+    },
+    {
+      "title": "Buttermilk",
+      "text": "No buttermilk? Stir 1 tablespoon of lemon juice into 1 cup of milk and let it stand 5 minutes."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Cornbread",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "yellow cornmeal"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "baking powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "baking soda"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 1.25,
+          "unit": "cups",
+          "item": "buttermilk"
+        },
+        {
+          "amount": 2,
+          "item": "large eggs"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "unsalted butter",
+          "note": "melted, plus more for the pan"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "honey"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Preheat the oven to 400°F (200°C). Butter an 8 or 9 inch square pan or a 10 inch cast iron skillet."
+    },
+    {
+      "title": "Mix the dry ingredients",
+      "text": "Whisk the cornmeal, flour, sugar, baking powder, baking soda and salt in a large bowl."
+    },
+    {
+      "title": "Add the wet ingredients",
+      "text": "Make a well and add the buttermilk, eggs, melted butter and honey. Stir just until combined. A few lumps are fine."
+    },
+    {
+      "title": "Bake",
+      "text": "Pour into the pan and bake 22 to 25 minutes, until golden and a toothpick in the center comes out clean."
+    },
+    {
+      "title": "Serve",
+      "text": "Cool 10 minutes, then cut into squares. Serve warm with butter and honey."
+    }
+  ],
+  "tips": [
+    "Do not overmix, or the cornbread will be tough.",
+    "Heat the skillet in the oven first for crisp edges.",
+    "Add 1 cup of corn kernels or shredded cheddar for variety.",
+    "Add a diced jalapeño for a little heat."
+  ],
+  "substitutions": [
+    {
+      "swap": "Buttermilk",
+      "with": "Milk with 1 tablespoon lemon juice, or plain yogurt thinned with milk."
+    },
+    {
+      "swap": "Butter",
+      "with": "Vegetable oil."
+    },
+    {
+      "swap": "Sugar",
+      "with": "Leave it out for a savory Southern-style cornbread."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Dry cornbread",
+      "fix": "Do not overbake. Check at 22 minutes."
+    },
+    {
+      "mistake": "Dense texture",
+      "fix": "Stir only until the flour disappears."
+    },
+    {
+      "mistake": "Sticking to the pan",
+      "fix": "Butter the pan well or line it with parchment."
+    }
+  ],
+  "serveWith": [
+    "Classic beef and bean chili",
+    "Easy roast turkey",
+    "Slow cooker Italian meatball soup",
+    "Honey cinnamon roasted sweet potatoes"
+  ],
+  "storage": {
+    "fridge": "Wrap and keep at room temperature for 2 days or in the fridge for 5 days.",
+    "freezer": "Wrap squares and freeze for up to 3 months.",
+    "reheat": "Warm in a 350°F (175°C) oven for 8 to 10 minutes or microwave for 15 seconds."
+  },
+  "equipment": [
+    {
+      "name": "Cast iron skillet",
+      "amazon": "10 inch cast iron skillet",
+      "why": "Gives crisp, golden edges."
+    },
+    {
+      "name": "Square baking pan",
+      "amazon": "8 inch square metal baking pan",
+      "why": "Neat cornbread squares."
+    },
+    {
+      "name": "Mixing bowls",
+      "amazon": "stainless steel mixing bowls set",
+      "why": "One bowl does it all."
+    }
+  ],
+  "nutrition": {
+    "calories": 200,
+    "protein": 4,
+    "carbs": 27,
+    "fat": 9,
+    "saturatedFat": 5,
+    "fiber": 1,
+    "sugar": 10,
+    "sodium": 330
+  },
+  "faqs": [
+    {
+      "q": "How do you make cornbread moist?",
+      "a": "Use buttermilk and melted butter, do not overmix, and take it out as soon as a toothpick comes out clean."
+    },
+    {
+      "q": "Can I make cornbread without buttermilk?",
+      "a": "Yes. Mix 1 1/4 cups of milk with 1 tablespoon of lemon juice and let it stand 5 minutes."
+    },
+    {
+      "q": "Is cornbread sweet?",
+      "a": "Northern-style cornbread like this one is lightly sweet. Leave out the sugar and honey for a Southern-style savory cornbread."
+    },
+    {
+      "q": "Can I bake cornbread in a muffin tin?",
+      "a": "Yes. Fill 12 lined cups and bake 15 to 18 minutes."
+    }
+  ]
+}

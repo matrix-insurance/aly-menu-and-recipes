@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 57 recipes
+Total: 60 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -25,6 +25,8 @@ Total: 57 recipes
 - basil-pesto-pasta
 - blueberry-muffins
 - bread-stuffing-with-ground-beef
+- buttermilk-cornbread
+- classic-beef-chili
 - classic-hummus
 - classic-pecan-pie
 - copycat-brown-sugar-shaken-espresso
@@ -39,6 +41,7 @@ Total: 57 recipes
 - creamy-tomato-basil-soup
 - crispy-air-fryer-shrimp
 - easy-apple-crisp
+- easy-chicken-pot-pie
 - frozen-strawberry-lemonade
 - fudgy-brownies
 - garlic-butter-shrimp-spaghetti

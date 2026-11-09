@@ -1,0 +1,258 @@
+{
+  "slug": "easy-chicken-pot-pie",
+  "title": "Easy Chicken Pot Pie",
+  "seoTitle": "Easy Chicken Pot Pie (Great for Leftover Turkey Too)",
+  "description": "A golden, flaky chicken pot pie with a creamy filling of chicken, carrots, peas and celery. Uses store-bought crust and works perfectly with leftover Thanksgiving turkey.",
+  "category": "chicken",
+  "extraCategories": [
+    "holiday"
+  ],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": [
+    "chicken pot pie",
+    "easy pot pie",
+    "leftover turkey pot pie",
+    "comfort food",
+    "chicken pie recipe"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "easy-chicken-pot-pie/hero.webp",
+    "alt": "Golden baked pot pie with a herb leaf design on a wooden board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 25313528",
+    "creditUrl": "https://www.pexels.com/photo/25313528/"
+  },
+  "prepTime": 20,
+  "cookTime": 45,
+  "restTime": 15,
+  "servings": 6,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Chicken pot pie is pure comfort food: a creamy, savory filling of tender chicken and vegetables under a flaky, golden crust.",
+    "This version keeps it easy with a store-bought pie crust and cooked chicken. A rotisserie chicken is perfect, and so is leftover roast turkey after Thanksgiving.",
+    "The filling comes together in one skillet in about 15 minutes."
+  ],
+  "whyYoullLove": [
+    "Uses rotisserie chicken or leftover turkey",
+    "Store-bought crust",
+    "Creamy filling, flaky top",
+    "Freezes well"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken",
+      "text": "Use about 3 cups of cooked chicken or turkey, shredded or cubed. A rotisserie chicken gives about 3 to 4 cups."
+    },
+    {
+      "title": "Crust",
+      "text": "Refrigerated pie crust works well. Choose one made with vegetable shortening or butter and check the ingredient list."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Filling",
+      "items": [
+        {
+          "amount": 5,
+          "unit": "tbsp",
+          "item": "butter"
+        },
+        {
+          "amount": 1,
+          "item": "onion",
+          "note": "diced"
+        },
+        {
+          "amount": 2,
+          "item": "carrots",
+          "note": "diced"
+        },
+        {
+          "amount": 2,
+          "item": "celery stalks",
+          "note": "diced"
+        },
+        {
+          "amount": 2,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 1.75,
+          "unit": "cups",
+          "item": "chicken broth"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "whole milk"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "dried thyme"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 3,
+          "unit": "cups",
+          "item": "cooked chicken or turkey",
+          "note": "shredded"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "frozen peas"
+        }
+      ]
+    },
+    {
+      "title": "Crust",
+      "items": [
+        {
+          "amount": 2,
+          "item": "refrigerated pie crusts"
+        },
+        {
+          "amount": 1,
+          "item": "large egg",
+          "note": "beaten"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Preheat the oven to 400°F (200°C). Fit one crust into a 9 inch deep dish pie plate."
+    },
+    {
+      "title": "Cook the vegetables",
+      "text": "Melt the butter in a large skillet over medium heat. Cook the onion, carrots and celery for 6 to 7 minutes until tender. Add the garlic for 30 seconds."
+    },
+    {
+      "title": "Make the sauce",
+      "text": "Sprinkle in the flour and stir 1 minute. Slowly whisk in the broth and milk. Add the thyme, salt and pepper and simmer 3 to 4 minutes until thick."
+    },
+    {
+      "title": "Add chicken and peas",
+      "text": "Stir in the chicken and peas. Taste and adjust the salt. Let cool for 10 minutes."
+    },
+    {
+      "title": "Assemble",
+      "text": "Pour the filling into the crust. Top with the second crust, trim and crimp the edges, cut 4 small vents and brush with egg."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake on a sheet pan for 35 to 40 minutes until deep golden. Cover the edges with foil if they brown too fast. Rest 15 minutes before cutting."
+    }
+  ],
+  "tips": [
+    "Let the filling cool a little so the bottom crust does not get soggy.",
+    "Bake on a sheet pan to catch drips.",
+    "Use cutouts from the crust edges to decorate the top.",
+    "For a topper-only pie, skip the bottom crust and use a 2 quart baking dish."
+  ],
+  "substitutions": [
+    {
+      "swap": "Chicken",
+      "with": "Leftover turkey."
+    },
+    {
+      "swap": "Pie crust",
+      "with": "Puff pastry or biscuit dough on top."
+    },
+    {
+      "swap": "Milk",
+      "with": "Half and half for a richer filling."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Runny filling",
+      "fix": "Simmer the sauce until it coats a spoon and rest the pie before cutting."
+    },
+    {
+      "mistake": "Soggy bottom",
+      "fix": "Cool the filling first and bake on the lower rack."
+    },
+    {
+      "mistake": "Burnt edges",
+      "fix": "Use a pie shield or foil ring after 20 minutes."
+    }
+  ],
+  "serveWith": [
+    "Copycat Olive Garden salad",
+    "Honey glazed carrots",
+    "Air fryer Brussels sprouts",
+    "Homemade cranberry sauce"
+  ],
+  "storage": {
+    "fridge": "Cover and keep for up to 4 days.",
+    "freezer": "Freeze unbaked or baked for up to 3 months.",
+    "reheat": "Warm slices at 350°F (175°C) for 15 to 20 minutes. Bake a frozen unbaked pie at 400°F (200°C) for 60 to 70 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Deep dish pie plate",
+      "amazon": "9 inch deep dish pie plate",
+      "why": "Holds all the filling."
+    },
+    {
+      "name": "Pie crust shield",
+      "amazon": "adjustable pie crust shield",
+      "why": "Stops the edges from burning."
+    },
+    {
+      "name": "Large skillet",
+      "amazon": "12 inch stainless steel skillet",
+      "why": "Makes the filling in one pan."
+    }
+  ],
+  "nutrition": {
+    "calories": 560,
+    "protein": 27,
+    "carbs": 42,
+    "fat": 32,
+    "saturatedFat": 14,
+    "fiber": 4,
+    "sugar": 6,
+    "sodium": 890
+  },
+  "faqs": [
+    {
+      "q": "Can I use leftover turkey in pot pie?",
+      "a": "Yes. Use 3 cups of shredded roast turkey in place of the chicken. It is one of the best ways to use Thanksgiving leftovers."
+    },
+    {
+      "q": "How do I keep the bottom crust from getting soggy?",
+      "a": "Let the filling cool for 10 minutes before pouring it in and bake on the lower oven rack."
+    },
+    {
+      "q": "Can I make pot pie ahead?",
+      "a": "Yes. Assemble and refrigerate up to 1 day, or freeze unbaked for up to 3 months."
+    },
+    {
+      "q": "Can I use frozen mixed vegetables?",
+      "a": "Yes. Use 2 cups of frozen mixed vegetables in place of the carrots, celery and peas."
+    }
+  ]
+}

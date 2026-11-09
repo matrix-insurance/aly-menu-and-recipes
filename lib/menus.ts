@@ -289,6 +289,7 @@ export const menus: ChainMenu[] = [
     ],
     makeAtHome: [
       { recipe: "copycat-wendys-taco-salad", for: "Taco Salad with chili" },
+      { recipe: "classic-beef-chili", for: "A big pot of chili like Wendy's" },
       { recipe: "chicken-caesar-salad", for: "A bigger Caesar salad at home" },
       { recipe: "slow-cooker-vegetable-beef-soup", for: "A hearty bowl like Wendy's chili" },
     ],

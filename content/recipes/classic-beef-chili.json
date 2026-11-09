@@ -1,0 +1,269 @@
+{
+  "slug": "classic-beef-chili",
+  "title": "Classic Beef and Bean Chili",
+  "seoTitle": "Classic Beef and Bean Chili (One Pot, 1 Hour)",
+  "description": "A thick, hearty beef chili with kidney beans, corn, tomatoes and a warm blend of chili powder and cumin. A one-pot dinner for game days and cold nights.",
+  "category": "soups-stews",
+  "extraCategories": [
+    "beef"
+  ],
+  "cuisine": "Tex-Mex",
+  "course": "Main Course",
+  "keywords": [
+    "beef chili",
+    "chili recipe",
+    "chili con carne",
+    "bean chili",
+    "game day food"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "classic-beef-chili/hero.webp",
+    "alt": "Bowl of beef and bean chili with corn and cheese next to bread",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 7111387",
+    "creditUrl": "https://www.pexels.com/photo/7111387/"
+  },
+  "prepTime": 15,
+  "cookTime": 60,
+  "servings": 8,
+  "servingLabel": "bowls",
+  "difficulty": "Easy",
+  "intro": [
+    "A good pot of chili is thick, savory and a little smoky. This one has ground beef, kidney beans, corn and carrots in a rich tomato base, seasoned with chili powder, cumin and smoked paprika.",
+    "It simmers for about an hour so the flavors come together, but most of that time is hands-off.",
+    "Make a big pot. It tastes even better the next day and freezes well."
+  ],
+  "whyYoullLove": [
+    "One pot",
+    "Better the next day",
+    "Freezer friendly",
+    "Feeds a crowd"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chili powder",
+      "text": "American chili powder is a mild spice blend, not pure ground chiles. Add cayenne if you want more heat."
+    },
+    {
+      "title": "Beans",
+      "text": "Kidney beans are classic. Pinto or black beans work too. Rinse canned beans to remove extra salt."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Chili",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 2,
+          "unit": "lb",
+          "item": "ground beef",
+          "note": "85 to 90% lean"
+        },
+        {
+          "amount": 1,
+          "item": "large onion",
+          "note": "diced"
+        },
+        {
+          "amount": 1,
+          "item": "red bell pepper",
+          "note": "diced"
+        },
+        {
+          "amount": 1,
+          "item": "carrot",
+          "note": "diced"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "chili powder"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "crushed tomatoes",
+          "note": "28 oz"
+        },
+        {
+          "amount": 2,
+          "unit": "cans",
+          "item": "kidney beans",
+          "note": "15 oz each, drained and rinsed"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "frozen corn"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "beef broth"
+        }
+      ]
+    },
+    {
+      "title": "Toppings",
+      "items": [
+        {
+          "item": "shredded cheddar, sour cream, sliced green onion and cilantro",
+          "note": "for serving"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Brown the beef",
+      "text": "Heat the oil in a large Dutch oven over medium-high heat. Cook the beef for 8 minutes, breaking it up, until browned. Drain most of the fat."
+    },
+    {
+      "title": "Add the vegetables",
+      "text": "Add the onion, bell pepper and carrot and cook 6 minutes until soft. Add the garlic for 30 seconds."
+    },
+    {
+      "title": "Toast the spices",
+      "text": "Stir in the chili powder, cumin, paprika, oregano, salt and tomato paste and cook 1 to 2 minutes until fragrant."
+    },
+    {
+      "title": "Simmer",
+      "text": "Add the tomatoes, beans, corn and broth. Bring to a boil, then lower the heat, cover partly and simmer 45 minutes, stirring now and then."
+    },
+    {
+      "title": "Adjust",
+      "text": "Taste and add more salt or cayenne. Simmer uncovered a few minutes more if you want it thicker."
+    },
+    {
+      "title": "Serve",
+      "text": "Ladle into bowls and top with cheddar, sour cream, green onion and cilantro."
+    }
+  ],
+  "tips": [
+    "Toasting the spices in the pot deepens the flavor.",
+    "A teaspoon of cocoa powder adds richness.",
+    "Make it a day ahead for the best flavor.",
+    "Serve over rice or baked potatoes to stretch it further."
+  ],
+  "substitutions": [
+    {
+      "swap": "Ground beef",
+      "with": "Ground turkey or chicken."
+    },
+    {
+      "swap": "Kidney beans",
+      "with": "Pinto or black beans."
+    },
+    {
+      "swap": "Beef broth",
+      "with": "Water plus 1 teaspoon of salt."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Watery chili",
+      "fix": "Simmer uncovered until thick."
+    },
+    {
+      "mistake": "Bitter or raw spice taste",
+      "fix": "Toast the spices in the pot before adding liquid."
+    },
+    {
+      "mistake": "Greasy chili",
+      "fix": "Drain the beef fat after browning."
+    }
+  ],
+  "serveWith": [
+    "Buttermilk cornbread",
+    "Easy homemade guacamole",
+    "Classic hummus with chips",
+    "Frozen strawberry lemonade"
+  ],
+  "storage": {
+    "fridge": "Keep for up to 4 days.",
+    "freezer": "Freeze in portions for up to 4 months.",
+    "reheat": "Warm on the stove over medium heat, adding a splash of broth if thick."
+  },
+  "equipment": [
+    {
+      "name": "Dutch oven",
+      "amazon": "enameled dutch oven 6 quart",
+      "why": "Even heat for browning and long simmering."
+    },
+    {
+      "name": "Meat chopper",
+      "amazon": "ground meat chopper tool",
+      "why": "Breaks up beef evenly."
+    },
+    {
+      "name": "Freezer containers",
+      "amazon": "freezer safe soup containers",
+      "why": "Portion chili for later."
+    }
+  ],
+  "nutrition": {
+    "calories": 430,
+    "protein": 32,
+    "carbs": 30,
+    "fat": 20,
+    "saturatedFat": 8,
+    "fiber": 9,
+    "sugar": 8,
+    "sodium": 1020
+  },
+  "faqs": [
+    {
+      "q": "How long should chili simmer?",
+      "a": "At least 45 minutes so the flavors blend. You can simmer it up to 2 hours on low."
+    },
+    {
+      "q": "Can I make chili in a slow cooker?",
+      "a": "Yes. Brown the beef and vegetables, then cook everything on LOW for 6 to 8 hours or HIGH for 4 hours."
+    },
+    {
+      "q": "How do I thicken chili?",
+      "a": "Simmer it uncovered, mash some of the beans, or stir in 2 tablespoons of masa harina or cornmeal."
+    },
+    {
+      "q": "Does chili freeze well?",
+      "a": "Yes. Freeze it in portions for up to 4 months and thaw overnight in the fridge."
+    }
+  ]
+}
