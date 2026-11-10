@@ -1,0 +1,235 @@
+{
+  "slug": "copycat-starbucks-pumpkin-spice-latte",
+  "title": "Copycat Starbucks Pumpkin Spice Latte",
+  "seoTitle": "Copycat Starbucks Pumpkin Spice Latte with Real Pumpkin",
+  "description": "A homemade pumpkin spice latte made with real pumpkin, warm spices, espresso and steamed milk, topped with whipped cream. Make a batch of the pumpkin syrup for the whole week.",
+  "category": "drinks-smoothies",
+  "extraCategories": [
+    "copycat-recipes",
+    "holiday"
+  ],
+  "cuisine": "American",
+  "course": "Drinks",
+  "keywords": [
+    "pumpkin spice latte",
+    "copycat starbucks",
+    "PSL recipe",
+    "homemade pumpkin spice latte",
+    "fall drinks"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "copycat-starbucks-pumpkin-spice-latte/hero.webp",
+    "alt": "Pumpkin spice latte in a glass mug with whipped cream and cinnamon",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5458398",
+    "creditUrl": "https://www.pexels.com/photo/5458398/",
+    "focusY": 0.6
+  },
+  "prepTime": 5,
+  "cookTime": 10,
+  "servings": 1,
+  "servingLabel": "latte (12 oz)",
+  "difficulty": "Easy",
+  "intro": [
+    "The pumpkin spice latte is the drink of fall. It is espresso and steamed milk with a sweet pumpkin and spice sauce, finished with whipped cream and a dusting of pumpkin pie spice.",
+    "This version makes a quick pumpkin syrup with real pumpkin puree, sugar and spices. One batch makes enough for about 8 lattes and keeps in the fridge all week.",
+    "No espresso machine? Strong brewed coffee works too."
+  ],
+  "whyYoullLove": [
+    "Real pumpkin, not just flavoring",
+    "Syrup for a whole week",
+    "Hot or iced",
+    "Much cheaper than the cafe"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Pumpkin puree",
+      "text": "Use plain canned pumpkin, not pumpkin pie filling, which already has sugar and spices."
+    },
+    {
+      "title": "Coffee",
+      "text": "Two shots of espresso is the classic. 1/2 cup of strong brewed coffee is a good substitute."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Pumpkin syrup (about 8 lattes)",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "pumpkin puree"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "pumpkin pie spice"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "salt"
+        }
+      ]
+    },
+    {
+      "title": "One latte",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "shots",
+          "item": "espresso",
+          "note": "or 1/2 cup strong coffee"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "whole milk"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "pumpkin syrup",
+          "note": "or to taste"
+        },
+        {
+          "item": "whipped cream and pumpkin pie spice",
+          "note": "for topping"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the syrup",
+      "text": "Simmer the pumpkin, sugar, water, pumpkin pie spice and salt in a small saucepan over medium heat for 6 to 8 minutes, stirring, until slightly thick. Stir in the vanilla."
+    },
+    {
+      "title": "Strain if you like",
+      "text": "For a smoother drink, pour the syrup through a fine mesh strainer. Cool and refrigerate."
+    },
+    {
+      "title": "Brew the coffee",
+      "text": "Pull 2 shots of espresso or brew 1/2 cup strong coffee into a mug. Stir in the pumpkin syrup."
+    },
+    {
+      "title": "Steam the milk",
+      "text": "Heat the milk until steaming and froth it with a frother or by shaking it in a sealed jar."
+    },
+    {
+      "title": "Assemble",
+      "text": "Pour the milk into the mug, holding back the foam, then spoon the foam on top."
+    },
+    {
+      "title": "Top and serve",
+      "text": "Add whipped cream and a sprinkle of pumpkin pie spice."
+    }
+  ],
+  "tips": [
+    "For an iced latte, pour espresso and syrup over ice and add cold milk.",
+    "Shake the syrup before using, since the pumpkin settles.",
+    "Start with 2 tablespoons of syrup and add more to taste.",
+    "Oat milk froths well if you prefer dairy-free."
+  ],
+  "substitutions": [
+    {
+      "swap": "Espresso",
+      "with": "Strong brewed coffee or decaf."
+    },
+    {
+      "swap": "Whole milk",
+      "with": "Oat, almond or 2 percent milk."
+    },
+    {
+      "swap": "Pumpkin pie spice",
+      "with": "1 tsp cinnamon, 1/4 tsp ginger, 1/8 tsp nutmeg and a pinch of cloves."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Gritty texture",
+      "fix": "Strain the syrup through a fine mesh sieve."
+    },
+    {
+      "mistake": "Weak pumpkin flavor",
+      "fix": "Add another tablespoon of syrup."
+    },
+    {
+      "mistake": "Flat foam",
+      "fix": "Heat the milk to steaming but not boiling before frothing."
+    }
+  ],
+  "serveWith": [
+    "Easy banana bread",
+    "Copycat Starbucks lemon loaf",
+    "Classic pecan pie",
+    "Easy pumpkin pie"
+  ],
+  "storage": {
+    "fridge": "Keep the pumpkin syrup in a sealed jar for up to 1 week.",
+    "freezer": "Freeze the syrup in an ice cube tray for up to 3 months.",
+    "reheat": "Make lattes fresh. Warm cold syrup in the hot coffee before adding milk."
+  },
+  "equipment": [
+    {
+      "name": "Handheld milk frother",
+      "amazon": "handheld milk frother",
+      "why": "Makes cafe-style foam."
+    },
+    {
+      "name": "Espresso maker",
+      "amazon": "stovetop espresso maker moka pot",
+      "why": "Strong coffee without a big machine."
+    },
+    {
+      "name": "Glass syrup bottle",
+      "amazon": "glass syrup bottle with pump",
+      "why": "Stores the pumpkin syrup."
+    }
+  ],
+  "nutrition": {
+    "calories": 250,
+    "protein": 8,
+    "carbs": 34,
+    "fat": 9,
+    "saturatedFat": 6,
+    "fiber": 1,
+    "sugar": 32,
+    "sodium": 140
+  },
+  "faqs": [
+    {
+      "q": "Is there real pumpkin in a pumpkin spice latte?",
+      "a": "This homemade version uses real pumpkin puree in the syrup."
+    },
+    {
+      "q": "Can I make it without an espresso machine?",
+      "a": "Yes. Use 1/2 cup of strong brewed coffee, or espresso from a moka pot."
+    },
+    {
+      "q": "Can I make an iced pumpkin spice latte?",
+      "a": "Yes. Stir the syrup into espresso, pour over ice and add cold milk."
+    },
+    {
+      "q": "How long does pumpkin syrup last?",
+      "a": "About 1 week in the fridge. Shake it before using."
+    }
+  ]
+}

@@ -664,6 +664,7 @@ export const menus: ChainMenu[] = [
     ],
     makeAtHome: [
       { recipe: "copycat-panda-express-orange-chicken", for: "Orange Chicken at home" },
+      { recipe: "copycat-panda-express-fried-rice", for: "Fried Rice" },
       { recipe: "garlic-butter-shrimp-spaghetti", for: "A garlicky shrimp dinner" },
     ],
     hours: [
@@ -918,6 +919,7 @@ export const menus: ChainMenu[] = [
     makeAtHome: [
       { recipe: "copycat-brown-sugar-shaken-espresso", for: "Iced Brown Sugar Oatmilk Shaken Espresso" },
       { recipe: "copycat-starbucks-iced-matcha-latte", for: "Iced Matcha Latte" },
+      { recipe: "copycat-starbucks-pumpkin-spice-latte", for: "Pumpkin Spice Latte" },
       { recipe: "easy-banana-bread", for: "A loaf like the Banana Nut Loaf" },
       { recipe: "homemade-hot-chocolate", for: "Rich hot chocolate" },
     ],

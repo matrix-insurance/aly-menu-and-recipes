@@ -1,0 +1,226 @@
+{
+  "slug": "copycat-panda-express-fried-rice",
+  "title": "Copycat Panda Express Fried Rice",
+  "seoTitle": "Copycat Panda Express Fried Rice (15 Minutes)",
+  "description": "Fluffy fried rice with scrambled egg, peas, carrots, bean sprouts and green onion, just like the Panda Express side. Made with day-old rice in about 15 minutes.",
+  "category": "copycat-recipes",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "American Chinese",
+  "course": "Side Dish",
+  "keywords": [
+    "panda express fried rice",
+    "copycat panda express",
+    "egg fried rice",
+    "easy fried rice",
+    "fried rice recipe"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "copycat-panda-express-fried-rice/hero.webp",
+    "alt": "Bowl of egg fried rice with peas and carrots on a wooden table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 12984978",
+    "creditUrl": "https://www.pexels.com/photo/12984978/"
+  },
+  "prepTime": 5,
+  "cookTime": 10,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Panda Express fried rice is simple and that is why people love it: fluffy rice, soft scrambled egg, peas, carrots, bean sprouts and green onion, seasoned with soy sauce.",
+    "The trick is using cold, day-old rice. Fresh rice is too wet and clumps in the pan, while cold rice fries into separate, slightly toasty grains.",
+    "Serve it with our copycat orange chicken for a full Panda plate at home."
+  ],
+  "whyYoullLove": [
+    "Ready in 15 minutes",
+    "Uses leftover rice",
+    "Tastes like the restaurant side",
+    "Meatless and budget friendly"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Rice",
+      "text": "Cook jasmine or long-grain white rice a day ahead and refrigerate it uncovered for an hour, then covered. If you only have fresh rice, spread it on a sheet pan and chill it for 30 minutes."
+    },
+    {
+      "title": "Soy sauce",
+      "text": "Regular soy sauce gives the classic flavor. Use low-sodium if you are watching salt."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Fried rice",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "vegetable oil",
+          "note": "divided"
+        },
+        {
+          "amount": 3,
+          "item": "large eggs",
+          "note": "beaten"
+        },
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "cold cooked white rice"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "frozen peas and carrots",
+          "note": "thawed"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "fresh bean sprouts"
+        },
+        {
+          "amount": 3,
+          "item": "green onions",
+          "note": "sliced"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "soy sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "toasted sesame oil"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "white pepper"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt",
+          "note": "or to taste"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Scramble the eggs",
+      "text": "Heat 1 tablespoon of oil in a large wok or skillet over medium-high heat. Add the eggs and scramble for 1 minute until just set. Move them to a plate."
+    },
+    {
+      "title": "Fry the rice",
+      "text": "Add the remaining oil and heat until shimmering. Add the rice, breaking up clumps, and stir-fry 3 to 4 minutes until hot and lightly toasted."
+    },
+    {
+      "title": "Add the vegetables",
+      "text": "Add the peas and carrots and bean sprouts and stir-fry 2 minutes."
+    },
+    {
+      "title": "Season",
+      "text": "Drizzle the soy sauce around the edge of the pan and toss. Add the sesame oil, white pepper and salt."
+    },
+    {
+      "title": "Finish",
+      "text": "Stir in the eggs and green onions and cook 1 minute more. Serve hot."
+    }
+  ],
+  "tips": [
+    "Cold rice is the key to fluffy, separate grains.",
+    "Use the largest pan you have so the rice fries instead of steams.",
+    "Pour the soy sauce around the hot edge so it sizzles and adds flavor.",
+    "Add diced cooked chicken or shrimp to make it a meal."
+  ],
+  "substitutions": [
+    {
+      "swap": "White rice",
+      "with": "Brown rice or cauliflower rice."
+    },
+    {
+      "swap": "Bean sprouts",
+      "with": "Shredded cabbage or diced celery."
+    },
+    {
+      "swap": "Soy sauce",
+      "with": "Tamari for a gluten-free version."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Mushy rice",
+      "fix": "Use cold, day-old rice."
+    },
+    {
+      "mistake": "Rice sticking",
+      "fix": "Heat the oil until it shimmers before adding the rice."
+    },
+    {
+      "mistake": "Too salty",
+      "fix": "Add the soy sauce a little at a time and taste."
+    }
+  ],
+  "serveWith": [
+    "Copycat Panda Express orange chicken",
+    "Air fryer shrimp",
+    "Garlic butter steak bites",
+    "Air fryer chicken wings"
+  ],
+  "storage": {
+    "fridge": "Keep for up to 4 days in a sealed container.",
+    "freezer": "Freeze for up to 2 months.",
+    "reheat": "Stir-fry in a hot pan with a splash of water for 3 minutes, or microwave covered for 1 to 2 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Carbon steel wok",
+      "amazon": "carbon steel wok 14 inch",
+      "why": "High heat for real stir-fried rice."
+    },
+    {
+      "name": "Wok spatula",
+      "amazon": "stainless steel wok spatula",
+      "why": "Tosses and scrapes rice easily."
+    },
+    {
+      "name": "Rice cooker",
+      "amazon": "rice cooker 6 cup",
+      "why": "Perfect rice for tomorrow's fried rice."
+    }
+  ],
+  "nutrition": {
+    "calories": 330,
+    "protein": 9,
+    "carbs": 45,
+    "fat": 13,
+    "saturatedFat": 2,
+    "fiber": 3,
+    "sugar": 3,
+    "sodium": 820
+  },
+  "faqs": [
+    {
+      "q": "What is in Panda Express fried rice?",
+      "a": "White rice, scrambled egg, peas, carrots, bean sprouts and green onions, seasoned with soy sauce."
+    },
+    {
+      "q": "Why do you use day-old rice for fried rice?",
+      "a": "Cold rice is drier and firmer, so the grains stay separate and fry instead of turning mushy."
+    },
+    {
+      "q": "Can I make fried rice with fresh rice?",
+      "a": "Yes. Spread it on a sheet pan and refrigerate for 30 minutes to dry it out first."
+    },
+    {
+      "q": "How do I make it a full meal?",
+      "a": "Add 1 to 2 cups of diced cooked chicken, shrimp or steak along with the vegetables."
+    }
+  ]
+}
