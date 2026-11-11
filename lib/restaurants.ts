@@ -17,4 +17,8 @@ export const restaurants: Restaurant[] = [
   { slug: "olive-garden", name: "Olive Garden", cuisine: "Italian-American", known: ["Breadsticks", "Fettuccine Alfredo", "Chicken Parmigiana"], live: true },
   { slug: "panda-express", name: "Panda Express", cuisine: "American Chinese", known: ["Orange Chicken", "Chow Mein", "Beijing Beef"], live: true },
   { slug: "wendys", name: "Wendy's", cuisine: "Burgers and Frosty", known: ["Dave's Single", "Spicy Chicken Sandwich", "Frosty"], live: true },
+  { slug: "whataburger", name: "Whataburger", cuisine: "Texas burgers", known: ["Whataburger", "Honey Butter Chicken Biscuit", "Whatachick'n Strips"], live: true },
+  { slug: "popeyes", name: "Popeyes", cuisine: "Louisiana fried chicken", known: ["Chicken Sandwich", "Tenders", "Biscuits"], live: true },
+  { slug: "raising-canes", name: "Raising Cane's", cuisine: "Chicken fingers", known: ["Box Combo", "Caniac Combo", "Cane's Sauce"], live: true },
+  { slug: "kfc", name: "KFC", cuisine: "Fried chicken", known: ["Famous Bowl", "Original Recipe Chicken", "Bucket Meals"], live: true },
 ];

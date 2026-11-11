@@ -122,7 +122,7 @@ export default async function MenuPage({ params }: Props) {
         <h2 id="value">{byProtein ? "Most protein for your money" : "Most food for your money"}</h2>
         <p>{byProtein
           ? "Grams of protein you get for every dollar, using the chain's published nutrition and current prices."
-          : `Calories you get for every dollar on the main items, a simple way to see which orders fill you up for the least money. We could not verify ${m.name}'s protein figures, so this menu ranks by calories instead. Breakfast items are left out of this list.`}</p>
+          : `Calories you get for every dollar on the main items, a simple way to see which orders fill you up for the least money. We could not verify ${m.name.endsWith("s") ? `${m.name}'` : `${m.name}'s`} protein figures, so this menu ranks by calories instead.${m.sections.includes("Breakfast") ? " Breakfast items are left out of this list." : ""}`}</p>
         <ol className="valuebars">
           {value.map((v) => (
             <li key={v.name} className="valuebar">
