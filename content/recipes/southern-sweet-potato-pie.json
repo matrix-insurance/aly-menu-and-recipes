@@ -1,0 +1,244 @@
+{
+  "slug": "southern-sweet-potato-pie",
+  "title": "Southern Sweet Potato Pie",
+  "seoTitle": "Southern Sweet Potato Pie (Silky, Spiced and Easy)",
+  "description": "A silky Southern sweet potato pie with roasted sweet potatoes, butter, brown sugar and warm spices in a flaky crust. A classic Thanksgiving dessert that is easy to make ahead.",
+  "category": "desserts",
+  "extraCategories": [
+    "holiday",
+    "baking-bread"
+  ],
+  "cuisine": "Southern",
+  "course": "Dessert",
+  "keywords": [
+    "sweet potato pie",
+    "southern sweet potato pie",
+    "thanksgiving pie",
+    "sweet potato dessert",
+    "holiday pie"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "southern-sweet-potato-pie/hero.webp",
+    "alt": "Orange pie decorated with pastry leaves on a white plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5706388",
+    "creditUrl": "https://www.pexels.com/photo/5706388/"
+  },
+  "prepTime": 20,
+  "cookTime": 110,
+  "restTime": 120,
+  "servings": 8,
+  "servingLabel": "slices",
+  "difficulty": "Easy",
+  "intro": [
+    "Sweet potato pie is a Southern Thanksgiving tradition. It is a close cousin of pumpkin pie, but richer and a little sweeter, with a smooth, custardy filling and the natural caramel flavor of roasted sweet potatoes.",
+    "Roasting the sweet potatoes instead of boiling them concentrates their flavor and keeps the filling from getting watery.",
+    "Bake it a day ahead. It slices best after a night in the fridge."
+  ],
+  "whyYoullLove": [
+    "Silky, smooth filling",
+    "Roasted sweet potato flavor",
+    "Make it a day ahead",
+    "Works with store-bought crust"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Sweet potatoes",
+      "text": "Choose orange-fleshed sweet potatoes, often labeled yams in US stores. You need about 2 cups of mashed sweet potato."
+    },
+    {
+      "title": "Evaporated milk",
+      "text": "Evaporated milk gives a rich, creamy filling. Half and half also works."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Pie",
+      "items": [
+        {
+          "amount": 1.75,
+          "unit": "lb",
+          "item": "sweet potatoes",
+          "note": "about 2 medium"
+        },
+        {
+          "amount": 1,
+          "item": "9 inch unbaked pie crust",
+          "note": "homemade or store-bought"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "unsalted butter",
+          "note": "softened"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "packed brown sugar"
+        },
+        {
+          "amount": 2,
+          "item": "large eggs"
+        },
+        {
+          "amount": 0.67,
+          "unit": "cup",
+          "item": "evaporated milk"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground nutmeg"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "ground ginger"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        {
+          "item": "whipped cream",
+          "note": "optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Roast the sweet potatoes",
+      "text": "Heat the oven to 400°F (200°C). Prick the sweet potatoes with a fork and roast on a lined pan for 50 to 60 minutes until very soft. Cool until easy to handle."
+    },
+    {
+      "title": "Prepare the crust",
+      "text": "Lower the oven to 350°F (175°C). Fit the crust into a 9 inch pie plate, crimp the edges and chill."
+    },
+    {
+      "title": "Make the filling",
+      "text": "Scoop out the sweet potato flesh, about 2 cups. Beat with the butter until smooth, then beat in the brown sugar, eggs, evaporated milk, vanilla, spices and salt. For the silkiest pie, blend in a food processor or press through a sieve."
+    },
+    {
+      "title": "Fill",
+      "text": "Pour the filling into the crust and smooth the top."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake on a sheet pan for 50 to 55 minutes, until the edges are set and the center jiggles slightly. Cover the crust edges with foil if they brown too fast."
+    },
+    {
+      "title": "Cool",
+      "text": "Cool on a rack for at least 2 hours, then refrigerate until serving. Top with whipped cream."
+    }
+  ],
+  "tips": [
+    "Roasting gives deeper flavor than boiling.",
+    "Blend the filling for a perfectly smooth texture.",
+    "Use pastry cutouts on top for a festive look.",
+    "The pie sets as it cools, so do not overbake."
+  ],
+  "substitutions": [
+    {
+      "swap": "Evaporated milk",
+      "with": "Half and half or whole milk."
+    },
+    {
+      "swap": "Brown sugar",
+      "with": "Half brown and half white sugar for a lighter flavor."
+    },
+    {
+      "swap": "Pie crust",
+      "with": "A graham cracker crust."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Stringy filling",
+      "fix": "Blend the filling or press it through a sieve."
+    },
+    {
+      "mistake": "Cracked top",
+      "fix": "Take the pie out while the center still jiggles slightly."
+    },
+    {
+      "mistake": "Watery filling",
+      "fix": "Roast the sweet potatoes instead of boiling them."
+    }
+  ],
+  "serveWith": [
+    "Whipped cream",
+    "Copycat Starbucks pumpkin spice latte",
+    "Easy roast turkey",
+    "Homemade hot chocolate"
+  ],
+  "storage": {
+    "fridge": "Cover and refrigerate for up to 4 days.",
+    "freezer": "Wrap well and freeze for up to 2 months. Thaw overnight in the fridge.",
+    "reheat": "Serve cold or at room temperature."
+  },
+  "equipment": [
+    {
+      "name": "Glass pie plate",
+      "amazon": "9 inch glass pie plate",
+      "why": "Shows when the bottom crust is golden."
+    },
+    {
+      "name": "Food processor",
+      "amazon": "food processor 8 cup",
+      "why": "Makes the filling silky smooth."
+    },
+    {
+      "name": "Pie crust shield",
+      "amazon": "adjustable pie crust shield",
+      "why": "Stops the edges from burning."
+    }
+  ],
+  "nutrition": {
+    "calories": 390,
+    "protein": 5,
+    "carbs": 49,
+    "fat": 20,
+    "saturatedFat": 10,
+    "fiber": 3,
+    "sugar": 30,
+    "sodium": 330
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between sweet potato pie and pumpkin pie?",
+      "a": "They are made the same way, but sweet potato pie is usually richer, a little sweeter and smoother, with a caramel flavor from the sweet potatoes."
+    },
+    {
+      "q": "Should I boil or roast sweet potatoes for pie?",
+      "a": "Roasting gives a deeper flavor and a less watery filling. Boiling works if you drain them very well."
+    },
+    {
+      "q": "Can I make sweet potato pie ahead?",
+      "a": "Yes. Bake it up to 2 days ahead and keep it covered in the fridge."
+    },
+    {
+      "q": "Can I use canned sweet potatoes?",
+      "a": "Yes. Use 2 cups of drained, mashed canned sweet potatoes in place of roasted ones."
+    }
+  ]
+}

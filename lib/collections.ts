@@ -19,23 +19,23 @@ export const collections: Collection[] = [
     title: "Easy Thanksgiving Recipes",
     seoTitle: "Easy Thanksgiving Recipes 2026: Full Menu and Make-Ahead Plan",
     description:
-      "15 easy Thanksgiving recipes for a complete menu: roast turkey with gravy, stuffing, classic sides, dinner rolls, soup, pumpkin, apple and pecan pie, plus a day-by-day make-ahead plan.",
+      "18 easy Thanksgiving recipes for a complete menu: roast turkey with gravy, stuffing, classic sides, cornbread and rolls, soup, pumpkin, sweet potato, apple and pecan pie, plus a day-by-day make-ahead plan.",
     intro: [
       "Thanksgiving dinner is easier when you plan the menu and cook a few dishes ahead. Here is a full, classic menu that serves 8 to 12 people, with every recipe written step by step.",
       "Thanksgiving is on Thursday, November 26, 2026. Use the make-ahead plan below so that on the day you only roast the turkey, make gravy and reheat the sides.",
     ],
     groups: [
       { title: "The main", recipes: ["easy-roast-turkey"] },
-      { title: "Sides", recipes: ["bread-stuffing-with-ground-beef", "creamy-mashed-potatoes", "maple-mashed-sweet-potatoes", "honey-cinnamon-roasted-sweet-potatoes", "classic-green-bean-casserole", "air-fryer-brussels-sprouts", "homemade-cranberry-sauce", "soft-dinner-rolls"] },
+      { title: "Sides", recipes: ["bread-stuffing-with-ground-beef", "creamy-mashed-potatoes", "maple-mashed-sweet-potatoes", "honey-cinnamon-roasted-sweet-potatoes", "cheesy-potato-spinach-casserole", "classic-green-bean-casserole", "air-fryer-brussels-sprouts", "homemade-cranberry-sauce", "soft-dinner-rolls", "buttermilk-cornbread"] },
       { title: "To start", recipes: ["butternut-squash-soup", "spinach-artichoke-dip"] },
-      { title: "Desserts and drinks", recipes: ["easy-pumpkin-pie", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
+      { title: "Desserts and drinks", recipes: ["easy-pumpkin-pie", "southern-sweet-potato-pie", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
     ],
     plan: [
       { when: "1 week before", tasks: ["Order a halal turkey if you need one, and buy a 12 to 14 lb bird for 10 to 12 people.", "Make the cranberry sauce and refrigerate it (keeps up to 10 days).", "Bake the dinner rolls and freeze them."] },
       { when: "Sunday before", tasks: ["Move a frozen 12 to 14 lb turkey to the fridge to thaw (allow about 24 hours per 4 to 5 lb)."] },
       { when: "Tuesday", tasks: ["Make the mashed potatoes, the mashed sweet potatoes and the butternut squash soup and refrigerate.", "Mix the spinach artichoke dip and refrigerate it unbaked."] },
-      { when: "Wednesday", tasks: ["Bake the pumpkin, apple and pecan pies.", "Move the frozen dinner rolls to the counter to thaw.", "Assemble the green bean casserole without the onion topping and the stuffing, and refrigerate both.", "Make the herb butter for the turkey."] },
-      { when: "Thanksgiving Day", tasks: ["Roast the turkey (about 3 to 3 3/4 hours for 12 to 14 lb at 325°F).", "While the turkey rests 30 minutes, bake the stuffing and the green bean casserole, roast the sweet potatoes, air fry the Brussels sprouts, reheat the potatoes and soup, and warm the rolls.", "Make the gravy from the pan drippings and serve."] },
+      { when: "Wednesday", tasks: ["Bake the pumpkin, sweet potato, apple and pecan pies.", "Move the frozen dinner rolls to the counter to thaw.", "Assemble the green bean casserole without the onion topping, the stuffing and the potato casserole, and refrigerate them.", "Make the herb butter for the turkey."] },
+      { when: "Thanksgiving Day", tasks: ["Roast the turkey (about 3 to 3 3/4 hours for 12 to 14 lb at 325°F).", "While the turkey rests 30 minutes, bake the stuffing, the potato casserole and the green bean casserole, roast the sweet potatoes, air fry the Brussels sprouts, reheat the potatoes and soup, and warm the rolls.", "Make the gravy from the pan drippings and serve."] },
     ],
     featureFrom: "2026-10-15",
     featureUntil: "2026-11-27",

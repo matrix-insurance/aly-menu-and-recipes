@@ -1,0 +1,248 @@
+{
+  "slug": "cheesy-potato-spinach-casserole",
+  "title": "Cheesy Potato and Spinach Casserole",
+  "seoTitle": "Cheesy Potato and Spinach Casserole (Easy Holiday Side)",
+  "description": "Tender potatoes and spinach baked in a creamy garlic sauce with cheddar and parmesan until golden and bubbly. An easy make-ahead side for Thanksgiving and Christmas.",
+  "category": "holiday",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": [
+    "potato casserole",
+    "cheesy potato casserole",
+    "potato spinach bake",
+    "thanksgiving side dish",
+    "holiday potatoes"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "cheesy-potato-spinach-casserole/hero.webp",
+    "alt": "Baked potato and spinach casserole with melted cheese in a white dish",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 32862467",
+    "creditUrl": "https://www.pexels.com/photo/32862467/",
+    "focusY": 0.45
+  },
+  "prepTime": 20,
+  "cookTime": 45,
+  "servings": 8,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "This cheesy potato casserole is a cozy holiday side that feeds a crowd. Chunks of tender potato and spinach are coated in a creamy garlic sauce, then baked with cheddar and parmesan until golden on top.",
+    "Parboiling the potatoes first means they cook evenly and the casserole is ready in about 45 minutes in the oven.",
+    "Assemble it the day before and bake it while the turkey rests."
+  ],
+  "whyYoullLove": [
+    "Creamy and cheesy",
+    "Make it a day ahead",
+    "Sneaks in some greens",
+    "Kid-friendly side"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Potatoes",
+      "text": "Yukon gold potatoes hold their shape and have a buttery flavor. Russets work but are softer."
+    },
+    {
+      "title": "Spinach",
+      "text": "Use frozen chopped spinach, thawed and squeezed very dry, or 6 cups of fresh spinach wilted in a pan."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Casserole",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "lb",
+          "item": "Yukon gold potatoes",
+          "note": "peeled and cut in 1 inch chunks"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "salt",
+          "note": "for the water"
+        },
+        {
+          "amount": 10,
+          "unit": "oz",
+          "item": "frozen chopped spinach",
+          "note": "thawed and squeezed dry"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "butter"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "whole milk"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "sour cream"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "ground nutmeg"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "shredded sharp cheddar",
+          "note": "divided"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "grated parmesan",
+          "note": "divided"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Parboil the potatoes",
+      "text": "Heat the oven to 375°F (190°C) and butter a 9 x 13 inch dish. Boil the potatoes in salted water for 7 to 8 minutes, just until a fork goes in with some resistance. Drain well."
+    },
+    {
+      "title": "Make the sauce",
+      "text": "Melt the butter in a saucepan over medium heat. Add the garlic for 30 seconds, then whisk in the flour for 1 minute. Slowly whisk in the milk and simmer 3 to 4 minutes until thick."
+    },
+    {
+      "title": "Season",
+      "text": "Off the heat, stir in the sour cream, salt, pepper, nutmeg, 1 cup of cheddar and half the parmesan until melted."
+    },
+    {
+      "title": "Combine",
+      "text": "Gently fold the potatoes and spinach into the sauce and spread in the dish."
+    },
+    {
+      "title": "Top and bake",
+      "text": "Sprinkle with the remaining cheddar and parmesan. Bake 30 to 35 minutes until bubbly and golden on top."
+    },
+    {
+      "title": "Rest",
+      "text": "Rest 10 minutes before serving so the sauce thickens."
+    }
+  ],
+  "tips": [
+    "Squeeze the spinach completely dry so the casserole is not watery.",
+    "Do not overboil the potatoes; they finish in the oven.",
+    "Broil for 2 minutes at the end for a crispier top.",
+    "Add 1/2 cup sliced green onions for extra flavor."
+  ],
+  "substitutions": [
+    {
+      "swap": "Spinach",
+      "with": "Chopped broccoli or kale."
+    },
+    {
+      "swap": "Sour cream",
+      "with": "Plain Greek yogurt."
+    },
+    {
+      "swap": "Cheddar",
+      "with": "Gruyere-style or Monterey Jack cheese."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Watery casserole",
+      "fix": "Squeeze the spinach dry and drain the potatoes well."
+    },
+    {
+      "mistake": "Mushy potatoes",
+      "fix": "Parboil only until just tender."
+    },
+    {
+      "mistake": "Lumpy sauce",
+      "fix": "Add the milk slowly while whisking."
+    }
+  ],
+  "serveWith": [
+    "Easy roast turkey",
+    "Garlic herb roast beef",
+    "Homemade cranberry sauce",
+    "Honey roasted carrots"
+  ],
+  "storage": {
+    "fridge": "Assemble up to 1 day ahead, or keep baked leftovers for 4 days.",
+    "freezer": "Freeze baked casserole for up to 2 months.",
+    "reheat": "Cover and warm at 350°F (175°C) for 20 to 25 minutes. Add 10 minutes if baking straight from the fridge."
+  },
+  "equipment": [
+    {
+      "name": "9 x 13 inch baking dish",
+      "amazon": "9x13 ceramic baking dish",
+      "why": "The right size for 8 servings."
+    },
+    {
+      "name": "Potato ricer",
+      "amazon": "potato ricer",
+      "why": "Also squeezes spinach dry in seconds."
+    },
+    {
+      "name": "Box grater",
+      "amazon": "stainless steel box grater",
+      "why": "Freshly grated cheese melts best."
+    }
+  ],
+  "nutrition": {
+    "calories": 330,
+    "protein": 13,
+    "carbs": 33,
+    "fat": 17,
+    "saturatedFat": 10,
+    "fiber": 4,
+    "sugar": 5,
+    "sodium": 640
+  },
+  "faqs": [
+    {
+      "q": "Can I make potato casserole ahead?",
+      "a": "Yes. Assemble it up to 1 day ahead, cover and refrigerate. Add about 10 minutes to the baking time."
+    },
+    {
+      "q": "Do I need to boil the potatoes first?",
+      "a": "Yes, briefly. Parboiling for 7 to 8 minutes makes sure the potatoes cook evenly in the oven."
+    },
+    {
+      "q": "Can I use fresh spinach?",
+      "a": "Yes. Wilt 6 cups of fresh spinach in a pan, cool and squeeze out the water before adding."
+    },
+    {
+      "q": "What potatoes are best for casserole?",
+      "a": "Yukon gold potatoes hold their shape and taste buttery. Russets work but get softer."
+    }
+  ]
+}
