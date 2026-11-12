@@ -24,6 +24,8 @@ export const site = {
   ga4Id: "G-8XX48NKMW9",
   // Pinterest "Claim website" code (the content value of p:domain_verify). Leave empty until claimed.
   pinterestUrl: "https://pin.it/36sC6Qvj0",
+  tiktokUrl: "https://www.tiktok.com/@alymenuandrecipes",
+  youtubeUrl: "https://www.youtube.com/channel/UC6I8tuAu3EA8m3o0mT_h12A",
   pinterestVerify: "",
   yandexVerify: "310b60ca3d5ef4df",
   monetagVerify: "ab7199b319dc05bc067935a297f8ed0d",
@@ -47,4 +49,11 @@ export const nav = [
   { label: "Tools", href: "/tools/" },
   { label: "About", href: "/about/" },
   { label: "Contact", href: "/contact/" },
+];
+
+/** Aly's social profiles, used in the footer, About page, author box and schema sameAs. */
+export const socials = [
+  { label: "Pinterest", url: site.pinterestUrl, note: "recipe pins and holiday menus" },
+  { label: "TikTok", url: site.tiktokUrl, note: "quick recipe videos" },
+  { label: "YouTube", url: site.youtubeUrl, note: "step by step cooking videos" },
 ];

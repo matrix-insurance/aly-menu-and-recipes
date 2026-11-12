@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { LogoMark } from "./Logo";
 import { categories } from "@/lib/categories";
-import { site, legalLinks } from "@/lib/site";
+import { site, legalLinks, socials } from "@/lib/site";
 import { CookieSettingsLink } from "./CookieConsent";
 
 export function Footer() {
@@ -11,7 +11,14 @@ export function Footer() {
         <div>
           <div className="footer__brand"><LogoMark size={44} onDark /> <strong>{site.name}</strong></div>
           <p>{site.tagline}</p>
-          <p><a href={site.pinterestUrl} target="_blank" rel="noopener">Follow Aly on Pinterest</a></p>
+          <p className="footer__follow">Follow Aly on{" "}
+            {socials.map((s, i) => (
+              <span key={s.label}>
+                <a href={s.url} target="_blank" rel="noopener me">{s.label}</a>
+                {i < socials.length - 2 ? ", " : i === socials.length - 2 ? " and " : ""}
+              </span>
+            ))}
+          </p>
         </div>
         <div>
           <h2 className="footer__h">Popular Categories</h2>

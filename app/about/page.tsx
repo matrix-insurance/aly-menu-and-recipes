@@ -3,7 +3,7 @@ import Link from "next/link";
 import { LegalPage } from "@/components/LegalPage";
 import { AuthorAvatar } from "@/components/AuthorBox";
 import { JsonLd } from "@/components/JsonLd";
-import { site } from "@/lib/site";
+import { site, socials } from "@/lib/site";
 import { author } from "@/lib/author";
 
 export const metadata: Metadata = {
@@ -29,6 +29,7 @@ export default function About() {
             homeLocation: { "@type": "Place", name: author.homeLocation },
             url: `${site.url}/about/`,
             worksFor: { "@type": "Organization", name: site.name, url: site.url },
+            sameAs: socials.map((s) => s.url),
           },
         }}
       />
@@ -48,6 +49,13 @@ export default function About() {
         <li><strong>Copycat recipes:</strong> homemade versions of restaurant favorites using grocery store ingredients.</li>
         <li><strong>Restaurant menus and deals:</strong> menus with prices from popular chains, kept up to date, so you can compare eating out with cooking at home.</li>
         <li><strong>Kitchen tools:</strong> free <Link href="/tools/">calculators</Link> for scaling recipes, converting cups to grams and more.</li>
+      </ul>
+
+      <h2>Follow Aly</h2>
+      <ul>
+        {socials.map((s) => (
+          <li key={s.label}><a href={s.url} target="_blank" rel="noopener me"><strong>{s.label}</strong></a>: {s.note}</li>
+        ))}
       </ul>
 
       <h2>How every recipe is written</h2>

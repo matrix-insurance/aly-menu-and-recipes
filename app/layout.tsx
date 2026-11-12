@@ -5,7 +5,7 @@ import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
-import { site } from "@/lib/site";
+import { site, socials } from "@/lib/site";
 import { CookieConsent } from "@/components/CookieConsent";
 import { PinterestFollow } from "@/components/PinterestFollow";
 import { MonetagLoader } from "@/components/MonetagLoader";
@@ -58,7 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             "@type": "WebSite",
             name: site.name,
             url: site.url,
-            publisher: { "@type": "Organization", name: site.name, url: site.url, logo: `${site.url}/logo.svg` },
+            publisher: { "@type": "Organization", name: site.name, url: site.url, logo: `${site.url}/logo.svg`, sameAs: socials.map((s) => s.url) },
           }}
         />
       </body>
