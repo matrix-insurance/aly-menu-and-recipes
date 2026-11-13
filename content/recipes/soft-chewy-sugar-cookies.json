@@ -1,0 +1,238 @@
+{
+  "slug": "soft-chewy-sugar-cookies",
+  "title": "Soft and Chewy Sugar Cookies",
+  "seoTitle": "Soft and Chewy Sugar Cookies (No Chill, No Rolling)",
+  "description": "Thick, soft and chewy drop sugar cookies with crackly tops and buttery vanilla flavor. No chilling and no rolling pin needed, ready in about 30 minutes.",
+  "category": "baking-bread",
+  "extraCategories": [
+    "desserts"
+  ],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": [
+    "sugar cookies",
+    "soft sugar cookies",
+    "chewy sugar cookies",
+    "no chill sugar cookies",
+    "easy cookies"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "soft-chewy-sugar-cookies/hero.webp",
+    "alt": "Pile of crackly soft sugar cookies",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 31116125",
+    "creditUrl": "https://www.pexels.com/photo/31116125/",
+    "focusY": 0.5
+  },
+  "prepTime": 15,
+  "cookTime": 10,
+  "servings": 20,
+  "servingLabel": "cookies",
+  "difficulty": "Easy",
+  "intro": [
+    "These are the soft, chewy sugar cookies you find at a good bakery: thick and tender in the middle with lightly crisp edges and crackly tops.",
+    "Unlike cutout cookies, there is no chilling and no rolling. Scoop the dough, roll it in sugar and bake.",
+    "A little cornstarch and an extra egg yolk keep them soft for days."
+  ],
+  "whyYoullLove": [
+    "No chilling",
+    "No rolling pin",
+    "Soft for days",
+    "Ready in 30 minutes"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Butter",
+      "text": "Use softened butter that dents when pressed but is not shiny or greasy."
+    },
+    {
+      "title": "Cornstarch",
+      "text": "Cornstarch makes the centers extra soft and tender."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Cookies",
+      "items": [
+        {
+          "amount": 2.25,
+          "unit": "cups",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "cornstarch"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "baking soda"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "baking powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "unsalted butter",
+          "note": "softened"
+        },
+        {
+          "amount": 1.25,
+          "unit": "cups",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 1,
+          "item": "large egg"
+        },
+        {
+          "amount": 1,
+          "item": "large egg yolk"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        }
+      ]
+    },
+    {
+      "title": "For rolling",
+      "items": [
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "granulated sugar",
+          "note": "or colored sugar"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Preheat the oven to 350°F (175°C) and line two sheet pans with parchment."
+    },
+    {
+      "title": "Mix the dry ingredients",
+      "text": "Whisk the flour, cornstarch, baking soda, baking powder and salt."
+    },
+    {
+      "title": "Cream butter and sugar",
+      "text": "Beat the butter and sugar for 2 minutes until light and fluffy. Beat in the egg, yolk and vanilla."
+    },
+    {
+      "title": "Make the dough",
+      "text": "Mix in the dry ingredients on low just until combined."
+    },
+    {
+      "title": "Shape",
+      "text": "Scoop 1 1/2 tablespoon balls, roll in sugar and place 2 inches apart."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake 9 to 10 minutes, until the edges are set and the centers look slightly underdone. Cool 5 minutes on the pan."
+    }
+  ],
+  "tips": [
+    "Pull them while the centers still look soft.",
+    "Press a few sprinkles on top for holidays.",
+    "Use a cookie scoop for even sizes.",
+    "Store with a slice of bread to keep them soft."
+  ],
+  "substitutions": [
+    {
+      "swap": "Vanilla",
+      "with": "Add 1 tsp lemon zest for lemon sugar cookies."
+    },
+    {
+      "swap": "Granulated sugar for rolling",
+      "with": "Colored sanding sugar."
+    },
+    {
+      "swap": "All-purpose flour",
+      "with": "A 1:1 gluten-free baking flour."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Flat cookies",
+      "fix": "Do not use melted butter; it should be soft but not greasy."
+    },
+    {
+      "mistake": "Hard cookies",
+      "fix": "Do not overbake. Centers should look underdone."
+    },
+    {
+      "mistake": "Cakey texture",
+      "fix": "Do not overbeat after adding the flour."
+    }
+  ],
+  "serveWith": [
+    "Homemade hot chocolate",
+    "Copycat Starbucks pumpkin spice latte",
+    "Mixed berry smoothie",
+    "Red velvet crinkle cookies"
+  ],
+  "storage": {
+    "fridge": "Not needed. Keep in an airtight container at room temperature for 5 days.",
+    "freezer": "Freeze dough balls for 3 months or baked cookies for 2 months.",
+    "reheat": "Bake frozen dough balls straight from the freezer, adding 1 to 2 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Cookie scoop",
+      "amazon": "1.5 tablespoon cookie scoop",
+      "why": "Even cookies every time."
+    },
+    {
+      "name": "Stand mixer",
+      "amazon": "stand mixer 5 quart",
+      "why": "Creams butter and sugar easily."
+    },
+    {
+      "name": "Sheet pans",
+      "amazon": "aluminum half sheet pans set",
+      "why": "Even baking."
+    }
+  ],
+  "nutrition": {
+    "calories": 160,
+    "protein": 2,
+    "carbs": 23,
+    "fat": 7,
+    "saturatedFat": 4,
+    "fiber": 0,
+    "sugar": 14,
+    "sodium": 110
+  },
+  "faqs": [
+    {
+      "q": "How do you keep sugar cookies soft?",
+      "a": "Use an extra egg yolk and cornstarch, and take them out while the centers still look slightly underbaked."
+    },
+    {
+      "q": "Do I need to chill this dough?",
+      "a": "No. This dough is made to bake right away."
+    },
+    {
+      "q": "Why are my sugar cookies flat?",
+      "a": "The butter was too warm or melted. It should be soft enough to dent but still hold its shape."
+    },
+    {
+      "q": "Can I freeze sugar cookie dough?",
+      "a": "Yes. Freeze dough balls for up to 3 months and bake from frozen, adding 1 to 2 minutes."
+    }
+  ]
+}

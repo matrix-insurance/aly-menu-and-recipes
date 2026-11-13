@@ -1,0 +1,257 @@
+{
+  "slug": "chicken-fajitas",
+  "title": "Easy Chicken Fajitas",
+  "seoTitle": "Easy Chicken Fajitas (Skillet, 30 Minutes)",
+  "description": "Juicy, smoky chicken fajitas with colorful peppers and onions, made in one skillet in 30 minutes. Serve in warm tortillas with guacamole, salsa and sour cream.",
+  "category": "chicken",
+  "extraCategories": [],
+  "cuisine": "Tex-Mex",
+  "course": "Main Course",
+  "keywords": [
+    "chicken fajitas",
+    "easy fajitas",
+    "skillet chicken fajitas",
+    "fajita seasoning",
+    "quick chicken dinner"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "chicken-fajitas/hero.webp",
+    "alt": "Sliced grilled chicken with peppers and onions on a sizzling skillet",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 33332968",
+    "creditUrl": "https://www.pexels.com/photo/33332968/"
+  },
+  "prepTime": 15,
+  "cookTime": 15,
+  "restTime": 5,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Chicken fajitas are one of the fastest, most fun dinners you can make. Strips of chicken get a smoky homemade seasoning and a squeeze of lime, then sear in a hot skillet with sweet peppers and onions.",
+    "Everyone builds their own at the table with warm tortillas and toppings, so it works for picky eaters too.",
+    "The homemade fajita seasoning takes a minute to mix and has no fillers."
+  ],
+  "whyYoullLove": [
+    "Ready in 30 minutes",
+    "One skillet",
+    "Homemade seasoning",
+    "Build-your-own dinner"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken",
+      "text": "Boneless chicken breasts or thighs both work. Thighs stay juicier if they cook a little longer."
+    },
+    {
+      "title": "Peppers",
+      "text": "Use a mix of red, yellow and green bell peppers for color and sweetness."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Fajita seasoning",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "chili powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "onion powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    },
+    {
+      "title": "Fajitas",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "lb",
+          "item": "boneless skinless chicken breasts or thighs",
+          "note": "sliced in thin strips"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "olive oil",
+          "note": "divided"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh lime juice"
+        },
+        {
+          "amount": 3,
+          "item": "bell peppers",
+          "note": "mixed colors, sliced"
+        },
+        {
+          "amount": 1,
+          "item": "large onion",
+          "note": "sliced"
+        },
+        {
+          "amount": 8,
+          "item": "small flour or corn tortillas",
+          "note": "warmed"
+        },
+        {
+          "item": "guacamole, salsa, sour cream, shredded cheese and cilantro",
+          "note": "for serving"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Season the chicken",
+      "text": "Mix the seasoning. Toss the chicken with 1 tablespoon oil, the lime juice and two thirds of the seasoning. Rest 10 minutes while you slice the vegetables."
+    },
+    {
+      "title": "Cook the chicken",
+      "text": "Heat 1 tablespoon oil in a large cast iron skillet over medium-high heat. Cook the chicken in a single layer for 5 to 6 minutes, turning once, until browned and cooked to 165°F (74°C). Move to a plate."
+    },
+    {
+      "title": "Cook the vegetables",
+      "text": "Add the remaining oil, the peppers, onion and the rest of the seasoning. Cook 5 to 6 minutes, stirring, until tender-crisp with charred edges."
+    },
+    {
+      "title": "Combine",
+      "text": "Return the chicken and juices to the skillet and toss for 1 minute."
+    },
+    {
+      "title": "Warm the tortillas",
+      "text": "Warm tortillas in a dry skillet for 20 seconds per side, or wrapped in a damp towel in the microwave for 30 seconds."
+    },
+    {
+      "title": "Serve",
+      "text": "Bring the skillet to the table with tortillas and toppings."
+    }
+  ],
+  "tips": [
+    "A very hot pan gives the best char.",
+    "Cook the chicken in batches if your pan is small.",
+    "Slice peppers the same thickness so they cook evenly.",
+    "Squeeze extra lime over the top just before serving."
+  ],
+  "substitutions": [
+    {
+      "swap": "Chicken",
+      "with": "Beef flank steak or shrimp."
+    },
+    {
+      "swap": "Flour tortillas",
+      "with": "Corn tortillas, lettuce cups or rice bowls."
+    },
+    {
+      "swap": "Lime juice",
+      "with": "Lemon juice."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Steamed, pale chicken",
+      "fix": "Use high heat and do not crowd the pan."
+    },
+    {
+      "mistake": "Soggy peppers",
+      "fix": "Cook them quickly over high heat so they stay tender-crisp."
+    },
+    {
+      "mistake": "Dry chicken",
+      "fix": "Pull it at 165°F (74°C) and do not overcook."
+    }
+  ],
+  "serveWith": [
+    "Easy homemade guacamole",
+    "Watermelon agua fresca",
+    "Shrimp avocado salad",
+    "Slow cooker queso dip"
+  ],
+  "storage": {
+    "fridge": "Keep chicken and vegetables for up to 4 days.",
+    "freezer": "Freeze cooked fajita filling for up to 3 months.",
+    "reheat": "Warm in a hot skillet for 3 to 4 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Cast iron skillet",
+      "amazon": "12 inch cast iron skillet",
+      "why": "Gets hot enough for a good sear."
+    },
+    {
+      "name": "Tortilla warmer",
+      "amazon": "tortilla warmer pouch",
+      "why": "Keeps tortillas soft at the table."
+    },
+    {
+      "name": "Citrus squeezer",
+      "amazon": "handheld citrus juicer press",
+      "why": "Fresh lime juice in seconds."
+    }
+  ],
+  "nutrition": {
+    "calories": 450,
+    "protein": 40,
+    "carbs": 34,
+    "fat": 17,
+    "saturatedFat": 3,
+    "fiber": 4,
+    "sugar": 5,
+    "sodium": 780
+  },
+  "faqs": [
+    {
+      "q": "What cut of chicken is best for fajitas?",
+      "a": "Boneless chicken breasts are lean and quick. Thighs are juicier and more forgiving."
+    },
+    {
+      "q": "Can I make fajitas in the oven?",
+      "a": "Yes. Spread everything on a sheet pan and roast at 425°F (220°C) for 18 to 20 minutes."
+    },
+    {
+      "q": "How do I get a smoky flavor?",
+      "a": "Smoked paprika in the seasoning and a very hot skillet that chars the edges."
+    },
+    {
+      "q": "Can I marinate the chicken longer?",
+      "a": "Yes, up to 8 hours in the fridge. Longer can make the texture mushy because of the lime juice."
+    }
+  ]
+}

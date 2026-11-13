@@ -1,0 +1,232 @@
+{
+  "slug": "crispy-garlic-roast-potatoes",
+  "title": "Crispy Garlic Roast Potatoes",
+  "seoTitle": "Crispy Garlic Roast Potatoes (Fluffy Inside, Golden Outside)",
+  "description": "Extra crispy roast potatoes with fluffy centers, tossed with garlic, herbs and olive oil. Parboiling and roughing them up is the secret. A perfect side for holidays and Sunday dinners.",
+  "category": "holiday",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": [
+    "roast potatoes",
+    "crispy roast potatoes",
+    "garlic potatoes",
+    "holiday side dish",
+    "oven roasted potatoes"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "crispy-garlic-roast-potatoes/hero.webp",
+    "alt": "Golden crispy roast potatoes in a white dish",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 29640883",
+    "creditUrl": "https://www.pexels.com/photo/29640883/",
+    "focusY": 0.5
+  },
+  "prepTime": 15,
+  "cookTime": 55,
+  "servings": 6,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "The best roast potatoes are deeply golden and crunchy outside and soft and fluffy inside. Getting there takes one extra step that is worth it: boil the potatoes briefly, drain them and shake them in the pot to rough up the edges.",
+    "Those fluffy, scuffed edges soak up the hot oil and turn into a crisp crust in the oven. Garlic and herbs go in near the end so they flavor the potatoes without burning.",
+    "Serve them with roast turkey, roast beef or a weeknight chicken."
+  ],
+  "whyYoullLove": [
+    "Really crispy edges",
+    "Fluffy centers",
+    "Simple pantry ingredients",
+    "Goes with any main dish"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Potatoes",
+      "text": "Baby or small Yukon gold potatoes get crisp and stay creamy, and there is no need to peel them. Russets give an even fluffier inside but can break apart if overboiled."
+    },
+    {
+      "title": "Baking soda",
+      "text": "A little baking soda in the boiling water breaks down the surface of the potatoes so they get extra craggy and crisp."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Potatoes",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "lb",
+          "item": "baby or small Yukon gold potatoes",
+          "note": "halved, or larger potatoes cut in 1 1/2 inch chunks"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "salt",
+          "note": "for the water"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "baking soda"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 6,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh rosemary",
+          "note": "finely chopped"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "butter",
+          "note": "melted"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped fresh parsley"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven and pan",
+      "text": "Heat the oven to 450°F (230°C). Put a large rimmed sheet pan in the oven to heat."
+    },
+    {
+      "title": "Parboil",
+      "text": "Put the potatoes in a pot of cold water with the salt and baking soda. Bring to a boil and cook 8 to 10 minutes, until the edges are soft but the centers are still firm."
+    },
+    {
+      "title": "Rough them up",
+      "text": "Drain well and let steam dry for 2 minutes. Return to the pot, add the oil, salt and pepper, cover and shake hard until the edges look fluffy and mashed."
+    },
+    {
+      "title": "Roast",
+      "text": "Carefully spread the potatoes on the hot pan in a single layer. Roast 20 minutes, flip, and roast 15 to 20 minutes more until deep golden."
+    },
+    {
+      "title": "Add garlic and herbs",
+      "text": "Mix the garlic and rosemary into the melted butter, drizzle over the potatoes and toss. Roast 5 minutes more."
+    },
+    {
+      "title": "Serve",
+      "text": "Sprinkle with parsley and a pinch of flaky salt. Serve right away."
+    }
+  ],
+  "tips": [
+    "Preheating the pan helps the potatoes start crisping right away.",
+    "Leave space between pieces so they roast, not steam.",
+    "Let them steam dry before tossing in oil.",
+    "Add the garlic late so it does not burn."
+  ],
+  "substitutions": [
+    {
+      "swap": "Yukon gold potatoes",
+      "with": "Russet or red potatoes."
+    },
+    {
+      "swap": "Olive oil",
+      "with": "Avocado oil, or ghee for extra richness."
+    },
+    {
+      "swap": "Rosemary",
+      "with": "Thyme or Italian seasoning."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy potatoes",
+      "fix": "Steam dry after draining and do not crowd the pan."
+    },
+    {
+      "mistake": "Burnt garlic",
+      "fix": "Add the garlic butter only for the last 5 minutes."
+    },
+    {
+      "mistake": "Potatoes falling apart",
+      "fix": "Do not overboil. The centers should still be firm."
+    }
+  ],
+  "serveWith": [
+    "Easy roast turkey",
+    "Garlic herb roast beef",
+    "Garlic parmesan chicken pasta",
+    "Copycat Olive Garden salad"
+  ],
+  "storage": {
+    "fridge": "Keep for up to 4 days.",
+    "freezer": "Freeze roasted potatoes for up to 2 months.",
+    "reheat": "Roast at 425°F (220°C) or air fry at 400°F (200°C) for 8 to 10 minutes to re-crisp."
+  },
+  "equipment": [
+    {
+      "name": "Rimmed sheet pan",
+      "amazon": "half sheet pan aluminum",
+      "why": "Room for a single layer of potatoes."
+    },
+    {
+      "name": "Colander",
+      "amazon": "stainless steel colander",
+      "why": "Drains parboiled potatoes well."
+    },
+    {
+      "name": "Fish spatula",
+      "amazon": "thin flexible fish spatula",
+      "why": "Flips potatoes without breaking the crust."
+    }
+  ],
+  "nutrition": {
+    "calories": 260,
+    "protein": 4,
+    "carbs": 33,
+    "fat": 13,
+    "saturatedFat": 3,
+    "fiber": 3,
+    "sugar": 1,
+    "sodium": 520
+  },
+  "faqs": [
+    {
+      "q": "Why do you boil potatoes before roasting?",
+      "a": "Parboiling cooks the inside so it is fluffy and roughs up the outside, which creates more crispy edges in the oven."
+    },
+    {
+      "q": "Why add baking soda to the water?",
+      "a": "It makes the water slightly alkaline, which breaks down the surface of the potatoes so they get extra craggy and crisp."
+    },
+    {
+      "q": "What temperature is best for roast potatoes?",
+      "a": "A hot oven, 450°F (230°C), and a preheated pan give the crispiest results."
+    },
+    {
+      "q": "Can I make roast potatoes ahead?",
+      "a": "Parboil and rough them up up to a day ahead and refrigerate. Roast just before serving."
+    }
+  ]
+}
