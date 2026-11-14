@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 62 recipes
+Total: 63 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -22,6 +22,7 @@ Total: 62 recipes
 - air-fryer-mozzarella-sticks
 - baked-mac-and-cheese
 - banana-oat-smoothie
+- banana-pudding-cups
 - basil-pesto-pasta
 - blueberry-muffins
 - chicken-fajitas

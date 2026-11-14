@@ -1,0 +1,249 @@
+{
+  "slug": "banana-pudding-cups",
+  "title": "Homemade Banana Pudding Cups",
+  "seoTitle": "Homemade Banana Pudding Cups (From Scratch, No Box Mix)",
+  "description": "Southern banana pudding layered in cups: silky homemade vanilla custard, fresh bananas, vanilla wafers and whipped cream. An easy make-ahead dessert for holidays and parties.",
+  "category": "desserts",
+  "extraCategories": [
+    "holiday"
+  ],
+  "cuisine": "Southern",
+  "course": "Dessert",
+  "keywords": [
+    "banana pudding",
+    "banana pudding cups",
+    "homemade banana pudding",
+    "southern banana pudding",
+    "easy party dessert"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "banana-pudding-cups/hero.webp",
+    "alt": "Glasses of layered banana pudding with wafers and whipped cream",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 13554342",
+    "creditUrl": "https://www.pexels.com/photo/13554342/",
+    "focusY": 0.55
+  },
+  "prepTime": 25,
+  "cookTime": 10,
+  "restTime": 240,
+  "servings": 8,
+  "servingLabel": "cups",
+  "difficulty": "Easy",
+  "intro": [
+    "Banana pudding is a Southern classic: soft vanilla wafers, sweet bananas and creamy vanilla custard, all topped with whipped cream. Layering it in cups makes it easy to serve at parties and holiday dinners.",
+    "This version makes the custard from scratch with milk, egg yolks, sugar and cornstarch. It takes about 10 minutes on the stove and tastes far richer than a box mix.",
+    "Chill the cups for at least 4 hours so the wafers soften into a cake-like layer."
+  ],
+  "whyYoullLove": [
+    "Custard made from scratch",
+    "Easy to serve in cups",
+    "Make it a day ahead",
+    "A crowd favorite"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Bananas",
+      "text": "Use ripe bananas with a few brown speckles for the best flavor. Slice them just before layering so they stay fresh."
+    },
+    {
+      "title": "Wafers",
+      "text": "Classic vanilla wafers soften perfectly. Shortbread cookies or graham crackers also work."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Vanilla custard",
+      "items": [
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "cornstarch"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 3,
+          "unit": "cups",
+          "item": "whole milk"
+        },
+        {
+          "amount": 4,
+          "item": "large egg yolks"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "butter"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        }
+      ]
+    },
+    {
+      "title": "Whipped cream",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "cold heavy cream"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "powdered sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        }
+      ]
+    },
+    {
+      "title": "Layers",
+      "items": [
+        {
+          "amount": 4,
+          "item": "ripe bananas",
+          "note": "sliced"
+        },
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "vanilla wafers",
+          "note": "about 1 box, plus a few for topping"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the custard",
+      "text": "Whisk the sugar, cornstarch and salt in a saucepan. Whisk in the milk and egg yolks until smooth."
+    },
+    {
+      "title": "Cook until thick",
+      "text": "Cook over medium heat, whisking constantly, for 7 to 9 minutes until it bubbles and thickens like pudding. Cook 1 minute more."
+    },
+    {
+      "title": "Finish and cool",
+      "text": "Remove from the heat and whisk in the butter and vanilla. Press plastic wrap on the surface and cool 30 minutes."
+    },
+    {
+      "title": "Whip the cream",
+      "text": "Beat the cream, powdered sugar and vanilla to soft peaks. Fold one third of it into the cooled custard."
+    },
+    {
+      "title": "Layer",
+      "text": "In 8 glasses or cups, layer crushed and whole wafers, banana slices and custard. Repeat, ending with custard."
+    },
+    {
+      "title": "Top and chill",
+      "text": "Top with the remaining whipped cream, a few banana slices and wafers. Chill at least 4 hours before serving."
+    }
+  ],
+  "tips": [
+    "Press plastic wrap on the custard so no skin forms.",
+    "Whisk constantly so the custard does not scorch.",
+    "Add the top banana slices right before serving so they stay bright.",
+    "Make it in a 9 x 13 dish for a big party."
+  ],
+  "substitutions": [
+    {
+      "swap": "Vanilla wafers",
+      "with": "Shortbread cookies or graham crackers."
+    },
+    {
+      "swap": "Whole milk",
+      "with": "2 percent milk, for a slightly lighter custard."
+    },
+    {
+      "swap": "Homemade whipped cream",
+      "with": "Store-bought whipped topping."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Runny custard",
+      "fix": "Cook until it bubbles and thickens, then 1 minute more."
+    },
+    {
+      "mistake": "Lumpy custard",
+      "fix": "Whisk constantly and strain if needed."
+    },
+    {
+      "mistake": "Brown bananas",
+      "fix": "Slice them just before layering and keep them covered in custard."
+    }
+  ],
+  "serveWith": [
+    "Copycat Starbucks pumpkin spice latte",
+    "Homemade hot chocolate",
+    "Classic beef stew",
+    "Easy roast turkey"
+  ],
+  "storage": {
+    "fridge": "Cover and refrigerate for up to 2 days. The wafers soften more over time.",
+    "freezer": "Not recommended. The bananas and custard change texture.",
+    "reheat": "Serve cold."
+  },
+  "equipment": [
+    {
+      "name": "Dessert glasses",
+      "amazon": "clear dessert cups with lids",
+      "why": "Shows off the layers and easy to carry."
+    },
+    {
+      "name": "Balloon whisk",
+      "amazon": "stainless steel balloon whisk",
+      "why": "Keeps the custard smooth."
+    },
+    {
+      "name": "Hand mixer",
+      "amazon": "electric hand mixer",
+      "why": "Whips cream in minutes."
+    }
+  ],
+  "nutrition": {
+    "calories": 450,
+    "protein": 7,
+    "carbs": 58,
+    "fat": 22,
+    "saturatedFat": 12,
+    "fiber": 2,
+    "sugar": 36,
+    "sodium": 230
+  },
+  "faqs": [
+    {
+      "q": "Can I make banana pudding ahead?",
+      "a": "Yes. Assemble it up to 1 day ahead and keep it covered in the fridge. Add fresh banana slices on top just before serving."
+    },
+    {
+      "q": "How do I keep the bananas from turning brown?",
+      "a": "Slice them just before layering and cover them completely with custard."
+    },
+    {
+      "q": "How long does banana pudding need to chill?",
+      "a": "At least 4 hours, so the wafers soften and the layers set."
+    },
+    {
+      "q": "Can I use instant pudding mix?",
+      "a": "Yes. Use two 3.4 oz boxes of instant vanilla pudding prepared with milk in place of the homemade custard."
+    }
+  ]
+}
