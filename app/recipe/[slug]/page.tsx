@@ -6,6 +6,7 @@ import Link from "next/link";
 import { getAllRecipes, getRecipe, getRelated, fmtMinutes, img, cardImg, totalTime } from "@/lib/recipes";
 import { getCategory } from "@/lib/categories";
 import { site } from "@/lib/site";
+import { fmtDate, isoDate } from "@/lib/dates";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { RecipeGrid } from "@/components/RecipeCard";
 import { Ingredients } from "@/components/recipe/Ingredients";
@@ -42,7 +43,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title: r.title,
       description: r.description,
       images: [{ url: image, alt: r.image.alt }],
-      publishedTime: r.datePublished,
+      publishedTime: isoDate(r.datePublished),
+      modifiedTime: isoDate(r.dateModified ?? r.datePublished),
     },
     other: { "pin:description": r.description },
   };
@@ -73,10 +75,11 @@ export default async function RecipePage({ params }: Props) {
           <h1>{r.title}</h1>
           <p className="lead">{r.description}</p>
           <p className="byline">
-            By <Link href="/about/">{site.author}</Link> · Published{" "}
-            <time dateTime={r.datePublished}>
-              {new Date(r.datePublished + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}
-            </time>
+            By <Link href="/about/">{site.author}</Link>. Published{" "}
+            <time dateTime={isoDate(r.datePublished)}>{fmtDate(r.datePublished)}</time>
+            {r.dateModified && r.dateModified !== r.datePublished && (
+              <>. Updated <time dateTime={isoDate(r.dateModified)}>{fmtDate(r.dateModified)}</time></>
+            )}
           </p>
           {ratingsEnabled && rating && <a href="#rate" className="rating__link"><StarRating slug={r.slug} initial={rating} /></a>}
           <div className="recipe__actions">

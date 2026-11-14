@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { JsonLd } from "./JsonLd";
+import { PageDates } from "./PageDates";
 import { Faq } from "./recipe/Faq";
 import { tools } from "@/lib/tools";
 import { site } from "@/lib/site";
@@ -22,6 +23,7 @@ export function ToolShell({ slug, title, intro, children, guide, faqs }: Props) 
       <header className="toolpage__head">
         <h1>{title}</h1>
         <p className="lead">{intro}</p>
+        <PageDates route={`/tools/${slug}/`} name={title} />
       </header>
       {children}
       <div className="toolpage__body">

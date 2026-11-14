@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import type { Recipe } from "./types";
 import { site } from "./site";
+import { pageDates } from "./dates";
 
 const DIR = path.join(process.cwd(), "content", "recipes");
 
@@ -12,8 +13,12 @@ export function getAllRecipes(): Recipe[] {
   if (cache) return cache;
   const files = fs.existsSync(DIR) ? fs.readdirSync(DIR).filter((f) => f.endsWith(".json")) : [];
   cache = files
-    .map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")) as Recipe)
-    .sort((a, b) => b.datePublished.localeCompare(a.datePublished));
+    .map((f) => {
+      const r = JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")) as Recipe;
+      const d = pageDates(`/recipe/${r.slug}/`);
+      return d ? { ...r, datePublished: d.published, dateModified: d.modified } : r;
+    })
+    .sort((a, b) => b.datePublished.localeCompare(a.datePublished) || a.title.localeCompare(b.title));
   return cache;
 }
 

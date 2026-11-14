@@ -1,3 +1,4 @@
+import { PageDates } from "@/components/PageDates";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { collections, getCollection } from "@/lib/collections";
@@ -33,6 +34,7 @@ export default async function CollectionPage({ params }: Props) {
       <header className="collection__head">
         <h1>{c.title}</h1>
         {c.intro.map((p, i) => <p key={i} className={i === 0 ? "lead" : ""}>{p}</p>)}
+        <PageDates route={`/collection/${c.slug}/`} name={c.title} />
       </header>
 
       {groups.map((g) => (

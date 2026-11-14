@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { FullMenu } from "@/components/menu/FullMenu";
 import { ChipotleBuilder } from "@/components/menu/ChipotleBuilder";
 import { site } from "@/lib/site";
+import { PageDates } from "@/components/PageDates";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -77,6 +78,7 @@ export default async function MenuPage({ params }: Props) {
         <h1>{m.name} menu: what to order</h1>
         <p className="lead">{m.tagline}</p>
         <p className="chain__meta">Prices checked {m.checked}. Prices vary by location and may include local adjustments.</p>
+        <PageDates route={`/menu/${m.slug}/`} name={`${m.name} menu`} className="chain__meta" />
       </header>
 
       <div className="chain__intro">

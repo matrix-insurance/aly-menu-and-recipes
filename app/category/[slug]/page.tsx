@@ -1,3 +1,4 @@
+import { PageDates } from "@/components/PageDates";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -33,6 +34,7 @@ export default async function CategoryPage({ params }: Props) {
           <span className="cathero__icon" aria-hidden="true">{c.icon}</span>
           <h1>{c.name}</h1>
           <p className="lead">{c.intro}</p>
+          <PageDates route={`/category/${c.slug}/`} name={c.name} />
         </div>
       </section>
       <div className="container page">

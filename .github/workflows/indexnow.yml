@@ -1,0 +1,37 @@
+name: IndexNow submit
+
+# After each successful production deploy on Vercel, send new and updated
+# URLs to IndexNow so Bing, Yandex, Seznam, Naver, Yep and other engines crawl them quickly.
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      all:
+        description: "Submit every URL in the sitemap"
+        type: boolean
+        default: false
+
+jobs:
+  submit:
+    if: github.event_name == 'workflow_dispatch' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Restore last submitted sitemap
+        uses: actions/cache/restore@v4
+        with:
+          path: .indexnow
+          key: indexnow-${{ github.run_id }}
+          restore-keys: indexnow-
+      - name: Submit changed URLs
+        run: node scripts/indexnow.mjs
+        env:
+          ALL: ${{ inputs.all }}
+      - name: Save submitted sitemap
+        uses: actions/cache/save@v4
+        with:
+          path: .indexnow
+          key: indexnow-${{ github.run_id }}

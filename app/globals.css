@@ -718,3 +718,4 @@ body { font-size: 1.25rem; line-height: 1.7; }            /* 20px body text */
 .author__social { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; align-items: center; margin: .4rem 0 0; }
 .author__social a { min-height: 32px; display: inline-flex; align-items: center; }
 .footer__follow a { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.pagedates { font-size: .9rem; color: var(--muted, #555); margin: .5rem 0 0; }
