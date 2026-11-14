@@ -1,0 +1,266 @@
+{
+  "slug": "classic-beef-stew",
+  "title": "Classic Beef Stew",
+  "seoTitle": "Classic Beef Stew with Potatoes and Carrots (Rich and Hearty)",
+  "description": "Tender chunks of beef slowly simmered with potatoes, carrots and onions in a rich, savory gravy built on beef broth and tomato paste. A cozy one-pot dinner.",
+  "category": "soups-stews",
+  "extraCategories": [
+    "beef"
+  ],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": [
+    "beef stew",
+    "classic beef stew",
+    "beef stew recipe",
+    "stew with potatoes and carrots",
+    "comfort food"
+  ],
+  "datePublished": "2026-11-08",
+  "image": {
+    "src": "classic-beef-stew/hero.webp",
+    "alt": "Beef stew with carrots and potatoes in a white bowl",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 10692537",
+    "creditUrl": "https://www.pexels.com/photo/10692537/"
+  },
+  "prepTime": 20,
+  "cookTime": 150,
+  "servings": 6,
+  "servingLabel": "bowls",
+  "difficulty": "Easy",
+  "intro": [
+    "A pot of beef stew is one of the best things to make on a cold day. Chunks of beef chuck are browned, then simmered low and slow until they fall apart, with potatoes and carrots that soak up the rich gravy.",
+    "Deep flavor comes from browning the beef well, cooking down tomato paste until it darkens and adding a splash of apple cider vinegar at the end to brighten everything.",
+    "It takes time on the stove, but almost all of it is hands-off."
+  ],
+  "whyYoullLove": [
+    "Fall-apart tender beef",
+    "Rich, savory gravy",
+    "One pot",
+    "Even better the next day"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Beef",
+      "text": "Use beef chuck. It has enough fat and connective tissue to turn tender during a long simmer. Lean cuts get dry and tough."
+    },
+    {
+      "title": "Flour",
+      "text": "Tossing the beef in a little flour before browning helps it brown and thickens the gravy as it simmers."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Stew",
+      "items": [
+        {
+          "amount": 2.5,
+          "unit": "lb",
+          "item": "beef chuck",
+          "note": "cut in 1 1/2 inch cubes"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "salt",
+          "note": "divided"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "vegetable oil",
+          "note": "divided"
+        },
+        {
+          "amount": 1,
+          "item": "large onion",
+          "note": "chopped"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "beef broth"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "Worcestershire sauce",
+          "note": "alcohol-free"
+        },
+        {
+          "amount": 2,
+          "item": "bay leaves"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "dried thyme"
+        },
+        {
+          "amount": 1.5,
+          "unit": "lb",
+          "item": "Yukon gold potatoes",
+          "note": "cut in 1 1/2 inch chunks"
+        },
+        {
+          "amount": 4,
+          "item": "carrots",
+          "note": "cut in 1 inch pieces"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "frozen peas"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "apple cider vinegar"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped fresh parsley"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Season the beef",
+      "text": "Pat the beef dry. Toss with 1 teaspoon salt, the pepper and the flour."
+    },
+    {
+      "title": "Brown the beef",
+      "text": "Heat 2 tablespoons oil in a Dutch oven over medium-high heat. Brown the beef in two batches, 4 to 5 minutes per batch, turning until crusty on all sides. Move to a plate."
+    },
+    {
+      "title": "Cook the aromatics",
+      "text": "Add the remaining oil and the onion and cook 5 minutes, scraping up the browned bits. Add the garlic and tomato paste and cook 2 minutes until the paste darkens."
+    },
+    {
+      "title": "Simmer",
+      "text": "Stir in the broth, Worcestershire, bay leaves, thyme and the beef with its juices. Bring to a boil, then cover and simmer on low for 1 1/2 hours."
+    },
+    {
+      "title": "Add the vegetables",
+      "text": "Add the potatoes, carrots and remaining salt. Cover and simmer 40 to 45 minutes more until the beef and vegetables are tender."
+    },
+    {
+      "title": "Finish",
+      "text": "Stir in the peas and vinegar and cook 3 minutes. Remove the bay leaves, taste for salt and top with parsley."
+    }
+  ],
+  "tips": [
+    "Do not crowd the pan when browning or the beef will steam.",
+    "Keep the simmer low and gentle for tender beef.",
+    "Mash a few potatoes into the gravy to thicken it.",
+    "Make it a day ahead. The flavor gets even better."
+  ],
+  "substitutions": [
+    {
+      "swap": "Beef chuck",
+      "with": "Boneless short ribs or lamb shoulder."
+    },
+    {
+      "swap": "Worcestershire sauce",
+      "with": "Soy sauce."
+    },
+    {
+      "swap": "Apple cider vinegar",
+      "with": "Fresh lemon juice."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Tough beef",
+      "fix": "Keep simmering. Chuck needs time to turn tender."
+    },
+    {
+      "mistake": "Thin gravy",
+      "fix": "Simmer uncovered for 10 minutes or mash some potatoes into it."
+    },
+    {
+      "mistake": "Mushy vegetables",
+      "fix": "Add the potatoes and carrots after the beef has simmered for 1 1/2 hours."
+    }
+  ],
+  "serveWith": [
+    "Buttermilk cornbread",
+    "Soft dinner rolls",
+    "Copycat Olive Garden salad",
+    "Creamy mashed potatoes"
+  ],
+  "storage": {
+    "fridge": "Keep for up to 4 days.",
+    "freezer": "Freeze for up to 3 months. Potatoes may soften a little.",
+    "reheat": "Warm on the stove over medium-low heat, adding a splash of broth if thick."
+  },
+  "equipment": [
+    {
+      "name": "Dutch oven",
+      "amazon": "enameled dutch oven 6 quart",
+      "why": "Browns, simmers and serves in one pot."
+    },
+    {
+      "name": "Chef's knife",
+      "amazon": "8 inch chef knife",
+      "why": "Cuts beef and vegetables evenly."
+    },
+    {
+      "name": "Ladle",
+      "amazon": "stainless steel soup ladle",
+      "why": "For serving."
+    }
+  ],
+  "nutrition": {
+    "calories": 480,
+    "protein": 40,
+    "carbs": 32,
+    "fat": 21,
+    "saturatedFat": 7,
+    "fiber": 5,
+    "sugar": 6,
+    "sodium": 980
+  },
+  "faqs": [
+    {
+      "q": "What is the best cut of beef for stew?",
+      "a": "Beef chuck. It becomes very tender after a long, slow simmer."
+    },
+    {
+      "q": "How do I get a rich flavor in beef stew?",
+      "a": "Brown the beef well in batches, cook the tomato paste until it darkens, and finish with a little vinegar to brighten the gravy."
+    },
+    {
+      "q": "Can I make it in a slow cooker?",
+      "a": "Yes. Brown the beef and onions first, then cook everything except the peas on LOW for 8 hours or HIGH for 4 to 5 hours. Stir in the peas at the end."
+    },
+    {
+      "q": "How do I thicken beef stew?",
+      "a": "Simmer uncovered for a few minutes, mash some potatoes into the gravy, or stir in 1 tablespoon cornstarch mixed with 2 tablespoons water."
+    }
+  ]
+}

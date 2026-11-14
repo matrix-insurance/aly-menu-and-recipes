@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 60 recipes
+Total: 62 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -26,6 +26,7 @@ Total: 60 recipes
 - blueberry-muffins
 - chicken-fajitas
 - classic-beef-chili
+- classic-beef-stew
 - classic-hummus
 - copycat-brown-sugar-shaken-espresso
 - copycat-chick-fil-a-lemonade
@@ -55,6 +56,7 @@ Total: 60 recipes
 - mixed-berry-smoothie
 - overnight-french-toast-casserole
 - red-velvet-crinkle-cookies
+- sheet-pan-chicken-thighs-potatoes
 - sheet-pan-steak-bites-potatoes
 - shrimp-avocado-salad
 - shrimp-corn-chowder
