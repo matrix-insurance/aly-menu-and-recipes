@@ -53,7 +53,7 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-11-14"
+  "modified": "2026-11-15"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
@@ -81,11 +81,11 @@
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-11-12"
+  "modified": "2026-11-15"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-11-12"
+  "modified": "2026-11-15"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -478,6 +478,14 @@
  "/recipe/red-velvet-crinkle-cookies/": {
   "published": "2026-11-09",
   "modified": "2026-11-09"
+ },
+ "/recipe/roasted-parmesan-cauliflower/": {
+  "published": "2026-11-15",
+  "modified": "2026-11-15"
+ },
+ "/recipe/roasted-squash-feta-cranberries/": {
+  "published": "2026-11-15",
+  "modified": "2026-11-15"
  },
  "/recipe/sheet-pan-chicken-thighs-potatoes/": {
   "published": "2026-11-14",

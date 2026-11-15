@@ -1,0 +1,242 @@
+{
+  "slug": "roasted-parmesan-cauliflower",
+  "title": "Roasted Parmesan Cauliflower",
+  "seoTitle": "Roasted Parmesan Cauliflower (Healthy, Crispy Holiday Side)",
+  "description": "Golden, crispy oven-roasted cauliflower with parmesan, garlic and a squeeze of lemon, served with a light yogurt herb sauce. A healthy, low-carb side for Thanksgiving and weeknights.",
+  "category": "holiday",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": [
+    "roasted cauliflower",
+    "parmesan cauliflower",
+    "healthy thanksgiving sides",
+    "low carb side dish",
+    "crispy cauliflower"
+  ],
+  "datePublished": "2026-11-15",
+  "image": {
+    "src": "roasted-parmesan-cauliflower/hero.webp",
+    "alt": "Golden roasted cauliflower with lemon and yogurt sauce on a plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6465974",
+    "creditUrl": "https://www.pexels.com/photo/6465974/"
+  },
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Roasted cauliflower is one of the easiest healthy sides you can make, and with parmesan and garlic it disappears fast. The edges turn deep golden and nutty while the inside stays tender.",
+    "A quick yogurt herb sauce and a squeeze of lemon make it bright enough to sit next to rich holiday dishes. It is a good lighter, low-carb option on a Thanksgiving table.",
+    "Large flat slices get the most crispy surface, but florets work too."
+  ],
+  "whyYoullLove": [
+    "Low carb and high fiber",
+    "Crispy parmesan edges",
+    "Ready in 40 minutes",
+    "Light yogurt sauce"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Cauliflower",
+      "text": "Cut thick slices through the core for 'steaks', or break into large florets. Dry it well so it roasts instead of steaming."
+    },
+    {
+      "title": "Parmesan",
+      "text": "Finely grated parmesan melts into a crisp, lacy crust in the oven."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Cauliflower",
+      "items": [
+        {
+          "amount": 1,
+          "item": "large head cauliflower",
+          "note": "cut in thick slices or large florets"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "finely grated parmesan"
+        },
+        {
+          "amount": 1,
+          "item": "lemon",
+          "note": "cut in wedges"
+        }
+      ]
+    },
+    {
+      "title": "Yogurt herb sauce",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "plain Greek yogurt"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lemon juice"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "chopped fresh dill or parsley"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Heat the oven to 425°F (220°C) and line a sheet pan with parchment."
+    },
+    {
+      "title": "Season",
+      "text": "Toss the cauliflower with olive oil, garlic, salt, pepper and smoked paprika. Spread in a single layer."
+    },
+    {
+      "title": "Roast",
+      "text": "Roast 20 minutes, flip, and sprinkle with parmesan."
+    },
+    {
+      "title": "Crisp",
+      "text": "Roast 8 to 10 minutes more until the cheese is golden and the cauliflower is tender."
+    },
+    {
+      "title": "Make the sauce",
+      "text": "Stir together the yogurt, lemon juice, herbs and salt."
+    },
+    {
+      "title": "Serve",
+      "text": "Serve the cauliflower with lemon wedges and the yogurt sauce."
+    }
+  ],
+  "tips": [
+    "Pat the cauliflower dry for the best browning.",
+    "Do not crowd the pan.",
+    "Add the parmesan after flipping so it does not burn.",
+    "Sprinkle with chili flakes for a little heat."
+  ],
+  "substitutions": [
+    {
+      "swap": "Parmesan",
+      "with": "Nutritional yeast for a dairy-free version."
+    },
+    {
+      "swap": "Greek yogurt",
+      "with": "Tahini thinned with lemon and water."
+    },
+    {
+      "swap": "Dill",
+      "with": "Parsley, chives or mint."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy cauliflower",
+      "fix": "Dry it well and roast at high heat."
+    },
+    {
+      "mistake": "Burnt cheese",
+      "fix": "Add the parmesan for the last 10 minutes only."
+    },
+    {
+      "mistake": "Bland flavor",
+      "fix": "Season well and finish with lemon."
+    }
+  ],
+  "serveWith": [
+    "Easy roast turkey",
+    "Roasted squash with feta and cranberries",
+    "Sheet pan lemon herb chicken thighs and potatoes",
+    "Classic beef stew"
+  ],
+  "storage": {
+    "fridge": "Keep for up to 3 days.",
+    "freezer": "Not recommended.",
+    "reheat": "Reheat at 400°F (200°C) or air fry for 5 minutes to re-crisp."
+  },
+  "equipment": [
+    {
+      "name": "Large sheet pan",
+      "amazon": "half sheet pan aluminum",
+      "why": "Room to roast in a single layer."
+    },
+    {
+      "name": "Microplane grater",
+      "amazon": "microplane zester grater",
+      "why": "Fine parmesan that crisps well."
+    },
+    {
+      "name": "Parchment paper",
+      "amazon": "unbleached parchment paper sheets",
+      "why": "Stops the cheese from sticking."
+    }
+  ],
+  "nutrition": {
+    "calories": 190,
+    "protein": 9,
+    "carbs": 11,
+    "fat": 13,
+    "saturatedFat": 4,
+    "fiber": 4,
+    "sugar": 4,
+    "sodium": 450
+  },
+  "faqs": [
+    {
+      "q": "How do you get roasted cauliflower crispy?",
+      "a": "Dry it well, use enough oil, spread it out on the pan and roast at 425°F (220°C)."
+    },
+    {
+      "q": "Is roasted cauliflower healthy?",
+      "a": "Yes. Cauliflower is low in carbs and calories and high in fiber and vitamin C."
+    },
+    {
+      "q": "Can I make it ahead for Thanksgiving?",
+      "a": "Roast it up to 2 hours ahead and re-crisp in a hot oven for 5 to 8 minutes before serving."
+    },
+    {
+      "q": "Can I make it in the air fryer?",
+      "a": "Yes. Air fry at 390°F (199°C) for 12 to 15 minutes, add parmesan and cook 2 to 3 minutes more."
+    }
+  ]
+}
