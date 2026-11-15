@@ -1,0 +1,231 @@
+{
+  "slug": "copycat-burger-king-whopper",
+  "title": "Copycat Burger King Whopper",
+  "seoTitle": "Copycat Burger King Whopper (Flame-Grilled Taste at Home)",
+  "description": "A homemade Whopper with a juicy flame-grilled style beef patty, sesame bun, mayo, ketchup, lettuce, tomato, pickles and white onion. Bigger and fresher than the drive-thru.",
+  "category": "copycat-recipes",
+  "extraCategories": [
+    "beef"
+  ],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": [
+    "copycat whopper",
+    "burger king whopper recipe",
+    "homemade whopper",
+    "flame grilled burger",
+    "copycat burger king"
+  ],
+  "datePublished": "2026-11-15",
+  "image": {
+    "src": "copycat-burger-king-whopper/hero.webp",
+    "alt": "Burger with lettuce, tomato and red onion on a white plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 1556698",
+    "creditUrl": "https://www.pexels.com/photo/1556698/",
+    "focusY": 0.5
+  },
+  "prepTime": 15,
+  "cookTime": 10,
+  "servings": 4,
+  "servingLabel": "burgers",
+  "difficulty": "Easy",
+  "intro": [
+    "The Whopper is Burger King's signature burger: a wide, thin beef patty with a smoky grilled taste, on a big sesame bun with mayo, ketchup, crisp lettuce, tomato, pickles and white onion.",
+    "The secret at home is a patty pressed wider than the bun, because it shrinks as it cooks, and a very hot grill or grill pan to get those charred edges. A pinch of smoked paprika gives a hint of that flame-grilled flavor indoors.",
+    "Build it in the right order and it tastes just like the original, only fresher."
+  ],
+  "whyYoullLove": [
+    "Tastes like the drive-thru",
+    "Ready in 25 minutes",
+    "Works on a grill or grill pan",
+    "Easy to customize"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Beef",
+      "text": "80/20 ground beef keeps the thin patties juicy. Leaner beef dries out quickly on high heat."
+    },
+    {
+      "title": "Buns",
+      "text": "Use large 5 inch sesame seed buns so the burger has the classic wide shape."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Burgers",
+      "items": [
+        {
+          "amount": 1.25,
+          "unit": "lb",
+          "item": "80/20 ground beef"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 4,
+          "item": "large sesame seed buns"
+        },
+        {
+          "amount": 4,
+          "unit": "tbsp",
+          "item": "mayonnaise"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "ketchup"
+        },
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "shredded iceberg lettuce"
+        },
+        {
+          "amount": 2,
+          "item": "Roma tomatoes",
+          "note": "sliced"
+        },
+        {
+          "amount": 12,
+          "item": "dill pickle chips"
+        },
+        {
+          "amount": 0.5,
+          "item": "white onion",
+          "note": "thinly sliced into rings"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Shape the patties",
+      "text": "Divide the beef into 4 balls and press each between parchment into a thin 5 1/2 inch patty, wider than the bun. Chill 10 minutes."
+    },
+    {
+      "title": "Season",
+      "text": "Mix the salt, pepper and smoked paprika and sprinkle on both sides of the patties."
+    },
+    {
+      "title": "Grill",
+      "text": "Heat a grill or cast iron grill pan over high heat. Cook the patties 2 to 3 minutes per side until charred and cooked to 160°F (71°C)."
+    },
+    {
+      "title": "Toast the buns",
+      "text": "Toast the cut sides of the buns on the grill for 30 to 60 seconds."
+    },
+    {
+      "title": "Build the bottom",
+      "text": "Place the patty on the bottom bun. Add pickles, ketchup and onion rings."
+    },
+    {
+      "title": "Finish the top",
+      "text": "Spread mayo on the top bun, then add lettuce and tomato. Close the burger and serve right away."
+    }
+  ],
+  "tips": [
+    "Press a dimple in the center of each patty so it stays flat.",
+    "Do not press the patties while cooking or the juices run out.",
+    "Toasting the bun keeps it from getting soggy.",
+    "Add a slice of American cheese for a Whopper with cheese."
+  ],
+  "substitutions": [
+    {
+      "swap": "Ground beef",
+      "with": "Ground turkey or a plant-based patty."
+    },
+    {
+      "swap": "Iceberg lettuce",
+      "with": "Shredded romaine."
+    },
+    {
+      "swap": "White onion",
+      "with": "Red onion."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Patties shrink too small",
+      "fix": "Press them wider than the bun before cooking."
+    },
+    {
+      "mistake": "Dry burgers",
+      "fix": "Use 80/20 beef and cook just to 160°F (71°C)."
+    },
+    {
+      "mistake": "Soggy bun",
+      "fix": "Toast the bun and add the lettuce under the top bun."
+    }
+  ],
+  "serveWith": [
+    "Copycat Five Guys Cajun fries",
+    "Crispy garlic roast potatoes",
+    "Frozen strawberry lemonade",
+    "Copycat Olive Garden salad"
+  ],
+  "storage": {
+    "fridge": "Keep cooked patties for up to 3 days. Store toppings separately.",
+    "freezer": "Freeze raw patties between parchment for up to 3 months.",
+    "reheat": "Warm patties in a skillet for 2 minutes per side, then build fresh burgers."
+  },
+  "equipment": [
+    {
+      "name": "Cast iron grill pan",
+      "amazon": "cast iron grill pan",
+      "why": "Gives char marks on the stovetop."
+    },
+    {
+      "name": "Burger press",
+      "amazon": "burger patty press",
+      "why": "Makes thin, even patties."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks doneness fast."
+    }
+  ],
+  "nutrition": {
+    "calories": 620,
+    "protein": 32,
+    "carbs": 36,
+    "fat": 38,
+    "saturatedFat": 13,
+    "fiber": 2,
+    "sugar": 9,
+    "sodium": 1060
+  },
+  "faqs": [
+    {
+      "q": "What is on a Whopper?",
+      "a": "A flame-grilled beef patty on a sesame bun with mayo, ketchup, lettuce, tomato, pickles and white onion."
+    },
+    {
+      "q": "How do I get a flame-grilled taste indoors?",
+      "a": "Use a very hot cast iron grill pan and add a little smoked paprika to the seasoning."
+    },
+    {
+      "q": "What beef is best for a copycat Whopper?",
+      "a": "80/20 ground beef. The fat keeps the thin patty juicy over high heat."
+    },
+    {
+      "q": "Can I make the patties ahead?",
+      "a": "Yes. Shape them, stack between parchment and refrigerate for 1 day or freeze for 3 months."
+    }
+  ]
+}

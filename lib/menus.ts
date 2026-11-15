@@ -1562,6 +1562,235 @@ export const menus: ChainMenu[] = [
       { q: "Does KFC serve breakfast?", a: "Most US KFC locations open around 10:30 AM and do not serve breakfast." },
     ],
   },
+  {
+    slug: "five-guys",
+    name: "Five Guys",
+    tagline: "Five Guys menu with prices and calories, how to order a Little burger to save money, all 15 free toppings and what to share.",
+    checked: "November 2026",
+    valueMode: "calories",
+    nutritionSource: { label: "Five Guys nutrition information", url: "https://www.fiveguys.com/fans/nutrition-allergen" },
+    nutritionNote: "Calories are approximate, compiled in November 2026 from published nutrition, and are for the item before toppings. Use Five Guys nutrition information for exact figures.",
+    intro: [
+      "Five Guys keeps it simple: burgers, hot dogs, a few sandwiches, fresh cut fries and milkshakes. Every burger is made to order with your choice of 15 toppings, and every topping is free.",
+      "It is not the cheapest burger in town, so how you order matters. A regular burger has two patties, a Little burger has one, and a regular order of fries is easily enough for two. Below are the best ways to order on a budget and the full menu with prices.",
+    ],
+    sections: ["Burgers", "Hot dogs", "Sandwiches", "Sides", "Desserts", "Drinks"],
+    items: [
+      { section: "Burgers", name: "Little Hamburger", price: 7.59, cal: 480, note: "one patty" },
+      { section: "Burgers", name: "Little Cheeseburger", price: 8.69, cal: 550, note: "one patty" },
+      { section: "Burgers", name: "Hamburger", price: 10.99, cal: 700, note: "two patties" },
+      { section: "Burgers", name: "Cheeseburger", price: 12.09, cal: 840, note: "two patties" },
+
+      { section: "Hot dogs", name: "Hot Dog", price: 6.99, cal: 520, note: "all beef" },
+      { section: "Hot dogs", name: "Cheese Dog", price: 7.69, cal: 590, note: "all beef" },
+
+      { section: "Sandwiches", name: "Veggie Sandwich", price: 5.49, cal: 280, veg: true },
+      { section: "Sandwiches", name: "Grilled Cheese", price: 5.79, cal: 470, veg: true },
+      { section: "Sandwiches", name: "Cheese Veggie Sandwich", price: 6.19, cal: 350, veg: true },
+
+      { section: "Sides", name: "Little Fries", price: 5.79, cal: 530, veg: true, note: "Five Guys or Cajun style" },
+      { section: "Sides", name: "Regular Fries", price: 7.49, cal: 950, veg: true, note: "Five Guys or Cajun style" },
+      { section: "Sides", name: "Large Fries", price: 8.99, cal: 1310, veg: true, note: "Five Guys or Cajun style" },
+
+      { section: "Desserts", name: "Milkshake", price: 6.99, veg: true, note: "free mix-ins, 670 to 1,100 calories" },
+
+      { section: "Drinks", name: "Bottled Water", price: 3.11, cal: 0, veg: true },
+      { section: "Drinks", name: "Regular Fountain Drink", price: 3.49, veg: true, note: "free refills, 0 to 400 calories" },
+      { section: "Drinks", name: "Large Fountain Drink", price: 3.99, veg: true, note: "0 to 500 calories" },
+    ],
+    combos: [],
+    comboNote: "",
+    budget: [
+      {
+        title: "About $7",
+        spend: "A cheap lunch",
+        picks: [
+          { items: ["Hot Dog"], why: "$6.99 for a split and grilled all beef hot dog with free toppings." },
+          { items: ["Veggie Sandwich"], why: "$5.49 for grilled onions, mushrooms, peppers and fresh toppings on a bun, the cheapest item on the menu." },
+        ],
+      },
+      {
+        title: "About $15",
+        spend: "Burger and fries for one",
+        picks: [
+          { items: ["Little Cheeseburger", "Little Fries"], why: "$14.48 for a one patty cheeseburger and fries. Plenty for most people." },
+        ],
+      },
+      {
+        title: "About $35",
+        spend: "Two people",
+        picks: [
+          { items: ["Cheeseburger", "Little Cheeseburger", "Regular Fries", "Regular Fountain Drink", "Regular Fountain Drink"], why: "$35.25 for two burgers, one regular fries to share and two drinks with free refills." },
+        ],
+      },
+    ],
+    alyPicks: [
+      { item: "Little Cheeseburger", reason: "One patty instead of two for $3.40 less than the regular, and still a full meal." },
+      { item: "Regular Fries", reason: "One regular order is enough for two people, so you rarely need two." },
+      { item: "Little Hamburger", reason: "Ask for it All the Way: mayo, lettuce, pickles, tomatoes, grilled onions, grilled mushrooms, ketchup and mustard, all free." },
+      { item: "Veggie Sandwich", reason: "The lightest item at about 280 calories before sauces, and the cheapest at $5.49." },
+    ],
+    makeAtHome: [
+      { recipe: "copycat-five-guys-cajun-fries", for: "Cajun Fries" },
+      { recipe: "air-fryer-burgers", for: "A juicy burger at home" },
+      { recipe: "copycat-burger-king-whopper", for: "A classic burger with all the toppings" },
+    ],
+    hours: [
+      "Sunday to Thursday: about 11 AM to 10 PM.",
+      "Friday and Saturday: about 11 AM to 10 or 11 PM.",
+      "The full menu is served all day. There is no breakfast menu.",
+      "Hours vary by location, so check before you go.",
+    ],
+    faqs: [
+      { q: "What is the difference between a Little and a regular burger at Five Guys?", a: "A regular burger has two patties and a Little burger has one. The Little Hamburger is about $7.59 and the regular Hamburger about $10.99." },
+      { q: "Are Five Guys toppings free?", a: "Yes. All 15 toppings are free, including grilled onions, grilled mushrooms, jalapeños and every sauce." },
+      { q: "What does All the Way mean at Five Guys?", a: "Mayo, lettuce, pickles, tomatoes, grilled onions, grilled mushrooms, ketchup and mustard." },
+      { q: "How big are Five Guys fries?", a: "Large. A Little Fries is about 530 calories and a Regular about 950, so a regular order is easily enough to share." },
+      { q: "What is the cheapest thing at Five Guys?", a: "The Veggie Sandwich at about $5.49, followed by the Grilled Cheese at about $5.79." },
+    ],
+  },
+  {
+    slug: "burger-king",
+    name: "Burger King",
+    tagline: "Burger King menu with prices and calories: the Whopper line, chicken, nuggets, breakfast, value deals and the best meal for your money.",
+    checked: "November 2026",
+    valueMode: "calories",
+    nutritionSource: { label: "Burger King nutrition information", url: "https://www.bk.com/nutrition-explorer" },
+    nutritionNote: "Calories are approximate, compiled in November 2026 from published nutrition. Meal prices include a medium side and drink. Use Burger King's nutrition explorer for exact figures.",
+    intro: [
+      "Burger King is the home of the flame-grilled Whopper, but the best value is often on the value list: $5 Duos, the $5 Your Way Meal and cheap burgers like the Rodeo Burger.",
+      "Below are the cheapest full meals, the items that give you the most food for your money, lighter picks, breakfast and the full menu with prices.",
+    ],
+    sections: ["Burgers", "Whoppers", "Chicken", "Nuggets and Chicken Fries", "Fish", "Breakfast", "Sides", "Desserts", "Drinks", "Kids"],
+    items: [
+      { section: "Burgers", name: "Hamburger", price: 2.89, cal: 250 },
+      { section: "Burgers", name: "Rodeo Burger", price: 3.29, cal: 320, note: "onion rings and BBQ sauce" },
+      { section: "Burgers", name: "Cheeseburger", price: 3.39, cal: 300 },
+      { section: "Burgers", name: "Rodeo Cheeseburger", price: 3.79, cal: 370 },
+      { section: "Burgers", name: "Double Cheeseburger", price: 4.69, cal: 450 },
+      { section: "Burgers", name: "Rodeo Double Cheeseburger", price: 5.19, cal: 520 },
+
+      { section: "Whoppers", name: "Whopper Jr.", price: 4.49, cal: 330 },
+      { section: "Whoppers", name: "Whopper", price: 7.59, cal: 670 },
+      { section: "Whoppers", name: "Impossible Whopper", price: 7.69, cal: 630, note: "plant-based patty" },
+      { section: "Whoppers", name: "Double Whopper", price: 11.09, cal: 900 },
+      { section: "Whoppers", name: "Texas Double Whopper", price: 12.49, cal: 1060 },
+      { section: "Whoppers", name: "Triple Whopper", price: 14.59, cal: 1130 },
+
+      { section: "Chicken", name: "Chicken Jr.", price: 3.19, cal: 450 },
+      { section: "Chicken", name: "Royal Crispy Wrap", price: 3.89, cal: 380 },
+      { section: "Chicken", name: "Spicy Royal Crispy Wrap", price: 3.89, cal: 390 },
+      { section: "Chicken", name: "Honey Mustard Royal Crispy Wrap", price: 3.89, cal: 390 },
+      { section: "Chicken", name: "Original Chicken Sandwich", price: 7.09, cal: 660 },
+      { section: "Chicken", name: "Royal Crispy Chicken", price: 7.39, cal: 630 },
+      { section: "Chicken", name: "Spicy Royal Crispy Chicken", price: 7.99, cal: 680 },
+
+      { section: "Nuggets and Chicken Fries", name: "4 pc. Crown Nuggets", price: 2.59, cal: 170 },
+      { section: "Nuggets and Chicken Fries", name: "4 pc. Chicken Fries", price: 2.89, cal: 230 },
+      { section: "Nuggets and Chicken Fries", name: "8 pc. Crown Nuggets", price: 4.59, cal: 340 },
+      { section: "Nuggets and Chicken Fries", name: "8 pc. Chicken Fries", price: 5.19, cal: 460 },
+      { section: "Nuggets and Chicken Fries", name: "12 pc. Chicken Fries", price: 6.49, cal: 690 },
+      { section: "Nuggets and Chicken Fries", name: "16 pc. Crown Nuggets", price: 9.09, cal: 680 },
+
+      { section: "Fish", name: "Big Fish", price: 7.09, cal: 510 },
+
+      { section: "Breakfast", name: "Hash Browns, small", price: 1.79, cal: 250, veg: true },
+      { section: "Breakfast", name: "French Toast Sticks, 3 pc.", price: 1.99, cal: 230, veg: true },
+      { section: "Breakfast", name: "French Toast Sticks, 5 pc.", price: 2.99, cal: 380, veg: true },
+      { section: "Breakfast", name: "Maple Flavour Oatmeal", price: 2.99, cal: 270, veg: true },
+
+      { section: "Sides", name: "Mott's Applesauce", price: 2.09, cal: 50, veg: true },
+      { section: "Sides", name: "French Fries, medium", price: 4.29, cal: 380, veg: true },
+      { section: "Sides", name: "Onion Rings, medium", price: 4.29, cal: 410, veg: true },
+      { section: "Sides", name: "Have-sies", price: 4.29, cal: 400, veg: true, note: "half fries, half onion rings" },
+      { section: "Sides", name: "Mozzarella Fries", price: 5.49, cal: 520, veg: true },
+
+      { section: "Desserts", name: "Chocolate Chip Cookies", price: 1.09, cal: 170, veg: true },
+      { section: "Desserts", name: "Soft Serve Cup", price: 1.99, cal: 180, veg: true },
+      { section: "Desserts", name: "Hershey's Sundae", price: 2.59, cal: 280, veg: true },
+      { section: "Desserts", name: "Oreo Sundae", price: 2.99, cal: 310, veg: true },
+      { section: "Desserts", name: "Hershey's Sundae Pie", price: 3.49, cal: 300, veg: true },
+      { section: "Desserts", name: "Vanilla, Chocolate or Strawberry Shake", price: 5.19, veg: true, note: "560 to 620 calories" },
+      { section: "Desserts", name: "Oreo Shake", price: 5.49, cal: 680, veg: true },
+
+      { section: "Drinks", name: "Brewed Coffee", price: 2.39, cal: 0, veg: true },
+      { section: "Drinks", name: "Pure Life Bottled Water", price: 2.89, cal: 0, veg: true },
+      { section: "Drinks", name: "Coke Freezee King", price: 2.89, cal: 230, veg: true },
+      { section: "Drinks", name: "Iced Coffee", price: 2.99, cal: 170, veg: true },
+      { section: "Drinks", name: "Simply Orange Juice", price: 3.19, cal: 160, veg: true },
+      { section: "Drinks", name: "Soft Drink, medium", price: 3.69, veg: true, note: "0 to 250 calories" },
+      { section: "Drinks", name: "Signature Strawberry Lemonade", price: 3.79, cal: 250, veg: true },
+
+      { section: "Kids", name: "Hamburger King Jr. Meal", price: 4.79, note: "about 500 calories" },
+      { section: "Kids", name: "Cheeseburger King Jr. Meal", price: 4.79, note: "about 550 calories" },
+      { section: "Kids", name: "4 pc. Crown Nuggets King Jr. Meal", price: 4.79, note: "about 420 calories" },
+    ],
+    combos: [
+      { name: "$5 Your Way Meal", price: 5.0, note: "Whopper Jr., 4 nuggets, small fries and a small drink" },
+      { name: "$5 Duos", price: 5.0, note: "any two items from a rotating value list" },
+      { name: "$7 Trio", price: 7.0, note: "any three items from the value list" },
+      { name: "Chicken Jr. Meal", price: 7.79 },
+      { name: "8 pc. Crown Nuggets Meal", price: 8.29 },
+      { name: "Whopper Jr. Meal", price: 8.49 },
+      { name: "Big Fish Meal", price: 10.99 },
+      { name: "Original Chicken Sandwich Meal", price: 10.99 },
+      { name: "Royal Crispy Chicken Meal", price: 11.29 },
+      { name: "Whopper Meal", price: 11.49 },
+      { name: "Impossible Whopper Meal", price: 11.59 },
+      { name: "Double Whopper Meal", price: 14.99 },
+      { name: "Triple Whopper Meal", price: 18.49 },
+    ],
+    comboNote: "Meals come with a medium side and a medium drink. Value deals rotate and vary by restaurant; Royal Perks members get extra offers in the app.",
+    budget: [
+      {
+        title: "About $5",
+        spend: "The cheapest full meal",
+        picks: [
+          { items: ["$5 Your Way Meal"], why: "$5 for a Whopper Jr., 4 nuggets, small fries and a small drink." },
+          { items: ["Rodeo Burger", "Chicken Jr."], why: "$6.48 for two filling sandwiches from the cheap menu." },
+        ],
+      },
+      {
+        title: "About $11",
+        spend: "The classic meal",
+        picks: [
+          { items: ["Whopper Meal"], why: "$11.49 for the Whopper with medium fries and a drink." },
+          { items: ["Royal Crispy Chicken Meal"], why: "$11.29 for the crispy chicken sandwich meal." },
+        ],
+      },
+      {
+        title: "About $42",
+        spend: "Family of four",
+        picks: [
+          { items: ["Whopper Meal", "Whopper Meal", "Hamburger King Jr. Meal", "Hamburger King Jr. Meal", "16 pc. Crown Nuggets"], why: "$41.65 for two Whopper meals, two kids meals and 16 nuggets to share." },
+        ],
+      },
+    ],
+    alyPicks: [
+      { item: "$5 Your Way Meal", reason: "A burger, nuggets, fries and a drink for $5, the best deal on the menu while it runs." },
+      { item: "Rodeo Burger", reason: "Onion rings and BBQ sauce on a burger for $3.29, one of the cheapest ways to fill up." },
+      { item: "Royal Crispy Wrap", reason: "A lighter chicken option at about 380 calories for $3.89." },
+      { item: "Whopper", reason: "The flame-grilled classic. Ask for light mayo or no mayo if you want a lighter burger." },
+    ],
+    makeAtHome: [
+      { recipe: "copycat-burger-king-whopper", for: "Whopper" },
+      { recipe: "copycat-five-guys-cajun-fries", for: "Crispy fries" },
+      { recipe: "chewy-chocolate-chip-cookies", for: "Chocolate Chip Cookies" },
+    ],
+    hours: [
+      "Breakfast: about 6 AM to 10:30 AM on weekdays and until 11 AM on weekends.",
+      "Lunch and dinner menu: from 10:30 AM until close.",
+      "Dining room usually 6 AM to 10 PM; drive thru often until midnight. Some locations are open 24 hours.",
+      "Hours vary by location, so check before you go.",
+    ],
+    faqs: [
+      { q: "How much is a Whopper?", a: "About $7.59 on its own or about $11.49 as a meal with medium fries and a drink." },
+      { q: "What is the $5 Your Way Meal at Burger King?", a: "A Whopper Jr., 4 piece nuggets, small fries and a small drink for $5, while the deal runs." },
+      { q: "What time does Burger King stop serving breakfast?", a: "Usually 10:30 AM on weekdays and 11 AM on weekends." },
+      { q: "What is the cheapest item at Burger King?", a: "Chocolate chip cookies at about $1.09. The cheapest burger is the Hamburger at about $2.89." },
+      { q: "What is the lowest calorie sandwich at Burger King?", a: "The Hamburger at about 250 calories, then the Cheeseburger at about 300 and the Whopper Jr. at about 330." },
+    ],
+  },
 ];
 
 export const getMenu = (slug: string) => menus.find((m) => m.slug === slug);

@@ -1,0 +1,237 @@
+{
+  "slug": "copycat-five-guys-cajun-fries",
+  "title": "Copycat Five Guys Cajun Fries",
+  "seoTitle": "Copycat Five Guys Cajun Fries (Crispy Double-Fried)",
+  "description": "Crispy, fluffy double-fried potato fries tossed in a homemade Cajun seasoning, just like the Five Guys favorite. Includes an air fryer option.",
+  "category": "copycat-recipes",
+  "extraCategories": [
+    "vegetarian",
+    "appetizers-snacks"
+  ],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": [
+    "five guys cajun fries",
+    "copycat five guys",
+    "cajun fries recipe",
+    "homemade fries",
+    "cajun seasoning"
+  ],
+  "datePublished": "2026-11-15",
+  "image": {
+    "src": "copycat-five-guys-cajun-fries/hero.webp",
+    "alt": "Basket of golden seasoned fries",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 1586942",
+    "creditUrl": "https://www.pexels.com/photo/1586942/",
+    "focusY": 0.5
+  },
+  "prepTime": 20,
+  "cookTime": 25,
+  "restTime": 30,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Medium",
+  "intro": [
+    "Five Guys fries are known for being thick, skin-on and fried twice, so they are fluffy inside and crisp outside. The Cajun style adds a bold, smoky, slightly spicy seasoning.",
+    "At home, the trick is soaking the cut potatoes to remove starch, frying once at a lower temperature to cook them through, then again at a higher temperature for color and crunch.",
+    "Toss them in the seasoning the second they come out of the oil so it sticks."
+  ],
+  "whyYoullLove": [
+    "Crispy outside, fluffy inside",
+    "Homemade Cajun seasoning",
+    "Air fryer option",
+    "Perfect with burgers"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Potatoes",
+      "text": "Russet potatoes make the fluffiest fries. Leave the skin on like Five Guys does."
+    },
+    {
+      "title": "Oil",
+      "text": "Use a neutral oil with a high smoke point, such as peanut, canola or vegetable oil."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Cajun seasoning",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "onion powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "cayenne pepper"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "dried thyme"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    },
+    {
+      "title": "Fries",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "lb",
+          "item": "russet potatoes",
+          "note": "about 3 large, scrubbed"
+        },
+        {
+          "amount": 6,
+          "unit": "cups",
+          "item": "peanut or vegetable oil",
+          "note": "for frying"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cut and soak",
+      "text": "Cut the potatoes into 1/2 inch thick sticks, skin on. Soak in cold water for at least 30 minutes, then drain and pat very dry."
+    },
+    {
+      "title": "First fry",
+      "text": "Heat the oil in a heavy pot to 325°F (163°C). Fry the potatoes in batches for 5 to 6 minutes, until soft and pale. Drain on a rack and cool 10 minutes."
+    },
+    {
+      "title": "Mix the seasoning",
+      "text": "Stir together all the Cajun seasoning ingredients."
+    },
+    {
+      "title": "Second fry",
+      "text": "Raise the oil to 375°F (190°C). Fry the potatoes again in batches for 2 to 3 minutes until deep golden and crisp."
+    },
+    {
+      "title": "Season",
+      "text": "Drain briefly and toss right away in a large bowl with the Cajun seasoning."
+    },
+    {
+      "title": "Serve",
+      "text": "Serve hot with ketchup or your favorite sauce."
+    }
+  ],
+  "tips": [
+    "Dry the potatoes well so the oil does not splatter.",
+    "Fry in small batches to keep the oil hot.",
+    "Use a thermometer for both fries.",
+    "Air fryer: toss soaked, dried fries with 1 tbsp oil and cook at 380°F (193°C) for 18 to 22 minutes, shaking twice, then season."
+  ],
+  "substitutions": [
+    {
+      "swap": "Russet potatoes",
+      "with": "Yukon gold potatoes, which are creamier."
+    },
+    {
+      "swap": "Cayenne",
+      "with": "More paprika for a milder fry."
+    },
+    {
+      "swap": "Deep frying",
+      "with": "The air fryer method in the tips."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy fries",
+      "fix": "Soak, dry well and fry twice."
+    },
+    {
+      "mistake": "Burnt outside, raw inside",
+      "fix": "Do the first fry at the lower temperature."
+    },
+    {
+      "mistake": "Seasoning falls off",
+      "fix": "Toss the fries the moment they come out of the oil."
+    }
+  ],
+  "serveWith": [
+    "Copycat Burger King Whopper",
+    "Air fryer burgers",
+    "Classic beef and bean chili",
+    "Frozen strawberry lemonade"
+  ],
+  "storage": {
+    "fridge": "Best fresh. Keep leftovers up to 2 days.",
+    "freezer": "After the first fry, freeze the fries in a single layer, then bag for up to 3 months. Fry the second time from frozen.",
+    "reheat": "Air fry at 400°F (200°C) for 4 to 5 minutes to re-crisp."
+  },
+  "equipment": [
+    {
+      "name": "Deep fry thermometer",
+      "amazon": "deep fry thermometer clip",
+      "why": "Keeps the oil at the right temperature."
+    },
+    {
+      "name": "Heavy pot",
+      "amazon": "enameled dutch oven 5 quart",
+      "why": "Holds steady heat for frying."
+    },
+    {
+      "name": "French fry cutter",
+      "amazon": "french fry cutter",
+      "why": "Even fries in seconds."
+    }
+  ],
+  "nutrition": {
+    "calories": 390,
+    "protein": 5,
+    "carbs": 44,
+    "fat": 22,
+    "saturatedFat": 2,
+    "fiber": 4,
+    "sugar": 2,
+    "sodium": 880
+  },
+  "faqs": [
+    {
+      "q": "Why do you fry potatoes twice?",
+      "a": "The first fry at a lower temperature cooks the inside. The second, hotter fry makes the outside golden and crisp."
+    },
+    {
+      "q": "Can I make these in the air fryer?",
+      "a": "Yes. Toss the soaked, dried fries with 1 tablespoon oil and air fry at 380°F (193°C) for 18 to 22 minutes, shaking twice, then season."
+    },
+    {
+      "q": "What oil does Five Guys use?",
+      "a": "Five Guys says it fries in peanut oil. Use canola or vegetable oil if you have a peanut allergy."
+    },
+    {
+      "q": "How spicy is Cajun seasoning?",
+      "a": "This blend is medium. Use less cayenne for mild or more for hot."
+    }
+  ]
+}

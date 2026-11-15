@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-11-14"
+  "modified": "2026-11-15"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-11-14"
+  "modified": "2026-11-15"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -21,7 +21,7 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
-  "modified": "2026-11-08"
+  "modified": "2026-11-15"
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
@@ -29,7 +29,7 @@
  },
  "/category/beef/": {
   "published": "2026-11-06",
-  "modified": "2026-11-14"
+  "modified": "2026-11-15"
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
@@ -41,7 +41,7 @@
  },
  "/category/copycat-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-11-10"
+  "modified": "2026-11-15"
  },
  "/category/desserts/": {
   "published": "2026-11-06",
@@ -77,7 +77,7 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-11-13"
+  "modified": "2026-11-15"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
@@ -101,7 +101,11 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-11-12"
+  "modified": "2026-11-15"
+ },
+ "/menu/burger-king/": {
+  "published": "2026-11-15",
+  "modified": "2026-11-15"
  },
  "/menu/chick-fil-a/": {
   "published": "2026-11-08",
@@ -110,6 +114,10 @@
  "/menu/chipotle/": {
   "published": "2026-11-10",
   "modified": "2026-11-10"
+ },
+ "/menu/five-guys/": {
+  "published": "2026-11-15",
+  "modified": "2026-11-15"
  },
  "/menu/kfc/": {
   "published": "2026-11-12",
@@ -283,6 +291,10 @@
   "published": "2026-11-08",
   "modified": "2026-11-08"
  },
+ "/recipe/copycat-burger-king-whopper/": {
+  "published": "2026-11-15",
+  "modified": "2026-11-15"
+ },
  "/recipe/copycat-chick-fil-a-lemonade/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -294,6 +306,10 @@
  "/recipe/copycat-chipotle-chicken-burrito/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
+ },
+ "/recipe/copycat-five-guys-cajun-fries/": {
+  "published": "2026-11-15",
+  "modified": "2026-11-15"
  },
  "/recipe/copycat-olive-garden-chicken-alfredo/": {
   "published": "2026-11-07",
@@ -561,7 +577,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-11-14"
+  "modified": "2026-11-15"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
