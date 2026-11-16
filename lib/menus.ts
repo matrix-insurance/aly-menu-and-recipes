@@ -451,7 +451,7 @@ export const menus: ChainMenu[] = [
     nutritionSource: { label: "McDonald's nutrition information", url: "https://www.mcdonalds.com/us/en-us/about-our-food/nutrition-calculator.html" },
     nutritionNote: "Calories are approximate, compiled in November 2026 from published nutrition information. Use McDonald's nutrition calculator for exact figures, especially if you customize your order.",
     intro: [
-      "McDonald's prices have climbed, but the menu still has real bargains if you know where to look. The $5 Meal Deal and the plain Cheeseburger give you far more food per dollar than a Quarter Pounder, and Extra Value Meals save around $2 compared with buying the same items separately.",
+      "McDonald's prices have climbed, but the menu still has real bargains if you know where to look. The $5 McChicken Meal Deal and the plain Cheeseburger give you far more food per dollar than a Quarter Pounder, and Extra Value Meals save around $2 compared with buying the same items separately.",
       "Below are picks by budget, the items that fill you up for the least money, lighter orders under 400 calories and the full menu with prices you can filter.",
     ],
     sections: ["Burgers", "Chicken and fish", "McNuggets and wraps", "Breakfast", "Sides", "Desserts", "Drinks"],
@@ -512,7 +512,8 @@ export const menus: ChainMenu[] = [
       { section: "Drinks", name: "Strawberry Banana Smoothie, medium", price: 4.49, cal: 250, veg: true },
     ],
     combos: [
-      { name: "$5 Meal Deal", price: 5.0, note: "McDouble or McChicken, 4 piece McNuggets, small fries and a small drink" },
+      { name: "$5 McChicken Meal Deal", price: 5.0, note: "McChicken, 4 piece McNuggets, small fries and a small drink" },
+      { name: "$6 McDouble Meal Deal", price: 6.0, note: "McDouble, 4 piece McNuggets, small fries and a small drink" },
       { name: "6 Piece McNuggets Meal", price: 9.19 },
       { name: "McCrispy Meal", price: 9.99 },
       { name: "Triple Cheeseburger Meal", price: 9.99 },
@@ -527,7 +528,7 @@ export const menus: ChainMenu[] = [
         title: "Around $5",
         spend: "A cheap, filling meal",
         picks: [
-          { items: ["$5 Meal Deal"], why: "A sandwich, 4 McNuggets, small fries and a drink for $5, the best value on the menu." },
+          { items: ["$5 McChicken Meal Deal"], why: "A McChicken, 4 McNuggets, small fries and a drink for $5, the best value on the menu." },
           { items: ["Hamburger", "Cheeseburger"], why: "$4.88 for 550 calories if you only want burgers." },
         ],
       },
@@ -548,7 +549,7 @@ export const menus: ChainMenu[] = [
       },
     ],
     alyPicks: [
-      { item: "$5 Meal Deal", reason: "Four items for $5. On a budget, nothing else on the menu comes close." },
+      { item: "$5 McChicken Meal Deal", reason: "Four items for $5. On a budget, nothing else on the menu comes close." },
       { item: "Cheeseburger", reason: "The most food per dollar among the regular menu items, about 300 calories for $2.49." },
       { item: "Big Mac Meal", reason: "If you want the classic, the meal saves about $2.48 over ordering everything separately." },
       { item: "Ranch Snack Wrap", reason: "A lighter pick at about 320 calories for $3.89." },
@@ -566,7 +567,7 @@ export const menus: ChainMenu[] = [
     ],
     faqs: [
       { q: "What is the cheapest thing at McDonald's?", a: "Apple Slices at about $1.39. The cheapest hot item is the Hamburger at about $2.39." },
-      { q: "What comes in the McDonald's $5 Meal Deal?", a: "A McDouble or McChicken, a 4 piece McNuggets, small fries and a small drink. Availability and price can vary by restaurant." },
+      { q: "What comes in the McDonald's $5 Meal Deal?", a: "The $5 McChicken Meal Deal includes a McChicken, a 4 piece McNuggets, small fries and a small drink. The McDouble Meal Deal has the same sides for $6. Availability and price can vary by restaurant." },
       { q: "Is a McDonald's meal cheaper than ordering separately?", a: "Yes. A Big Mac Meal is about $2.48 cheaper than buying the Big Mac, medium fries and a medium drink on their own." },
       { q: "Does McDonald's serve breakfast all day?", a: "No. Most restaurants serve breakfast until 10:30 AM on weekdays and 11 AM on weekends." },
       { q: "What is a lighter option at McDonald's?", a: "A Hamburger (about 250 calories) or a Ranch Snack Wrap (about 320 calories), with Apple Slices instead of fries." },
