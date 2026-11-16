@@ -1,0 +1,248 @@
+{
+  "slug": "cheesy-garlic-stuffed-mushrooms",
+  "title": "Cheesy Garlic Stuffed Mushrooms",
+  "seoTitle": "Cheesy Garlic Stuffed Mushrooms (Easy Holiday Appetizer)",
+  "description": "Baked cremini mushroom caps filled with garlic cream cheese and parmesan, topped with melted mozzarella. An easy make-ahead appetizer for Thanksgiving, Christmas and game day.",
+  "category": "appetizers-snacks",
+  "extraCategories": [
+    "vegetarian",
+    "holiday"
+  ],
+  "cuisine": "American",
+  "course": "Appetizer",
+  "keywords": [
+    "stuffed mushrooms",
+    "cream cheese stuffed mushrooms",
+    "garlic stuffed mushrooms",
+    "thanksgiving appetizers",
+    "vegetarian appetizer"
+  ],
+  "datePublished": "2026-11-16",
+  "image": {
+    "src": "cheesy-garlic-stuffed-mushrooms/hero.webp",
+    "alt": "Baked mushroom caps filled with melted cheese, with garlic cloves and parsley on a marble counter",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5950435",
+    "creditUrl": "https://www.pexels.com/photo/5950435/"
+  },
+  "prepTime": 15,
+  "cookTime": 20,
+  "servings": 8,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Stuffed mushrooms are the appetizer I make when I want something warm on the table before a big dinner. The caps go into the oven with a garlicky cream cheese filling and come out bubbling, with melted mozzarella on top.",
+    "The chopped stems get cooked into the filling, so nothing goes to waste and every bite tastes like mushroom, not just cheese.",
+    "You can fill them a day ahead and bake them while the turkey or roast rests. They are vegetarian, so most guests can enjoy them."
+  ],
+  "whyYoullLove": [
+    "Only 35 minutes from start to finish",
+    "Make ahead the day before",
+    "Creamy, garlicky filling with a melted cheese top",
+    "Vegetarian and easy to double for a crowd"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Mushrooms",
+      "text": "Cremini (baby bella) mushrooms about 2 inches across hold the most filling and stay firm. White button mushrooms work too but release more water."
+    },
+    {
+      "title": "Cream cheese",
+      "text": "Let it soften on the counter for 30 minutes so it mixes smoothly with the parmesan and garlic."
+    },
+    {
+      "title": "Cheese",
+      "text": "Parmesan and mozzarella are made with rennet. If you keep strict halal, look for brands that say microbial or vegetable rennet on the label."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Mushrooms",
+      "items": [
+        {
+          "amount": 16,
+          "item": "large cremini mushrooms",
+          "note": "about 1 lb, wiped clean"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil",
+          "note": "plus more for the pan"
+        }
+      ]
+    },
+    {
+      "title": "Filling",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "butter"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 4,
+          "unit": "oz",
+          "item": "cream cheese",
+          "note": "softened"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "finely grated parmesan"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped fresh parsley",
+          "note": "plus more to serve"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "shredded mozzarella"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Heat the oven to 400°F (200°C). Lightly oil a sheet pan or a 9x13 inch baking dish."
+    },
+    {
+      "title": "Prep the mushrooms",
+      "text": "Pull the stems out of the mushrooms and finely chop the stems. Brush the caps with 1 tablespoon olive oil and set them hollow side up on the pan."
+    },
+    {
+      "title": "Cook the stems",
+      "text": "Melt the butter in a skillet over medium heat. Add the chopped stems and cook 4 to 5 minutes until the liquid cooks off. Add the garlic and cook 30 seconds. Let cool for 5 minutes."
+    },
+    {
+      "title": "Mix the filling",
+      "text": "In a bowl, stir together the cream cheese, parmesan, parsley, salt, pepper and the cooked stems until smooth."
+    },
+    {
+      "title": "Fill",
+      "text": "Spoon about 1 heaping tablespoon of filling into each cap, mounding it slightly. Sprinkle the mozzarella over the tops."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake 18 to 20 minutes until the mushrooms are tender and the cheese is melted and golden in spots. Cool 5 minutes, sprinkle with parsley and serve warm."
+    }
+  ],
+  "tips": [
+    "Wipe mushrooms with a damp paper towel instead of soaking them so they do not get soggy.",
+    "Use a small spoon or a melon baller to scrape out a little extra room in each cap.",
+    "A small cookie scoop makes filling 16 caps fast and even.",
+    "For a crunchy top, mix 2 tablespoons panko with 1 teaspoon melted butter and sprinkle on before baking."
+  ],
+  "substitutions": [
+    {
+      "swap": "Cream cheese",
+      "with": "Garlic and herb soft cheese spread; skip the extra garlic if it is already seasoned."
+    },
+    {
+      "swap": "Mozzarella",
+      "with": "Shredded white cheddar or Monterey Jack."
+    },
+    {
+      "swap": "Parsley",
+      "with": "Fresh chives or thyme leaves."
+    },
+    {
+      "swap": "Butter",
+      "with": "Olive oil."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Watery mushrooms",
+      "fix": "Cook the chopped stems until dry and do not wash the caps under running water."
+    },
+    {
+      "mistake": "Filling slides off",
+      "fix": "Let the stems cool before mixing so the cream cheese does not melt and turn runny."
+    },
+    {
+      "mistake": "Rubbery caps",
+      "fix": "Pull them out once the cheese is golden; more than 25 minutes dries them out."
+    }
+  ],
+  "serveWith": [
+    "Spinach artichoke dip",
+    "Easy homemade guacamole",
+    "Easy roast turkey",
+    "Garlic herb roast beef"
+  ],
+  "storage": {
+    "fridge": "Keep baked mushrooms covered for up to 3 days. Unbaked filled caps keep for 24 hours.",
+    "freezer": "Not recommended; the mushrooms turn watery when thawed.",
+    "reheat": "Reheat at 350°F (175°C) for 8 to 10 minutes or air fry at 350°F (175°C) for 4 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Sheet pan",
+      "amazon": "half sheet pan aluminum",
+      "why": "Holds all 16 caps in one layer."
+    },
+    {
+      "name": "Small cookie scoop",
+      "amazon": "small cookie scoop 1 tablespoon",
+      "why": "Fills each cap evenly and quickly."
+    },
+    {
+      "name": "Melon baller",
+      "amazon": "stainless steel melon baller",
+      "why": "Scoops a little more space inside the caps."
+    }
+  ],
+  "nutrition": {
+    "calories": 125,
+    "protein": 7,
+    "carbs": 3,
+    "fat": 10,
+    "saturatedFat": 5,
+    "fiber": 1,
+    "sugar": 2,
+    "sodium": 260
+  },
+  "faqs": [
+    {
+      "q": "Can I make stuffed mushrooms ahead of time?",
+      "a": "Yes. Fill the caps, cover and refrigerate up to 24 hours. Bake straight from the fridge, adding 2 to 3 minutes to the bake time."
+    },
+    {
+      "q": "What mushrooms are best for stuffing?",
+      "a": "Cremini mushrooms about 2 inches wide. They are sturdy, hold plenty of filling and have more flavor than white button mushrooms."
+    },
+    {
+      "q": "How do I keep stuffed mushrooms from getting soggy?",
+      "a": "Wipe the mushrooms instead of rinsing them, cook the chopped stems until dry and bake in a hot 400°F (200°C) oven."
+    },
+    {
+      "q": "Can I cook stuffed mushrooms in the air fryer?",
+      "a": "Yes. Air fry at 360°F (182°C) for 8 to 10 minutes in a single layer until the cheese is melted and the caps are tender."
+    },
+    {
+      "q": "Are these stuffed mushrooms vegetarian?",
+      "a": "Yes, they have no meat. For strict halal or vegetarian diets, pick cheeses made with microbial or vegetable rennet."
+    }
+  ]
+}

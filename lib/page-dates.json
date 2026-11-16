@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-11-15"
+  "modified": "2026-11-16"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-11-15"
+  "modified": "2026-11-16"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -21,7 +21,7 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
-  "modified": "2026-11-15"
+  "modified": "2026-11-16"
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
@@ -53,7 +53,7 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-11-15"
+  "modified": "2026-11-16"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
@@ -65,7 +65,7 @@
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-11-08"
+  "modified": "2026-11-16"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -77,15 +77,15 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-11-15"
+  "modified": "2026-11-16"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-11-15"
+  "modified": "2026-11-16"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-11-15"
+  "modified": "2026-11-16"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -101,7 +101,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-11-15"
+  "modified": "2026-11-16"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -125,7 +125,7 @@
  },
  "/menu/mcdonalds/": {
   "published": "2026-11-08",
-  "modified": "2026-11-08"
+  "modified": "2026-11-16"
  },
  "/menu/olive-garden/": {
   "published": "2026-11-08",
@@ -234,6 +234,10 @@
  "/recipe/butternut-squash-soup/": {
   "published": "2026-11-06",
   "modified": "2026-11-06"
+ },
+ "/recipe/cheesy-garlic-stuffed-mushrooms/": {
+  "published": "2026-11-16",
+  "modified": "2026-11-16"
  },
  "/recipe/cheesy-potato-spinach-casserole/": {
   "published": "2026-11-12",
@@ -475,6 +479,10 @@
   "published": "2026-11-08",
   "modified": "2026-11-08"
  },
+ "/recipe/pan-seared-cod-lemon-cream-sauce/": {
+  "published": "2026-11-16",
+  "modified": "2026-11-16"
+ },
  "/recipe/red-velvet-crinkle-cookies/": {
   "published": "2026-11-09",
   "modified": "2026-11-09"
@@ -585,7 +593,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-11-15"
+  "modified": "2026-11-16"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
