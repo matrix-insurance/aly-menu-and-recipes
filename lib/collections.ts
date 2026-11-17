@@ -52,7 +52,7 @@ export const collections: Collection[] = [
     ],
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls"] },
-      { title: "The main", recipes: ["garlic-herb-roast-beef", "easy-roast-turkey"] },
+      { title: "The main", recipes: ["garlic-herb-roast-beef", "easy-roast-turkey", "lemon-herb-roast-chicken"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "soft-dinner-rolls"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
     ],
