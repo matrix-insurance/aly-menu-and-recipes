@@ -719,3 +719,19 @@ body { font-size: 1.25rem; line-height: 1.7; }            /* 20px body text */
 .author__social a { min-height: 32px; display: inline-flex; align-items: center; }
 .footer__follow a { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
 .pagedates { font-size: .9rem; color: var(--muted, #555); margin: .5rem 0 0; }
+
+/* Fast food order calculator */
+.ffc__grid { display: grid; gap: 1.5rem; align-items: start; }
+@media (min-width: 900px) { .ffc__grid { grid-template-columns: 1fr 340px; } .ffc__ticket { position: sticky; top: 1rem; } }
+.ffc__menu { max-height: 70vh; overflow: auto; padding-right: .25rem; }
+.ffc__sec h3 { font-size: 1.1rem; margin: 1rem 0 .3rem; }
+.ffc__sec ul { list-style: none; margin: 0; padding: 0; }
+.ffc__row { display: flex; align-items: center; justify-content: space-between; gap: .8rem; padding: .45rem 0; border-bottom: 1px dotted var(--line-strong); }
+.ffc__name { display: flex; flex-direction: column; }
+.ffc__facts { font-size: .9rem; color: var(--ink-2); }
+.ffc__btns { display: inline-flex; align-items: center; gap: .4rem; flex-shrink: 0; }
+.ffc__btns button { width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--paper); font-size: 1.2rem; cursor: pointer; }
+.ffc__btns button:hover { border-color: var(--ink); }
+.ffc__q { min-width: 1.4rem; text-align: center; font-weight: 700; }
+.ffc__opts { margin-top: .8rem; }
+.ffc__clear { margin-top: .6rem; }

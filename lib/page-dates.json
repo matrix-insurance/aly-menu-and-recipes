@@ -623,6 +623,10 @@
   "published": "2026-11-06",
   "modified": "2026-11-17"
  },
+ "/tools/fast-food-calculator/": {
+  "published": "2026-11-17",
+  "modified": "2026-11-17"
+ },
  "/tools/ingredient-substitutes/": {
   "published": "2026-11-07",
   "modified": "2026-11-07"
@@ -631,6 +635,10 @@
   "published": "2026-11-06",
   "modified": "2026-11-06"
  },
+ "/tools/meat-cooking-calculator/": {
+  "published": "2026-11-17",
+  "modified": "2026-11-17"
+ },
  "/tools/oven-temperature-converter/": {
   "published": "2026-11-07",
   "modified": "2026-11-07"
@@ -638,6 +646,10 @@
  "/tools/recipe-scaler/": {
   "published": "2026-11-06",
   "modified": "2026-11-06"
+ },
+ "/tools/tip-calculator/": {
+  "published": "2026-11-17",
+  "modified": "2026-11-17"
  },
  "/tools/turkey-calculator/": {
   "published": "2026-11-07",
