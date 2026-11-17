@@ -52,7 +52,7 @@ export default function Page() {
             <li>1 US cup = 236.6 milliliters</li>
             <li>1 ounce (weight) = 28.35 grams</li>
           </ul>
-          <p className="small">Weights based on the <a href="https://www.kingarthurbaking.com/learn/ingredient-weight-chart" rel="nofollow noopener" target="_blank">King Arthur Baking ingredient weight chart</a>.</p>
+          <p className="small">Weights based on the King Arthur Baking ingredient weight chart.</p>
         </>
       }
     >

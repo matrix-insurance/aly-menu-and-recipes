@@ -196,7 +196,7 @@ export default async function MenuPage({ params }: Props) {
       </section>
 
       <p className="small chain__source">
-        {m.nutritionNote ?? <>{byProtein ? "Calories and protein come from" : "Calories come from"} <a href={m.nutritionSource.url} rel="nofollow noopener" target="_blank">{m.nutritionSource.label}</a>.</>} Prices were checked in {m.checked} and differ between restaurants. {site.name} is an independent site and is not affiliated with or endorsed by {m.name}. Restaurant names are trademarks of their owners.
+        {m.nutritionNote ?? <>{byProtein ? "Calories and protein come from" : "Calories come from"} {m.nutritionSource.label}.</>} Prices were checked in {m.checked} and differ between restaurants. {site.name} is an independent site and is not affiliated with or endorsed by {m.name}. Restaurant names are trademarks of their owners.
       </p>
 
       <JsonLd
