@@ -13,8 +13,8 @@ export function pageDates(route: string): PageDates | undefined {
 export const fmtDate = (d: string) =>
   new Date(d + "T12:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 
-/** ISO date with a fixed noon UTC time, for meta tags and schema. */
-export const isoDate = (d: string) => `${d}T12:00:00+00:00`;
+/** ISO date at 00:00 UTC, for meta tags and schema, so a date set today is never in the future. */
+export const isoDate = (d: string) => `${d}T00:00:00+00:00`;
 
 /** Open Graph article fields for pages that set their own openGraph. */
 export function ogDates(route: string) {
