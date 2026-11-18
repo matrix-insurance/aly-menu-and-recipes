@@ -1,0 +1,332 @@
+{
+  "slug": "shrimp-tacos-pineapple-salsa",
+  "title": "Shrimp Tacos with Pineapple Salsa and Lime Crema",
+  "seoTitle": "Shrimp Tacos with Pineapple Salsa and Lime Crema (30 Minutes)",
+  "description": "Spiced shrimp seared in a hot skillet, tucked into crispy taco shells with sweet pineapple salsa, crunchy red cabbage and a quick lime crema. Ready in about 30 minutes.",
+  "category": "seafood",
+  "cuisine": "Mexican-inspired",
+  "course": "Main Course",
+  "keywords": [
+    "shrimp tacos",
+    "shrimp tacos with pineapple salsa",
+    "easy shrimp tacos",
+    "crispy shrimp tacos",
+    "shrimp taco sauce"
+  ],
+  "datePublished": "2026-11-18",
+  "image": {
+    "src": "shrimp-tacos-pineapple-salsa/hero.webp",
+    "alt": "Three crispy yellow corn taco shells filled with seared shrimp, diced pineapple, cilantro and a creamy drizzle, next to shredded red cabbage on a white platter",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 10296433",
+    "creditUrl": "https://www.pexels.com/photo/10296433/"
+  },
+  "prepTime": 20,
+  "cookTime": 10,
+  "servings": 4,
+  "servingLabel": "servings (2 tacos each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Shrimp tacos are what I make when I want something that feels like a treat but still gets dinner done on a weeknight. The shrimp cook in about 4 minutes, so most of the work is chopping the salsa.",
+    "The shrimp get a simple chili and cumin rub and a fast sear in a hot skillet. Sweet pineapple salsa, a cool lime crema and crunchy red cabbage balance the spice, and crispy corn shells give every bite a little crunch.",
+    "Set everything out on the table and let everyone build their own. It is an easy dinner for a busy night and just as good for friends on the weekend."
+  ],
+  "whyYoullLove": [
+    "Ready in about 30 minutes",
+    "Shrimp cook in 4 minutes in one skillet",
+    "Sweet, spicy, creamy and crunchy in every bite",
+    "Easy to set out as a build-your-own taco bar"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Shrimp",
+      "text": "Large shrimp (31 to 40 per pound), peeled and deveined, are easy to fit in a taco and hard to overcook. Thaw frozen shrimp in the fridge overnight or in a colander under cold running water for about 10 minutes, then pat them very dry."
+    },
+    {
+      "title": "Pineapple",
+      "text": "Fresh pineapple gives the best texture. Canned pineapple tidbits in juice work too; drain them well so the salsa is not watery."
+    },
+    {
+      "title": "Taco shells",
+      "text": "Crispy corn shells are shown in the photo. Soft corn or flour tortillas are just as good; warm them in a dry skillet for 30 seconds per side."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Shrimp",
+      "items": [
+        {
+          "amount": 1.25,
+          "unit": "lb",
+          "item": "large shrimp",
+          "note": "peeled and deveined, tails removed"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil or avocado oil"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "chili powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 1,
+          "item": "lime",
+          "note": "for squeezing over the cooked shrimp"
+        }
+      ]
+    },
+    {
+      "title": "Pineapple salsa",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "fresh pineapple",
+          "note": "cut into 1/4 inch dice"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "red onion",
+          "note": "finely diced"
+        },
+        {
+          "amount": 1,
+          "item": "jalapeño",
+          "note": "seeded and minced"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh cilantro",
+          "note": "chopped"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "lime juice"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "salt"
+        }
+      ]
+    },
+    {
+      "title": "Lime crema",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "sour cream"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "mayonnaise"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "lime juice"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "salt"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "water",
+          "note": "to thin for drizzling"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        {
+          "amount": 8,
+          "item": "crispy corn taco shells"
+        },
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "red cabbage",
+          "note": "thinly shredded"
+        },
+        {
+          "item": "lime wedges and extra cilantro"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the salsa",
+      "text": "Stir together the pineapple, red onion, jalapeño, cilantro, lime juice and a pinch of salt. Set aside so the flavors can mix while you cook."
+    },
+    {
+      "title": "Make the lime crema",
+      "text": "Whisk the sour cream, mayonnaise, lime juice, garlic powder and salt. Add the water a little at a time until it is thin enough to drizzle. Chill until serving."
+    },
+    {
+      "title": "Warm the shells",
+      "text": "Heat the oven to 325°F (165°C). Stand the taco shells on a baking sheet and warm them for 5 to 7 minutes, or follow the package directions."
+    },
+    {
+      "title": "Season the shrimp",
+      "text": "Pat the shrimp dry with paper towels. Toss them in a bowl with the chili powder, cumin, smoked paprika, garlic powder and salt."
+    },
+    {
+      "title": "Sear the shrimp",
+      "text": "Heat the oil in a large skillet over medium-high heat until it shimmers. Add the shrimp in a single layer and cook 1 1/2 to 2 minutes per side, until pink and opaque all the way through and 145°F (63°C) inside. Cook in two batches if the pan is crowded."
+    },
+    {
+      "title": "Finish with lime",
+      "text": "Take the pan off the heat and squeeze half the lime over the shrimp. Cut the other half into wedges for serving."
+    },
+    {
+      "title": "Build the tacos",
+      "text": "Add a little red cabbage to each shell, then 4 or 5 shrimp, a spoonful of pineapple salsa and a drizzle of lime crema. Serve right away with lime wedges."
+    }
+  ],
+  "tips": [
+    "Dry shrimp sear; wet shrimp steam. Pat them dry before seasoning.",
+    "Shrimp go from tender to rubbery fast. Pull them as soon as they turn opaque and curl into a loose C shape.",
+    "Make the salsa and crema up to 1 day ahead and keep them covered in the fridge.",
+    "Build the tacos at the table so the shells stay crisp."
+  ],
+  "substitutions": [
+    {
+      "swap": "Shrimp",
+      "with": "Cod, tilapia or mahi mahi cut into strips. Cook until the fish flakes and reaches 145°F (63°C)."
+    },
+    {
+      "swap": "Pineapple",
+      "with": "Diced mango."
+    },
+    {
+      "swap": "Sour cream",
+      "with": "Plain Greek yogurt for a lighter crema."
+    },
+    {
+      "swap": "Crispy shells",
+      "with": "Warm soft corn or flour tortillas."
+    },
+    {
+      "swap": "Jalapeño",
+      "with": "A pinch of red pepper flakes, or leave it out for kids."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Rubbery shrimp",
+      "fix": "Cook only until opaque, about 3 to 4 minutes total. Shrimp keep cooking a little after they leave the pan."
+    },
+    {
+      "mistake": "Soggy shells",
+      "fix": "Drain the salsa well and fill the shells right before eating."
+    },
+    {
+      "mistake": "Shrimp steam instead of browning",
+      "fix": "Use a hot pan, dry shrimp and do not crowd them. Work in batches."
+    }
+  ],
+  "serveWith": [
+    "Easy homemade guacamole",
+    "Mexican rice or cilantro lime rice",
+    "Black beans",
+    "Watermelon agua fresca"
+  ],
+  "storage": {
+    "fridge": "Keep the shrimp, salsa and crema in separate airtight containers for up to 3 days. Store the shells at room temperature.",
+    "freezer": "Freeze cooked shrimp for up to 2 months. The salsa and crema do not freeze well.",
+    "reheat": "Warm the shrimp in a skillet over medium-low heat for 1 to 2 minutes until hot, 165°F (74°C), or enjoy them cold in a salad."
+  },
+  "equipment": [
+    {
+      "name": "Large skillet",
+      "amazon": "12 inch nonstick skillet",
+      "why": "Room to sear the shrimp in a single layer."
+    },
+    {
+      "name": "Taco holders",
+      "amazon": "taco holder stand",
+      "why": "Keeps crispy shells upright while you fill them."
+    },
+    {
+      "name": "Citrus squeezer",
+      "amazon": "lime squeezer",
+      "why": "Fresh lime juice for the salsa, crema and shrimp."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Confirms the shrimp reach 145°F (63°C)."
+    }
+  ],
+  "nutrition": {
+    "calories": 420,
+    "protein": 31,
+    "carbs": 27,
+    "fat": 21,
+    "saturatedFat": 6,
+    "fiber": 3,
+    "sugar": 8,
+    "sodium": 780
+  },
+  "faqs": [
+    {
+      "q": "How do you know when shrimp are cooked?",
+      "a": "They turn pink and opaque with no gray, see-through spots, and curl into a loose C shape. The USDA safe minimum internal temperature for shellfish is 145°F (63°C)."
+    },
+    {
+      "q": "Can I use frozen shrimp for tacos?",
+      "a": "Yes. Thaw them in the fridge overnight or in a colander under cold running water for about 10 minutes, then pat them very dry before seasoning."
+    },
+    {
+      "q": "What sauce goes on shrimp tacos?",
+      "a": "A lime crema made with sour cream, mayonnaise, lime juice and garlic is cool and tangy against the spiced shrimp. Guacamole or a simple salsa verde also work."
+    },
+    {
+      "q": "Can I make shrimp tacos ahead of time?",
+      "a": "Make the salsa and crema up to 1 day ahead. Cook the shrimp right before serving because they only take 4 minutes and taste best hot."
+    },
+    {
+      "q": "Can I make these in the air fryer?",
+      "a": "Yes. Toss the seasoned shrimp with the oil and air fry at 400°F (200°C) for 6 to 8 minutes, shaking the basket halfway, until they reach 145°F (63°C)."
+    }
+  ]
+}

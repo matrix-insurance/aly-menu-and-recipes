@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 55 recipes
+Total: 58 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -23,6 +23,7 @@ Total: 55 recipes
 - banana-oat-smoothie
 - banana-pudding-cups
 - basil-pesto-pasta
+- beef-udon-stir-fry
 - blueberry-muffins
 - cheesy-garlic-stuffed-mushrooms
 - chicken-fajitas
@@ -35,6 +36,7 @@ Total: 55 recipes
 - copycat-panda-express-fried-rice
 - copycat-starbucks-iced-matcha-latte
 - copycat-wendys-taco-salad
+- couscous-stuffed-peppers
 - creamy-cauliflower-soup
 - creamy-tomato-basil-soup
 - crispy-air-fryer-shrimp
@@ -56,6 +58,7 @@ Total: 55 recipes
 - shrimp-avocado-salad
 - shrimp-corn-chowder
 - shrimp-pasta-primavera
+- shrimp-tacos-pineapple-salsa
 - slow-cooker-beef-stroganoff
 - slow-cooker-garlic-parmesan-chicken-pasta
 - slow-cooker-italian-meatball-soup

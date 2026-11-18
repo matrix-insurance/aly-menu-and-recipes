@@ -1,0 +1,311 @@
+{
+  "slug": "beef-udon-stir-fry",
+  "title": "Beef Udon Stir Fry",
+  "seoTitle": "Beef Udon Stir Fry with Vegetables (25 Minute Dinner)",
+  "description": "Thick, chewy udon noodles tossed with tender strips of flank steak, broccoli, peppers and carrots in a quick soy garlic sauce. A 25 minute one-pan dinner with no rice wine or mirin.",
+  "category": "beef",
+  "extraCategories": [
+    "pasta"
+  ],
+  "cuisine": "Asian-inspired",
+  "course": "Main Course",
+  "keywords": [
+    "beef udon stir fry",
+    "beef udon noodles",
+    "yaki udon with beef",
+    "udon stir fry recipe",
+    "beef noodle stir fry"
+  ],
+  "datePublished": "2026-11-18",
+  "image": {
+    "src": "beef-udon-stir-fry/hero.webp",
+    "alt": "White plate of thick udon noodles stir fried with beef strips, broccoli, red pepper, carrot and onion, with a yellow pepper, red pepper and green herbs on a dark wood table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6718705",
+    "creditUrl": "https://www.pexels.com/photo/6718705/"
+  },
+  "prepTime": 15,
+  "cookTime": 12,
+  "servings": 4,
+  "servingLabel": "servings (about 1 1/2 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Udon noodles are thick and chewy, and they soak up a savory stir fry sauce better than almost any other noodle. A pack of udon, a small flank steak and whatever vegetables are in the crisper drawer turn into dinner in about 25 minutes.",
+    "The beef gets a quick cornstarch coating so it stays tender in a very hot pan. The sauce is soy sauce, oyster sauce, garlic, ginger and a little brown sugar. Many restaurant versions add mirin or rice wine; this one does not, and you will not miss it.",
+    "Have everything sliced before you turn on the stove. Once the pan is hot, the whole thing comes together in about 12 minutes."
+  ],
+  "whyYoullLove": [
+    "Ready in about 25 minutes",
+    "Tender beef and chewy noodles in one pan",
+    "Uses everyday vegetables",
+    "No mirin, rice wine or cooking alcohol"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Udon noodles",
+      "text": "Shelf-stable or frozen precooked udon (about 7 oz per pack) only needs a short soak in boiling water to loosen. Dried udon also works; boil it according to the package and rinse it under cold water."
+    },
+    {
+      "title": "Beef",
+      "text": "Flank steak or sirloin sliced thin against the grain stays tender. Pop the steak in the freezer for 15 minutes first to make slicing easier."
+    },
+    {
+      "title": "Oyster sauce",
+      "text": "Oyster sauce adds depth and a little sweetness. Read the label, since a few brands add wine; vegetarian mushroom stir fry sauce is a good swap."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Beef",
+      "items": [
+        {
+          "amount": 12,
+          "unit": "oz",
+          "item": "flank steak or sirloin",
+          "note": "sliced 1/4 inch thick against the grain"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "low-sodium soy sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "cornstarch"
+        }
+      ]
+    },
+    {
+      "title": "Sauce",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "low-sodium soy sauce"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "oyster sauce",
+          "note": "check the label for wine"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "brown sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "toasted sesame oil"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "cornstarch"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "water"
+        }
+      ]
+    },
+    {
+      "title": "Noodles and vegetables",
+      "items": [
+        {
+          "amount": 4,
+          "item": "packs precooked udon noodles",
+          "note": "about 7 oz each"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "vegetable oil",
+          "note": "divided"
+        },
+        {
+          "amount": 1,
+          "item": "yellow onion",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 1,
+          "item": "carrot",
+          "note": "cut into thin matchsticks"
+        },
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "small broccoli florets"
+        },
+        {
+          "amount": 1,
+          "item": "red bell pepper",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "shredded green cabbage"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "fresh ginger",
+          "note": "grated"
+        },
+        {
+          "amount": 3,
+          "item": "green onions",
+          "note": "cut into 2 inch pieces"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Coat the beef",
+      "text": "Toss the sliced beef with 1 tablespoon soy sauce and 1 tablespoon cornstarch. Let it sit while you prepare everything else, about 10 minutes."
+    },
+    {
+      "title": "Mix the sauce",
+      "text": "Whisk the soy sauce, oyster sauce, brown sugar, sesame oil, cornstarch and water in a small bowl."
+    },
+    {
+      "title": "Loosen the noodles",
+      "text": "Bring a pot of water to a boil. Add the udon and stir gently for 1 to 2 minutes until the noodles separate. Drain well."
+    },
+    {
+      "title": "Sear the beef",
+      "text": "Heat 1 tablespoon oil in a large skillet or wok over high heat until it shimmers. Spread the beef in a single layer and cook 1 minute without moving, then stir and cook 1 minute more, until browned and 145°F (63°C). Move to a plate. Work in two batches if needed."
+    },
+    {
+      "title": "Cook the vegetables",
+      "text": "Add the remaining 1 tablespoon oil. Stir fry the onion, carrot and broccoli for 3 minutes, adding 1 tablespoon water to help the broccoli steam. Add the bell pepper and cabbage and cook 2 minutes more, until crisp-tender."
+    },
+    {
+      "title": "Add aromatics",
+      "text": "Push the vegetables aside, add the garlic and ginger to the open space and cook 30 seconds until fragrant."
+    },
+    {
+      "title": "Toss it together",
+      "text": "Add the noodles, beef with its juices and the sauce (stir it first). Toss with tongs for 1 to 2 minutes until the sauce thickens and coats the noodles. Stir in the green onions and serve hot."
+    }
+  ],
+  "tips": [
+    "Slice the beef against the grain, across the long lines in the meat, so every piece is tender.",
+    "A very hot pan browns the beef instead of steaming it. Do not crowd the pan.",
+    "Cut all the vegetables about the same size so they cook evenly.",
+    "Udon sticks together as it sits, so toss it with the sauce right after draining."
+  ],
+  "substitutions": [
+    {
+      "swap": "Flank steak",
+      "with": "Boneless chicken thighs sliced thin; cook to 165°F (74°C)."
+    },
+    {
+      "swap": "Udon",
+      "with": "Lo mein noodles, spaghetti or thick rice noodles cooked according to the package."
+    },
+    {
+      "swap": "Oyster sauce",
+      "with": "Vegetarian mushroom stir fry sauce or hoisin sauce."
+    },
+    {
+      "swap": "Soy sauce",
+      "with": "Tamari or coconut aminos for gluten-free (also use gluten-free noodles)."
+    },
+    {
+      "swap": "Broccoli and cabbage",
+      "with": "Snap peas, mushrooms, bok choy or green beans."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Chewy, tough beef",
+      "fix": "Slice thin against the grain and sear it fast over high heat, then take it out of the pan while the vegetables cook."
+    },
+    {
+      "mistake": "Noodles break apart",
+      "fix": "Only loosen precooked udon for 1 to 2 minutes and toss gently with tongs."
+    },
+    {
+      "mistake": "Watery sauce",
+      "fix": "Stir the sauce right before adding it so the cornstarch is mixed in, and let it bubble for a minute to thicken."
+    }
+  ],
+  "serveWith": [
+    "Cucumber salad with rice vinegar",
+    "Steamed edamame",
+    "Mango lassi",
+    "Fresh orange slices"
+  ],
+  "storage": {
+    "fridge": "Store in an airtight container for up to 3 days.",
+    "freezer": "Not recommended; the udon turns soft and the vegetables get watery.",
+    "reheat": "Warm in a skillet over medium heat with 1 to 2 tablespoons water for 3 to 4 minutes, tossing, until hot, 165°F (74°C). Or microwave covered for 1 1/2 to 2 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Wok or large skillet",
+      "amazon": "carbon steel wok flat bottom",
+      "why": "High sides make it easy to toss noodles without spilling."
+    },
+    {
+      "name": "Chef's knife",
+      "amazon": "8 inch chef knife",
+      "why": "Clean, thin slices of beef and vegetables."
+    },
+    {
+      "name": "Tongs",
+      "amazon": "kitchen tongs 12 inch",
+      "why": "Toss thick noodles with the sauce without breaking them."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks the beef reaches 145°F (63°C)."
+    }
+  ],
+  "nutrition": {
+    "calories": 530,
+    "protein": 27,
+    "carbs": 68,
+    "fat": 16,
+    "saturatedFat": 4,
+    "fiber": 4,
+    "sugar": 9,
+    "sodium": 1100
+  },
+  "faqs": [
+    {
+      "q": "What cut of beef is best for udon stir fry?",
+      "a": "Flank steak is the classic choice. Sirloin and skirt steak also work. Slice any of them thin against the grain."
+    },
+    {
+      "q": "What temperature should beef be for stir fry?",
+      "a": "The USDA safe minimum internal temperature for beef steaks is 145°F (63°C). Thin strips get there in about 2 minutes over high heat."
+    },
+    {
+      "q": "Do I need to boil precooked udon?",
+      "a": "Only briefly. A 1 to 2 minute dip in boiling water loosens the noodles so they separate without going mushy."
+    },
+    {
+      "q": "Can I make yaki udon without mirin?",
+      "a": "Yes. This recipe uses soy sauce, oyster sauce and a little brown sugar for the same savory sweet balance, with no mirin or rice wine."
+    },
+    {
+      "q": "Can I add more vegetables?",
+      "a": "Yes. Mushrooms, snap peas, bok choy and spinach all work. Keep the total to about 6 cups so the pan does not get crowded."
+    }
+  ]
+}
