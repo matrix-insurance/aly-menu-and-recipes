@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-11-17"
+  "modified": "2026-11-18"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-11-17"
+  "modified": "2026-11-18"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -29,7 +29,7 @@
  },
  "/category/beef/": {
   "published": "2026-11-06",
-  "modified": "2026-11-15"
+  "modified": "2026-11-18"
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
@@ -57,7 +57,7 @@
  },
  "/category/pasta/": {
   "published": "2026-11-06",
-  "modified": "2026-11-08"
+  "modified": "2026-11-18"
  },
  "/category/salads/": {
   "published": "2026-11-06",
@@ -65,7 +65,7 @@
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-11-16"
+  "modified": "2026-11-18"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -77,7 +77,7 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-11-17"
+  "modified": "2026-11-18"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
@@ -101,7 +101,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-11-16"
+  "modified": "2026-11-18"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -121,11 +121,11 @@
  },
  "/menu/kfc/": {
   "published": "2026-11-12",
-  "modified": "2026-11-12"
+  "modified": "2026-11-18"
  },
  "/menu/mcdonalds/": {
   "published": "2026-11-08",
-  "modified": "2026-11-16"
+  "modified": "2026-11-18"
  },
  "/menu/olive-garden/": {
   "published": "2026-11-08",
@@ -133,7 +133,7 @@
  },
  "/menu/panda-express/": {
   "published": "2026-11-08",
-  "modified": "2026-11-10"
+  "modified": "2026-11-18"
  },
  "/menu/popeyes/": {
   "published": "2026-11-12",
@@ -149,7 +149,7 @@
  },
  "/menu/taco-bell/": {
   "published": "2026-11-08",
-  "modified": "2026-11-08"
+  "modified": "2026-11-18"
  },
  "/menu/wendys/": {
   "published": "2026-11-08",
@@ -214,6 +214,10 @@
  "/recipe/basil-pesto-pasta/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
+ },
+ "/recipe/beef-udon-stir-fry/": {
+  "published": "2026-11-18",
+  "modified": "2026-11-18"
  },
  "/recipe/black-bean-burgers/": {
   "published": "2026-11-06",
@@ -346,6 +350,10 @@
  "/recipe/copycat-wendys-taco-salad/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
+ },
+ "/recipe/couscous-stuffed-peppers/": {
+  "published": "2026-11-18",
+  "modified": "2026-11-18"
  },
  "/recipe/creamy-cauliflower-soup/": {
   "published": "2026-11-08",
@@ -523,6 +531,10 @@
   "published": "2026-11-08",
   "modified": "2026-11-08"
  },
+ "/recipe/shrimp-tacos-pineapple-salsa/": {
+  "published": "2026-11-18",
+  "modified": "2026-11-18"
+ },
  "/recipe/slow-cooker-beef-pot-roast/": {
   "published": "2026-11-06",
   "modified": "2026-11-06"
@@ -601,7 +613,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-11-17"
+  "modified": "2026-11-18"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
