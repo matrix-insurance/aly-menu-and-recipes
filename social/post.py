@@ -70,7 +70,9 @@ if "pinterest" in plats and not q.get("pinterest_board_id"):
 # 3) schedule
 now = datetime.datetime.now(datetime.timezone.utc)
 for post in q["posts"]:
-    if post.get("status") == "scheduled": continue
+    if post.get("status") in ("scheduled", "hold"): continue
+    plats_all = plats
+    plats = [p for p in plats_all if p in post.get("only_platforms", plats_all)]
     tz = ZoneInfo(post["timezone"])
     when = datetime.datetime.fromisoformat(f"{post['date']}T{post['time']}:00").replace(tzinfo=tz)
     if when < now + datetime.timedelta(minutes=20):
@@ -97,6 +99,7 @@ for post in q["posts"]:
         post["status"] = "error"; post["error"] = body
         log(f"{post['slug']}: FAILED HTTP {r.status_code} {body}")
         save(q); sys.exit(1)  # stop so the monthly quota is not burnt on repeated failures
+    plats = plats_all
     time.sleep(2)
 save(q)
 log("All done.")

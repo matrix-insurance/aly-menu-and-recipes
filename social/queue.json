@@ -126,8 +126,10 @@
         "easyrecipes",
         "holidaycooking"
       ],
-      "status": "error",
-      "error": "{\"success\":false,\"message\":\"This upload (3 platforms) would exceed your monthly limit of 10 uploads. You have 1 upload(s) remaining this period. Paid plans have unlimited uploads: https://app.upload-post.com/pricing?plan=basic&interval=monthly&autostart=1\",\"usage\":{\"count\":9,\"limit\":10,\"last_reset\":\"2026-11-19T07:47:05.176459\"},\"error_code\":\"monthly_limit_reached\",\"upgrade_url\":\"https://app.upload-post.com/pricing?plan=basic&interval=monthly&autostart=1\"}\n"
+      "status": "pending",
+      "only_platforms": [
+        "youtube"
+      ]
     },
     {
       "slug": "homemade-cranberry-sauce",
@@ -152,7 +154,7 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending"
+      "status": "hold"
     },
     {
       "slug": "easy-pumpkin-pie",
@@ -177,7 +179,7 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending"
+      "status": "hold"
     },
     {
       "slug": "classic-pecan-pie",
@@ -202,7 +204,7 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending"
+      "status": "hold"
     },
     {
       "slug": "easy-chicken-pot-pie",
@@ -227,7 +229,7 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending"
+      "status": "hold"
     },
     {
       "slug": "homemade-chicken-noodle-soup",
@@ -252,7 +254,7 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending"
+      "status": "hold"
     },
     {
       "slug": "easy-apple-crisp",
@@ -277,7 +279,7 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending"
+      "status": "hold"
     }
   ],
   "pinterest_board_id": "345721777584936184"
