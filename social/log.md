@@ -13,3 +13,15 @@
 - 2026-11-19 19:58 UTC: Profiles: [{"username": "default", "connected": ["facebook", "youtube", "pinterest"]}, {"username": "Aly", "connected": []}]
 - 2026-11-19 19:58 UTC: classic-green-bean-casserole: scheduled for Nov 23 10:00 AM ET on ['youtube'] (job 75a66e77917d4993a21c3c5006a6a900)
 - 2026-11-19 19:58 UTC: All done.
+- 2026-11-19 20:20 UTC: Profiles: [{"username": "default", "connected": ["facebook", "youtube", "pinterest"]}, {"username": "Aly", "connected": []}]
+- 2026-11-19 20:20 UTC: Profiles: [{"username": "default", "connected": ["facebook", "youtube", "pinterest"]}, {"username": "Aly", "connected": []}]
+- 2026-11-19 20:20 UTC: All done.
+- 2026-11-19 20:20 UTC [zernio]: Accounts: {'youtube': '6aff5831c6d91d996c722bac', 'facebook': '6aff5875df6bfbaf6332369c'}
+- 2026-11-19 20:20 UTC [zernio]: classic-green-bean-casserole: scheduled 2026-11-23 10:00 ET on ['facebook'] (status scheduled, utc 2026-11-23T15:00:00.000Z)
+- 2026-11-19 20:20 UTC [zernio]: homemade-cranberry-sauce: scheduled 2026-11-21 15:00 ET on ['youtube', 'facebook'] (status scheduled, utc 2026-11-21T20:00:00.000Z)
+- 2026-11-19 20:20 UTC [zernio]: easy-pumpkin-pie: scheduled 2026-11-22 15:00 ET on ['youtube', 'facebook'] (status scheduled, utc 2026-11-22T20:00:00.000Z)
+- 2026-11-19 20:20 UTC [zernio]: easy-apple-crisp: scheduled 2026-11-23 15:00 ET on ['youtube', 'facebook'] (status scheduled, utc 2026-11-23T20:00:00.000Z)
+- 2026-11-19 20:20 UTC [zernio]: classic-pecan-pie: scheduled 2026-11-24 15:00 ET on ['youtube', 'facebook'] (status scheduled, utc 2026-11-24T20:00:00.000Z)
+- 2026-11-19 20:20 UTC [zernio]: homemade-chicken-noodle-soup: scheduled 2026-11-25 15:00 ET on ['youtube', 'facebook'] (status scheduled, utc 2026-11-25T20:00:00.000Z)
+- 2026-11-19 20:20 UTC [zernio]: easy-chicken-pot-pie: scheduled 2026-11-26 15:00 ET on ['youtube', 'facebook'] (status scheduled, utc 2026-11-26T20:00:00.000Z)
+- 2026-11-19 20:20 UTC [zernio]: All done.

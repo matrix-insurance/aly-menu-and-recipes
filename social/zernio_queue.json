@@ -23,10 +23,12 @@
         "easyrecipes",
         "holidaycooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "platforms": [
         "facebook"
-      ]
+      ],
+      "media_url": "https://media.zernio.com/temp/1795119613643_f194c742e52a86a8_classic-green-bean-casserole.mp4",
+      "zernio_id": "6aff59ff6d9e85713e169ae3"
     },
     {
       "slug": "homemade-cranberry-sauce",
@@ -51,11 +53,13 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "platforms": [
         "youtube",
         "facebook"
-      ]
+      ],
+      "media_url": "https://media.zernio.com/temp/1795119617705_009fb1c4a02965e0_homemade-cranberry-sauce.mp4",
+      "zernio_id": "6aff5a037ee85065016d7de6"
     },
     {
       "slug": "easy-pumpkin-pie",
@@ -80,11 +84,13 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "platforms": [
         "youtube",
         "facebook"
-      ]
+      ],
+      "media_url": "https://media.zernio.com/temp/1795119621352_0c64cd83cd33b508_easy-pumpkin-pie.mp4",
+      "zernio_id": "6aff5a067ee85065016d7dfa"
     },
     {
       "slug": "easy-apple-crisp",
@@ -109,11 +115,13 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "platforms": [
         "youtube",
         "facebook"
-      ]
+      ],
+      "media_url": "https://media.zernio.com/temp/1795119624964_4bce0c5834a2ba86_easy-apple-crisp.mp4",
+      "zernio_id": "6aff5a0b9bf46160e3a48a5f"
     },
     {
       "slug": "classic-pecan-pie",
@@ -138,11 +146,13 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "platforms": [
         "youtube",
         "facebook"
-      ]
+      ],
+      "media_url": "https://media.zernio.com/temp/1795119629345_1b2dbb8c61fd5e12_classic-pecan-pie.mp4",
+      "zernio_id": "6aff5a0f9bf46160e3a48a70"
     },
     {
       "slug": "homemade-chicken-noodle-soup",
@@ -167,11 +177,13 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "platforms": [
         "youtube",
         "facebook"
-      ]
+      ],
+      "media_url": "https://media.zernio.com/temp/1795119633889_57201c3fb1fd1495_homemade-chicken-noodle-soup.mp4",
+      "zernio_id": "6aff5a136d9e85713e169b86"
     },
     {
       "slug": "easy-chicken-pot-pie",
@@ -196,11 +208,13 @@
         "recipe",
         "easyrecipes"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "platforms": [
         "youtube",
         "facebook"
-      ]
+      ],
+      "media_url": "https://media.zernio.com/temp/1795119637929_98df289af3cbea5a_easy-chicken-pot-pie.mp4",
+      "zernio_id": "6aff5a17ae0e6ef1794fcccf"
     }
   ]
 }
