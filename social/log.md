@@ -8,4 +8,8 @@
 - 2026-11-19 19:53 UTC: bread-stuffing-with-ground-beef: scheduled for Nov 21 10:00 AM ET on ['youtube', 'facebook', 'pinterest'] (job d15bbbc5253846958d20a2922e6f8e39)
 - 2026-11-19 19:53 UTC: creamy-mashed-potatoes: scheduled for Nov 22 10:00 AM ET on ['youtube', 'facebook', 'pinterest'] (job b995766cfeba461789ed4e76fa3e72ef)
 - 2026-11-19 19:53 UTC: classic-green-bean-casserole: FAILED HTTP 429 {"success":false,"message":"This upload (3 platforms) would exceed your monthly limit of 10 uploads. You have 1 upload(s) remaining this period. Paid plans have unlimited uploads: https://app.upload-post.com/pricing?plan=basic&interval=monthly&autostart=1","usage":{"count":9,"limit":10,"last_reset":"2026-11-19T07:47:05.176459"},"error_code":"monthly_limit_reached","upgrade_url":"https://app.upload-post.com/pricing?plan=basic&interval=monthly&autostart=1"}
-
+- 2026-11-19 19:58 UTC: Profiles: [{"username": "default", "connected": ["facebook", "youtube", "pinterest"]}, {"username": "Aly", "connected": []}]
+- 2026-11-19 19:58 UTC: classic-green-bean-casserole: scheduled for Nov 23 10:00 AM ET on ['youtube'] (job 75a66e77917d4993a21c3c5006a6a900)
+- 2026-11-19 19:58 UTC: Profiles: [{"username": "default", "connected": ["facebook", "youtube", "pinterest"]}, {"username": "Aly", "connected": []}]
+- 2026-11-19 19:58 UTC: classic-green-bean-casserole: scheduled for Nov 23 10:00 AM ET on ['youtube'] (job 75a66e77917d4993a21c3c5006a6a900)
+- 2026-11-19 19:58 UTC: All done.

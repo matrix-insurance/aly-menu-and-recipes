@@ -126,8 +126,13 @@
         "easyrecipes",
         "holidaycooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "only_platforms": [
+        "youtube"
+      ],
+      "job_id": "75a66e77917d4993a21c3c5006a6a900",
+      "scheduled_for": "2026-11-23T10:00:00-05:00",
+      "platforms": [
         "youtube"
       ]
     },
