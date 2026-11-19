@@ -3,7 +3,7 @@ name: Social posting (Upload-Post)
 on:
   push:
     branches: [social]
-    paths: ["social/queue.json", "social/post.py", ".github/workflows/social.yml", "social/trigger.txt"]
+    paths: ["social/queue.json", "social/post.py", "social/zernio_queue.json", "social/zernio_post.py", ".github/workflows/social.yml", "social/trigger.txt"]
   workflow_dispatch:
 
 concurrency: social-posting
@@ -23,11 +23,16 @@ jobs:
         env:
           UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
         run: python social/post.py
+      - name: Schedule videos on Zernio
+        if: always()
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: python social/zernio_post.py
       - name: Save results to the repo
         if: always()
         run: |
           git config user.name "social-bot"
           git config user.email "social-bot@users.noreply.github.com"
-          git add social/queue.json social/log.md || true
+          git add social/queue.json social/zernio_queue.json social/log.md || true
           git commit -m "Social posting results [skip ci]" || echo "nothing to commit"
           git push || true
