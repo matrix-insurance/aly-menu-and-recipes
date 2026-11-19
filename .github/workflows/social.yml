@@ -1,0 +1,33 @@
+name: Social posting (Upload-Post)
+
+on:
+  push:
+    branches: [social]
+    paths: ["social/queue.json", "social/post.py", ".github/workflows/social.yml", "social/trigger.txt"]
+  workflow_dispatch:
+
+concurrency: social-posting
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Schedule videos
+        env:
+          UPLOAD_POST_API_KEY: ${{ secrets.UPLOAD_POST_API_KEY }}
+        run: python social/post.py
+      - name: Save results to the repo
+        if: always()
+        run: |
+          git config user.name "social-bot"
+          git config user.email "social-bot@users.noreply.github.com"
+          git add social/queue.json social/log.md || true
+          git commit -m "Social posting results [skip ci]" || echo "nothing to commit"
+          git push || true
