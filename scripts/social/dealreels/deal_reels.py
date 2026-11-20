@@ -386,6 +386,17 @@ def main():
         return
     since = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
     reels = build_reels(lambda s: collect_network(s, since))
+    if mode == "--check":  # dry run: read every source, render one reel, check Zernio accounts, post nothing
+        for r in reels: log(f"CHECK {r['id']}: {', '.join(c['name'] + ' (' + str(len(c['rows'])) + ' deals, upd ' + c.get('updated', '') + ')' for c in r['chains'])}")
+        if reels:
+            secs = render_reel(reels[0], os.path.join(out_dir, "check.mp4"), os.path.join(out_dir, "w_check"))
+            log(f"CHECK render ok: {reels[0]['id']} {secs:.1f}s")
+        import requests
+        r = requests.get("https://zernio.com/api/v1/accounts", headers={"Authorization": "Bearer " + os.environ.get("ZERNIO_API_KEY", "").strip()}, timeout=60)
+        js = r.json() if r.ok else {}
+        log(f"CHECK zernio accounts HTTP {r.status_code}: {[a.get('platform') for a in js.get('accounts', [])]}")
+        open(os.path.join(HERE, "last_run.md"), "w").write("\n".join(logs) + "\n")
+        return
     # spread over the next 7 days: alternate sources so each day gets a mix
     reels.sort(key=lambda r: (r["id"].endswith("-2"), SOURCES.index(r["src"])))
     start = datetime.date.today() + datetime.timedelta(days=1)
