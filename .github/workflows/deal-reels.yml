@@ -1,0 +1,44 @@
+name: Weekly deal reels (usafoodmenu + menu-info)
+
+# Every Saturday: read the deals updated this week on usafoodmenu.com and every
+# menu-info.com language section, render one reel per section (two for the
+# English sites) and schedule them across the next 7 days on Zernio
+# (YouTube Shorts + Facebook Reels). Results are saved to social/deal-reels-log.md
+# on the "social" branch.
+on:
+  schedule:
+    - cron: "0 6 * * 6"
+  workflow_dispatch:
+
+concurrency: deal-reels
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow numpy scipy requests
+      - name: Render and schedule reels
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: python scripts/social/dealreels/deal_reels.py --run
+      - name: Save log to the social branch
+        if: always()
+        run: |
+          cp scripts/social/dealreels/last_run.md /tmp/last_run.md 2>/dev/null || echo "- $(date -u '+%Y-%m-%d %H:%M') UTC: run produced no log" > /tmp/last_run.md
+          git fetch --depth 1 origin social
+          git checkout -B social origin/social
+          echo "" >> social/deal-reels-log.md
+          echo "## Run $(date -u '+%Y-%m-%d %H:%M') UTC" >> social/deal-reels-log.md
+          cat /tmp/last_run.md >> social/deal-reels-log.md
+          git config user.name "social-bot"
+          git config user.email "social-bot@users.noreply.github.com"
+          git add social/deal-reels-log.md
+          git commit -m "Deal reels log [skip ci]" || true
+          git push origin social || true
