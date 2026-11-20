@@ -144,7 +144,10 @@ def collect_local(src, mi_root, ufm_root):
 
 def select(chains, since, n):
     fresh = [c for c in chains if c.get("updated", "") >= since]
-    pool = sorted(fresh, key=lambda c: c.get("updated", ""), reverse=True)
+    import hashlib
+    wk = datetime.date.today().isocalendar()[1]
+    shuffle = lambda c: hashlib.md5(f"{c['name']}-{wk}".encode()).hexdigest()  # new mix every week when dates tie
+    pool = sorted(fresh, key=lambda c: (c.get("updated", ""), shuffle(c)), reverse=True)
     if len(pool) < n:  # quiet week: top up with the most recently updated chains
         rest = sorted([c for c in chains if c not in pool], key=lambda c: c.get("updated", ""), reverse=True)
         pool += rest[: n - len(pool)]
@@ -373,7 +376,7 @@ def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "--local"
     out_dir = os.path.join(HERE, "out"); os.makedirs(out_dir, exist_ok=True)
     logs = []
-    def log(m): print(m); logs.append(f"- {datetime.datetime.utcnow():%Y-%m-%d %H:%M} UTC: {m}")
+    def log(m): print(m); logs.append(f"- {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC: {m}")
     if mode == "--local":
         mi_root, ufm_root = sys.argv[2], sys.argv[3]
         reels = build_reels(lambda s: collect_local(s, mi_root, ufm_root))
