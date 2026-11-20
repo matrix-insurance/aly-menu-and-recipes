@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-11-18"
+  "modified": "2026-11-20"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-11-18"
+  "modified": "2026-11-20"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -33,7 +33,7 @@
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
-  "modified": "2026-11-17"
+  "modified": "2026-11-20"
  },
  "/category/chicken/": {
   "published": "2026-11-05",
@@ -53,7 +53,7 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-11-17"
+  "modified": "2026-11-20"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
@@ -65,7 +65,7 @@
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-11-18"
+  "modified": "2026-11-20"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -77,15 +77,15 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-11-18"
+  "modified": "2026-11-20"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-11-17"
+  "modified": "2026-11-20"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-11-17"
+  "modified": "2026-11-20"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -198,6 +198,10 @@
  "/recipe/air-fryer-salmon/": {
   "published": "2026-11-07",
   "modified": "2026-11-07"
+ },
+ "/recipe/apple-cinnamon-oatmeal/": {
+  "published": "2026-11-20",
+  "modified": "2026-11-20"
  },
  "/recipe/baked-mac-and-cheese/": {
   "published": "2026-11-08",
@@ -423,6 +427,10 @@
   "published": "2026-11-06",
   "modified": "2026-11-06"
  },
+ "/recipe/garlic-green-beans/": {
+  "published": "2026-11-20",
+  "modified": "2026-11-20"
+ },
  "/recipe/garlic-herb-roast-beef/": {
   "published": "2026-11-07",
   "modified": "2026-11-07"
@@ -611,9 +619,13 @@
   "published": "2026-11-08",
   "modified": "2026-11-08"
  },
+ "/recipe/whole-roasted-sea-bream/": {
+  "published": "2026-11-20",
+  "modified": "2026-11-20"
+ },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-11-18"
+  "modified": "2026-11-20"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
@@ -621,7 +633,7 @@
  },
  "/tools/": {
   "published": "2026-11-05",
-  "modified": "2026-11-17"
+  "modified": "2026-11-18"
  },
  "/tools/air-fryer-converter/": {
   "published": "2026-11-06",
@@ -636,8 +648,8 @@
   "modified": "2026-11-17"
  },
  "/tools/fast-food-calculator/": {
-  "published": "2026-11-17",
-  "modified": "2026-11-17"
+  "published": "2026-11-18",
+  "modified": "2026-11-18"
  },
  "/tools/ingredient-substitutes/": {
   "published": "2026-11-07",
@@ -648,8 +660,8 @@
   "modified": "2026-11-06"
  },
  "/tools/meat-cooking-calculator/": {
-  "published": "2026-11-17",
-  "modified": "2026-11-17"
+  "published": "2026-11-18",
+  "modified": "2026-11-18"
  },
  "/tools/oven-temperature-converter/": {
   "published": "2026-11-07",
@@ -660,8 +672,8 @@
   "modified": "2026-11-06"
  },
  "/tools/tip-calculator/": {
-  "published": "2026-11-17",
-  "modified": "2026-11-17"
+  "published": "2026-11-18",
+  "modified": "2026-11-18"
  },
  "/tools/turkey-calculator/": {
   "published": "2026-11-07",

@@ -1,0 +1,271 @@
+{
+  "slug": "apple-cinnamon-oatmeal",
+  "title": "Apple Cinnamon Oatmeal",
+  "seoTitle": "Apple Cinnamon Oatmeal (Creamy Stovetop Oats, 25 Minutes)",
+  "description": "Creamy stovetop oatmeal topped with buttery cinnamon apples, chopped nuts and a spoonful of Greek yogurt. A warm fall breakfast for four, ready in 25 minutes.",
+  "category": "breakfast",
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": [
+    "apple cinnamon oatmeal",
+    "stovetop oatmeal with apples",
+    "cinnamon apple oats",
+    "fall breakfast recipe",
+    "old fashioned oats recipe"
+  ],
+  "datePublished": "2026-11-20",
+  "image": {
+    "src": "apple-cinnamon-oatmeal/hero.webp",
+    "alt": "Bowl of oatmeal topped with cinnamon dusted apple chunks, chopped nuts and a spoonful of yogurt",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6072379",
+    "creditUrl": "https://www.pexels.com/photo/6072379/"
+  },
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 4,
+  "servingLabel": "bowls",
+  "difficulty": "Easy",
+  "intro": [
+    "When the mornings finally cool down in Houston, this is the breakfast I make on repeat. The oats simmer in half milk and half water so they turn creamy without feeling heavy, and the apples cook in a separate pan with butter, brown sugar and cinnamon until they are soft at the edges but still hold their shape.",
+    "Cooking the apples on their own is the whole trick. Stirred into the pot, they go mushy and the oats turn gray. Spooned on top, you get a warm, caramel-like topping that tastes a lot like apple pie filling.",
+    "Finish each bowl with chopped nuts for crunch and a spoonful of Greek yogurt. Leftovers reheat well, so I often make the full pot on Sunday and eat it through Wednesday."
+  ],
+  "whyYoullLove": [
+    "Ready in 25 minutes with pantry ingredients",
+    "Apples taste like pie filling without the extra sugar of a pie",
+    "Creamy oats with no instant packets",
+    "Reheats well for make-ahead breakfasts"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Oats",
+      "text": "Use old-fashioned rolled oats. Quick oats cook in about 1 minute and turn pasty with this much liquid, and steel-cut oats need 25 to 30 minutes and more liquid."
+    },
+    {
+      "title": "Apples",
+      "text": "Pick a firm apple that keeps its shape, such as Honeycrisp, Gala, Pink Lady or Fuji. Granny Smith works too and gives a tarter topping. Leave the peel on for color and fiber, or peel them if you prefer."
+    },
+    {
+      "title": "Milk",
+      "text": "Any milk works. Whole milk makes the creamiest oats. Oat milk or almond milk keep it dairy-free, but use oil instead of butter for the apples."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Oatmeal",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "milk"
+        },
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "old-fashioned rolled oats"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "vanilla extract"
+        }
+      ]
+    },
+    {
+      "title": "Cinnamon apples",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "butter"
+        },
+        {
+          "amount": 2,
+          "item": "medium apples",
+          "note": "cored and cut into 1/2 inch pieces"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "brown sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "water"
+        }
+      ]
+    },
+    {
+      "title": "Toppings",
+      "items": [
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "chopped cashews or walnuts"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "plain Greek yogurt"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "maple syrup",
+          "note": "optional, for drizzling"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Start the oats",
+      "text": "Add the milk, water and salt to a medium saucepan and bring to a gentle boil over medium heat, about 5 minutes. Watch it closely, because milk can boil over quickly."
+    },
+    {
+      "title": "Simmer",
+      "text": "Stir in the oats and turn the heat to medium-low. Simmer, stirring every minute or so, for 5 to 6 minutes, until the oats are tender and most of the liquid is absorbed. Take the pan off the heat and stir in the vanilla."
+    },
+    {
+      "title": "Cook the apples",
+      "text": "While the oats simmer, melt the butter in a medium skillet over medium heat. Add the apples and cook for 3 minutes, stirring now and then, until they start to soften."
+    },
+    {
+      "title": "Glaze the apples",
+      "text": "Sprinkle in the brown sugar and cinnamon, add 2 tablespoons water and cook 2 to 3 minutes more, stirring, until the apples are tender when pierced with a fork and coated in a glossy syrup."
+    },
+    {
+      "title": "Rest",
+      "text": "Let the oatmeal stand for 2 minutes. It thickens as it sits. If it gets too thick, stir in a splash of milk."
+    },
+    {
+      "title": "Serve",
+      "text": "Divide the oatmeal between 4 bowls. Spoon the cinnamon apples and their syrup on top, then add the chopped nuts, a spoonful of Greek yogurt and a drizzle of maple syrup if you like."
+    }
+  ],
+  "tips": [
+    "Stir the oats often in the last 2 minutes so they do not stick to the bottom of the pan.",
+    "Cut the apples into even 1/2 inch pieces so they all turn tender at the same time.",
+    "Toast the nuts in the dry skillet for 2 to 3 minutes before cooking the apples for a deeper flavor.",
+    "Make a double batch of the cinnamon apples. They are great on pancakes, waffles and yogurt."
+  ],
+  "substitutions": [
+    {
+      "swap": "Apples",
+      "with": "2 firm pears, cooked the same way."
+    },
+    {
+      "swap": "Brown sugar",
+      "with": "Maple syrup or honey. Add it with the cinnamon."
+    },
+    {
+      "swap": "Butter",
+      "with": "Coconut oil for a dairy-free version."
+    },
+    {
+      "swap": "Milk",
+      "with": "Oat milk, almond milk or all water for a lighter bowl."
+    },
+    {
+      "swap": "Cashews or walnuts",
+      "with": "Pecans, sliced almonds or pumpkin seeds."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Gluey, sticky oatmeal",
+      "fix": "Use old-fashioned oats, not quick oats, and take the pan off the heat as soon as the oats are tender. They keep thickening as they stand."
+    },
+    {
+      "mistake": "Mushy apples",
+      "fix": "Use a firm baking apple and stop cooking as soon as a fork slides in. Soft apples like McIntosh break down fast."
+    },
+    {
+      "mistake": "Milk boiled over",
+      "fix": "Bring the liquid up over medium heat, not high, and stay close to the stove."
+    }
+  ],
+  "serveWith": [
+    "Banana oat smoothie",
+    "Mixed berry smoothie",
+    "Copycat Starbucks pumpkin spice latte",
+    "Blueberry muffins"
+  ],
+  "storage": {
+    "fridge": "Store the oatmeal and the apples in separate airtight containers for up to 4 days.",
+    "freezer": "Freeze cooled oatmeal in portions for up to 2 months. Thaw overnight in the fridge.",
+    "reheat": "Add 2 to 3 tablespoons milk per bowl and microwave 1 1/2 to 2 minutes, stirring halfway, until hot, 165°F (74°C). Warm the apples for 30 seconds."
+  },
+  "equipment": [
+    {
+      "name": "Medium saucepan",
+      "amazon": "3 quart stainless steel saucepan",
+      "why": "Enough room for the oats to simmer without boiling over."
+    },
+    {
+      "name": "Nonstick skillet",
+      "amazon": "10 inch nonstick skillet",
+      "why": "The apples glaze without sticking to the pan."
+    },
+    {
+      "name": "Apple corer",
+      "amazon": "apple corer slicer",
+      "why": "Cores and cuts apples in one push."
+    },
+    {
+      "name": "Cereal bowls",
+      "amazon": "ceramic cereal bowls set",
+      "why": "Deep bowls keep oatmeal warm longer."
+    }
+  ],
+  "nutrition": {
+    "calories": 400,
+    "protein": 13,
+    "carbs": 62,
+    "fat": 12,
+    "saturatedFat": 5,
+    "fiber": 7,
+    "sugar": 29,
+    "sodium": 230
+  },
+  "faqs": [
+    {
+      "q": "Can I use quick oats for apple cinnamon oatmeal?",
+      "a": "You can, but use 1 1/2 cups liquid for every cup of quick oats and cook them only 1 to 2 minutes. They will be softer and less chewy than rolled oats."
+    },
+    {
+      "q": "What are the best apples for oatmeal?",
+      "a": "Firm apples such as Honeycrisp, Gala, Pink Lady, Fuji or Granny Smith. They soften in a few minutes but keep their shape."
+    },
+    {
+      "q": "Can I make oatmeal ahead of time?",
+      "a": "Yes. Cook it, cool it and keep it in the fridge for up to 4 days. Add a splash of milk when you reheat it, because cold oatmeal sets firm."
+    },
+    {
+      "q": "Is apple cinnamon oatmeal healthy?",
+      "a": "It is a filling breakfast with fiber from the oats and apples and protein from the milk, nuts and yogurt. To cut the sugar, skip the maple syrup and use 1 tablespoon brown sugar on the apples."
+    },
+    {
+      "q": "Can I make this oatmeal dairy-free?",
+      "a": "Yes. Use oat or almond milk, cook the apples in coconut oil and top with a dairy-free yogurt."
+    }
+  ]
+}

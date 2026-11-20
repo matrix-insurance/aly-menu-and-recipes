@@ -1,0 +1,250 @@
+{
+  "slug": "garlic-green-beans",
+  "title": "Garlic Green Beans with Shallots",
+  "seoTitle": "Garlic Green Beans with Shallots (Easy Holiday Side, 25 Minutes)",
+  "description": "Fresh green beans blanched until bright, then sauteed with golden shallots, garlic, butter and a squeeze of lemon. An easy vegetarian side for Thanksgiving or any weeknight, ready in 25 minutes.",
+  "category": "vegetarian",
+  "extraCategories": ["holiday"],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": [
+    "garlic green beans",
+    "sauteed green beans",
+    "green beans with shallots",
+    "thanksgiving green beans",
+    "easy green bean side dish"
+  ],
+  "datePublished": "2026-11-20",
+  "image": {
+    "src": "garlic-green-beans/hero.webp",
+    "alt": "Sauteed green beans with browned shallots and garlic piled on a white plate, with a second dish behind it",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 2942331",
+    "creditUrl": "https://www.pexels.com/photo/2942331/"
+  },
+  "prepTime": 10,
+  "cookTime": 15,
+  "servings": 6,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Green bean casserole gets all the attention at Thanksgiving, but I like having a lighter green next to it. These beans take 25 minutes, use one pot and one skillet, and taste good hot or at room temperature, which matters when the turkey is still resting.",
+    "The beans boil for just 3 minutes so they turn bright green and tender-crisp. Then they go into a hot skillet with sliced shallots that have already turned golden, plus butter and garlic in the last minute so nothing burns.",
+    "A squeeze of lemon at the end keeps it fresh. I make these all year, not only for the holidays, next to roast chicken, salmon or steak."
+  ],
+  "whyYoullLove": [
+    "Ready in 25 minutes",
+    "Bright green and tender-crisp, never soggy",
+    "Blanch the beans a day ahead to save time on a holiday",
+    "Vegetarian and gluten-free"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Green beans",
+      "text": "Fresh, firm green beans that snap when bent work best. Thin French beans (haricots verts) also work; boil them for 2 minutes instead of 3."
+    },
+    {
+      "title": "Shallots",
+      "text": "Shallots are milder and sweeter than onions and turn golden fast. Slice them thin and even so they brown at the same rate. Half a small red onion works if you cannot find shallots."
+    },
+    {
+      "title": "Garlic",
+      "text": "Add the garlic at the end. It burns in about a minute over medium-high heat and turns bitter."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Green beans",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "lb",
+          "item": "fresh green beans",
+          "note": "ends trimmed"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "salt",
+          "note": "for the cooking water"
+        }
+      ]
+    },
+    {
+      "title": "To saute",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 2,
+          "item": "medium shallots",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "butter"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "thinly sliced or minced"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "red pepper flakes",
+          "note": "optional"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lemon juice"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Boil the water",
+      "text": "Bring a large pot of water to a boil and add 1 tablespoon salt. Fill a large bowl with ice water and set it next to the stove."
+    },
+    {
+      "title": "Blanch the beans",
+      "text": "Add the green beans to the boiling water and cook for 3 minutes, until bright green and just tender-crisp. Drain and move them straight into the ice water for 2 minutes to stop the cooking. Drain well and pat dry with a kitchen towel."
+    },
+    {
+      "title": "Brown the shallots",
+      "text": "Heat the olive oil in a large skillet over medium heat. Add the shallots and cook 4 to 5 minutes, stirring often, until soft and golden brown at the edges."
+    },
+    {
+      "title": "Saute the beans",
+      "text": "Turn the heat to medium-high and add the green beans. Cook 4 to 5 minutes, tossing every minute, until heated through and lightly blistered in spots."
+    },
+    {
+      "title": "Add butter and garlic",
+      "text": "Add the butter, garlic, salt, black pepper and red pepper flakes. Toss for 1 minute, just until the garlic smells fragrant and starts to turn pale gold."
+    },
+    {
+      "title": "Finish and serve",
+      "text": "Take the pan off the heat, squeeze in the lemon juice and toss. Taste, add more salt if needed and serve right away."
+    }
+  ],
+  "tips": [
+    "Dry the blanched beans well. Wet beans steam in the skillet instead of getting blistered spots.",
+    "Use the largest skillet you have, at least 12 inches. If the beans are piled up, cook them in two batches.",
+    "For a holiday, blanch and chill the beans up to 1 day ahead. The final saute takes about 10 minutes.",
+    "Add a handful of toasted sliced almonds at the end for crunch."
+  ],
+  "substitutions": [
+    {
+      "swap": "Shallots",
+      "with": "1/2 small red or yellow onion, thinly sliced."
+    },
+    {
+      "swap": "Butter",
+      "with": "More olive oil for a dairy-free side."
+    },
+    {
+      "swap": "Lemon juice",
+      "with": "1 teaspoon lemon zest, or a little grated parmesan if you do not need it dairy-free."
+    },
+    {
+      "swap": "Fresh green beans",
+      "with": "Frozen whole green beans. Skip blanching, thaw them, pat dry and saute 6 to 7 minutes."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Dull, olive-colored beans",
+      "fix": "Do not boil longer than 3 minutes and always use the ice bath. Add the lemon juice only at the very end, because acid dulls the color over time."
+    },
+    {
+      "mistake": "Burnt, bitter garlic",
+      "fix": "Add the garlic in the last minute, after the beans, so it cooks gently in the butter."
+    },
+    {
+      "mistake": "Squeaky, undercooked beans",
+      "fix": "Thick beans may need 4 minutes of boiling. Bite one before draining; it should bend a little but still have some snap."
+    }
+  ],
+  "serveWith": [
+    "Easy roast turkey",
+    "Lemon herb roast chicken",
+    "Creamy mashed potatoes",
+    "Honey garlic salmon"
+  ],
+  "storage": {
+    "fridge": "Store in an airtight container for up to 4 days.",
+    "freezer": "Not recommended. The beans turn soft after thawing.",
+    "reheat": "Saute in a skillet over medium heat for 3 to 4 minutes, or microwave 1 to 1 1/2 minutes, until hot, 165°F (74°C)."
+  },
+  "equipment": [
+    {
+      "name": "12 inch skillet",
+      "amazon": "12 inch stainless steel skillet",
+      "why": "Wide enough to blister all the beans in one layer."
+    },
+    {
+      "name": "Large pot",
+      "amazon": "8 quart stock pot",
+      "why": "Plenty of water keeps the boil going when the beans go in."
+    },
+    {
+      "name": "Spider strainer",
+      "amazon": "spider strainer skimmer",
+      "why": "Lifts the beans straight into the ice bath."
+    },
+    {
+      "name": "Large mixing bowl",
+      "amazon": "stainless steel mixing bowls set",
+      "why": "For the ice bath."
+    }
+  ],
+  "nutrition": {
+    "calories": 110,
+    "protein": 3,
+    "carbs": 11,
+    "fat": 7,
+    "saturatedFat": 2,
+    "fiber": 4,
+    "sugar": 5,
+    "sodium": 230
+  },
+  "faqs": [
+    {
+      "q": "Do you have to blanch green beans before sauteing?",
+      "a": "It is not required, but it makes the beans cook evenly and keeps them bright green. Without blanching, cover the skillet with 2 tablespoons water for 4 minutes, then uncover and cook until the water is gone."
+    },
+    {
+      "q": "Can I make garlic green beans ahead for Thanksgiving?",
+      "a": "Yes. Blanch, chill and dry the beans up to 1 day ahead and keep them in the fridge. Do the final saute right before dinner."
+    },
+    {
+      "q": "How long do you boil green beans?",
+      "a": "About 3 minutes for regular green beans and 2 minutes for thin French beans, until they are bright green and tender-crisp."
+    },
+    {
+      "q": "Can I use frozen green beans?",
+      "a": "Yes. Thaw them, pat them very dry and saute for 6 to 7 minutes without blanching."
+    },
+    {
+      "q": "How many green beans do I need per person?",
+      "a": "Plan on about 1/4 pound per person as a side dish, so 1 1/2 pounds serves 6."
+    }
+  ]
+}

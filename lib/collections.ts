@@ -26,7 +26,7 @@ export const collections: Collection[] = [
     ],
     groups: [
       { title: "The main", recipes: ["easy-roast-turkey"] },
-      { title: "Sides", recipes: ["bread-stuffing-with-ground-beef", "creamy-mashed-potatoes", "maple-mashed-sweet-potatoes", "honey-cinnamon-roasted-sweet-potatoes", "cheesy-potato-spinach-casserole", "roasted-squash-feta-cranberries", "roasted-parmesan-cauliflower", "classic-green-bean-casserole", "air-fryer-brussels-sprouts", "homemade-cranberry-sauce", "soft-dinner-rolls", "buttermilk-cornbread"] },
+      { title: "Sides", recipes: ["bread-stuffing-with-ground-beef", "creamy-mashed-potatoes", "maple-mashed-sweet-potatoes", "honey-cinnamon-roasted-sweet-potatoes", "cheesy-potato-spinach-casserole", "roasted-squash-feta-cranberries", "roasted-parmesan-cauliflower", "classic-green-bean-casserole", "garlic-green-beans", "air-fryer-brussels-sprouts", "homemade-cranberry-sauce", "soft-dinner-rolls", "buttermilk-cornbread"] },
       { title: "To start", recipes: ["butternut-squash-soup", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "Desserts and drinks", recipes: ["easy-pumpkin-pie", "southern-sweet-potato-pie", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
     ],
@@ -53,7 +53,7 @@ export const collections: Collection[] = [
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "easy-roast-turkey", "lemon-herb-roast-chicken"] },
-      { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "soft-dinner-rolls"] },
+      { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
     ],
     plan: [

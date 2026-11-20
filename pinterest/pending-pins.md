@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 58 recipes
+Total: 61 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -20,6 +20,7 @@ Total: 58 recipes
 - air-fryer-fish-tacos
 - air-fryer-jalapeno-poppers
 - air-fryer-mozzarella-sticks
+- apple-cinnamon-oatmeal
 - banana-oat-smoothie
 - banana-pudding-cups
 - basil-pesto-pasta
@@ -44,6 +45,7 @@ Total: 58 recipes
 - easy-chicken-pot-pie
 - easy-shakshuka
 - frozen-strawberry-lemonade
+- garlic-green-beans
 - greek-pasta-salad
 - grilled-chicken-salad-honey-mustard
 - honey-roasted-carrots
@@ -69,3 +71,4 @@ Total: 58 recipes
 - thai-steak-salad
 - tuna-green-bean-salad
 - watermelon-agua-fresca
+- whole-roasted-sea-bream
