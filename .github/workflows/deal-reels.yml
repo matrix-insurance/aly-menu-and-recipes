@@ -1,13 +1,14 @@
 name: Weekly deal reels (usafoodmenu + menu-info)
 
-# Every Saturday: read the deals updated this week on usafoodmenu.com and every
-# menu-info.com language section, render one reel per section (two for the
+# Every Saturday at 15:30 Pakistan time, after that day's scheduled deals updates
+# (USA Food Menu 10:47, Menu Info 12:13 PKT) are live: read the deals refreshed
+# today on usafoodmenu.com and every menu-info.com language section, render one reel per section (two for the
 # English sites) and schedule them across the next 7 days on Zernio
 # (YouTube Shorts + Facebook Reels). Results are saved to social/deal-reels-log.md
 # on the "social" branch.
 on:
   schedule:
-    - cron: "0 6 * * 6"
+    - cron: "30 10 * * 6"
   workflow_dispatch:
   push:
     branches: [main]

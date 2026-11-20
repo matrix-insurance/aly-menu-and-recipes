@@ -356,7 +356,7 @@ def zernio_schedule(path, reel, when_local, tz, log):
 
 def build_reels(collect):
     today = datetime.date.today()
-    since = (today - datetime.timedelta(days=7)).isoformat()
+    since = os.environ.get("DEALS_SINCE") or today.isoformat()  # deals refreshed by today's (Saturday) deals runs
     nxt = today + datetime.timedelta(days=1)
     reels = []
     for src in SOURCES:
