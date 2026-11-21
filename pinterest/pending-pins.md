@@ -75,3 +75,7 @@ Total: 64 recipes
 - tuna-green-bean-salad
 - watermelon-agua-fresca
 - whole-roasted-sea-bream
+
+## Video pins (recipe reels), CSV made 2026-11-21
+File: pinterest/videos-2026-11-21.csv (23 video pins, Nov 22 to Nov 27, slots 13:00, 17:00, 20:30, 23:30 UTC, no clash with image pins).
+Videos are served from Zernio's public media links (not Vercel). New reels: run the "Recipe video sync" workflow, then build the next video CSV from pinterest/video-media.json.
