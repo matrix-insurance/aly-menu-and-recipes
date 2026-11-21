@@ -7,6 +7,8 @@ Writes:
 Reads the queues from the social branch. Env: ZERNIO_API_KEY.
 """
 import json, os, re, subprocess, sys
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 import requests
 
 API = "https://zernio.com/api/v1"
@@ -39,11 +41,22 @@ def load(p):
 videos = load("content/videos.json")
 media = load("pinterest/video-media.json")
 
+def due(q):
+    """True once the post's scheduled time has passed."""
+    try:
+        t = datetime.fromisoformat(f"{q['date']}T{q.get('time', '00:00')}").replace(tzinfo=ZoneInfo(q.get("timezone") or "America/New_York"))
+        return t <= datetime.now(timezone.utc)
+    except Exception:
+        return True
+
+FULL = os.environ.get("FULL_SYNC") == "1"  # manual run: refresh everything (media links for a new Pinterest CSV)
 posts = queue("zernio_queue.json") + queue("recipe_reels_queue.json")
 for q in posts:
     slug, pid = q.get("slug"), q.get("zernio_id")
     if not slug or not pid:
         continue
+    if not FULL and (slug in videos or (slug in media and not due(q))):
+        continue  # already embedded, or not published yet: no API call needed
     r = requests.get(f"{API}/posts/{pid}", headers=H, timeout=60)
     if r.status_code != 200:
         print(slug, "HTTP", r.status_code, r.text[:200]); continue

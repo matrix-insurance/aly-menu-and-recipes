@@ -1,9 +1,20 @@
 name: Recipe video sync (YouTube embeds + Pinterest media)
 
 on:
+  # Runs 15 minutes after each reel publish slot (10:00, 12:30, 15:00, 18:00, 21:00 New York time = UTC-5 in winter),
+  # so YouTube has time to finish processing the short. If a short is still processing, the next slot picks it up.
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "15 15 * * *"
+    - cron: "45 17 * * *"
+    - cron: "15 20 * * *"
+    - cron: "15 23 * * *"
+    - cron: "15 2 * * *"
   workflow_dispatch:
+    inputs:
+      full:
+        description: "Refresh all videos (use before making a new Pinterest video CSV)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ["scripts/video_sync.py", ".github/workflows/video-sync.yml"]
@@ -28,6 +39,7 @@ jobs:
       - name: Poll Zernio
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+          FULL_SYNC: ${{ (github.event_name == 'push' || inputs.full) && '1' || '0' }}
         run: python scripts/video_sync.py
       - name: Commit changes
         run: |
