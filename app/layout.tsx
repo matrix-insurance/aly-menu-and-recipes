@@ -38,6 +38,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <link rel="dns-prefetch" href="https://nap5k.com" />
         <script dangerouslySetInnerHTML={{ __html: consentDefaults }} />
+        {/* Google AdSense. Loads after the Consent Mode defaults above. */}
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3075587385746723" crossOrigin="anonymous" />
       </head>
       <body>
         <Header />
