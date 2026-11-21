@@ -735,3 +735,14 @@ body { font-size: 1.25rem; line-height: 1.7; }            /* 20px body text */
 .ffc__q { min-width: 1.4rem; text-align: center; font-weight: 700; }
 .ffc__opts { margin-top: .8rem; }
 .ffc__clear { margin-top: .6rem; }
+
+/* Recipe quick overview video (YouTube Shorts are 9:16) */
+.rvideo { margin: 2rem 0; }
+.rvideo__frame { position: relative; width: 100%; max-width: 340px; aspect-ratio: 9 / 16; margin: 0 auto; border-radius: 14px; overflow: hidden; background: #000; }
+.rvideo__frame iframe, .rvideo__play { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.rvideo__play { padding: 0; cursor: pointer; background: #000; }
+.rvideo__play img { width: 100%; height: 100%; object-fit: cover; margin: 0 !important; border-radius: 0 !important; }
+.rvideo__icon { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); opacity: .92; transition: opacity .15s; }
+.rvideo__play:hover .rvideo__icon, .rvideo__play:focus-visible .rvideo__icon { opacity: 1; }
+.rvideo__play:focus-visible { outline: 3px solid var(--apricot-ink); outline-offset: 3px; }
+.rvideo .small { text-align: center; }

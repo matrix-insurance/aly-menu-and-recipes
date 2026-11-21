@@ -4,8 +4,9 @@ import { img, isoDuration, totalTime } from "@/lib/recipes";
 import { getCategory } from "@/lib/categories";
 import { site } from "@/lib/site";
 import { formatAmount } from "@/lib/fraction";
+import { videoObject, type RecipeVideo } from "@/lib/videos";
 
-export function RecipeSchema({ r, rating }: { r: Recipe; rating?: { count: number; average: number } | null }) {
+export function RecipeSchema({ r, rating, video }: { r: Recipe; rating?: { count: number; average: number } | null; video?: RecipeVideo | null }) {
   const url = `${site.url}/recipe/${r.slug}/`;
   const abs = (s: string) => (s.startsWith("http") ? s : `${site.url}${img(s)}`);
   const n = r.nutrition;
@@ -58,6 +59,7 @@ export function RecipeSchema({ r, rating }: { r: Recipe; rating?: { count: numbe
           ...(rating && rating.count > 0
             ? { aggregateRating: { "@type": "AggregateRating", ratingValue: rating.average, ratingCount: rating.count, bestRating: 5, worstRating: 1 } }
             : {}),
+          ...(video ? { video: videoObject(video, r.description) } : {}),
           mainEntityOfPage: url,
         }}
       />

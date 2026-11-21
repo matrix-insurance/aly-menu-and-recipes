@@ -1,0 +1,39 @@
+name: Recipe video sync (YouTube embeds + Pinterest media)
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/video_sync.py", ".github/workflows/video-sync.yml"]
+
+concurrency: video-sync
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - run: git fetch origin social
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Poll Zernio
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: python scripts/video_sync.py
+      - name: Commit changes
+        run: |
+          git config user.name "video-bot"
+          git config user.email "video-bot@users.noreply.github.com"
+          git add content/videos.json pinterest/video-media.json
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "Video sync: update YouTube embeds and Pinterest media list"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done

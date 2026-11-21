@@ -19,6 +19,8 @@ import { Faq } from "@/components/recipe/Faq";
 import { RecipeSchema } from "@/components/recipe/RecipeSchema";
 import { StarRating } from "@/components/recipe/StarRating";
 import { AuthorBox } from "@/components/AuthorBox";
+import { RecipeVideo } from "@/components/recipe/RecipeVideo";
+import { getVideo } from "@/lib/videos";
 import { getRating, ratingsEnabled } from "@/lib/ratings";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -59,10 +61,11 @@ export default async function RecipePage({ params }: Props) {
   const pin = fs.existsSync(path.join(process.cwd(), "public", pinFile)) ? { src: pinFile, alt: r.title } : (r.pinImage ?? r.image);
   const related = getRelated(r);
   const rating = await getRating(r.slug);
+  const video = getVideo(r.slug);
 
   return (
     <article className="recipe">
-      <RecipeSchema r={r} rating={rating} />
+      <RecipeSchema r={r} rating={rating} video={video} />
       <div className="container container--narrow">
         <Breadcrumbs
           items={[
@@ -102,6 +105,8 @@ export default async function RecipePage({ params }: Props) {
           <ul className="checks">
             {r.whyYoullLove.map((w) => <li key={w}>{w}</li>)}
           </ul>
+
+          {video && <RecipeVideo v={video} recipeTitle={r.title} />}
 
           {r.ingredientNotes && (
             <>
