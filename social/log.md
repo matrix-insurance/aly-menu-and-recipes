@@ -35,3 +35,4 @@
 - 2026-11-21 11:39 UTC [recipe-reels]: classic-apple-pie: scheduled 2026-11-22T18:00:00 ET on ['youtube', 'facebook']
 - 2026-11-21 11:42 UTC [recipe-reels]: classic-deviled-eggs: scheduled 2026-11-22T21:00:00 ET on ['youtube', 'facebook']
 - 2026-11-21 11:46 UTC [recipe-reels]: garlic-green-beans: scheduled 2026-11-23T12:30:00 ET on ['youtube', 'facebook']
+- 2026-11-21 11:48 UTC [recipe-reels]: homemade-hot-chocolate: scheduled 2026-11-23T18:00:00 ET on ['youtube', 'facebook']

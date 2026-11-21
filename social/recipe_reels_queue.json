@@ -227,10 +227,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-23",
       "time": "18:00",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b01851e2cbf09577557d29a",
+      "scheduled_for": "2026-11-23T18:00:00"
     },
     {
       "slug": "honey-cinnamon-roasted-sweet-potatoes",
