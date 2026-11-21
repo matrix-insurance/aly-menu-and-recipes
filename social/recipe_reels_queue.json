@@ -45,10 +45,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-21",
       "time": "12:30",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b017ff4edcccc98ec72baa5",
+      "scheduled_for": "2026-11-21T12:30:00"
     },
     {
       "slug": "butternut-squash-soup",
