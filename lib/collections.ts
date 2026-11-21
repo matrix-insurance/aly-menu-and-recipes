@@ -27,7 +27,7 @@ export const collections: Collection[] = [
     groups: [
       { title: "The main", recipes: ["easy-roast-turkey"] },
       { title: "Sides", recipes: ["bread-stuffing-with-ground-beef", "creamy-mashed-potatoes", "maple-mashed-sweet-potatoes", "honey-cinnamon-roasted-sweet-potatoes", "cheesy-potato-spinach-casserole", "roasted-squash-feta-cranberries", "roasted-parmesan-cauliflower", "classic-green-bean-casserole", "garlic-green-beans", "air-fryer-brussels-sprouts", "homemade-cranberry-sauce", "soft-dinner-rolls", "buttermilk-cornbread"] },
-      { title: "To start", recipes: ["butternut-squash-soup", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "To start", recipes: ["butternut-squash-soup", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms", "classic-deviled-eggs"] },
       { title: "Desserts and drinks", recipes: ["easy-pumpkin-pie", "southern-sweet-potato-pie", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
     ],
     plan: [

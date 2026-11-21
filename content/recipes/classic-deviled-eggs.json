@@ -1,0 +1,245 @@
+{
+  "slug": "classic-deviled-eggs",
+  "title": "Classic Deviled Eggs with Dill",
+  "seoTitle": "Classic Deviled Eggs with Dill (Easy Holiday Appetizer)",
+  "description": "Creamy deviled eggs with a smooth mayo and mustard filling, a pinch of paprika and fresh dill on top. Easy to make a day ahead for Thanksgiving, Christmas or any party.",
+  "category": "appetizers-snacks",
+  "extraCategories": ["holiday", "vegetarian"],
+  "cuisine": "American",
+  "course": "Appetizer",
+  "keywords": [
+    "deviled eggs",
+    "classic deviled eggs",
+    "deviled eggs with dill",
+    "easy deviled eggs recipe",
+    "thanksgiving appetizer"
+  ],
+  "datePublished": "2026-11-21",
+  "image": {
+    "src": "classic-deviled-eggs/hero.webp",
+    "alt": "Deviled eggs topped with sprigs of fresh dill on a wooden egg tray, with cheese wedges and a tomato in front",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 17290375",
+    "creditUrl": "https://www.pexels.com/photo/17290375/"
+  },
+  "prepTime": 15,
+  "cookTime": 12,
+  "restTime": 10,
+  "servings": 6,
+  "servingLabel": "servings (2 halves each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Every holiday table I have ever set has a plate of deviled eggs on it, and it is always the first plate to go empty. They cost very little, you can make them the day before, and nobody has to wait for the oven.",
+    "The trick is in the eggs themselves. I bring them to a boil, turn off the heat and let them sit covered for 12 minutes, then cool them in ice water. The yolks come out fully set and bright yellow with no gray ring, and the shells slip off.",
+    "The filling is simple: mayo, yellow mustard, a little lemon juice and salt. I pipe it in, dust it with paprika and finish each one with a small sprig of dill."
+  ],
+  "whyYoullLove": [
+    "Only 7 ingredients",
+    "Make them up to 1 day ahead",
+    "No gray ring around the yolks",
+    "Vegetarian and gluten-free"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Eggs",
+      "text": "Eggs that are 7 to 10 days old peel more easily than very fresh ones. If yours are fresh from the store, the ice bath and peeling under running water help a lot."
+    },
+    {
+      "title": "Mustard",
+      "text": "Plain yellow mustard gives the classic flavor and has no wine in it. Many Dijon mustards are made with white wine, so if you prefer Dijon, pick a wine-free brand."
+    },
+    {
+      "title": "Dill",
+      "text": "Fresh dill gives a light, grassy flavor that goes well with egg. Chopped chives or parsley work too."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Eggs",
+      "items": [
+        {
+          "amount": 6,
+          "item": "large eggs"
+        }
+      ]
+    },
+    {
+      "title": "Filling",
+      "items": [
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "mayonnaise"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "yellow mustard"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "fresh lemon juice"
+        },
+        {
+          "amount": 0.125,
+          "unit": "tsp",
+          "item": "salt",
+          "note": "or to taste"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "fresh dill",
+          "note": "finely chopped, plus small sprigs to garnish"
+        }
+      ]
+    },
+    {
+      "title": "To finish",
+      "items": [
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "paprika",
+          "note": "sweet or smoked"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Boil the eggs",
+      "text": "Place the eggs in a single layer in a medium saucepan and cover with cold water by 1 inch. Bring to a full boil over high heat."
+    },
+    {
+      "title": "Let them sit",
+      "text": "As soon as the water boils, turn off the heat, cover the pan and leave the eggs in the hot water for 12 minutes."
+    },
+    {
+      "title": "Cool in ice water",
+      "text": "Move the eggs into a bowl of ice water and let them cool for 10 minutes. This stops the cooking and keeps the yolks from turning gray."
+    },
+    {
+      "title": "Peel and halve",
+      "text": "Tap each egg all over on the counter, then peel under cool running water, starting from the wide end. Pat dry and cut in half lengthwise with a sharp knife, wiping the blade between eggs."
+    },
+    {
+      "title": "Make the filling",
+      "text": "Pop the yolks into a bowl and mash them with a fork until fine and crumbly. Add the mayonnaise, mustard, lemon juice, salt, pepper and chopped dill and stir until smooth. Taste and add a little more salt if needed."
+    },
+    {
+      "title": "Fill and garnish",
+      "text": "Spoon or pipe the filling into the egg whites. Dust lightly with paprika and top each half with a small sprig of dill. Serve right away or chill until serving."
+    }
+  ],
+  "tips": [
+    "For the smoothest filling, press the yolks through a fine mesh sieve before mixing.",
+    "A zip-top bag with one corner snipped off works as a piping bag.",
+    "To make ahead, keep the whites and the filling in separate covered containers in the fridge and fill them up to 4 hours before serving.",
+    "Slice a thin strip off the rounded bottom of each white so it sits flat on the plate."
+  ],
+  "substitutions": [
+    {
+      "swap": "Mayonnaise",
+      "with": "Plain Greek yogurt for half or all of it. The filling is a little tangier and lighter."
+    },
+    {
+      "swap": "Yellow mustard",
+      "with": "Wine-free Dijon-style mustard, or 1/4 teaspoon mustard powder."
+    },
+    {
+      "swap": "Lemon juice",
+      "with": "1 teaspoon pickle juice or plain white vinegar."
+    },
+    {
+      "swap": "Fresh dill",
+      "with": "Chopped chives or parsley, or 1/4 teaspoon dried dill in the filling."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Gray-green ring around the yolk",
+      "fix": "That ring comes from overcooking. Stick to 12 minutes off the heat and move the eggs straight into ice water."
+    },
+    {
+      "mistake": "Whites tear when peeling",
+      "fix": "Cool the eggs fully, crack the shell all over and peel under running water so the water gets between the shell and the white."
+    },
+    {
+      "mistake": "Runny filling",
+      "fix": "Add the mayonnaise a spoonful at a time. If it is already too loose, mash in the yolk of one more hard-boiled egg."
+    }
+  ],
+  "serveWith": [
+    "Hot Spinach Artichoke Dip",
+    "Cheesy Garlic Stuffed Mushrooms",
+    "Easy Roast Turkey with Herb Butter",
+    "Classic Greek Salad"
+  ],
+  "storage": {
+    "fridge": "Keep filled deviled eggs covered in the fridge for up to 2 days. Do not leave them at room temperature for more than 2 hours.",
+    "freezer": "Not recommended. The whites turn rubbery and watery after freezing.",
+    "reheat": "Serve cold, straight from the fridge. Deviled eggs are not reheated."
+  },
+  "equipment": [
+    {
+      "name": "Deviled egg tray",
+      "amazon": "deviled egg serving tray",
+      "why": "Holds each half in place so they do not slide around on the way to the table."
+    },
+    {
+      "name": "Piping bag and star tip",
+      "amazon": "piping bags and tips set",
+      "why": "Fills the eggs fast and gives them a neat swirl."
+    },
+    {
+      "name": "Medium saucepan with lid",
+      "amazon": "3 quart saucepan with lid",
+      "why": "Holds 6 to 12 eggs in a single layer."
+    },
+    {
+      "name": "Fine mesh sieve",
+      "amazon": "fine mesh strainer",
+      "why": "Press the yolks through it for a very smooth filling."
+    }
+  ],
+  "nutrition": {
+    "calories": 140,
+    "protein": 6,
+    "carbs": 1,
+    "fat": 12,
+    "saturatedFat": 2,
+    "fiber": 0,
+    "sugar": 0,
+    "sodium": 170
+  },
+  "faqs": [
+    {
+      "q": "How long do you boil eggs for deviled eggs?",
+      "a": "Bring the eggs to a full boil, then turn off the heat, cover and let them sit in the hot water for 12 minutes before moving them to ice water."
+    },
+    {
+      "q": "Can I make deviled eggs the day before?",
+      "a": "Yes. Boil, peel and halve the eggs and make the filling up to 1 day ahead. Store the whites and the filling separately in the fridge and fill them up to 4 hours before serving."
+    },
+    {
+      "q": "How long can deviled eggs sit out?",
+      "a": "No more than 2 hours at room temperature, or 1 hour if the room is hotter than 90°F. Set the plate over a bowl of ice for a long party."
+    },
+    {
+      "q": "Why are my hard-boiled eggs hard to peel?",
+      "a": "Very fresh eggs stick to their shells. Use eggs that are about a week old, cool them fully in ice water and peel them under running water."
+    },
+    {
+      "q": "How many deviled eggs should I make per person?",
+      "a": "Plan on 2 to 3 halves per person when there are other appetizers, so 6 eggs make 12 halves for 4 to 6 people."
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "slug": "beef-kofta-kebabs",
+  "title": "Beef Kofta Kebabs",
+  "seoTitle": "Beef Kofta Kebabs (Grill Pan or Oven, 30 Minutes)",
+  "description": "Juicy ground beef kofta kebabs with onion, garlic, parsley and warm spices, cooked on a grill pan or under the broiler in about 10 minutes. Serve with flatbread, lemon and an onion parsley salad.",
+  "category": "beef",
+  "cuisine": "Middle Eastern",
+  "course": "Main Course",
+  "keywords": [
+    "beef kofta",
+    "kofta kebab",
+    "beef kofta kebabs",
+    "ground beef kebabs",
+    "kofta recipe"
+  ],
+  "datePublished": "2026-11-21",
+  "image": {
+    "src": "beef-kofta-kebabs/hero.webp",
+    "alt": "Four grilled beef kofta kebabs on flatbread with fries, an onion and parsley salad, a lemon wedge, pickles and a roasted tomato",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 32986492",
+    "creditUrl": "https://www.pexels.com/photo/32986492/"
+  },
+  "prepTime": 20,
+  "cookTime": 12,
+  "restTime": 30,
+  "servings": 6,
+  "servingLabel": "servings (2 kebabs each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Kofta kebabs are one of my favorite ways to turn a pound or two of ground beef into something that feels like a restaurant dinner. The meat is mixed with grated onion, garlic, lots of parsley and warm spices, then pressed onto skewers and cooked fast over high heat.",
+    "The grated onion is what keeps them juicy. I squeeze out some of the liquid so the kebabs hold together, but leave enough to keep the inside tender.",
+    "I cook them on a grill pan most of the year and on the outdoor grill when Houston weather allows. Serve them on warm flatbread with lemon, a quick onion and parsley salad and fries or rice."
+  ],
+  "whyYoullLove": [
+    "Ready in about 30 minutes of hands-on time",
+    "Works on a grill, grill pan or under the broiler",
+    "Freezer friendly before or after cooking",
+    "Simple pantry spices"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Ground beef",
+      "text": "Use 80/20 ground beef. Leaner beef makes dry kofta that can fall off the skewer. Ground lamb or a half beef, half lamb mix also works."
+    },
+    {
+      "title": "Onion",
+      "text": "Grate the onion on the small holes of a box grater, then squeeze it in your hand over the sink. Too much liquid makes the meat slide off the skewers."
+    },
+    {
+      "title": "Spices",
+      "text": "Cumin, coriander, paprika and a little allspice give the classic warm flavor. Seven spice blend (baharat) can replace all four; use 2 teaspoons."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Kofta",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "lb",
+          "item": "80/20 ground beef"
+        },
+        {
+          "amount": 1,
+          "item": "medium yellow onion",
+          "note": "grated and lightly squeezed"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "fresh parsley",
+          "note": "finely chopped"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground coriander"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "paprika"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground allspice"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "red pepper flakes",
+          "note": "optional"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil",
+          "note": "for the pan"
+        }
+      ]
+    },
+    {
+      "title": "Onion parsley salad",
+      "items": [
+        {
+          "amount": 1,
+          "item": "small red onion",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "fresh parsley leaves",
+          "note": "chopped"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "sumac",
+          "note": "or 1 tbsp lemon juice"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "salt"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        {
+          "amount": 6,
+          "item": "flatbreads or pitas",
+          "note": "warmed"
+        },
+        {
+          "amount": 1,
+          "item": "lemon",
+          "note": "cut into wedges"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soak the skewers",
+      "text": "If you are using wooden skewers, soak 12 of them in water for at least 30 minutes so they do not burn."
+    },
+    {
+      "title": "Mix the kofta",
+      "text": "In a large bowl, combine the ground beef, grated onion, garlic, parsley, salt, cumin, coriander, paprika, allspice, black pepper and red pepper flakes. Knead with your hands for 1 to 2 minutes, until the mixture turns slightly sticky. This helps it hold onto the skewers."
+    },
+    {
+      "title": "Shape and chill",
+      "text": "Divide the meat into 12 equal portions, about 2.5 ounces each. Wet your hands and press each portion around a skewer into a log about 5 inches long and 1 inch thick. Pinch the ends tight. Set on a tray and chill for 30 minutes so they firm up."
+    },
+    {
+      "title": "Make the salad",
+      "text": "While the kofta chill, toss the sliced red onion, parsley, sumac and a pinch of salt in a bowl. Let it sit so the onion softens a little."
+    },
+    {
+      "title": "Cook the kofta",
+      "text": "Heat a grill pan or outdoor grill over medium-high heat, about 400 to 450°F, and brush with the olive oil. Cook the kebabs for 10 to 12 minutes, turning every 3 minutes, until browned on all sides and an instant-read thermometer reads 160°F (71°C) in the center. To broil instead, place them on a foil-lined sheet pan 4 inches below the broiler and cook 10 to 12 minutes, turning once halfway."
+    },
+    {
+      "title": "Rest and serve",
+      "text": "Rest the kebabs for 3 minutes. Serve on warm flatbread with the onion parsley salad and lemon wedges."
+    }
+  ],
+  "tips": [
+    "Wet hands keep the meat from sticking while you shape the logs.",
+    "Flat metal skewers hold kofta better than round ones, because the meat cannot spin when you turn it.",
+    "No skewers? Shape the meat into small oval patties and cook them 4 to 5 minutes per side.",
+    "Do not press the kebabs on the grill. You squeeze out the juices that keep them tender."
+  ],
+  "substitutions": [
+    {
+      "swap": "Ground beef",
+      "with": "Ground lamb, or half beef and half lamb. Ground chicken works too, but cook it to 165°F (74°C)."
+    },
+    {
+      "swap": "Fresh parsley",
+      "with": "Half parsley and half fresh mint or cilantro."
+    },
+    {
+      "swap": "Allspice",
+      "with": "A pinch of cinnamon."
+    },
+    {
+      "swap": "Sumac",
+      "with": "1 tablespoon fresh lemon juice in the onion salad."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Kofta fall off the skewers",
+      "fix": "Squeeze the grated onion, knead the meat until sticky and chill the shaped kebabs for 30 minutes before cooking."
+    },
+    {
+      "mistake": "Dry kebabs",
+      "fix": "Use 80/20 beef and pull them off as soon as they reach 160°F. Thin kebabs overcook fast, so keep them about 1 inch thick."
+    },
+    {
+      "mistake": "Sticking to the grill",
+      "fix": "Make sure the grill or pan is fully hot and oiled, and wait until the first side is browned before turning."
+    }
+  ],
+  "serveWith": [
+    "Classic Creamy Hummus",
+    "Classic Greek Salad",
+    "Crispy Garlic Roast Potatoes",
+    "Spinach Quinoa Salad with Feta"
+  ],
+  "storage": {
+    "fridge": "Store cooked kofta in an airtight container for up to 4 days. Shaped raw kofta keep for 1 day in the fridge.",
+    "freezer": "Freeze raw shaped kofta on a tray, then move to a freezer bag for up to 3 months and cook from thawed. Cooked kofta freeze for up to 3 months.",
+    "reheat": "Warm in a 350°F oven for 10 to 12 minutes or in a covered skillet over medium-low heat until hot, 165°F (74°C)."
+  },
+  "equipment": [
+    {
+      "name": "Cast iron grill pan",
+      "amazon": "cast iron grill pan",
+      "why": "Gives grill marks and a good crust indoors."
+    },
+    {
+      "name": "Flat metal skewers",
+      "amazon": "flat metal kebab skewers",
+      "why": "The meat stays put when you turn the kebabs."
+    },
+    {
+      "name": "Box grater",
+      "amazon": "box grater stainless steel",
+      "why": "Grates the onion fine so it melts into the meat."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "The only sure way to know they reached 160°F."
+    }
+  ],
+  "nutrition": {
+    "calories": 470,
+    "protein": 29,
+    "carbs": 28,
+    "fat": 27,
+    "saturatedFat": 10,
+    "fiber": 3,
+    "sugar": 3,
+    "sodium": 870
+  },
+  "faqs": [
+    {
+      "q": "What temperature should beef kofta be cooked to?",
+      "a": "Ground beef should reach 160°F (71°C) in the center, checked with an instant-read thermometer. Ground chicken or turkey kofta should reach 165°F (74°C)."
+    },
+    {
+      "q": "How do I keep kofta from falling off the skewer?",
+      "a": "Squeeze the liquid from the grated onion, knead the meat until it feels sticky, shape it firmly around the skewer and chill for 30 minutes before cooking."
+    },
+    {
+      "q": "Can I bake kofta kebabs in the oven?",
+      "a": "Yes. Bake them on a lined sheet pan at 425°F for 15 to 18 minutes, or broil them 4 inches from the heat for 10 to 12 minutes, turning once, until they reach 160°F."
+    },
+    {
+      "q": "What is the difference between kofta and meatballs?",
+      "a": "Kofta is the name used across the Middle East and South Asia for spiced ground meat shaped into logs, balls or patties. Kofta kebabs are shaped around a skewer and grilled, while meatballs are usually round and often cooked in a sauce."
+    },
+    {
+      "q": "What do you serve with beef kofta?",
+      "a": "Warm flatbread or rice, hummus, an onion parsley salad, lemon wedges and a cucumber or Greek salad. Fries and grilled tomatoes are also common."
+    }
+  ]
+}

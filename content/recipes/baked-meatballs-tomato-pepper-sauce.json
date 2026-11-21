@@ -1,0 +1,317 @@
+{
+  "slug": "baked-meatballs-tomato-pepper-sauce",
+  "title": "Baked Meatballs in Tomato Pepper Sauce",
+  "seoTitle": "Baked Meatballs in Tomato Pepper Sauce (One Dish Dinner)",
+  "description": "Tender beef meatballs browned in the oven, then baked in a chunky sauce of tomatoes, bell peppers, onion and garlic. A cozy one-dish dinner to serve with rice, bread or mashed potatoes.",
+  "category": "beef",
+  "cuisine": "Mediterranean",
+  "course": "Main Course",
+  "keywords": [
+    "baked meatballs",
+    "meatballs in tomato sauce",
+    "oven baked meatballs",
+    "beef meatballs with peppers",
+    "meatball casserole"
+  ],
+  "datePublished": "2026-11-21",
+  "image": {
+    "src": "baked-meatballs-tomato-pepper-sauce/hero.webp",
+    "alt": "Beef meatballs in a chunky sauce of diced tomatoes and red peppers in a glass baking dish, topped with a sprig of parsley",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 34314421",
+    "creditUrl": "https://www.pexels.com/photo/34314421/"
+  },
+  "prepTime": 20,
+  "cookTime": 40,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "This is the meatball dinner I make when I want something warm and saucy but do not want to stand at the stove frying meatballs in batches. The meatballs brown in a hot oven while the sauce simmers, then everything bakes together in one dish.",
+    "The sauce is chunky rather than smooth: diced tomatoes, red and green bell peppers, onion and garlic, with a spoon of tomato paste for depth. The peppers turn soft and sweet, and the meatballs soak up the juices as they finish baking.",
+    "Serve it with plain rice, crusty bread or creamy mashed potatoes to catch all the sauce."
+  ],
+  "whyYoullLove": [
+    "No frying, the meatballs brown in the oven",
+    "Uses everyday pantry and fridge ingredients",
+    "Leftovers taste even better the next day",
+    "Freezes well"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Ground beef",
+      "text": "80/20 or 85/15 ground beef gives tender, juicy meatballs. Very lean beef makes them firm and dry."
+    },
+    {
+      "title": "Breadcrumbs and milk",
+      "text": "Soaking the breadcrumbs in milk for a few minutes is what keeps the meatballs soft. Plain dry breadcrumbs or panko both work."
+    },
+    {
+      "title": "Bell peppers",
+      "text": "A mix of red and green peppers gives the best color and a balance of sweet and savory. Any color works."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Meatballs",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "80/20 ground beef"
+        },
+        {
+          "amount": 0.333,
+          "unit": "cup",
+          "item": "plain breadcrumbs"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "milk"
+        },
+        {
+          "amount": 1,
+          "item": "large egg"
+        },
+        {
+          "amount": 0.5,
+          "item": "small onion",
+          "note": "grated"
+        },
+        {
+          "amount": 2,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh parsley",
+          "note": "chopped"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "paprika"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    },
+    {
+      "title": "Tomato pepper sauce",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "item": "medium onion",
+          "note": "diced"
+        },
+        {
+          "amount": 1,
+          "item": "red bell pepper",
+          "note": "diced"
+        },
+        {
+          "amount": 1,
+          "item": "green bell pepper",
+          "note": "diced"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "amount": 2,
+          "item": "cans diced tomatoes",
+          "note": "14.5 oz each, with juices"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "red pepper flakes",
+          "note": "optional"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh parsley",
+          "note": "to garnish"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Heat the oven to 425°F. Line a rimmed sheet pan with parchment paper."
+    },
+    {
+      "title": "Mix the meatballs",
+      "text": "In a large bowl, stir the breadcrumbs and milk together and let them soak for 3 minutes. Add the ground beef, egg, grated onion, garlic, parsley, salt, cumin, paprika and pepper. Mix gently with your hands just until combined."
+    },
+    {
+      "title": "Shape and brown",
+      "text": "Roll the mixture into 16 meatballs, about 1.5 inches wide, and set them on the sheet pan. Bake for 12 minutes, until browned on the outside. They will finish cooking in the sauce."
+    },
+    {
+      "title": "Start the sauce",
+      "text": "While the meatballs bake, heat the olive oil in a large oven-safe skillet or pot over medium heat. Add the onion and both bell peppers and cook 6 to 7 minutes, stirring often, until soft. Add the garlic and tomato paste and stir for 1 minute."
+    },
+    {
+      "title": "Simmer the sauce",
+      "text": "Add the diced tomatoes with their juices, water, salt, oregano and red pepper flakes. Bring to a simmer and cook 8 minutes, stirring now and then, until slightly thickened."
+    },
+    {
+      "title": "Bake together",
+      "text": "Turn the oven down to 375°F. If your skillet is not oven-safe, pour the sauce into a 9x13 inch or 3 quart baking dish. Nestle the meatballs into the sauce and spoon some sauce over the tops. Bake uncovered for 15 to 18 minutes, until the sauce is bubbling and the center of a meatball reads 160°F (71°C)."
+    },
+    {
+      "title": "Serve",
+      "text": "Let it rest 5 minutes, scatter the parsley on top and serve with rice, bread or mashed potatoes."
+    }
+  ],
+  "tips": [
+    "Mix the meat gently. Overworking it makes meatballs dense and tough.",
+    "Use a cookie scoop to make meatballs the same size so they cook evenly.",
+    "For a thicker sauce, simmer it 5 minutes longer before the meatballs go in.",
+    "A spoonful of plain yogurt on each serving is a nice cool contrast to the warm sauce."
+  ],
+  "substitutions": [
+    {
+      "swap": "Ground beef",
+      "with": "Ground lamb, or ground turkey or chicken cooked to 165°F (74°C)."
+    },
+    {
+      "swap": "Breadcrumbs",
+      "with": "1/2 cup quick oats, or gluten-free breadcrumbs."
+    },
+    {
+      "swap": "Canned diced tomatoes",
+      "with": "6 ripe fresh tomatoes, chopped. Simmer the sauce 5 minutes longer."
+    },
+    {
+      "swap": "Bell peppers",
+      "with": "1 diced zucchini plus 1 bell pepper, or 2 mild Anaheim peppers."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Dense, tough meatballs",
+      "fix": "Do not skip the breadcrumbs soaked in milk, and mix only until the ingredients come together."
+    },
+    {
+      "mistake": "Watery sauce",
+      "fix": "Simmer the sauce until it thickens before the meatballs go in, and bake uncovered so some of the liquid cooks off."
+    },
+    {
+      "mistake": "Meatballs fall apart",
+      "fix": "Let them brown fully in the oven before they go into the sauce, and turn them gently with a spoon."
+    }
+  ],
+  "serveWith": [
+    "Creamy Mashed Potatoes",
+    "Soft Dinner Rolls",
+    "Classic Greek Salad",
+    "Garlic Green Beans with Shallots"
+  ],
+  "storage": {
+    "fridge": "Store in an airtight container for up to 4 days.",
+    "freezer": "Freeze the meatballs and sauce together for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Warm covered in a 350°F oven for 20 minutes, or in a saucepan over medium-low heat, until the meatballs reach 165°F (74°C)."
+  },
+  "equipment": [
+    {
+      "name": "Oven-safe skillet",
+      "amazon": "12 inch oven safe skillet",
+      "why": "Make the sauce and bake the dish in the same pan."
+    },
+    {
+      "name": "Glass baking dish",
+      "amazon": "glass baking dish 9x13",
+      "why": "Use it if your skillet cannot go in the oven."
+    },
+    {
+      "name": "Cookie scoop",
+      "amazon": "medium cookie scoop",
+      "why": "Makes meatballs the same size so they cook evenly."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Check the center of a meatball for 160°F."
+    }
+  ],
+  "nutrition": {
+    "calories": 430,
+    "protein": 25,
+    "carbs": 22,
+    "fat": 27,
+    "saturatedFat": 9,
+    "fiber": 5,
+    "sugar": 10,
+    "sodium": 1090
+  },
+  "faqs": [
+    {
+      "q": "What temperature should baked meatballs be cooked to?",
+      "a": "Beef meatballs are done at 160°F (71°C) in the center. Turkey or chicken meatballs need 165°F (74°C)."
+    },
+    {
+      "q": "How long do meatballs take in the oven?",
+      "a": "At 425°F, 1.5 inch meatballs brown in about 12 minutes. In this recipe they then bake in the sauce at 375°F for 15 to 18 minutes to finish cooking."
+    },
+    {
+      "q": "Can I make this ahead?",
+      "a": "Yes. Assemble the dish, cover and refrigerate for up to 1 day. Bake at 375°F for 25 to 30 minutes, until bubbling and the meatballs reach 160°F."
+    },
+    {
+      "q": "Can I use frozen meatballs?",
+      "a": "Yes. Use about 1.5 pounds of fully cooked frozen all-beef or chicken meatballs and bake them in the sauce for 25 to 30 minutes until heated to 165°F."
+    },
+    {
+      "q": "What goes well with meatballs in tomato sauce?",
+      "a": "Plain rice, crusty bread, mashed potatoes, couscous or pasta all soak up the sauce. Add a green salad or green beans on the side."
+    }
+  ]
+}
