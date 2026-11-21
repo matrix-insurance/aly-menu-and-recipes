@@ -149,10 +149,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-22",
       "time": "18:00",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b0182e92b631cf951a4633e",
+      "scheduled_for": "2026-11-22T18:00:00"
     },
     {
       "slug": "classic-deviled-eggs",
