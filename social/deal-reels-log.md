@@ -37,3 +37,6 @@
 - 2026-11-21 09:12 UTC: ufm-en-2 image post: scheduled 2026-11-22T15:00:00 America/New_York on ['facebook'] 
 - 2026-11-21 09:13 UTC: mi-en-2 reel: scheduled 2026-11-23T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-11-23T20:00:00.000Z)  chains: Popeyes, Panda Express, Captain D's, Burger King
 - 2026-11-21 09:13 UTC: mi-en-2 image post: scheduled 2026-11-23T18:00:00 America/New_York on ['facebook'] 
+
+## Run 2026-11-21 17:42 UTC
+- 2026-11-21 17:41 UTC: run produced no log (or skipped: already posted this week)
