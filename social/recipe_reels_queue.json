@@ -123,10 +123,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-22",
       "time": "12:30",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b01821e601b39c4752a10d5",
+      "scheduled_for": "2026-11-22T12:30:00"
     },
     {
       "slug": "classic-apple-pie",
