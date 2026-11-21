@@ -331,10 +331,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-24",
       "time": "21:00",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b0187a7660635ea5298a664",
+      "scheduled_for": "2026-11-24T21:00:00"
     },
     {
       "slug": "soft-dinner-rolls",
