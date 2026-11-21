@@ -407,10 +407,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-25",
       "time": "21:00",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b0189d1e1096d998084ddff",
+      "scheduled_for": "2026-11-25T21:00:00"
     }
   ]
 }

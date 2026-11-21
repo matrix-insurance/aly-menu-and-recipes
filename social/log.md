@@ -42,3 +42,4 @@
 - 2026-11-21 11:59 UTC [recipe-reels]: roasted-squash-feta-cranberries: scheduled 2026-11-24T21:00:00 ET on ['youtube', 'facebook']
 - 2026-11-21 12:02 UTC [recipe-reels]: soft-dinner-rolls: scheduled 2026-11-25T12:30:00 ET on ['youtube', 'facebook']
 - 2026-11-21 12:05 UTC [recipe-reels]: southern-sweet-potato-pie: scheduled 2026-11-25T18:00:00 ET on ['youtube', 'facebook']
+- 2026-11-21 12:08 UTC [recipe-reels]: spinach-artichoke-dip: scheduled 2026-11-25T21:00:00 ET on ['youtube', 'facebook']
