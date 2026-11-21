@@ -249,12 +249,14 @@ export const menus: ChainMenu[] = [
       { name: "$6 Biggie Bag", price: 6.0, note: "Crispy Chicken Sandwich, Jr. Cheeseburger or Double Stack, with 4 pc nuggets, Jr. fry and a small drink" },
       { name: "$8 Biggie Bundle", price: 8.0, note: "Two sandwiches from the Biggie list, a Jr. fry and a small drink" },
       { name: "10 pc Nuggets Combo", price: 8.49 },
+      { name: "$7.99 Dave's Single Combo Meal", price: 7.99, note: "Dave's Single, small fries and a small drink, limited time" },
       { name: "Dave's Single Combo", price: 9.29 },
       { name: "3 pc Chicken Tenders Combo", price: 9.49 },
       { name: "Spicy Chicken Sandwich Combo", price: 9.69 },
       { name: "Dave's Double Combo", price: 11.09 },
+      { name: "Holiday Box", price: 11.99, note: "starting price; Dave's Double or 10 pc Crispy or Spicy Nuggets, small fries, a small drink and a knit hat, limited time while supplies last" },
     ],
-    comboNote: "Combos come with medium fries and a medium drink. Biggie deals and their choices vary by restaurant.",
+    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal and the Holiday Box come with small fries and a small drink and are limited time offers. Biggie deals and their choices vary by restaurant.",
     budget: [
       {
         title: "Around $6",
@@ -762,7 +764,7 @@ export const menus: ChainMenu[] = [
       { section: "Drinks", name: "Italian Soda", price: 3.99, cal: 130, veg: true },
     ],
     combos: [
-      { name: "Take Home Entree", price: 6.0, note: "Added to a dine-in entree order, for one person" },
+      { name: "Take Home Entree", price: 6.0, note: "A chilled classic such as Fettuccine Alfredo or Five Cheese Ziti al Forno, added to an entree order: up to 5 per dine-in entree, 1 per To Go entree" },
       { name: "Family Meal: Spaghetti with Marinara", price: 34.99, note: "Serves 4 to 6" },
       { name: "Family Meal: Fettuccine Alfredo", price: 38.99, note: "Serves 4 to 6" },
       { name: "Family Meal: Five Cheese Ziti al Forno", price: 44.99, note: "Serves 4 to 6" },
@@ -816,7 +818,7 @@ export const menus: ChainMenu[] = [
     ],
     faqs: [
       { q: "Do Olive Garden entrees come with unlimited soup, salad and breadsticks?", a: "Yes. Dinner entrees include unlimited soup or salad and breadsticks. You can also order Unlimited Soup, Salad and Breadsticks on its own for about $10.99." },
-      { q: "What is the Olive Garden Take Home Entree?", a: "When you order a dine-in entree, you can add a second entree to take home for about $6. Choices vary by restaurant." },
+      { q: "What is the Olive Garden Take Home Entree?", a: "When you order an entree, you can add a freshly made, chilled classic to take home for $6, such as Fettuccine Alfredo or Five Cheese Ziti al Forno. Dine-in guests can add up to 5 per entree and To Go orders 1 per entree. Prices vary by location." },
       { q: "What is the cheapest meal at Olive Garden?", a: "Unlimited Soup, Salad and Breadsticks at about $10.99, or a lighter portion such as Fettuccine Alfredo for about $11.79." },
       { q: "What are the lighter options at Olive Garden?", a: "The 6 oz Sirloin (about 280 calories), Sicilian Scallops (about 380 calories), Herb-Grilled Salmon (about 460 calories) and the lighter portions menu." },
       { q: "How many people does an Olive Garden family meal feed?", a: "Most family meals serve 4 to 6 people. Prices start at about $34.99." },
