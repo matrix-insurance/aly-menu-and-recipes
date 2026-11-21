@@ -15,3 +15,25 @@
 - 2026-11-20 05:55 UTC: CHECK mi-au-1: Hungry Jack's (3 deals, upd 2026-11-19), San Churro (3 deals, upd 2026-11-19), Huxtaburger (3 deals, upd 2026-11-19), Krispy Kreme (3 deals, upd 2026-11-19)
 - 2026-11-20 05:56 UTC: CHECK render ok: ufm-en-1 31.0s
 - 2026-11-20 05:56 UTC: CHECK zernio accounts HTTP 200: ['youtube', 'facebook']
+
+## Run 2026-11-21 09:13 UTC
+- 2026-11-21 09:02 UTC: ufm-en-1 reel: PUBLISHED NOW on ['youtube', 'facebook'] (utc 2026-11-21T09:02:35.223Z)  chains: Chipotle, Wingstop, Qdoba, Dunkin’ Donuts
+- 2026-11-21 09:02 UTC: ufm-en-1 image post: scheduled 2026-11-22T15:00:00 America/New_York on ['facebook'] 
+- 2026-11-21 09:03 UTC: ufm-es-1 reel: scheduled 2026-11-22T19:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-11-23T00:00:00.000Z)  chains: Chipotle, Wingstop, McDonald’s, Applebee's
+- 2026-11-21 09:04 UTC: ufm-es-1 image post: scheduled 2026-11-22T22:00:00 America/New_York on ['facebook'] 
+- 2026-11-21 09:05 UTC: mi-en-1 reel: scheduled 2026-11-23T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-11-23T20:00:00.000Z)  chains: Culver's, Golden Corral, Taco Bell, Pizza Hut
+- 2026-11-21 09:05 UTC: mi-en-1 image post: PUBLISHED NOW on ['facebook'] https://www.facebook.com/1327260347141088_122124228621488094
+- 2026-11-21 09:06 UTC: mi-es-1 reel: scheduled 2026-11-24T20:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-11-25T01:00:00.000Z)  chains: Taco Bell, Pizza Hut, Popeyes, Panda Express
+- 2026-11-21 09:06 UTC: mi-es-1 image post: scheduled 2026-11-24T23:00:00 America/New_York on ['facebook'] 
+- 2026-11-21 09:07 UTC: mi-de-1 reel: scheduled 2026-11-25T18:00:00 Europe/Berlin on ['youtube', 'facebook'] (utc 2026-11-25T17:00:00.000Z)  chains: Five Guys, Starbucks, McDonald's, Subway
+- 2026-11-21 09:07 UTC: mi-de-1 image post: scheduled 2026-11-25T21:00:00 Europe/Berlin on ['facebook'] 
+- 2026-11-21 09:08 UTC: mi-pl-1 reel: scheduled 2026-11-26T18:30:00 Europe/Warsaw on ['youtube', 'facebook'] (utc 2026-11-26T17:30:00.000Z)  chains: Green Caffè Nero, Thai Wok, Sphinx, KFC
+- 2026-11-21 09:08 UTC: mi-pl-1 image post: scheduled 2026-11-26T21:30:00 Europe/Warsaw on ['facebook'] 
+- 2026-11-21 09:09 UTC: mi-fi-1 reel: scheduled 2026-11-27T18:00:00 Europe/Helsinki on ['youtube', 'facebook'] (utc 2026-11-27T16:00:00.000Z)  chains: Rax Pizzabuffet, Hesburger, McDonald's, Espresso House
+- 2026-11-21 09:10 UTC: mi-fi-1 image post: scheduled 2026-11-27T21:00:00 Europe/Helsinki on ['facebook'] 
+- 2026-11-21 09:11 UTC: mi-au-1 reel: scheduled 2026-11-28T18:00:00 Australia/Sydney on ['youtube', 'facebook'] (utc 2026-11-28T07:00:00.000Z)  chains: Betty's Burgers, Boost Juice, Red Rooster, McDonald's
+- 2026-11-21 09:11 UTC: mi-au-1 image post: scheduled 2026-11-28T21:00:00 Australia/Sydney on ['facebook'] 
+- 2026-11-21 09:12 UTC: ufm-en-2 reel: scheduled 2026-11-22T12:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-11-22T17:00:00.000Z)  chains: McDonald’s, Red Lobster, Arby’s, Cheesecake Factory
+- 2026-11-21 09:12 UTC: ufm-en-2 image post: scheduled 2026-11-22T15:00:00 America/New_York on ['facebook'] 
+- 2026-11-21 09:13 UTC: mi-en-2 reel: scheduled 2026-11-23T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-11-23T20:00:00.000Z)  chains: Popeyes, Panda Express, Captain D's, Burger King
+- 2026-11-21 09:13 UTC: mi-en-2 image post: scheduled 2026-11-23T18:00:00 America/New_York on ['facebook'] 
