@@ -201,10 +201,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-23",
       "time": "12:30",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b018477bf5f00c2e613d942",
+      "scheduled_for": "2026-11-23T12:30:00"
     },
     {
       "slug": "homemade-hot-chocolate",
