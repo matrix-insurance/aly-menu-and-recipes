@@ -71,10 +71,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-21",
       "time": "18:00",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b0180bb2d04a453bd5486f0",
+      "scheduled_for": "2026-11-21T18:00:00"
     },
     {
       "slug": "cheesy-garlic-stuffed-mushrooms",
