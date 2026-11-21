@@ -30,3 +30,4 @@
 - 2026-11-21 11:24 UTC [recipe-reels]: Accounts: {'youtube': '6aff5831c6d91d996c722bac', 'facebook': '6aff5875df6bfbaf6332369c'}
 - 2026-11-21 11:26 UTC [recipe-reels]: buttermilk-cornbread: scheduled 2026-11-21T12:30:00 ET on ['youtube', 'facebook']
 - 2026-11-21 11:30 UTC [recipe-reels]: butternut-squash-soup: scheduled 2026-11-21T18:00:00 ET on ['youtube', 'facebook']
+- 2026-11-21 11:33 UTC [recipe-reels]: cheesy-garlic-stuffed-mushrooms: scheduled 2026-11-21T21:00:00 ET on ['youtube', 'facebook']
