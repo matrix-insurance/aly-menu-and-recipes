@@ -25,3 +25,5 @@
 - 2026-11-19 20:20 UTC [zernio]: homemade-chicken-noodle-soup: scheduled 2026-11-25 15:00 ET on ['youtube', 'facebook'] (status scheduled, utc 2026-11-25T20:00:00.000Z)
 - 2026-11-19 20:20 UTC [zernio]: easy-chicken-pot-pie: scheduled 2026-11-26 15:00 ET on ['youtube', 'facebook'] (status scheduled, utc 2026-11-26T20:00:00.000Z)
 - 2026-11-19 20:20 UTC [zernio]: All done.
+- 2026-11-21 11:18 UTC [recipe-reels]: Accounts: {'youtube': '6aff5831c6d91d996c722bac', 'facebook': '6aff5875df6bfbaf6332369c'}
+- 2026-11-21 11:20 UTC [recipe-reels]: air-fryer-brussels-sprouts: scheduled 2026-11-21T10:00:00 ET on ['youtube', 'facebook']

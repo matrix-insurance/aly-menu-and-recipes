@@ -19,10 +19,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-21",
       "time": "10:00",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b017e922f22ad31226b0ab4",
+      "scheduled_for": "2026-11-21T10:00:00"
     },
     {
       "slug": "air-fryer-chicken-wings",
