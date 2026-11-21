@@ -33,3 +33,4 @@
 - 2026-11-21 11:33 UTC [recipe-reels]: cheesy-garlic-stuffed-mushrooms: scheduled 2026-11-21T21:00:00 ET on ['youtube', 'facebook']
 - 2026-11-21 11:35 UTC [recipe-reels]: cheesy-potato-spinach-casserole: scheduled 2026-11-22T12:30:00 ET on ['youtube', 'facebook']
 - 2026-11-21 11:39 UTC [recipe-reels]: classic-apple-pie: scheduled 2026-11-22T18:00:00 ET on ['youtube', 'facebook']
+- 2026-11-21 11:42 UTC [recipe-reels]: classic-deviled-eggs: scheduled 2026-11-22T21:00:00 ET on ['youtube', 'facebook']

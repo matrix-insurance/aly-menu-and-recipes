@@ -175,10 +175,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-22",
       "time": "21:00",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b0183abcef73ab022dff6bb",
+      "scheduled_for": "2026-11-22T21:00:00"
     },
     {
       "slug": "garlic-green-beans",
