@@ -305,10 +305,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-24",
       "time": "18:00",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b018709fa9fd84a1de9f04d",
+      "scheduled_for": "2026-11-24T18:00:00"
     },
     {
       "slug": "roasted-squash-feta-cranberries",
