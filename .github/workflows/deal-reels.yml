@@ -10,6 +10,10 @@ on:
   schedule:
     - cron: "30 10 * * 6"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "--now posts the first reel and photo post right away and schedules the rest; --run schedules everything"
+        default: "--now"
   push:
     branches: [main]
     paths: ["scripts/social/dealreels/check.txt"]
@@ -29,14 +33,23 @@ jobs:
           python-version: "3.12"
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install pillow numpy scipy requests
+      - name: Skip if this week's reels are already out
+        id: guard
+        run: |
+          WEEK=$(date -u +%G-W%V)
+          echo "week=$WEEK" >> $GITHUB_OUTPUT
+          git fetch --depth 1 origin social
+          DONE=$(git show origin/social:social/deal-reels-week.txt 2>/dev/null || true)
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$DONE" = "$WEEK" ]; then echo "skip=1" >> $GITHUB_OUTPUT; echo "Reels for $WEEK already posted"; fi
       - name: Render and schedule reels
+        if: steps.guard.outputs.skip != '1'
         env:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
-        run: python scripts/social/dealreels/deal_reels.py ${{ github.event_name == 'push' && '--check' || '--run' }}
+        run: python scripts/social/dealreels/deal_reels.py ${{ github.event_name == 'push' && '--check' || (github.event_name == 'workflow_dispatch' && inputs.mode) || '--run' }}
       - name: Save log to the social branch
         if: always()
         run: |
-          cp scripts/social/dealreels/last_run.md /tmp/last_run.md 2>/dev/null || echo "- $(date -u '+%Y-%m-%d %H:%M') UTC: run produced no log" > /tmp/last_run.md
+          cp scripts/social/dealreels/last_run.md /tmp/last_run.md 2>/dev/null || echo "- $(date -u '+%Y-%m-%d %H:%M') UTC: run produced no log (or skipped: already posted this week)" > /tmp/last_run.md
           git fetch --depth 1 origin social
           git checkout -B social origin/social
           echo "" >> social/deal-reels-log.md
@@ -44,6 +57,7 @@ jobs:
           cat /tmp/last_run.md >> social/deal-reels-log.md
           git config user.name "social-bot"
           git config user.email "social-bot@users.noreply.github.com"
+          if [ "${{ github.event_name }}" != "push" ] && [ "${{ steps.guard.outputs.skip }}" != "1" ] && grep -q "PUBLISHED NOW\|scheduled" /tmp/last_run.md; then echo "${{ steps.guard.outputs.week }}" > social/deal-reels-week.txt; git add social/deal-reels-week.txt; fi
           git add social/deal-reels-log.md
           git commit -m "Deal reels log [skip ci]" || true
           git push origin social || true

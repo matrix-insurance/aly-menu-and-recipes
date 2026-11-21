@@ -9,6 +9,7 @@ Every weekend (GitHub Actions cron) this script:
 
 Local preview without network:  python3 deal_reels.py --local /path/menu-info /path/usafoodmenu
 Real run (needs ZERNIO_API_KEY):  python3 deal_reels.py --run
+Post the first reel + photo post now, schedule the rest:  python3 deal_reels.py --now
 """
 import os, re, sys, json, html, math, datetime, subprocess, shutil, time
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -332,27 +333,85 @@ def caption(reel):
     if len(title) > 92: title = title[:89].rsplit(",", 1)[0] + "..."
     return title + " #shorts", "\n".join(lines), title
 
-def zernio_schedule(path, reel, when_local, tz, log):
+ZAPI = "https://zernio.com/api/v1"
+def zh():
+    return {"Authorization": "Bearer " + os.environ["ZERNIO_API_KEY"].strip()}
+
+_AMAP = {}
+def zaccounts():
     import requests
-    key = os.environ["ZERNIO_API_KEY"].strip(); H_ = {"Authorization": f"Bearer {key}"}
-    API = "https://zernio.com/api/v1"
-    r = requests.get(f"{API}/accounts", headers=H_, timeout=60); r.raise_for_status()
-    js = r.json(); accts = js.get("accounts", js if isinstance(js, list) else [])
-    amap = {}
-    for a in accts:
-        if a.get("platform") in ("youtube", "facebook") and a.get("platform") not in amap: amap[a["platform"]] = a.get("_id") or a.get("id")
-    pr = requests.post(f"{API}/media/presign", headers=H_, json={"filename": os.path.basename(path), "contentType": "video/mp4"}, timeout=60); pr.raise_for_status()
+    if not _AMAP:
+        r = requests.get(f"{ZAPI}/accounts", headers=zh(), timeout=60); r.raise_for_status()
+        js = r.json(); accts = js.get("accounts", js if isinstance(js, list) else [])
+        for a in accts:
+            if a.get("platform") in ("youtube", "facebook") and a.get("platform") not in _AMAP: _AMAP[a["platform"]] = a.get("_id") or a.get("id")
+    return _AMAP
+
+def zupload(path, ctype):
+    import requests
+    pr = requests.post(f"{ZAPI}/media/presign", headers=zh(), json={"filename": os.path.basename(path), "contentType": ctype}, timeout=60); pr.raise_for_status()
     pj = pr.json()
     with open(path, "rb") as fh:
-        requests.put(pj["uploadUrl"], data=fh, headers={"Content-Type": "video/mp4"}, timeout=600).raise_for_status()
-    yt_title, desc, fb_title = caption(reel)
-    body = {"title": fb_title, "content": desc, "mediaItems": [{"type": "video", "url": pj["publicUrl"]}],
-            "platforms": [{"platform": p, "accountId": a, "platformSpecificData": ({"title": yt_title[:100], "visibility": "public", "categoryId": "26", "madeForKids": False} if p == "youtube" else {"contentType": "reel", "title": fb_title[:100]})} for p, a in amap.items()],
-            "scheduledFor": when_local, "timezone": tz}
-    cr = requests.post(f"{API}/posts", headers={**H_, "Content-Type": "application/json"}, json=body, timeout=120)
+        requests.put(pj["uploadUrl"], data=fh, headers={"Content-Type": ctype}, timeout=600).raise_for_status()
+    return pj["publicUrl"]
+
+def zpost(body, when_local, tz):
+    import requests
+    if when_local: body.update({"scheduledFor": when_local, "timezone": tz})
+    else: body["publishNow"] = True
+    cr = requests.post(f"{ZAPI}/posts", headers={**zh(), "Content-Type": "application/json"}, json=body, timeout=300)
     if cr.status_code not in (200, 201): raise RuntimeError(f"Zernio HTTP {cr.status_code} {cr.text[:300]}")
     post = cr.json().get("post", {})
-    log(f"{reel['id']}: scheduled {when_local} {tz} on {list(amap)} (utc {post.get('scheduledFor')}) chains: {', '.join(c['name'] for c in reel['chains'])}")
+    urls = [p.get("platformPostUrl") for p in post.get("platforms", []) if p.get("platformPostUrl")]
+    return post, urls
+
+def zernio_schedule(path, reel, when_local, tz, log):
+    """Reel on YouTube Shorts + Facebook Reels. when_local=None publishes right away."""
+    amap = zaccounts()
+    url = zupload(path, "video/mp4")
+    yt_title, desc, fb_title = caption(reel)
+    body = {"title": fb_title, "content": desc, "mediaItems": [{"type": "video", "url": url}],
+            "platforms": [{"platform": p, "accountId": a, "platformSpecificData": ({"title": yt_title[:100], "visibility": "public", "categoryId": "26", "madeForKids": False} if p == "youtube" else {"contentType": "reel", "title": fb_title[:100]})} for p, a in amap.items()]}
+    post, urls = zpost(body, when_local, tz)
+    what = "PUBLISHED NOW" if not when_local else f"scheduled {when_local} {tz}"
+    log(f"{reel['id']} reel: {what} on {list(amap)} (utc {post.get('scheduledFor')}) {' '.join(urls)} chains: {', '.join(c['name'] for c in reel['chains'])}")
+
+def image_caption(reel):
+    tx, th = TXT[reel["lang"]], THEME[reel["brand"]]
+    lines = [f"{tx['cap']} ({th['name']})", ""]
+    for c in reel["chains"]:
+        lines.append(f"🍔 {c['name']}")
+        for r in c["rows"]:
+            det = f" ({r['details']})" if r.get("details") else ""
+            lines.append(f"• {r['name']}: {r['price']}{det}")
+        lines.append(f"👉 {c['url']}")
+        lines.append("")
+    lines += [f"{tx['full']} {reel['site_link']}", tx["vary"] + ".", "", tx["tags"]]
+    return "\n".join(lines)
+
+def render_deal_images(reel, workdir):
+    """One still card per chain (the finished frame of its reel scene) as JPEG."""
+    os.makedirs(workdir, exist_ok=True)
+    scenes = make_scenes(reel)[1:-1]
+    out = []
+    for k, (dur, fn) in enumerate(scenes):
+        f = os.path.join(workdir, f"{reel['id']}-{k + 1}.jpg")
+        im = fn(dur, dur)
+        ImageDraw.Draw(im).text((W / 2, H - 50), THEME[reel["brand"]]["domain"], font=mont(40, 800), fill=(255, 255, 255, 235), anchor="mm")
+        im.convert("RGB").save(f, quality=86, optimize=True)
+        out.append(f)
+    return out
+
+def zernio_image_post(reel, when_local, tz, workdir, log):
+    """Facebook photo post: one card per chain, every deal and the chain page links in the text."""
+    amap = zaccounts()
+    if "facebook" not in amap: raise RuntimeError("no Facebook account on Zernio")
+    imgs = [zupload(f, "image/jpeg") for f in render_deal_images(reel, workdir)]
+    body = {"content": image_caption(reel), "mediaItems": [{"type": "image", "url": u} for u in imgs],
+            "platforms": [{"platform": "facebook", "accountId": amap["facebook"], "platformSpecificData": {"firstComment": f"{TXT[reel['lang']]['full']} {reel['site_link']}"}}]}
+    post, urls = zpost(body, when_local, tz)
+    what = "PUBLISHED NOW" if not when_local else f"scheduled {when_local} {tz}"
+    log(f"{reel['id']} image post: {what} on ['facebook'] {' '.join(urls)}")
 
 def build_reels(collect):
     today = datetime.date.today()
@@ -400,18 +459,31 @@ def main():
         log(f"CHECK zernio accounts HTTP {r.status_code}: {[a.get('platform') for a in js.get('accounts', [])]}")
         open(os.path.join(HERE, "last_run.md"), "w").write("\n".join(logs) + "\n")
         return
-    # spread over the next 7 days: alternate sources so each day gets a mix
+    # spread over the next 7 days: alternate sources so each day gets a mix.
+    # Every section gets a reel (YouTube + Facebook) and a Facebook photo post with every deal and the links.
+    # --now: the usafoodmenu English reel and the menu-info English photo post go out right away.
+    now_reel = {"ufm-en-1"} if mode == "--now" else set()
+    now_img = {"mi-en-1"} if mode == "--now" else set()
     reels.sort(key=lambda r: (r["id"].endswith("-2"), SOURCES.index(r["src"])))
+    queue = [r for r in reels if r["id"] not in now_reel]
     start = datetime.date.today() + datetime.timedelta(days=1)
-    for i, r in enumerate(reels):
-        day = start + datetime.timedelta(days=i % DAYS)
-        when = f"{day.isoformat()}T{r['src']['time']}:00"
+    day_of = {r["id"]: start + datetime.timedelta(days=i % DAYS) for i, r in enumerate(queue)}
+    for r in reels:
+        tz = r["src"]["tz"]
+        hh, mm = map(int, r["src"]["time"].split(":"))
+        day = day_of.get(r["id"], start)
+        reel_when = None if r["id"] in now_reel else f"{day.isoformat()}T{hh:02d}:{mm:02d}:00"
+        img_when = None if r["id"] in now_img else f"{day.isoformat()}T{(hh + 3) % 24:02d}:{mm:02d}:00"
         path = os.path.join(out_dir, r["id"] + ".mp4")
         try:
             render_reel(r, path, os.path.join(out_dir, "w_" + r["id"]))
-            zernio_schedule(path, r, when, r["src"]["tz"], log)
+            zernio_schedule(path, r, reel_when, tz, log)
         except Exception as ex:
-            log(f"{r['id']}: FAILED {ex}")
+            log(f"{r['id']} reel: FAILED {ex}")
+        try:
+            zernio_image_post(r, img_when, tz, os.path.join(out_dir, "img_" + r["id"]), log)
+        except Exception as ex:
+            log(f"{r['id']} image post: FAILED {ex}")
         shutil.rmtree(os.path.join(out_dir, "w_" + r["id"]), ignore_errors=True)
     open(os.path.join(HERE, "last_run.md"), "w").write("\n".join(logs) + "\n")
 
