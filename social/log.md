@@ -37,3 +37,4 @@
 - 2026-11-21 11:46 UTC [recipe-reels]: garlic-green-beans: scheduled 2026-11-23T12:30:00 ET on ['youtube', 'facebook']
 - 2026-11-21 11:48 UTC [recipe-reels]: homemade-hot-chocolate: scheduled 2026-11-23T18:00:00 ET on ['youtube', 'facebook']
 - 2026-11-21 11:51 UTC [recipe-reels]: honey-cinnamon-roasted-sweet-potatoes: scheduled 2026-11-23T21:00:00 ET on ['youtube', 'facebook']
+- 2026-11-21 11:54 UTC [recipe-reels]: maple-mashed-sweet-potatoes: scheduled 2026-11-24T12:30:00 ET on ['youtube', 'facebook']

@@ -279,10 +279,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-24",
       "time": "12:30",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b01867408e41a0422aefd70",
+      "scheduled_for": "2026-11-24T12:30:00"
     },
     {
       "slug": "roasted-parmesan-cauliflower",
