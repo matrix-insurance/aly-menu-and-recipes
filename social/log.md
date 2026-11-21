@@ -40,3 +40,4 @@
 - 2026-11-21 11:54 UTC [recipe-reels]: maple-mashed-sweet-potatoes: scheduled 2026-11-24T12:30:00 ET on ['youtube', 'facebook']
 - 2026-11-21 11:56 UTC [recipe-reels]: roasted-parmesan-cauliflower: scheduled 2026-11-24T18:00:00 ET on ['youtube', 'facebook']
 - 2026-11-21 11:59 UTC [recipe-reels]: roasted-squash-feta-cranberries: scheduled 2026-11-24T21:00:00 ET on ['youtube', 'facebook']
+- 2026-11-21 12:02 UTC [recipe-reels]: soft-dinner-rolls: scheduled 2026-11-25T12:30:00 ET on ['youtube', 'facebook']

@@ -357,10 +357,12 @@
         "easyrecipes",
         "homecooking"
       ],
-      "status": "pending",
+      "status": "scheduled",
       "date": "2026-11-25",
       "time": "12:30",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "zernio_id": "6b01886f4ffab7fb4e8af143",
+      "scheduled_for": "2026-11-25T12:30:00"
     },
     {
       "slug": "southern-sweet-potato-pie",
