@@ -52,9 +52,9 @@ export const collections: Collection[] = [
     ],
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls"] },
-      { title: "The main", recipes: ["garlic-herb-roast-beef", "easy-roast-turkey", "lemon-herb-roast-chicken"] },
+      { title: "The main", recipes: ["garlic-herb-roast-beef", "easy-roast-turkey", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls"] },
-      { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
+      { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
     ],
     plan: [
       { when: "1 to 2 weeks before", tasks: ["Order your roast or a halal turkey.", "Make the sugar cookie, gingerbread and red velvet crinkle doughs and freeze them.", "Bake the dinner rolls and freeze them."] },

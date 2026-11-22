@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-11-21"
+  "modified": "2026-11-22"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-11-21"
+  "modified": "2026-11-22"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -25,7 +25,7 @@
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
-  "modified": "2026-11-13"
+  "modified": "2026-11-22"
  },
  "/category/beef/": {
   "published": "2026-11-06",
@@ -37,7 +37,7 @@
  },
  "/category/chicken/": {
   "published": "2026-11-05",
-  "modified": "2026-11-17"
+  "modified": "2026-11-22"
  },
  "/category/copycat-recipes/": {
   "published": "2026-11-06",
@@ -45,7 +45,7 @@
  },
  "/category/desserts/": {
   "published": "2026-11-06",
-  "modified": "2026-11-14"
+  "modified": "2026-11-22"
  },
  "/category/drinks-smoothies/": {
   "published": "2026-11-06",
@@ -53,7 +53,7 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-11-21"
+  "modified": "2026-11-22"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
@@ -65,7 +65,7 @@
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-11-20"
+  "modified": "2026-11-22"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -81,11 +81,11 @@
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-11-21"
+  "modified": "2026-11-22"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-11-21"
+  "modified": "2026-11-22"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -311,6 +311,10 @@
   "published": "2026-11-09",
   "modified": "2026-11-09"
  },
+ "/recipe/coconut-jam-thumbprint-cookies/": {
+  "published": "2026-11-22",
+  "modified": "2026-11-22"
+ },
  "/recipe/copycat-brown-sugar-shaken-espresso/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -519,6 +523,10 @@
   "published": "2026-11-16",
   "modified": "2026-11-16"
  },
+ "/recipe/pan-seared-salmon-lemon-green-beans/": {
+  "published": "2026-11-22",
+  "modified": "2026-11-22"
+ },
  "/recipe/red-velvet-crinkle-cookies/": {
   "published": "2026-11-09",
   "modified": "2026-11-09"
@@ -615,6 +623,10 @@
   "published": "2026-11-08",
   "modified": "2026-11-08"
  },
+ "/recipe/spinach-stuffed-chicken-breast/": {
+  "published": "2026-11-22",
+  "modified": "2026-11-22"
+ },
  "/recipe/strawberry-banana-smoothie/": {
   "published": "2026-11-06",
   "modified": "2026-11-06"
@@ -637,7 +649,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-11-21"
+  "modified": "2026-11-22"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",

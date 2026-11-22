@@ -1,0 +1,215 @@
+{
+  "slug": "coconut-jam-thumbprint-cookies",
+  "title": "Coconut Jam Thumbprint Cookies",
+  "seoTitle": "Coconut Jam Thumbprint Cookies (Easy Christmas Cookie Recipe)",
+  "description": "Soft, buttery thumbprint cookies rolled in shredded coconut and filled with apricot jam. An easy Christmas cookie that needs no chilling and keeps well in a tin for cookie trays.",
+  "category": "desserts",
+  "extraCategories": ["holiday", "baking-bread"],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": [
+    "coconut thumbprint cookies",
+    "jam thumbprint cookies",
+    "apricot thumbprint cookies",
+    "easy christmas cookies",
+    "holiday cookie tray"
+  ],
+  "datePublished": "2026-11-22",
+  "image": {
+    "src": "coconut-jam-thumbprint-cookies/hero.webp",
+    "alt": "Thumbprint cookies coated in shredded coconut with amber jam centers on a wire cooling rack over a red and white checked cloth",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 14865446",
+    "creditUrl": "https://www.pexels.com/photo/14865446/"
+  },
+  "prepTime": 20,
+  "cookTime": 14,
+  "restTime": 15,
+  "servings": 24,
+  "servingLabel": "cookies",
+  "difficulty": "Easy",
+  "intro": [
+    "Thumbprint cookies were the first cookies I was ever trusted to help with as a kid, because pressing your thumb into the dough is the best job in the kitchen. I still make a batch every December.",
+    "This version rolls each ball of buttery dough in shredded coconut before it gets its dent and a spoonful of apricot jam. The coconut toasts a little in the oven, so you get a slightly crisp, golden outside, a soft middle and a sticky, sweet center.",
+    "The dough needs no chilling, so you can go from mixing bowl to cooling rack in under an hour. They hold up well in a tin for a week, which makes them a good choice for cookie trays and gift boxes."
+  ],
+  "whyYoullLove": [
+    "No chilling needed",
+    "Only 9 ingredients",
+    "Keeps well for a week in a tin",
+    "Easy enough to make with kids"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Butter",
+      "text": "Use unsalted butter softened at room temperature for about 45 minutes. It should hold a dent when pressed but not look shiny or greasy."
+    },
+    {
+      "title": "Coconut",
+      "text": "Sweetened shredded coconut gives the classic look and sticks well to the dough. Unsweetened finely shredded coconut works too and makes the cookies a little less sweet."
+    },
+    {
+      "title": "Jam",
+      "text": "Thick apricot jam or preserves bake up nicely and do not run. Raspberry and strawberry jam are good too. Pick a jam set with fruit pectin, which most store brands use."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Dough",
+      "items": [
+        { "amount": 1, "unit": "cup", "item": "unsalted butter", "note": "2 sticks, softened" },
+        { "amount": 0.5, "unit": "cup", "item": "granulated sugar" },
+        { "amount": 2, "item": "large egg yolks", "note": "room temperature, whites saved for coating" },
+        { "amount": 1, "unit": "tsp", "item": "pure vanilla extract", "note": "or alcohol-free vanilla flavoring" },
+        { "amount": 2, "unit": "cups", "item": "all-purpose flour", "note": "spooned and leveled" },
+        { "amount": 0.25, "unit": "tsp", "item": "salt" }
+      ]
+    },
+    {
+      "title": "Coating and filling",
+      "items": [
+        { "amount": 2, "item": "large egg whites", "note": "lightly beaten" },
+        { "amount": 1.25, "unit": "cups", "item": "sweetened shredded coconut" },
+        { "amount": 0.33, "unit": "cup", "item": "apricot jam", "note": "or your favorite thick jam" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Heat the oven to 350°F and line two baking sheets with parchment paper."
+    },
+    {
+      "title": "Cream butter and sugar",
+      "text": "Beat the butter and sugar with a hand or stand mixer on medium speed for 2 to 3 minutes until pale and fluffy. Beat in the egg yolks and vanilla until smooth."
+    },
+    {
+      "title": "Add the flour",
+      "text": "Add the flour and salt and mix on low speed just until a soft dough forms and no dry flour is left."
+    },
+    {
+      "title": "Roll and coat",
+      "text": "Scoop the dough into 1 tablespoon portions (about 24) and roll into smooth balls. Dip each ball into the egg whites, let the extra drip off, then roll it in the coconut. Place 2 inches apart on the baking sheets."
+    },
+    {
+      "title": "Make the thumbprints",
+      "text": "Press your thumb or the back of a 1/2 teaspoon measuring spoon into the center of each ball to make a deep well, about 1/2 inch deep. If the edges crack, pinch them back together."
+    },
+    {
+      "title": "Fill with jam",
+      "text": "Stir the jam until smooth and spoon about 1/2 teaspoon into each well. Do not overfill, or it will bubble over the sides."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake one sheet at a time for 12 to 14 minutes, until the coconut is light golden and the bottoms are just starting to brown."
+    },
+    {
+      "title": "Cool",
+      "text": "Let the cookies cool on the baking sheet for 5 minutes, then move them to a wire rack and cool for at least 10 more minutes before serving. The jam is very hot straight from the oven."
+    }
+  ],
+  "tips": [
+    "A small cookie scoop keeps every cookie the same size so they all bake in the same time.",
+    "If the wells puff up during baking, gently press them down again with the back of a spoon right when the cookies come out and add a little more jam.",
+    "Fill a small zip-top bag with jam and snip off a corner for fast, tidy filling.",
+    "Make a mixed tray by filling a third with apricot, a third with raspberry and a third with lemon curd added after baking."
+  ],
+  "substitutions": [
+    {
+      "swap": "Shredded coconut",
+      "with": "Finely chopped pecans or walnuts, or skip the coating and roll the balls in coarse sugar."
+    },
+    {
+      "swap": "Apricot jam",
+      "with": "Raspberry, strawberry or cherry jam, or a small piece of chocolate pressed in right after baking."
+    },
+    {
+      "swap": "Vanilla extract",
+      "with": "Alcohol-free vanilla flavoring or 1/2 teaspoon vanilla bean paste. You can also add 1/2 teaspoon almond extract for a bakery flavor."
+    },
+    {
+      "swap": "Unsalted butter",
+      "with": "Salted butter. Leave out the 1/4 teaspoon salt."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Cookies spread flat",
+      "fix": "The butter was too soft or melted. If the dough feels greasy, chill the shaped balls for 15 minutes before baking."
+    },
+    {
+      "mistake": "Dough cracks when pressed",
+      "fix": "The dough is a little dry, usually from too much flour. Press more gently and pinch any cracks closed. Next time spoon the flour into the cup and level it instead of scooping."
+    },
+    {
+      "mistake": "Jam runs over the edges",
+      "fix": "Use a thick jam, stir it smooth and fill each well only to the top, about 1/2 teaspoon."
+    }
+  ],
+  "serveWith": [
+    "Rich Homemade Hot Chocolate",
+    "Soft Gingerbread Cookies",
+    "Christmas Sugar Cookies with Royal Icing",
+    "Red Velvet Crinkle Cookies"
+  ],
+  "storage": {
+    "fridge": "Not needed. Keep the cookies in an airtight tin at room temperature for up to 1 week, with parchment between the layers so the jam does not stick.",
+    "freezer": "Freeze baked, fully cooled cookies in a single layer, then move them to a freezer bag for up to 3 months. Thaw at room temperature for 30 minutes.",
+    "reheat": "No reheating needed. Serve at room temperature."
+  },
+  "equipment": [
+    {
+      "name": "Small cookie scoop",
+      "amazon": "1 tablespoon cookie scoop",
+      "why": "Makes evenly sized dough balls so every cookie bakes at the same rate."
+    },
+    {
+      "name": "Hand mixer",
+      "amazon": "electric hand mixer",
+      "why": "Creams the butter and sugar until light and fluffy in a few minutes."
+    },
+    {
+      "name": "Half sheet baking pans",
+      "amazon": "half sheet baking pan set",
+      "why": "Heavy aluminum pans bake cookies evenly without burning the bottoms."
+    },
+    {
+      "name": "Wire cooling rack",
+      "amazon": "wire cooling rack for baking",
+      "why": "Lets air flow under the cookies so the bottoms stay crisp while they cool."
+    }
+  ],
+  "nutrition": {
+    "calories": 140,
+    "protein": 1,
+    "carbs": 15,
+    "fat": 9,
+    "saturatedFat": 6,
+    "fiber": 1,
+    "sugar": 8,
+    "sodium": 35
+  },
+  "faqs": [
+    {
+      "q": "Do I need to chill thumbprint cookie dough?",
+      "a": "Not for this recipe. The dough is firm enough to shape and bake right away. If your kitchen is warm and the dough feels greasy, chill the shaped balls for 15 minutes."
+    },
+    {
+      "q": "Should I add the jam before or after baking?",
+      "a": "Before. Baking sets the jam so it does not smear when the cookies are stacked. Softer fillings like lemon curd or chocolate go in after baking."
+    },
+    {
+      "q": "How long do thumbprint cookies last?",
+      "a": "Up to 1 week in an airtight tin at room temperature, or up to 3 months in the freezer."
+    },
+    {
+      "q": "Can I make the dough ahead?",
+      "a": "Yes. Wrap the dough and keep it in the fridge for up to 3 days. Let it sit on the counter for 20 to 30 minutes until soft enough to roll, then coat and bake as usual."
+    },
+    {
+      "q": "Why did my thumbprints puff up and close?",
+      "a": "The wells were too shallow. Press about 1/2 inch deep, and if they puff while baking, press them down gently with a spoon as soon as the cookies come out."
+    }
+  ]
+}
