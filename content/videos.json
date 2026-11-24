@@ -41,6 +41,12 @@
     "description": "Creamy deviled eggs with a smooth mayo and mustard filling, a pinch of paprika and fresh dill on top. Easy to make a day ahead for Thanksgiving, Christmas or any party.",
     "uploadDate": "2026-11-23T02:00:00.000Z"
   },
+  "classic-pecan-pie": {
+    "youtubeId": "zAFFuGz-KyA",
+    "title": "Classic Pecan Pie | Easy Thanksgiving Recipe",
+    "description": "A rich, gooey pecan pie with a caramel-like filling and toasted pecans in a flaky crust. An easy holiday dessert for Thanksgiving and Christmas.",
+    "uploadDate": "2026-11-24T20:00:00.000Z"
+  },
   "easy-apple-crisp": {
     "youtubeId": "eXI9zeqQRlI",
     "title": "Easy Apple Crisp | Easy Thanksgiving Recipe",
@@ -76,5 +82,17 @@
     "title": "Honey Cinnamon Roasted Sweet Potatoes | Easy Holiday Recipe",
     "description": "Sweet potato slices roasted with butter, honey, cinnamon and a pinch of salt until caramelized and tender. An easy holiday side that also works for weeknights.",
     "uploadDate": "2026-11-24T02:00:00.000Z"
+  },
+  "maple-mashed-sweet-potatoes": {
+    "youtubeId": "jk-ZevlVcxA",
+    "title": "Maple Mashed Sweet Potatoes | Easy Holiday Recipe",
+    "description": "Smooth, lightly sweet mashed sweet potatoes with butter, maple syrup and a pinch of cinnamon. A simple holiday side that can be made ahead.",
+    "uploadDate": "2026-11-24T17:30:00.000Z"
+  },
+  "roasted-parmesan-cauliflower": {
+    "youtubeId": "5tGQczoXpKo",
+    "title": "Roasted Parmesan Cauliflower | Easy Holiday Recipe",
+    "description": "Golden, crispy oven-roasted cauliflower with parmesan, garlic and a squeeze of lemon, served with a light yogurt herb sauce. A healthy, low-carb side for Thanksgiving and weeknights.",
+    "uploadDate": "2026-11-24T23:00:00.000Z"
   }
 }
