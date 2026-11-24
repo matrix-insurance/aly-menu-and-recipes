@@ -49,7 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <CookieConsent />
         <SelectToSpeak />
         <PinterestFollow />
-        <PreferredSource />
+        <PreferredSource side="left" />
         <MonetagLoader />
         {/* Google Analytics 4. Consent Mode defaults (in <head>) run first, so no analytics cookies are set until the visitor accepts. */}
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`} strategy="lazyOnload" />
