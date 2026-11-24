@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { site, socials } from "@/lib/site";
 import { CookieConsent } from "@/components/CookieConsent";
 import { PinterestFollow } from "@/components/PinterestFollow";
+import PreferredSource from "@/components/PreferredSource";
 import { MonetagLoader } from "@/components/MonetagLoader";
 import { SelectToSpeak } from "@/components/SelectToSpeak";
 
@@ -48,6 +49,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <CookieConsent />
         <SelectToSpeak />
         <PinterestFollow />
+        <PreferredSource />
         <MonetagLoader />
         {/* Google Analytics 4. Consent Mode defaults (in <head>) run first, so no analytics cookies are set until the visitor accepts. */}
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${site.ga4Id}`} strategy="lazyOnload" />
