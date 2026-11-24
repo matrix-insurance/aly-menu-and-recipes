@@ -1,0 +1,230 @@
+{
+  "slug": "creamy-mushroom-risotto",
+  "title": "Creamy Mushroom Risotto (No Wine)",
+  "seoTitle": "Creamy Mushroom Risotto Without Wine (Easy Parmesan Recipe)",
+  "description": "Arborio rice stirred slowly with warm broth, golden browned mushrooms, garlic, thyme, butter and parmesan. Rich and creamy with a squeeze of lemon instead of wine, ready in about 50 minutes.",
+  "category": "vegetarian",
+  "extraCategories": ["holiday"],
+  "cuisine": "Italian",
+  "course": "Main Course",
+  "keywords": [
+    "mushroom risotto",
+    "mushroom risotto without wine",
+    "creamy parmesan risotto",
+    "vegetarian risotto",
+    "easy risotto recipe"
+  ],
+  "datePublished": "2026-11-24",
+  "image": {
+    "src": "creamy-mushroom-risotto/hero.webp",
+    "alt": "Creamy mushroom risotto topped with brown beech mushrooms, thin parmesan crisps, grated parmesan and a sprig of parsley on a black and white striped plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6406460",
+    "creditUrl": "https://www.pexels.com/photo/6406460/"
+  },
+  "prepTime": 15,
+  "cookTime": 35,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Medium",
+  "intro": [
+    "Risotto has a reputation for being fussy, but it really only asks for one thing: about 20 minutes of standing at the stove and stirring. In return you get a pot of rice so creamy it tastes like it has cream in it, even though it does not.",
+    "Most risotto recipes start with a splash of white wine. I never use it. A little lemon juice at the end gives the same bright edge, and a good vegetable broth carries the rest of the flavor. The mushrooms get browned in their own pan first so they stay meaty and golden instead of turning gray in the rice.",
+    "I make this as a meatless main on busy weeknights, and as a side next to roast chicken when we have people over during the holidays. It is best eaten right away, while it still moves slowly when you tilt the plate."
+  ],
+  "whyYoullLove": [
+    "Made with no wine or alcohol",
+    "Creamy without any heavy cream",
+    "Works as a vegetarian main or a holiday side",
+    "Uses one bag of arborio rice and a pound of mushrooms"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Arborio rice",
+      "text": "Arborio is a short, plump rice with a lot of surface starch. That starch is what makes risotto creamy. Do not rinse it. Carnaroli also works and is a little more forgiving."
+    },
+    {
+      "title": "Mushrooms",
+      "text": "Cremini (baby bella) mushrooms are easy to find and have more flavor than white button mushrooms. A mix with shiitake, oyster or beech mushrooms makes it even better."
+    },
+    {
+      "title": "Broth",
+      "text": "Use low-sodium vegetable broth so you can control the salt, since the parmesan adds plenty. Keep it hot in a small pot while you cook. Cold broth stops the rice from cooking evenly."
+    },
+    {
+      "title": "Lemon juice",
+      "text": "This takes the place of the wine most recipes call for. Add it at the end with the cheese so it stays fresh and bright."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Mushrooms",
+      "items": [
+        { "amount": 2, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 1, "unit": "lb", "item": "cremini mushrooms", "note": "or a mix, sliced" },
+        { "amount": 1, "unit": "tbsp", "item": "butter" },
+        { "amount": 2, "unit": "cloves", "item": "garlic", "note": "minced" },
+        { "amount": 1, "unit": "tsp", "item": "fresh thyme leaves", "note": "or 1/2 tsp dried" },
+        { "amount": 0.25, "unit": "tsp", "item": "salt" }
+      ]
+    },
+    {
+      "title": "Risotto",
+      "items": [
+        { "amount": 6, "unit": "cups", "item": "low-sodium vegetable broth" },
+        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 1, "item": "large shallot", "note": "finely diced, or 1/2 small onion" },
+        { "amount": 1, "unit": "clove", "item": "garlic", "note": "minced" },
+        { "amount": 1.5, "unit": "cups", "item": "arborio rice" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" },
+        { "amount": 2, "unit": "tbsp", "item": "butter", "note": "cold" },
+        { "amount": 0.75, "unit": "cup", "item": "grated parmesan", "note": "plus more to serve" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh lemon juice" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh parsley", "note": "chopped" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Warm the broth",
+      "text": "Pour the broth into a small saucepan and bring it to a bare simmer over low heat. Keep it hot the whole time you cook."
+    },
+    {
+      "title": "Brown the mushrooms",
+      "text": "Heat 2 tablespoons olive oil in a large skillet over medium-high heat. Add the mushrooms in a single layer and leave them alone for 3 minutes, then stir and cook 4 to 5 minutes more until golden and the liquid has cooked off. Add 1 tablespoon butter, the garlic, thyme and 1/4 teaspoon salt and cook for 1 minute. Set aside."
+    },
+    {
+      "title": "Soften the shallot",
+      "text": "In a large heavy pot or deep saute pan, heat 1 tablespoon olive oil over medium heat. Add the shallot and cook for 3 minutes until soft and clear, then add the garlic for 30 seconds."
+    },
+    {
+      "title": "Toast the rice",
+      "text": "Add the rice and stir for 2 minutes until the edges of the grains look slightly see-through and the rice smells a little nutty."
+    },
+    {
+      "title": "Add broth a little at a time",
+      "text": "Add 1 cup hot broth and the 1/2 teaspoon salt and stir until almost all of it is absorbed. Keep adding broth about 1/2 cup at a time, stirring often and waiting until each addition is mostly absorbed before adding the next. Keep it at a lively simmer."
+    },
+    {
+      "title": "Cook until tender",
+      "text": "After 18 to 22 minutes the rice should be tender with a slight bite in the center and the risotto should be loose and creamy. You may not need all the broth, or you may need a splash of hot water at the end."
+    },
+    {
+      "title": "Finish",
+      "text": "Take the pot off the heat. Stir in most of the mushrooms, the 2 tablespoons cold butter, the parmesan, lemon juice and pepper. Stir hard for 30 seconds until glossy. Taste and add salt if needed. It should slowly spread when you spoon it onto a plate. If it is too thick, stir in a little more hot broth."
+    },
+    {
+      "title": "Serve",
+      "text": "Spoon into warm bowls, top with the rest of the mushrooms, the parsley and extra parmesan, and serve right away."
+    }
+  ],
+  "tips": [
+    "Brown the mushrooms in batches if your skillet is small. Crowded mushrooms steam and turn soft instead of golden.",
+    "You do not need to stir nonstop. Stirring every 30 seconds or so is enough to release the starch.",
+    "Warm your bowls in a low oven for a few minutes. Risotto thickens quickly as it cools.",
+    "For a stronger mushroom flavor, soak 1/4 ounce dried porcini in 1 cup hot water for 20 minutes, chop them into the mushrooms, and use the strained soaking water as part of the broth."
+  ],
+  "substitutions": [
+    {
+      "swap": "White wine",
+      "with": "Not needed. The 1 tablespoon lemon juice at the end gives the same brightness. A teaspoon of apple cider vinegar also works."
+    },
+    {
+      "swap": "Vegetable broth",
+      "with": "Low-sodium chicken broth if you do not need it vegetarian."
+    },
+    {
+      "swap": "Parmesan",
+      "with": "Pecorino Romano (saltier, so skip the salt in the rice) or nutritional yeast plus 1 extra tablespoon butter for a dairy-light version."
+    },
+    {
+      "swap": "Shallot",
+      "with": "Half a small yellow onion, very finely diced."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Gluey, stiff risotto",
+      "fix": "Stop cooking while the rice still has a slight bite and the texture is loose. It keeps thickening off the heat, so it should look a little too runny in the pot."
+    },
+    {
+      "mistake": "Crunchy rice that will not soften",
+      "fix": "Keep the broth hot and the pot at a steady simmer. Cold broth or very low heat slows the cooking a lot."
+    },
+    {
+      "mistake": "Rinsing the rice",
+      "fix": "Do not rinse arborio. Rinsing washes away the starch that makes the risotto creamy."
+    },
+    {
+      "mistake": "Pale, rubbery mushrooms",
+      "fix": "Cook them in a separate hot pan with space between them and do not stir for the first 3 minutes."
+    }
+  ],
+  "serveWith": [
+    "Lemon Herb Roast Chicken with Vegetables",
+    "Garlic Green Beans with Shallots",
+    "Classic Greek Salad",
+    "Roasted Parmesan Cauliflower"
+  ],
+  "storage": {
+    "fridge": "Cool and refrigerate within 2 hours. Keeps in an airtight container for up to 3 days.",
+    "freezer": "Not recommended. The rice turns grainy after freezing.",
+    "reheat": "Warm in a saucepan over medium-low heat with a splash of broth or water, stirring, until it is hot all the way through and reaches 165°F. Leftovers also make great crispy rice cakes fried in a little oil."
+  },
+  "equipment": [
+    {
+      "name": "Heavy-bottomed pot or braiser",
+      "amazon": "enameled cast iron braiser 3.5 quart",
+      "why": "A heavy, wide pot keeps the heat even so the rice cooks at the same pace."
+    },
+    {
+      "name": "Wooden spoon",
+      "amazon": "wooden spoon set",
+      "why": "Gentle on the rice grains and on the bottom of the pot."
+    },
+    {
+      "name": "Ladle",
+      "amazon": "stainless steel ladle",
+      "why": "Makes it easy to add hot broth a little at a time."
+    },
+    {
+      "name": "Microplane grater",
+      "amazon": "microplane zester grater",
+      "why": "Finely grated parmesan melts smoothly into the rice."
+    }
+  ],
+  "nutrition": {
+    "calories": 550,
+    "protein": 15,
+    "carbs": 68,
+    "fat": 24,
+    "saturatedFat": 10,
+    "fiber": 3,
+    "sugar": 4,
+    "sodium": 890
+  },
+  "faqs": [
+    {
+      "q": "Can I make mushroom risotto without wine?",
+      "a": "Yes. This recipe uses no wine at all. Warm vegetable broth does the cooking, and 1 tablespoon of lemon juice at the end adds the bright flavor wine would usually give."
+    },
+    {
+      "q": "How long does risotto take to cook?",
+      "a": "About 18 to 22 minutes after the first broth goes in, plus a few minutes to soften the shallot and toast the rice. Start to finish is about 50 minutes including the mushrooms."
+    },
+    {
+      "q": "Can I use regular long grain rice?",
+      "a": "Not for a true risotto. Long grain rice does not release enough starch, so it stays separate instead of turning creamy. Use arborio or carnaroli."
+    },
+    {
+      "q": "How do I reheat leftover risotto?",
+      "a": "Reheat it in a pan over medium-low heat with a splash of broth, stirring until it is creamy again and hot to 165°F. Eat leftovers within 3 days."
+    },
+    {
+      "q": "Is this risotto vegetarian?",
+      "a": "Yes, with vegetable broth. Traditional parmesan is made with animal rennet, so pick a cheese labeled vegetarian or made with microbial rennet if that matters to you."
+    }
+  ]
+}

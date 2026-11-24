@@ -1,0 +1,239 @@
+{
+  "slug": "classic-beef-lasagna",
+  "title": "Classic Beef Lasagna",
+  "seoTitle": "Classic Beef Lasagna with Ricotta (Easy Homemade Recipe)",
+  "description": "Layers of tender noodles, a rich tomato and ground beef sauce, creamy ricotta and plenty of melted mozzarella, baked until bubbly. A make-ahead dinner that feeds a crowd.",
+  "category": "pasta",
+  "extraCategories": ["beef", "holiday"],
+  "cuisine": "Italian-American",
+  "course": "Main Course",
+  "keywords": [
+    "beef lasagna",
+    "classic lasagna recipe",
+    "lasagna with ricotta",
+    "homemade lasagna",
+    "make ahead lasagna"
+  ],
+  "datePublished": "2026-11-24",
+  "image": {
+    "src": "classic-beef-lasagna/hero.webp",
+    "alt": "A square of baked lasagna with browned melted cheese, chopped parsley and a cherry tomato, sitting in red sauce in a black bowl",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 31779545",
+    "creditUrl": "https://www.pexels.com/photo/31779545/"
+  },
+  "prepTime": 35,
+  "cookTime": 75,
+  "restTime": 15,
+  "servings": 12,
+  "servingLabel": "pieces",
+  "difficulty": "Medium",
+  "intro": [
+    "Lasagna is the dish I make when a lot of people are coming over and I want to do the work the day before. It is one big pan, it slices into neat squares, and it tastes even better after a night in the fridge.",
+    "My version keeps it simple. The meat sauce is ground beef simmered with crushed tomatoes, garlic and Italian herbs for about 20 minutes. The cheese layer is whole milk ricotta mixed with an egg, parmesan and parsley so it stays creamy and does not run. Then it is noodles, sauce, ricotta and mozzarella, three times over.",
+    "Plan on about two hours from start to finish, most of it hands-off while the sauce simmers and the pan bakes. The one step people skip, and should not, is the 15 minute rest at the end. That is what lets you cut clean slices instead of a cheesy landslide."
+  ],
+  "whyYoullLove": [
+    "Feeds 10 to 12 people from one 9x13 pan",
+    "Can be assembled a day ahead or frozen",
+    "Uses regular grocery store ingredients",
+    "Made with all beef and a simple homemade sauce"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Ground beef",
+      "text": "85% lean ground beef gives the sauce good flavor without leaving a pool of fat. If you use 80/20, spoon off the extra fat after browning."
+    },
+    {
+      "title": "Ricotta",
+      "text": "Whole milk ricotta is creamier and holds together better in the oven than part-skim. If it looks very wet, let it drain in a fine mesh strainer for 15 minutes."
+    },
+    {
+      "title": "Mozzarella",
+      "text": "Use low-moisture mozzarella and shred it yourself if you can. Bagged shredded cheese is coated with starch and melts a little less smoothly, but it still works."
+    },
+    {
+      "title": "Noodles",
+      "text": "This recipe uses regular lasagna noodles boiled until just short of tender. They finish cooking in the oven. See the substitutions if you prefer no-boil noodles."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Meat sauce",
+      "items": [
+        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 1.5, "unit": "lb", "item": "ground beef", "note": "85% lean" },
+        { "amount": 1, "item": "medium yellow onion", "note": "finely diced" },
+        { "amount": 4, "unit": "cloves", "item": "garlic", "note": "minced" },
+        { "amount": 2, "unit": "tbsp", "item": "tomato paste" },
+        { "amount": 28, "unit": "oz", "item": "crushed tomatoes", "note": "1 can" },
+        { "amount": 15, "unit": "oz", "item": "tomato sauce", "note": "1 can" },
+        { "amount": 2, "unit": "tsp", "item": "dried Italian seasoning" },
+        { "amount": 1, "unit": "tsp", "item": "sugar" },
+        { "amount": 1, "unit": "tsp", "item": "salt" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
+        { "amount": 0.25, "unit": "tsp", "item": "red pepper flakes", "note": "optional" }
+      ]
+    },
+    {
+      "title": "Ricotta layer",
+      "items": [
+        { "amount": 15, "unit": "oz", "item": "whole milk ricotta" },
+        { "amount": 1, "item": "large egg" },
+        { "amount": 0.5, "unit": "cup", "item": "grated parmesan" },
+        { "amount": 0.25, "unit": "cup", "item": "fresh parsley", "note": "chopped" },
+        { "amount": 0.5, "unit": "tsp", "item": "salt" }
+      ]
+    },
+    {
+      "title": "To assemble",
+      "items": [
+        { "amount": 12, "item": "lasagna noodles", "note": "regular, not no-boil" },
+        { "amount": 1, "unit": "lb", "item": "shredded low-moisture mozzarella", "note": "about 4 cups" },
+        { "amount": 0.25, "unit": "cup", "item": "grated parmesan" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Brown the beef",
+      "text": "Heat the olive oil in a large deep skillet or Dutch oven over medium-high heat. Add the ground beef and onion and cook for 8 to 10 minutes, breaking up the meat, until no pink remains and the onion is soft. Spoon off any extra fat. Ground beef should reach 160°F."
+    },
+    {
+      "title": "Simmer the sauce",
+      "text": "Stir in the garlic and tomato paste and cook for 1 minute. Add the crushed tomatoes, tomato sauce, Italian seasoning, sugar, 1 teaspoon salt, pepper and red pepper flakes. Bring to a simmer, then lower the heat and simmer uncovered for 20 minutes, stirring now and then, until slightly thickened."
+    },
+    {
+      "title": "Boil the noodles",
+      "text": "While the sauce simmers, bring a large pot of salted water to a boil. Cook the noodles for 2 minutes less than the package says, about 8 minutes. Drain, rinse briefly with cool water and lay them flat on a lightly oiled sheet pan so they do not stick."
+    },
+    {
+      "title": "Mix the ricotta",
+      "text": "Heat the oven to 375°F. In a bowl, stir together the ricotta, egg, 1/2 cup parmesan, parsley and 1/2 teaspoon salt until smooth."
+    },
+    {
+      "title": "Layer",
+      "text": "Spread 1 cup of meat sauce over the bottom of a 9x13 inch baking dish. Lay 4 noodles on top, overlapping slightly. Dot with one third of the ricotta mixture and spread it gently, then add about 1 1/2 cups sauce and 1 cup mozzarella. Repeat for a second layer. Finish with the last 4 noodles, the remaining ricotta, the remaining sauce, the remaining mozzarella and the 1/4 cup parmesan."
+    },
+    {
+      "title": "Bake covered",
+      "text": "Lightly spray a sheet of foil with oil so the cheese does not stick, then cover the dish. Set it on a sheet pan to catch drips and bake for 25 minutes."
+    },
+    {
+      "title": "Bake uncovered",
+      "text": "Remove the foil and bake for another 20 to 25 minutes, until the sauce bubbles at the edges and the cheese is melted with golden spots. The center should read at least 165°F on an instant-read thermometer."
+    },
+    {
+      "title": "Rest and slice",
+      "text": "Let the lasagna rest on the counter for 15 minutes before cutting. Slice into 12 pieces with a sharp knife and lift them out with a flat spatula."
+    }
+  ],
+  "tips": [
+    "Make the sauce up to 3 days ahead and keep it in the fridge. Assembly then takes about 20 minutes.",
+    "Keep the sauce a little thicker than you would for spaghetti. Thin sauce makes a watery lasagna.",
+    "Lay the noodles in alternating directions on each layer to help the slices hold together.",
+    "For the neatest slices, chill leftovers overnight, cut them cold and then reheat each piece."
+  ],
+  "substitutions": [
+    {
+      "swap": "Regular noodles",
+      "with": "12 no-boil noodles. Skip boiling, add 1/2 cup water to the sauce and bake covered for 35 minutes, then uncovered for 20 minutes."
+    },
+    {
+      "swap": "Ground beef",
+      "with": "Ground turkey or ground chicken. Cook it to 165°F and add 1/2 teaspoon fennel seed and a pinch of extra Italian seasoning for flavor."
+    },
+    {
+      "swap": "Ricotta",
+      "with": "Small curd cottage cheese, blended briefly so it is smoother. Keep the egg and parmesan the same."
+    },
+    {
+      "swap": "Fresh parsley",
+      "with": "1 tablespoon dried parsley, or a handful of chopped fresh basil."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Watery lasagna",
+      "fix": "Simmer the sauce until it is thick, drain very wet ricotta, and use low-moisture mozzarella instead of fresh mozzarella."
+    },
+    {
+      "mistake": "Slices fall apart",
+      "fix": "Rest the lasagna for the full 15 minutes. The cheese and ricotta need time to set before you cut."
+    },
+    {
+      "mistake": "Burnt or chewy top layer",
+      "fix": "Bake covered for the first 25 minutes. If the top browns too fast at the end, lay the foil loosely back over it."
+    },
+    {
+      "mistake": "Mushy noodles",
+      "fix": "Boil them 2 minutes short of the package time. They keep cooking in the sauce in the oven."
+    }
+  ],
+  "serveWith": [
+    "Copycat Olive Garden Salad and Dressing",
+    "Classic Greek Salad",
+    "Soft Dinner Rolls",
+    "Roasted Parmesan Cauliflower"
+  ],
+  "storage": {
+    "fridge": "Cover and refrigerate within 2 hours of baking. Keeps for up to 4 days.",
+    "freezer": "Freeze the whole pan or individual slices, wrapped tightly in plastic and foil, for up to 3 months. Thaw overnight in the fridge. You can also freeze it assembled and unbaked, then thaw and bake as written, adding 10 to 15 minutes to the covered time.",
+    "reheat": "Reheat slices covered in a 350°F oven for 20 to 25 minutes, or in the microwave for 2 to 3 minutes, until the center reaches 165°F."
+  },
+  "equipment": [
+    {
+      "name": "9x13 inch baking dish",
+      "amazon": "9x13 ceramic baking dish deep",
+      "why": "A deep dish holds three layers without bubbling over."
+    },
+    {
+      "name": "Dutch oven or deep skillet",
+      "amazon": "5 quart enameled dutch oven",
+      "why": "Gives the meat sauce room to simmer without splattering."
+    },
+    {
+      "name": "Large pasta pot",
+      "amazon": "8 quart stock pot",
+      "why": "Long lasagna noodles need plenty of water so they do not stick."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks the beef reaches 160°F and the baked center reaches 165°F."
+    }
+  ],
+  "nutrition": {
+    "calories": 440,
+    "protein": 29,
+    "carbs": 27,
+    "fat": 23,
+    "saturatedFat": 11,
+    "fiber": 2,
+    "sugar": 6,
+    "sodium": 920
+  },
+  "faqs": [
+    {
+      "q": "How long do you bake lasagna at 375°F?",
+      "a": "Bake it covered with foil for 25 minutes, then uncovered for 20 to 25 minutes, until the edges bubble and the center reaches 165°F. Let it rest 15 minutes before slicing."
+    },
+    {
+      "q": "What temperature should ground beef be cooked to?",
+      "a": "The USDA safe internal temperature for ground beef is 160°F. Brown it fully before it goes into the sauce."
+    },
+    {
+      "q": "Can I make lasagna the day before?",
+      "a": "Yes. Assemble it, cover tightly and refrigerate for up to 24 hours. Bake straight from the fridge, adding about 10 minutes to the covered baking time."
+    },
+    {
+      "q": "Why put an egg in the ricotta?",
+      "a": "The egg helps the ricotta set as it bakes, so the cheese layer stays creamy and holds its shape when you slice."
+    },
+    {
+      "q": "Is this lasagna halal friendly?",
+      "a": "Yes. The only meat is ground beef and there is no wine in the sauce. Use halal ground beef and check your cheese labels if you follow a halal diet."
+    }
+  ]
+}
