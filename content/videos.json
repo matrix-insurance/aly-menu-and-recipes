@@ -41,16 +41,40 @@
     "description": "Creamy deviled eggs with a smooth mayo and mustard filling, a pinch of paprika and fresh dill on top. Easy to make a day ahead for Thanksgiving, Christmas or any party.",
     "uploadDate": "2026-11-23T02:00:00.000Z"
   },
+  "easy-apple-crisp": {
+    "youtubeId": "eXI9zeqQRlI",
+    "title": "Easy Apple Crisp | Easy Thanksgiving Recipe",
+    "description": "Warm, cinnamon-spiced apples under a buttery, crunchy oat topping. An easy fall dessert that takes 15 minutes to prep and is perfect with vanilla ice cream.",
+    "uploadDate": "2026-11-23T20:00:00.000Z"
+  },
   "easy-pumpkin-pie": {
     "youtubeId": "KBA0-cLW01s",
     "title": "Easy Pumpkin Pie | Easy Thanksgiving Recipe",
     "description": "A smooth, creamy pumpkin pie with warm spices and a hint of brown sugar. One bowl filling, a store-bought or homemade crust, and tips for a crack-free top.",
     "uploadDate": "2026-11-22T20:00:00.000Z"
   },
+  "garlic-green-beans": {
+    "youtubeId": "eobG7A_77JU",
+    "title": "Garlic Green Beans with Shallots | Easy Holiday Recipe",
+    "description": "Fresh green beans blanched until bright, then sauteed with golden shallots, garlic, butter and a squeeze of lemon. An easy vegetarian side for Thanksgiving or any weeknight, ready in 25 minutes.",
+    "uploadDate": "2026-11-23T17:30:00.000Z"
+  },
   "homemade-cranberry-sauce": {
     "youtubeId": "Ni5D-TX9pl0",
     "title": "Homemade Cranberry Sauce | Easy Thanksgiving Recipe",
     "description": "Bright, tangy homemade cranberry sauce with orange juice and zest. Four main ingredients, about 15 minutes on the stove, and it can be made a week ahead.",
     "uploadDate": "2026-11-21T20:00:00.000Z"
+  },
+  "homemade-hot-chocolate": {
+    "youtubeId": "XqZRVcu7Cr0",
+    "title": "Rich Homemade Hot Chocolate | Easy Holiday Recipe",
+    "description": "Thick, creamy homemade hot chocolate made with real chocolate and cocoa, ready in 10 minutes. Includes a slow cooker version for holiday gatherings.",
+    "uploadDate": "2026-11-23T23:00:00.000Z"
+  },
+  "honey-cinnamon-roasted-sweet-potatoes": {
+    "youtubeId": "L4QeJsRHuho",
+    "title": "Honey Cinnamon Roasted Sweet Potatoes | Easy Holiday Recipe",
+    "description": "Sweet potato slices roasted with butter, honey, cinnamon and a pinch of salt until caramelized and tender. An easy holiday side that also works for weeknights.",
+    "uploadDate": "2026-11-24T02:00:00.000Z"
   }
 }
