@@ -518,8 +518,7 @@ export const menus: ChainMenu[] = [
       { section: "Drinks", name: "Strawberry Banana Smoothie, medium", price: 4.49, cal: 250, veg: true },
     ],
     combos: [
-      { name: "$5 McChicken Meal Deal", price: 5.0, note: "McChicken, 4 piece McNuggets, small fries and a small drink" },
-      { name: "$6 McDouble Meal Deal", price: 6.0, note: "McDouble, 4 piece McNuggets, small fries and a small drink" },
+      { name: "$5 McChicken Meal Deal", price: 5.0, note: "McChicken or McDouble, 4 piece McNuggets, small fries and a small drink; Meal Deals start at $5 and the price varies by restaurant" },
       { name: "6 Piece McNuggets Meal", price: 9.19 },
       { name: "McCrispy Meal", price: 9.99 },
       { name: "Triple Cheeseburger Meal", price: 9.99 },
@@ -574,7 +573,7 @@ export const menus: ChainMenu[] = [
     ],
     faqs: [
       { q: "What is the cheapest thing at McDonald's?", a: "Apple Slices at about $1.39. The cheapest hot item is the Hamburger at about $2.39." },
-      { q: "What comes in the McDonald's $5 Meal Deal?", a: "The $5 McChicken Meal Deal includes a McChicken, a 4 piece McNuggets, small fries and a small drink. The McDouble Meal Deal has the same sides for $6. Availability and price can vary by restaurant." },
+      { q: "What comes in the McDonald's $5 Meal Deal?", a: "The $5 McChicken Meal Deal includes a McChicken, a 4 piece McNuggets, small fries and a small drink. You can also pick a McDouble instead of the McChicken. McDonald's lists these Meal Deals as starting at $5, so the price can be higher at some restaurants." },
       { q: "Is a McDonald's meal cheaper than ordering separately?", a: "Yes. A Big Mac Meal is about $2.48 cheaper than buying the Big Mac, medium fries and a medium drink on their own." },
       { q: "Does McDonald's serve breakfast all day?", a: "No. Most restaurants serve breakfast until 10:30 AM on weekdays and 11 AM on weekends." },
       { q: "What is a lighter option at McDonald's?", a: "A Hamburger (about 250 calories) or a Ranch Snack Wrap (about 320 calories), with Apple Slices instead of fries." },
@@ -1235,7 +1234,7 @@ export const menus: ChainMenu[] = [
       { section: "Kids", name: "Kids Tenders Meal", price: 5.99, note: "500 to 720 calories" },
     ],
     combos: [
-      { name: "$5 Faves", price: 5.0, note: "two pieces of chicken and a biscuit, three tenders, or two regular sides" },
+      { name: "$5 Faves", price: 5.0, note: "a rotating list of $5 items, check the Popeyes app for what your location offers" },
       { name: "3 pc. Tenders Combo", price: 8.99 },
       { name: "Bigger Box", price: 9.99, note: "chicken, a side, a biscuit and a drink" },
       { name: "2 pc. Chicken Combo", price: 9.99 },
@@ -1253,7 +1252,7 @@ export const menus: ChainMenu[] = [
         title: "About $5",
         spend: "A cheap lunch",
         picks: [
-          { items: ["$5 Faves"], why: "$5 for two pieces of chicken and a biscuit, three tenders or two sides, while the deal runs." },
+          { items: ["$5 Faves"], why: "$5 for a chicken or side pick from the rotating $5 list, while the deal runs." },
           { items: ["Classic Chicken Sandwich"], why: "$5.49 for the famous sandwich, about 700 calories." },
         ],
       },
@@ -1543,7 +1542,7 @@ export const menus: ChainMenu[] = [
         title: "About $20 to $30",
         spend: "Family of four",
         picks: [
-          { items: ["Build-A-Bucket"], why: "$20 for 8 pieces of dark meat chicken, 4 sides and 4 biscuits, while the deal runs." },
+          { items: ["Build-A-Bucket"], why: "$20 for 8 pieces of dark meat chicken or 8 tenders, 4 sides, 4 sauces and 4 biscuits, while the deal runs." },
           { items: ["8 pc. Chicken Meal"], why: "$29.99 for 8 pieces, 2 large sides and 4 biscuits." },
         ],
       },
