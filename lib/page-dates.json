@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-11-24"
+  "modified": "2026-11-25"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-11-24"
+  "modified": "2026-11-25"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -25,7 +25,7 @@
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
-  "modified": "2026-11-22"
+  "modified": "2026-11-25"
  },
  "/category/beef/": {
   "published": "2026-11-06",
@@ -33,11 +33,11 @@
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
-  "modified": "2026-11-20"
+  "modified": "2026-11-25"
  },
  "/category/chicken/": {
   "published": "2026-11-05",
-  "modified": "2026-11-22"
+  "modified": "2026-11-25"
  },
  "/category/copycat-recipes/": {
   "published": "2026-11-06",
@@ -45,7 +45,7 @@
  },
  "/category/desserts/": {
   "published": "2026-11-06",
-  "modified": "2026-11-22"
+  "modified": "2026-11-25"
  },
  "/category/drinks-smoothies/": {
   "published": "2026-11-06",
@@ -53,7 +53,7 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-11-24"
+  "modified": "2026-11-25"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
@@ -77,15 +77,15 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-11-24"
+  "modified": "2026-11-25"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-11-24"
+  "modified": "2026-11-25"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-11-24"
+  "modified": "2026-11-25"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -101,7 +101,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-11-24"
+  "modified": "2026-11-25"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -121,11 +121,11 @@
  },
  "/menu/kfc/": {
   "published": "2026-11-12",
-  "modified": "2026-11-18"
+  "modified": "2026-11-25"
  },
  "/menu/mcdonalds/": {
   "published": "2026-11-08",
-  "modified": "2026-11-18"
+  "modified": "2026-11-25"
  },
  "/menu/olive-garden/": {
   "published": "2026-11-08",
@@ -137,7 +137,7 @@
  },
  "/menu/popeyes/": {
   "published": "2026-11-12",
-  "modified": "2026-11-12"
+  "modified": "2026-11-25"
  },
  "/menu/raising-canes/": {
   "published": "2026-11-12",
@@ -271,6 +271,14 @@
   "published": "2026-11-13",
   "modified": "2026-11-13"
  },
+ "/recipe/chicken-tikka-masala/": {
+  "published": "2026-11-25",
+  "modified": "2026-11-25"
+ },
+ "/recipe/chocolate-cashew-fudge/": {
+  "published": "2026-11-25",
+  "modified": "2026-11-25"
+ },
  "/recipe/christmas-sugar-cookies/": {
   "published": "2026-11-07",
   "modified": "2026-11-07"
@@ -378,6 +386,10 @@
  "/recipe/couscous-stuffed-peppers/": {
   "published": "2026-11-18",
   "modified": "2026-11-18"
+ },
+ "/recipe/cranberry-orange-scones/": {
+  "published": "2026-11-25",
+  "modified": "2026-11-25"
  },
  "/recipe/creamy-cauliflower-soup/": {
   "published": "2026-11-08",
@@ -657,7 +669,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-11-24"
+  "modified": "2026-11-25"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
