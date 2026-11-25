@@ -1,0 +1,212 @@
+{
+  "slug": "chocolate-cashew-fudge",
+  "title": "Easy Chocolate Cashew Fudge",
+  "seoTitle": "Easy Chocolate Cashew Fudge with Condensed Milk (No Candy Thermometer)",
+  "description": "Rich chocolate fudge made with sweetened condensed milk and loaded with toasted cashews. Four main ingredients, 10 minutes on the stove and no candy thermometer needed.",
+  "category": "desserts",
+  "extraCategories": ["holiday", "vegetarian"],
+  "cuisine": "American",
+  "course": "Dessert",
+  "keywords": [
+    "chocolate cashew fudge",
+    "easy chocolate fudge",
+    "condensed milk fudge",
+    "christmas fudge",
+    "no thermometer fudge"
+  ],
+  "datePublished": "2026-11-25",
+  "image": {
+    "src": "chocolate-cashew-fudge/hero.webp",
+    "alt": "Squares of milk chocolate fudge packed with whole cashews, stacked on a terracotta plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 37976959",
+    "creditUrl": "https://www.pexels.com/photo/37976959/"
+  },
+  "prepTime": 10,
+  "cookTime": 10,
+  "restTime": 180,
+  "servings": 36,
+  "servingLabel": "pieces",
+  "difficulty": "Easy",
+  "intro": [
+    "This is the fudge I make for Christmas cookie boxes because it takes about 20 minutes of actual work and always sets. There is no candy thermometer and no soft ball stage to worry about.",
+    "Sweetened condensed milk and chocolate chips melt together over low heat with a little butter. Then I stir in a big handful of toasted cashews, spread it in a lined pan and let the fridge do the rest.",
+    "Cut it into small squares, since it is rich. A little flaky salt on top is optional, but it makes the chocolate and cashews taste even better."
+  ],
+  "whyYoullLove": [
+    "No candy thermometer needed",
+    "Four main ingredients",
+    "Makes 36 pieces for gift boxes and cookie trays",
+    "Keeps for 2 weeks in the fridge"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Sweetened condensed milk",
+      "text": "Use sweetened condensed milk, not evaporated milk. Evaporated milk has no sugar and the fudge will not set."
+    },
+    {
+      "title": "Chocolate",
+      "text": "A mix of semisweet and milk chocolate chips gives a balanced, creamy fudge. All semisweet is richer and less sweet. Good quality chips melt smoother."
+    },
+    {
+      "title": "Cashews",
+      "text": "Roasted unsalted cashews are easiest. Toasting them for a few minutes brings out their flavor and keeps them crunchy in the fudge."
+    },
+    {
+      "title": "Vanilla",
+      "text": "A teaspoon of vanilla rounds out the chocolate. Alcohol-free vanilla works the same way."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 1.25, "unit": "cups", "item": "roasted unsalted cashews", "note": "whole or halves" },
+        { "amount": 14, "unit": "oz", "item": "sweetened condensed milk", "note": "1 can" },
+        { "amount": 2, "unit": "cups", "item": "semisweet chocolate chips", "note": "12 oz" },
+        { "amount": 1, "unit": "cup", "item": "milk chocolate chips", "note": "6 oz" },
+        { "amount": 2, "unit": "tbsp", "item": "unsalted butter" },
+        { "amount": 1, "unit": "tsp", "item": "vanilla extract" },
+        { "amount": 0.25, "unit": "tsp", "item": "salt" },
+        { "amount": 0.5, "unit": "tsp", "item": "flaky sea salt", "note": "optional, for the top" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Line the pan",
+      "text": "Line an 8x8 inch baking pan with parchment paper, leaving some hanging over two sides so you can lift the fudge out later."
+    },
+    {
+      "title": "Toast the cashews",
+      "text": "Toast the cashews in a dry skillet over medium heat for 3 to 4 minutes, shaking the pan often, until lightly golden and fragrant. Move them to a plate to cool. Set aside 1/4 cup for the top."
+    },
+    {
+      "title": "Melt the chocolate",
+      "text": "In a medium heavy saucepan over low heat, combine the condensed milk, both chocolate chips, butter and 1/4 teaspoon salt. Stir constantly with a spatula for 5 to 7 minutes, until the chocolate is fully melted and the mixture is smooth and glossy. Do not let it bubble."
+    },
+    {
+      "title": "Add vanilla and cashews",
+      "text": "Take the pan off the heat. Stir in the vanilla, then fold in 1 cup of the toasted cashews. The fudge will be thick."
+    },
+    {
+      "title": "Spread",
+      "text": "Scrape the fudge into the lined pan and spread it into an even layer with the spatula. Press the remaining 1/4 cup cashews into the top and sprinkle with flaky salt if using."
+    },
+    {
+      "title": "Chill",
+      "text": "Refrigerate uncovered for at least 3 hours, or until firm all the way through."
+    },
+    {
+      "title": "Cut",
+      "text": "Lift the fudge out using the parchment. Let it sit for 5 minutes, then cut into 36 squares with a large sharp knife, wiping the blade clean between cuts."
+    }
+  ],
+  "tips": [
+    "Keep the heat low the whole time. Chocolate that gets too hot turns grainy and oily.",
+    "Run your knife under hot water and dry it before each cut for clean edges.",
+    "For gifts, put the squares in mini paper candy cups inside a tin. They hold their shape for a few hours at room temperature.",
+    "Double the recipe in a 9x13 inch pan for a big batch of about 70 small pieces."
+  ],
+  "substitutions": [
+    {
+      "swap": "Cashews",
+      "with": "Toasted pecans, walnuts, almonds or pistachios, the same amount. Leave the nuts out entirely for a nut-free fudge."
+    },
+    {
+      "swap": "Milk chocolate chips",
+      "with": "More semisweet chips for a darker fudge, or white chocolate chips for a sweeter swirl."
+    },
+    {
+      "swap": "Butter",
+      "with": "Leave it out. The fudge will be a little firmer but still sets well."
+    },
+    {
+      "swap": "Vanilla extract",
+      "with": "Alcohol-free vanilla, or 1/2 teaspoon ground cinnamon for a warm holiday flavor."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Grainy or oily fudge",
+      "fix": "The chocolate got too hot. Melt over low heat, stir the whole time and take it off the burner as soon as it is smooth."
+    },
+    {
+      "mistake": "Fudge will not set",
+      "fix": "Check that you used sweetened condensed milk and the full amount of chocolate, then chill for the full 3 hours."
+    },
+    {
+      "mistake": "Soft, chewy cashews",
+      "fix": "Toast the nuts and let them cool before folding them in. Untoasted nuts soften in the fudge."
+    },
+    {
+      "mistake": "Cracked, messy squares",
+      "fix": "Let the chilled fudge sit for 5 minutes before cutting and use a long, sharp, warm knife."
+    }
+  ],
+  "serveWith": [
+    "Homemade Hot Chocolate",
+    "Christmas Sugar Cookies",
+    "Soft Gingerbread Cookies",
+    "Coconut Jam Thumbprint Cookies"
+  ],
+  "storage": {
+    "fridge": "Store in an airtight container with parchment between the layers for up to 2 weeks. It keeps at cool room temperature for up to 3 days.",
+    "freezer": "Wrap the uncut block or the squares tightly and freeze for up to 3 months. Thaw in the fridge overnight.",
+    "reheat": "No reheating needed. Let fudge from the fridge sit at room temperature for 10 minutes for a softer bite."
+  },
+  "equipment": [
+    {
+      "name": "8x8 inch baking pan",
+      "amazon": "8x8 inch square baking pan",
+      "why": "The right size for a thick 1 inch layer of fudge."
+    },
+    {
+      "name": "Heavy saucepan",
+      "amazon": "heavy bottom stainless steel saucepan 2 quart",
+      "why": "A thick bottom spreads the heat so the chocolate does not scorch."
+    },
+    {
+      "name": "Silicone spatula",
+      "amazon": "heat resistant silicone spatula set",
+      "why": "Scrapes the bottom of the pan as you stir and gets every bit of fudge out."
+    },
+    {
+      "name": "Parchment paper",
+      "amazon": "parchment paper sheets for baking",
+      "why": "Lets you lift the whole block out for neat cutting."
+    }
+  ],
+  "nutrition": {
+    "calories": 140,
+    "protein": 3,
+    "carbs": 16,
+    "fat": 8,
+    "saturatedFat": 4,
+    "fiber": 1,
+    "sugar": 14,
+    "sodium": 40
+  },
+  "faqs": [
+    {
+      "q": "Do I need a candy thermometer for this fudge?",
+      "a": "No. Sweetened condensed milk and chocolate set firm in the fridge on their own, so you only need to melt them together over low heat."
+    },
+    {
+      "q": "How long does fudge take to set?",
+      "a": "About 3 hours in the fridge. For the cleanest cuts, chill it overnight."
+    },
+    {
+      "q": "Can I use evaporated milk instead of condensed milk?",
+      "a": "No. Evaporated milk has no added sugar and is much thinner, so the fudge will stay soft. Use sweetened condensed milk."
+    },
+    {
+      "q": "How far ahead can I make fudge for Christmas?",
+      "a": "Up to 2 weeks ahead in the fridge, or up to 3 months in the freezer. Cut it once it is thawed."
+    },
+    {
+      "q": "Is this fudge halal friendly?",
+      "a": "Yes. It has no meat or alcohol, and it sets with chocolate alone. Check your chocolate chip label if you avoid certain emulsifiers, and use alcohol-free vanilla if you prefer."
+    }
+  ]
+}

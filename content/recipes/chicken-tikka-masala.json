@@ -1,0 +1,236 @@
+{
+  "slug": "chicken-tikka-masala",
+  "title": "Chicken Tikka Masala",
+  "seoTitle": "Chicken Tikka Masala (Easy Restaurant Style Recipe at Home)",
+  "description": "Yogurt marinated chicken thighs, charred under the broiler, then simmered in a creamy spiced tomato sauce. A restaurant style curry you can make on a weeknight.",
+  "category": "chicken",
+  "extraCategories": [],
+  "cuisine": "Indian",
+  "course": "Main Course",
+  "keywords": [
+    "chicken tikka masala",
+    "easy chicken tikka masala",
+    "chicken tikka masala recipe",
+    "homemade tikka masala",
+    "creamy chicken curry"
+  ],
+  "datePublished": "2026-11-25",
+  "image": {
+    "src": "chicken-tikka-masala/hero.webp",
+    "alt": "A small copper pan of red tikka masala curry next to layered paratha, a bowl of white rice and small bowls of ground spices",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 20446401",
+    "creditUrl": "https://www.pexels.com/photo/20446401/"
+  },
+  "prepTime": 20,
+  "cookTime": 35,
+  "restTime": 30,
+  "servings": 4,
+  "difficulty": "Medium",
+  "intro": [
+    "Chicken tikka masala is the curry I order most when we eat out, so I worked out a version that tastes close to it at home without a tandoor. The chicken marinates in yogurt and spices, gets charred under the broiler, and then goes into a creamy tomato sauce.",
+    "I use boneless chicken thighs because they stay juicy even if they cook a minute too long. Thirty minutes of marinating is enough for good flavor, and you can leave it overnight if you plan ahead.",
+    "The sauce is onion, garlic, ginger and garam masala cooked in butter, then simmered with crushed tomatoes and finished with cream. Serve it with rice or naan and something fresh on the side."
+  ],
+  "whyYoullLove": [
+    "Restaurant style flavor in about an hour",
+    "Uses spices you can find at any grocery store",
+    "Juicy chicken thighs with charred edges",
+    "Tastes even better the next day"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken thighs",
+      "text": "Boneless, skinless thighs stay tender in the sauce. Breasts work too, but cut them a little larger and watch them so they do not dry out."
+    },
+    {
+      "title": "Yogurt",
+      "text": "Plain whole milk yogurt clings to the chicken and keeps it moist under the broiler. Greek yogurt works if you thin it with a tablespoon of water."
+    },
+    {
+      "title": "Garam masala",
+      "text": "This warm spice blend is the main flavor of the sauce. Buy a fresh jar if yours has been open for more than a year, since it loses its aroma."
+    },
+    {
+      "title": "Kashmiri chili powder",
+      "text": "It gives the sauce its deep red color without much heat. If you cannot find it, use 1 teaspoon paprika plus a pinch of cayenne."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Chicken and marinade",
+      "items": [
+        { "amount": 2, "unit": "lb", "item": "boneless, skinless chicken thighs", "note": "cut into 1 1/2 inch pieces" },
+        { "amount": 0.75, "unit": "cup", "item": "plain whole milk yogurt" },
+        { "amount": 1, "unit": "tbsp", "item": "lemon juice" },
+        { "amount": 3, "unit": "cloves", "item": "garlic", "note": "grated" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh ginger", "note": "grated" },
+        { "amount": 2, "unit": "tsp", "item": "garam masala" },
+        { "amount": 1, "unit": "tsp", "item": "ground cumin" },
+        { "amount": 1, "unit": "tsp", "item": "Kashmiri chili powder" },
+        { "amount": 0.5, "unit": "tsp", "item": "ground turmeric" },
+        { "amount": 1, "unit": "tsp", "item": "salt" }
+      ]
+    },
+    {
+      "title": "Masala sauce",
+      "items": [
+        { "amount": 2, "unit": "tbsp", "item": "butter" },
+        { "amount": 1, "unit": "tbsp", "item": "neutral oil" },
+        { "amount": 1, "item": "large yellow onion", "note": "finely diced" },
+        { "amount": 4, "unit": "cloves", "item": "garlic", "note": "minced" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh ginger", "note": "grated" },
+        { "amount": 1, "item": "green chili", "note": "slit, optional" },
+        { "amount": 2, "unit": "tsp", "item": "garam masala" },
+        { "amount": 1, "unit": "tsp", "item": "ground coriander" },
+        { "amount": 1, "unit": "tsp", "item": "Kashmiri chili powder" },
+        { "amount": 1, "unit": "tsp", "item": "ground cumin" },
+        { "amount": 2, "unit": "tbsp", "item": "tomato paste" },
+        { "amount": 28, "unit": "oz", "item": "crushed tomatoes", "note": "1 can" },
+        { "amount": 1, "unit": "tsp", "item": "sugar" },
+        { "amount": 0.75, "unit": "tsp", "item": "salt", "note": "plus more to taste" },
+        { "amount": 0.75, "unit": "cup", "item": "heavy cream" },
+        { "amount": 1, "unit": "tsp", "item": "dried fenugreek leaves (kasuri methi)", "note": "optional, crushed" },
+        { "amount": 0.25, "unit": "cup", "item": "fresh cilantro", "note": "chopped" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Marinate the chicken",
+      "text": "In a large bowl, stir together the yogurt, lemon juice, garlic, ginger, garam masala, cumin, chili powder, turmeric and 1 teaspoon salt. Add the chicken and toss to coat. Cover and refrigerate for at least 30 minutes, or up to 24 hours."
+    },
+    {
+      "title": "Broil the chicken",
+      "text": "Set an oven rack about 5 inches below the broiler and heat the broiler to high. Line a sheet pan with foil and set a wire rack on it. Spread the chicken pieces on the rack, letting extra marinade drip off. Broil for 10 to 12 minutes, turning once, until the edges are charred in spots. The chicken does not need to be fully cooked yet; it finishes in the sauce."
+    },
+    {
+      "title": "Cook the onion",
+      "text": "While the chicken broils, heat the butter and oil in a large deep skillet or Dutch oven over medium heat. Add the onion and cook for 8 to 10 minutes, stirring often, until soft and golden."
+    },
+    {
+      "title": "Bloom the spices",
+      "text": "Add the garlic, ginger and green chili and cook for 1 minute. Stir in the garam masala, coriander, chili powder and cumin and cook for 30 seconds until fragrant. Add the tomato paste and cook for 1 minute more."
+    },
+    {
+      "title": "Simmer the sauce",
+      "text": "Pour in the crushed tomatoes, sugar and 3/4 teaspoon salt. Bring to a simmer, then lower the heat and cook for 10 minutes, stirring now and then, until the sauce thickens and darkens. Blend it smooth with an immersion blender if you like a restaurant style sauce."
+    },
+    {
+      "title": "Finish with cream",
+      "text": "Stir in the cream and the fenugreek leaves. Add the broiled chicken and any juices from the pan. Simmer gently for 8 to 10 minutes, until the chicken reaches 165°F on an instant-read thermometer. Taste and add more salt if needed."
+    },
+    {
+      "title": "Serve",
+      "text": "Sprinkle with chopped cilantro and serve hot with basmati rice, naan or paratha."
+    }
+  ],
+  "tips": [
+    "Do not crowd the chicken on the rack. Space between the pieces is what gives you charred edges instead of steamed chicken.",
+    "Cook the onions until they are properly golden. That is where most of the sauce's depth comes from.",
+    "If the sauce gets too thick after adding the chicken, loosen it with 2 to 4 tablespoons of water.",
+    "Make the sauce a day ahead and keep it in the fridge. The spices taste stronger after a night."
+  ],
+  "substitutions": [
+    {
+      "swap": "Chicken thighs",
+      "with": "Boneless, skinless chicken breasts, cut into 2 inch pieces. Simmer them only until they reach 165°F so they stay moist."
+    },
+    {
+      "swap": "Heavy cream",
+      "with": "Full fat coconut milk for a dairy-free sauce, or half-and-half for a lighter one. Keep half-and-half at a low simmer so it does not split."
+    },
+    {
+      "swap": "Broiler",
+      "with": "Sear the chicken in a hot cast iron skillet with 1 tablespoon oil for 2 to 3 minutes per side, in batches."
+    },
+    {
+      "swap": "Kashmiri chili powder",
+      "with": "1 teaspoon sweet paprika plus a pinch of cayenne for each teaspoon."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pale chicken with no char",
+      "fix": "Let extra marinade drip off and use the top rack under a fully heated broiler. A wet, thick coating steams instead of browning."
+    },
+    {
+      "mistake": "Sauce tastes raw or sharp",
+      "fix": "Simmer the tomatoes for the full 10 minutes before adding cream. Short cooking leaves a tinny tomato taste."
+    },
+    {
+      "mistake": "Cream curdles",
+      "fix": "Lower the heat before adding the cream and keep the sauce at a gentle simmer, not a rolling boil."
+    },
+    {
+      "mistake": "Burnt spices",
+      "fix": "Ground spices only need 30 seconds in the pan. Have the tomato paste ready so you can add it right away."
+    }
+  ],
+  "serveWith": [
+    "Basmati rice",
+    "Garlic naan or paratha",
+    "Mango Lassi",
+    "Classic Greek Salad, or a simple cucumber and onion salad"
+  ],
+  "storage": {
+    "fridge": "Cool and refrigerate in an airtight container within 2 hours. Keeps for up to 4 days.",
+    "freezer": "Freeze in portions for up to 3 months. Thaw overnight in the fridge. The sauce may look a little grainy after freezing; stir well as it reheats.",
+    "reheat": "Reheat in a covered pan over medium-low heat with a splash of water, or in the microwave, stirring every minute, until it reaches 165°F."
+  },
+  "equipment": [
+    {
+      "name": "Dutch oven or deep skillet",
+      "amazon": "5 quart enameled dutch oven",
+      "why": "Holds the sauce and all the chicken without splattering."
+    },
+    {
+      "name": "Sheet pan with wire rack",
+      "amazon": "half sheet pan with cooling rack set",
+      "why": "Lifts the chicken so it chars under the broiler instead of sitting in marinade."
+    },
+    {
+      "name": "Immersion blender",
+      "amazon": "immersion hand blender",
+      "why": "Blends the sauce smooth right in the pot."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks that the chicken reaches 165°F."
+    }
+  ],
+  "nutrition": {
+    "calories": 560,
+    "protein": 47,
+    "carbs": 20,
+    "fat": 33,
+    "saturatedFat": 16,
+    "fiber": 4,
+    "sugar": 11,
+    "sodium": 1200
+  },
+  "faqs": [
+    {
+      "q": "What temperature should chicken tikka masala be cooked to?",
+      "a": "The USDA safe internal temperature for chicken is 165°F. Check the thickest piece with an instant-read thermometer after it simmers in the sauce."
+    },
+    {
+      "q": "What is the difference between tikka masala and butter chicken?",
+      "a": "Both use marinated chicken in a creamy tomato sauce. Tikka masala usually has more onion and a spicier, bolder sauce. Butter chicken is milder, sweeter and richer in butter. Try our Slow Cooker Butter Chicken to compare."
+    },
+    {
+      "q": "How long should I marinate the chicken?",
+      "a": "At least 30 minutes and up to 24 hours in the fridge. Longer marinating gives more flavor, but do not go past a day or the yogurt makes the texture soft."
+    },
+    {
+      "q": "Can I make chicken tikka masala without cream?",
+      "a": "Yes. Use full fat coconut milk in the same amount, or stir in 1/2 cup plain yogurt off the heat at the end."
+    },
+    {
+      "q": "Is this chicken tikka masala halal?",
+      "a": "It is when you use halal chicken. There is no alcohol in the recipe, and the only meat is chicken."
+    }
+  ]
+}
