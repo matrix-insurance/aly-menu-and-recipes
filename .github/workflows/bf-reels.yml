@@ -1,0 +1,43 @@
+name: Black Friday 2026 deal reels (usafoodmenu)
+
+# One video per chain deal, scheduled separately on YouTube Shorts + Facebook Reels via Zernio.
+# Run "check" first (renders one video, lists accounts), then "run". Already scheduled slugs are
+# kept in scripts/social/blackfriday/done.txt so a second run never posts twice.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "--check or --run"
+        default: "--check"
+
+concurrency: bf-reels
+
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install pillow numpy scipy requests
+      - name: Render and schedule
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: cd scripts/social/blackfriday && python bf_reels.py ${{ inputs.mode }}
+      - name: Show log
+        if: always()
+        run: cat scripts/social/blackfriday/last_run.md || true
+      - name: Save done list
+        if: always() && inputs.mode == '--run'
+        run: |
+          git config user.name "social-bot"
+          git config user.email "social-bot@users.noreply.github.com"
+          git add scripts/social/blackfriday/done.txt 2>/dev/null || true
+          git commit -m "Black Friday reels scheduled [skip ci]" || true
+          git pull --rebase -q || true
+          git push || true
