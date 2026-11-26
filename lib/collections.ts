@@ -66,6 +66,63 @@ export const collections: Collection[] = [
     featureFrom: "2026-11-28",
     featureUntil: "2026-12-25",
   },
+  {
+    slug: "christmas-side-dishes",
+    title: "18 Easy Christmas Side Dishes",
+    seoTitle: "18 Easy Christmas Side Dishes (Make-Ahead Holiday Sides for a Crowd)",
+    description:
+      "18 easy Christmas side dishes: creamy and crispy potatoes, sweet potatoes, casseroles, stuffing, roasted vegetables, cranberry sauce, rolls, cornbread and salads. Most can be made ahead.",
+    intro: [
+      "The main dish gets the attention, but the sides are what fill the plate. These 18 Christmas side dishes cover every spot on the table: potatoes, casseroles, roasted vegetables, bread and something fresh.",
+      "Pick one or two from each group and you have a full holiday spread. Most of them can be made a day or two ahead, so Christmas Day is about reheating, not cooking from scratch.",
+    ],
+    groups: [
+      { title: "Potatoes and sweet potatoes", recipes: ["creamy-mashed-potatoes", "crispy-garlic-roast-potatoes", "maple-mashed-sweet-potatoes", "honey-cinnamon-roasted-sweet-potatoes"] },
+      { title: "Casseroles, stuffing and mac and cheese", recipes: ["cheesy-potato-spinach-casserole", "classic-green-bean-casserole", "bread-stuffing-with-ground-beef", "baked-mac-and-cheese"] },
+      { title: "Roasted and green vegetables", recipes: ["garlic-green-beans", "air-fryer-brussels-sprouts", "honey-roasted-carrots", "roasted-parmesan-cauliflower", "roasted-squash-feta-cranberries"] },
+      { title: "Bread and cranberry sauce", recipes: ["soft-dinner-rolls", "buttermilk-cornbread", "homemade-cranberry-sauce"] },
+      { title: "Something fresh", recipes: ["classic-greek-salad", "copycat-olive-garden-salad"] },
+    ],
+    plan: [
+      { when: "Up to 1 week before", tasks: ["Make the cranberry sauce (keeps 10 days in the fridge).", "Bake the dinner rolls and cornbread and freeze them."] },
+      { when: "2 days before", tasks: ["Make the mashed potatoes and mashed sweet potatoes and refrigerate.", "Assemble the green bean casserole without the onion topping, the potato spinach casserole and the stuffing."] },
+      { when: "Christmas Day", tasks: ["Bake the casseroles and stuffing while the main dish rests.", "Roast the potatoes, carrots and cauliflower, and air fry the Brussels sprouts.", "Reheat the mashed potatoes, warm the bread and toss the salad last."] },
+    ],
+  },
+  {
+    slug: "christmas-cookies-and-desserts",
+    title: "15 Christmas Cookies and Desserts",
+    seoTitle: "15 Easy Christmas Cookies and Desserts for Your Holiday Table",
+    description:
+      "15 easy Christmas cookies and desserts: sugar cookies, gingerbread, red velvet crinkles, thumbprints, fudge, brownies, pecan, pumpkin, apple and sweet potato pies, and banana pudding cups.",
+    intro: [
+      "A plate of homemade cookies and one good pie is all a Christmas dessert table needs. Here are 15 easy holiday cookies and desserts, from cut-out sugar cookies for decorating to classic pies for dinner.",
+      "Cookie doughs freeze well and pies can be baked a day ahead, so you can spread the baking over the whole week instead of one long day.",
+    ],
+    groups: [
+      { title: "Christmas cookies", recipes: ["christmas-sugar-cookies", "soft-chewy-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chewy-chocolate-chip-cookies"] },
+      { title: "Fudge, brownies and bars", recipes: ["chocolate-cashew-fudge", "fudgy-brownies", "copycat-starbucks-lemon-loaf"] },
+      { title: "Pies and make-ahead desserts", recipes: ["classic-pecan-pie", "easy-pumpkin-pie", "classic-apple-pie", "southern-sweet-potato-pie", "easy-apple-crisp", "banana-pudding-cups"] },
+    ],
+  },
+  {
+    slug: "healthy-dinner-ideas",
+    title: "20 Easy Healthy Dinner Ideas",
+    seoTitle: "20 Easy Healthy Dinner Ideas Under 500 Calories (High Protein)",
+    description:
+      "20 easy healthy dinner ideas, each under 500 calories a serving with at least 24 g of protein: salmon and cod, chicken, shrimp, lean beef, big salads and hearty soups.",
+    intro: [
+      "Healthy dinners do not have to be boring or take all evening. Every recipe here is under 500 calories a serving and has at least 24 grams of protein, so it keeps you full without a heavy meal.",
+      "There is a mix of quick weeknight fish and chicken, salads that eat like a full meal, and soups and slow cooker dinners you can make once and eat twice. Nutrition numbers are estimates per serving and are listed on each recipe.",
+    ],
+    groups: [
+      { title: "Salmon, cod and shrimp", recipes: ["honey-garlic-salmon", "air-fryer-salmon", "pan-seared-salmon-lemon-green-beans", "pan-seared-cod-lemon-cream-sauce", "shrimp-tacos-pineapple-salsa", "air-fryer-fish-tacos"] },
+      { title: "Chicken", recipes: ["spinach-stuffed-chicken-breast", "garlic-butter-baked-chicken-thighs", "chicken-fajitas", "slow-cooker-butter-chicken"] },
+      { title: "Salads that make a full meal", recipes: ["grilled-chicken-salad-honey-mustard", "thai-steak-salad", "shrimp-avocado-salad", "tuna-green-bean-salad"] },
+      { title: "Lean beef", recipes: ["garlic-herb-roast-beef", "beef-kofta-kebabs", "slow-cooker-beef-pot-roast"] },
+      { title: "Soups and chili", recipes: ["classic-beef-chili", "homemade-chicken-noodle-soup", "slow-cooker-vegetable-beef-soup"] },
+    ],
+  },
 ];
 
 export const getCollection = (slug: string) => collections.find((c) => c.slug === slug);

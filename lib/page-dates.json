@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-11-25"
+  "modified": "2026-11-26"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -79,9 +79,21 @@
   "published": "2026-11-06",
   "modified": "2026-11-25"
  },
+ "/collection/christmas-cookies-and-desserts/": {
+  "published": "2026-11-26",
+  "modified": "2026-11-26"
+ },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
   "modified": "2026-11-25"
+ },
+ "/collection/christmas-side-dishes/": {
+  "published": "2026-11-26",
+  "modified": "2026-11-26"
+ },
+ "/collection/healthy-dinner-ideas/": {
+  "published": "2026-11-26",
+  "modified": "2026-11-26"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",

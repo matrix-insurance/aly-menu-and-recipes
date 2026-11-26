@@ -93,3 +93,13 @@ Designs 4 and 5 (`python3 scripts/make_pins.py --set=b <slugs>`), CSV via `pytho
 Log: pinterest/scheduled-account2.json (separate from account 1).
 - 2026-11-27: pinterest/account2-2026-11-28.csv, 114 pins (57 recipes x 2 designs), Nov 28 to Dec 26, 4 a day at 14:00, 17:30, 20:30, 23:30 UTC.
 - Not yet on account 2: every recipe that has no -1/-2/-3 pins yet (see list above). Make their set b pins when their account 1 pins are made.
+
+## Strategy from BeCentsational (studied 2026-11-27)
+Their account: 37k followers, 10m+ monthly views, 51k pins, food site becentsational.com (dinner ideas, healthy, pasta).
+What drives it: listicle ROUNDUP pins ("30 Christmas Dinner Sides") with a photo collage and a big bold number banner,
+plus bright overhead single-dish pins; seasonal roundups pinned weeks early; many pins per post.
+Our version:
+- Roundup pages = collections in lib/collections.ts (title starts with the real count). Pins: `python3 scripts/make_roundup_pins.py` (designs 1-2 account 1, 3-4 account 2).
+- Live roundups: christmas-side-dishes (18), christmas-cookies-and-desserts (15), healthy-dinner-ideas (20). Pins scheduled in roundups-2026-11-28.csv and account2-roundups-2026-11-28.csv.
+- Next roundups once we have enough recipes: Christmas appetizers, Christmas breakfast, easy pasta recipes, ground beef dinners, chicken dinner ideas, New Year party food.
+- Recipes to add (their popular dishes, our own halal versions, 2 to 3 a day): salmon with mango salsa, lemon posset (no gelatin), Italian bow tie pasta salad, lemon cream crepes, eggs Benedict with smoked salmon, Christmas crack (saltine toffee), cranberry brie bites, garlic parmesan pull-apart bread, tuscan chicken pasta, beef and broccoli.
