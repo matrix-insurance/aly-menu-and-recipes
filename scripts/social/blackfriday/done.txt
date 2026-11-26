@@ -1,0 +1,15 @@
+7-brew
+arbys
+burger-king
+cheesecake-factory
+chipotle
+churchs-texas-chicken
+dennys
+dunkin-donuts
+hardees
+mortons
+outback-steakhouse
+red-lobster
+scooters-coffee
+starbucks
+whataburger
