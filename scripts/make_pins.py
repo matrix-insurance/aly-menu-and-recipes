@@ -7,6 +7,7 @@ Builds Pinterest pin images (1000x1500) for every recipe.
 
 Source photo: assets/photos/<slug>.jpg (falls back to public/images/<slug>/hero.webp).
 Output: public/pins/<slug>-1.jpg, -2.jpg, -3.jpg  (three designs per recipe)
+        --set=b  second Pinterest account designs: <slug>-4.jpg, -5.jpg
 """
 import glob, json, os, sys, textwrap
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
@@ -201,6 +202,81 @@ def design_season(photo, r, label):
     return c
 
 
+# ---- Second Pinterest account (set b): two extra designs with different layouts, crops and colors ----
+CREAM = (255, 252, 246)
+PLUM = (74, 44, 58)
+GOLD = (233, 180, 76)
+
+
+def zoom_crop(photo, size, fy, zoom=1.22, fx=0.5):
+    """Tighter crop than sets 1 to 3 so the pin image itself is different."""
+    w, h = photo.size
+    cw, ch = int(w / zoom), int(h / zoom)
+    left = int((w - cw) * fx)
+    top = int((h - ch) * fy)
+    return ImageOps.fit(photo.crop((left, top, left + cw, top + ch)), size, Image.LANCZOS, centering=(0.5, 0.5))
+
+
+def design_4(photo, r):
+    """Sage title band on top, zoomed photo below, round time badge, gold footer."""
+    c = Image.new("RGB", (W, H), SAGE)
+    d = ImageDraw.Draw(c)
+    f, lines = fit_title(d, r["title"], 880, 3, 92, 58)
+    lh = int(f.size * 1.1)
+    head_h = 70 + 50 + lh * len(lines) + 60
+    centered(d, 62, "Homemade and easy", sans(32, 600), GOLD)
+    y = 120
+    for ln in lines:
+        centered(d, y, ln, f, CREAM)
+        y += lh
+    ph_h = H - head_h - 110
+    c.paste(zoom_crop(photo, (W, ph_h), r.get("_fy", 0.5), 1.22, 0.42), (0, head_h))
+    d = ImageDraw.Draw(c)
+    # time badge
+    cx, cy, rad = W - 150, head_h + ph_h - 150, 105
+    d.ellipse([cx - rad, cy - rad, cx + rad, cy + rad], fill=CREAM, outline=GOLD, width=8)
+    tm = total(r)
+    if tm < 60:
+        num, unit = str(tm), "min"
+    else:
+        h, m = divmod(tm, 60)
+        num, unit = f"{h} hr", (f"{m} min" if m else "total")
+    centered_at = lambda yy, txt, fnt: d.text((cx - d.textlength(txt, font=fnt) / 2, yy), txt, font=fnt, fill=PLUM)
+    centered_at(cy - 58, num, display(60 if len(num) > 3 else 64))
+    centered_at(cy + 14, unit, sans(30, 600))
+    d.rectangle([0, H - 110, W, H], fill=GOLD)
+    centered(d, H - 78, "alymenuandrecipes.com", sans(34, 700), PLUM)
+    return c
+
+
+def design_5(photo, r):
+    """Mirrored full-bleed photo, cream card on top with title, plum pill with time and ingredient count."""
+    c = zoom_crop(ImageOps.mirror(photo), (W, H), r.get("_fy", 0.5), 1.1, 0.5).convert("RGB")
+    d = ImageDraw.Draw(c)
+    f, lines = fit_title(d, r["title"], 780, 3, 88, 56)
+    lh = int(f.size * 1.1)
+    cat = CATEGORY_NAMES.get(r["category"], "Recipe")
+    card_h = 60 + 50 + lh * len(lines) + 50
+    card = Image.new("RGBA", (860, card_h), (*CREAM, 244))
+    card = rounded(card.convert("RGB"), 36)
+    c.paste(card, (70, 70), card)
+    d = ImageDraw.Draw(c)
+    centered(d, 110, cat, sans(30, 700), SAGE)
+    y = 160
+    for ln in lines:
+        centered(d, y, ln, f, PLUM)
+        y += lh
+    n = sum(len(g["items"]) for g in r["ingredients"])
+    pill = f"{mins(total(r))}, {n} ingredients"
+    pf = sans(38, 700)
+    pw = d.textlength(pill, font=pf) + 90
+    d.rounded_rectangle([(W - pw) / 2, H - 230, (W + pw) / 2, H - 150], radius=40, fill=PLUM)
+    centered(d, H - 211, pill, pf, CREAM)
+    d.rectangle([0, H - 90, W, H], fill=CREAM)
+    centered(d, H - 64, "alymenuandrecipes.com", sans(30, 600), PLUM)
+    return c
+
+
 def main():
     global CATEGORY_NAMES
     src = open(os.path.join(ROOT, "lib", "categories.ts")).read()
@@ -228,7 +304,8 @@ def main():
                 design_season(photo, r, season).save(out, "JPEG", quality=84, optimize=True, progressive=True)
                 made += 1
             continue
-        for i, fn in enumerate((design_1, design_2, design_3), 1):
+        set_b = "--set=b" in sys.argv
+        for i, fn in (((4, design_4), (5, design_5)) if set_b else enumerate((design_1, design_2, design_3), 1)):
             out = os.path.join(OUT, f"{r['slug']}-{i}.jpg")
             if os.path.exists(out) and not force:
                 continue

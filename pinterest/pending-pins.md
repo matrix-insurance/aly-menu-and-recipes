@@ -87,3 +87,9 @@ Total: 72 recipes
 ## Video pins (recipe reels), CSV made 2026-11-21
 File: pinterest/videos-2026-11-21.csv (23 video pins, Nov 22 to Nov 27, slots 13:00, 17:00, 20:30, 23:30 UTC, no clash with image pins).
 Videos are served from Zernio's public media links (not Vercel). New reels: run the "Recipe video sync" workflow, then build the next video CSV from pinterest/video-media.json.
+
+## Second Pinterest account
+Designs 4 and 5 (`python3 scripts/make_pins.py --set=b <slugs>`), CSV via `python3 scripts/make_pins_csv_b.py --start=YYYY-MM-DD --days=30`.
+Log: pinterest/scheduled-account2.json (separate from account 1).
+- 2026-11-27: pinterest/account2-2026-11-28.csv, 114 pins (57 recipes x 2 designs), Nov 28 to Dec 26, 4 a day at 14:00, 17:30, 20:30, 23:30 UTC.
+- Not yet on account 2: every recipe that has no -1/-2/-3 pins yet (see list above). Make their set b pins when their account 1 pins are made.
