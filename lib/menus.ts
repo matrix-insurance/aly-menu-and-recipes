@@ -1062,7 +1062,7 @@ export const menus: ChainMenu[] = [
       "Hours vary by location, so check the Chipotle app before you go.",
     ],
     faqs: [
-      { q: "Does Chipotle have a deal for Thanksgiving week 2026?", a: "Yes. On Wednesday, November 25, 2026, from 5 PM to 9 PM local time, Chipotle Rewards members get a free entree when they buy one, in restaurant only. Scan your Rewards code at checkout. The free entree must cost the same or less, and the limit is 5 free entrees per check. From November 27 to 30, code CYBER26 takes off the delivery fee on Chipotle app or chipotle.com delivery orders of $10 or more." },
+      { q: "Does Chipotle have a Cyber Weekend deal in 2026?", a: "Yes. From November 27 to 30, 2026, code CYBER26 takes off the delivery fee on Chipotle app or chipotle.com delivery orders of $10 or more." },
       { q: "Is a bowl or a burrito cheaper at Chipotle?", a: "They cost the same. The price depends on the protein, so a chicken bowl and a chicken burrito are both about $9.79." },
       { q: "Does guacamole cost extra at Chipotle?", a: "Yes, on most entrees. It is included at no extra charge when you order the Veggie bowl, burrito, salad or tacos." },
       { q: "What toppings are free at Chipotle?", a: "Rice, beans, all the salsas, fajita veggies, cheese, sour cream and lettuce are included. You can also ask for extra rice, beans and salsa at no charge." },
