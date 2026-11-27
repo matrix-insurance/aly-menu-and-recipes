@@ -49,8 +49,8 @@ TXT = {
            "tags": "#tarjoukset #pikaruoka #ruoka #säästä #suomi #kupongit", "cap": "Viikon parhaat pikaruokatarjoukset"},
 }
 THEME = {
-    "ufm": {"name": "USA Food Menu", "domain": "usafoodmenu.com", "bg": (11, 31, 58), "bg2": (20, 52, 92), "accent": (230, 57, 70), "accent2": (255, 209, 102), "ink": (255, 255, 255)},
-    "mi": {"name": "Menu Info", "domain": "menu-info.com", "bg": (42, 26, 18), "bg2": (74, 44, 28), "accent": (242, 107, 29), "accent2": (255, 214, 160), "ink": (255, 246, 236)},
+    "ufm": {"name": "USA Food Menu", "tag": "#USAFoodMenu", "domain": "usafoodmenu.com", "bg": (11, 31, 58), "bg2": (20, 52, 92), "accent": (230, 57, 70), "accent2": (255, 209, 102), "ink": (255, 255, 255)},
+    "mi": {"name": "Menu Info", "tag": "#MenuInfo", "domain": "menu-info.com", "bg": (42, 26, 18), "bg2": (74, 44, 28), "accent": (242, 107, 29), "accent2": (255, 214, 160), "ink": (255, 246, 236)},
 }
 
 # ------------------------------------------------------------------ helpers
@@ -224,7 +224,7 @@ def make_scenes(reel):
             ld.rounded_rectangle((x0, y, x0 + tw + 96, y + 108), 54, fill=col + (255,))
             ld.text((x0 + 48 + tw/2, y + 54), c["name"], font=f3, fill=(255, 255, 255, 255) if lum(col) < 170 else (20, 20, 20, 255), anchor="mm")
             put(im, L, ai); y += 132
-        ImageDraw.Draw(im).text((W/2, H - 120), th["domain"], font=mont(40, 700), fill=th["ink"] + (190,), anchor="mm")
+        ImageDraw.Draw(im).text((W/2, H - 120), th["name"], font=mont(40, 700), fill=th["ink"] + (190,), anchor="mm")
         return im
     def chain_scene(c, idx):
         col = hex2rgb(c["color"]); cbg = gradient(darken(col, 0.85), darken(col, 0.45))
@@ -274,8 +274,8 @@ def make_scenes(reel):
         im = BG.copy(); im.alpha_composite(dots)
         a = ease(t / 0.4); L = layer(); ld = ImageDraw.Draw(L)
         ld.text((W/2, 640), tx["full"], font=mont(54, 600), fill=th["ink"] + (255,), anchor="mm")
-        f = fit(ld, th["domain"], anton, 150, W - 120)
-        ld.text((W/2, 790), th["domain"], font=f, fill=th["accent2"] + (255,), anchor="mm")
+        f = fit(ld, th["name"], anton, 150, W - 120)
+        ld.text((W/2, 790), th["name"], font=f, fill=th["accent2"] + (255,), anchor="mm")
         put(im, L, a)
         a2 = ease((t - 0.5) / 0.4); L = layer(); ld = ImageDraw.Draw(L)
         ff = mont(46, 800); lines = wrap(ld, tx["follow"], ff, W - 260); y = 1010
@@ -328,10 +328,23 @@ def caption(reel):
     for c in reel["chains"]:
         best = c["rows"][0]
         lines.append(f"{c['name']}: {best['name']} {best['price']}")
-    lines += ["", f"{tx['full']} {reel['site_link']}", tx["vary"] + ".", "", tx["tags"]]
+    lines += ["", f"{tx['full']} {th['name']}", tx["vary"] + ".", "", f"{th['tag']} {tx['tags']}"]
     title = f"{tx['cap']}: {names}"
     if len(title) > 92: title = title[:89].rsplit(",", 1)[0] + "..."
     return title + " #shorts", "\n".join(lines), title
+
+def strip_links(text, brand_tag):
+    """Remove every URL (and lines that only point at one) from a caption; make sure the brand hashtag is there."""
+    out = []
+    for line in text.split("\n"):
+        if re.search(r"(?i)^full recipe", line.strip()): continue
+        if re.search(r"https?://|www\.", line):
+            line = re.sub(r"\s*(https?://|www\.)\S+", "", line).rstrip(" :👉-")
+            if not line.strip() or re.search(r"(?i)full recipe|all deals|todas las|alle angebote|wszystkie|kaikki", line): continue
+        out.append(line)
+    t = re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+    if brand_tag.lower() not in t.lower(): t += "\n\n" + brand_tag
+    return t
 
 ZAPI = "https://zernio.com/api/v1"
 def zh():
@@ -384,9 +397,8 @@ def image_caption(reel):
         for r in c["rows"]:
             det = f" ({r['details']})" if r.get("details") else ""
             lines.append(f"• {r['name']}: {r['price']}{det}")
-        lines.append(f"👉 {c['url']}")
         lines.append("")
-    lines += [f"{tx['full']} {reel['site_link']}", tx["vary"] + ".", "", tx["tags"]]
+    lines += [f"{tx['full']} {th['name']}", tx["vary"] + ".", "", f"{th['tag']} {tx['tags']}"]
     return "\n".join(lines)
 
 def render_deal_images(reel, workdir):
@@ -397,18 +409,18 @@ def render_deal_images(reel, workdir):
     for k, (dur, fn) in enumerate(scenes):
         f = os.path.join(workdir, f"{reel['id']}-{k + 1}.jpg")
         im = fn(dur, dur)
-        ImageDraw.Draw(im).text((W / 2, H - 50), THEME[reel["brand"]]["domain"], font=mont(40, 800), fill=(255, 255, 255, 235), anchor="mm")
+        ImageDraw.Draw(im).text((W / 2, H - 50), THEME[reel["brand"]]["name"], font=mont(40, 800), fill=(255, 255, 255, 235), anchor="mm")
         im.convert("RGB").save(f, quality=86, optimize=True)
         out.append(f)
     return out
 
 def zernio_image_post(reel, when_local, tz, workdir, log):
-    """Facebook photo post: one card per chain, every deal and the chain page links in the text."""
+    """Facebook photo post: one card per chain and every deal in the text. No links, brand name and brand hashtag only."""
     amap = zaccounts()
     if "facebook" not in amap: raise RuntimeError("no Facebook account on Zernio")
     imgs = [zupload(f, "image/jpeg") for f in render_deal_images(reel, workdir)]
     body = {"content": image_caption(reel), "mediaItems": [{"type": "image", "url": u} for u in imgs],
-            "platforms": [{"platform": "facebook", "accountId": amap["facebook"], "platformSpecificData": {"firstComment": f"{TXT[reel['lang']]['full']} {reel['site_link']}"}}]}
+            "platforms": [{"platform": "facebook", "accountId": amap["facebook"]}]}
     post, urls = zpost(body, when_local, tz)
     what = "PUBLISHED NOW" if not when_local else f"scheduled {when_local} {tz}"
     log(f"{reel['id']} image post: {what} on ['facebook'] {' '.join(urls)}")
@@ -448,6 +460,22 @@ def main():
         return
     since = (datetime.date.today() - datetime.timedelta(days=7)).isoformat()
     reels = build_reels(lambda s: collect_network(s, since))
+    if mode == "--strip-scheduled":
+        import requests
+        r = requests.get(f"{ZAPI}/posts", headers=zh(), params={"status": "scheduled", "limit": 100}, timeout=60)
+        js = r.json() if r.ok else {}
+        posts = js.get("posts", js.get("data", [])) if isinstance(js, dict) else js
+        log(f"STRIP: {len(posts or [])} scheduled posts (HTTP {r.status_code})")
+        for p in posts or []:
+            c = p.get("content") or ""
+            if "http" not in c: continue
+            brand = "#AlysMenuAndRecipes" if "alymenuandrecipes" in c else ("#USAFoodMenu" if "usafoodmenu" in c else "#MenuInfo")
+            new = strip_links(c, brand)
+            pid = p.get("_id") or p.get("id")
+            u = requests.put(f"{ZAPI}/posts/{pid}", headers={**zh(), "Content-Type": "application/json"}, json={"content": new}, timeout=60)
+            log(f"STRIP {pid} ({p.get('scheduledFor')}): HTTP {u.status_code} {u.text[:150] if not u.ok else ''}")
+        open(os.path.join(HERE, "last_run.md"), "w").write("\n".join(logs) + "\n")
+        return
     if mode == "--check":  # dry run: read every source, render one reel, check Zernio accounts, post nothing
         for r in reels: log(f"CHECK {r['id']}: {', '.join(c['name'] + ' (' + str(len(c['rows'])) + ' deals, upd ' + c.get('updated', '') + ')' for c in r['chains'])}")
         if reels:

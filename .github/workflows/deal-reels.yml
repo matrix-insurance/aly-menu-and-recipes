@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "--now posts the first reel and photo post right away and schedules the rest; --run schedules everything"
+        description: "--now posts the first reel and photo post right away and schedules the rest; --run schedules everything; --strip-scheduled removes links from posts already scheduled"
         default: "--now"
   push:
     branches: [main]
@@ -57,7 +57,7 @@ jobs:
           cat /tmp/last_run.md >> social/deal-reels-log.md
           git config user.name "social-bot"
           git config user.email "social-bot@users.noreply.github.com"
-          if [ "${{ github.event_name }}" != "push" ] && [ "${{ steps.guard.outputs.skip }}" != "1" ] && grep -q "PUBLISHED NOW\|scheduled" /tmp/last_run.md; then echo "${{ steps.guard.outputs.week }}" > social/deal-reels-week.txt; git add social/deal-reels-week.txt; fi
+          if [ "${{ github.event_name }}" != "push" ] && [ "${{ steps.guard.outputs.skip }}" != "1" ] && grep -q " reel: \(PUBLISHED NOW\|scheduled\)" /tmp/last_run.md; then echo "${{ steps.guard.outputs.week }}" > social/deal-reels-week.txt; git add social/deal-reels-week.txt; fi
           git add social/deal-reels-log.md
           git commit -m "Deal reels log [skip ci]" || true
           git push origin social || true
