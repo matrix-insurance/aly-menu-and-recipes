@@ -19,7 +19,7 @@ export const collections: Collection[] = [
     title: "Easy Thanksgiving Recipes",
     seoTitle: "Easy Thanksgiving Recipes 2026: Full Menu and Make-Ahead Plan",
     description:
-      "21 easy Thanksgiving recipes for a complete menu: roast turkey with gravy, stuffing, classic and healthy sides, cornbread and rolls, soup, pumpkin, sweet potato, apple and pecan pie, plus a day-by-day make-ahead plan.",
+      "23 easy Thanksgiving recipes for a complete menu: roast turkey with gravy, stuffing, classic and healthy sides, cornbread and rolls, soup, pumpkin, sweet potato, apple and pecan pie, plus a day-by-day make-ahead plan.",
     intro: [
       "Thanksgiving dinner is easier when you plan the menu and cook a few dishes ahead. Here is a full, classic menu that serves 8 to 12 people, with every recipe written step by step.",
       "Thanksgiving is on Thursday, November 26, 2026. Use the make-ahead plan below so that on the day you only roast the turkey, make gravy and reheat the sides.",
