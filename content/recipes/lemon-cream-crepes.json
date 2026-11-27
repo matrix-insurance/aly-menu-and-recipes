@@ -1,0 +1,227 @@
+{
+  "slug": "lemon-cream-crepes",
+  "title": "Lemon Cream Crepes",
+  "seoTitle": "Lemon Cream Crepes with Homemade Lemon Curd (Easy Recipe)",
+  "description": "Thin, buttery crepes filled with a fluffy lemon cream and topped with homemade lemon curd. A bright brunch or dessert that can be made ahead, ready in about 1 hour 25 minutes including resting and chilling.",
+  "category": "desserts",
+  "extraCategories": ["breakfast", "vegetarian", "holiday"],
+  "cuisine": "French",
+  "course": "Dessert",
+  "keywords": [
+    "lemon cream crepes",
+    "lemon crepes",
+    "crepes with lemon curd",
+    "lemon cream cheese crepes",
+    "christmas brunch crepes"
+  ],
+  "datePublished": "2026-11-27",
+  "image": {
+    "src": "lemon-cream-crepes/hero.webp",
+    "alt": "A hand spooning lemon curd onto a stack of thin crepes on a white plate, with a lit candle and white tulips behind",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 3807390",
+    "creditUrl": "https://www.pexels.com/photo/3807390/"
+  },
+  "prepTime": 25,
+  "cookTime": 30,
+  "restTime": 30,
+  "servings": 6,
+  "servingLabel": "servings",
+  "difficulty": "Medium",
+  "intro": [
+    "These lemon cream crepes are what I make when I want brunch to feel like a treat. Soft, thin crepes get rolled around a cloud of lemon cream, then a spoonful of tart lemon curd goes over the top.",
+    "There are three parts, but none of them is hard. The crepe batter is mixed in a blender and rests while you make the lemon curd on the stove. Once the curd is cold, half of it is folded into whipped cream and cream cheese for the filling and the rest is saved for spooning on top.",
+    "Everything can be made the day before, so on a busy morning like Christmas you only fill, fold and serve."
+  ],
+  "whyYoullLove": [
+    "Bright, fresh lemon flavor that is not too sweet",
+    "Crepe batter mixed in a blender in 1 minute",
+    "Crepes, curd and filling all keep in the fridge overnight",
+    "Works as a special brunch or a light dessert"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Lemons",
+      "text": "You need about 3 medium lemons for the zest and juice. Zest them before juicing, and use fresh juice only. Bottled juice tastes flat in a curd."
+    },
+    {
+      "title": "Milk",
+      "text": "Whole milk makes the most tender crepes. 2% milk works too; the crepes will be a little thinner and less rich."
+    },
+    {
+      "title": "Cream cheese",
+      "text": "Full-fat block cream cheese at room temperature keeps the filling thick enough to stay inside the crepes. Spreadable tub cream cheese makes a looser filling."
+    },
+    {
+      "title": "Vanilla",
+      "text": "Use pure vanilla or an alcohol-free vanilla flavoring if you prefer. It is optional, so you can leave it out."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Lemon curd",
+      "items": [
+        { "amount": 2, "item": "large eggs" },
+        { "amount": 0.5, "unit": "cup", "item": "granulated sugar" },
+        { "amount": 0.33, "unit": "cup", "item": "fresh lemon juice", "note": "from 2 to 3 lemons" },
+        { "amount": 1, "unit": "tbsp", "item": "lemon zest" },
+        { "amount": 4, "unit": "tbsp", "item": "unsalted butter", "note": "cut into cubes" }
+      ]
+    },
+    {
+      "title": "Crepes",
+      "items": [
+        { "amount": 1, "unit": "cup", "item": "all-purpose flour", "note": "125 g" },
+        { "amount": 1.25, "unit": "cups", "item": "whole milk" },
+        { "amount": 2, "item": "large eggs" },
+        { "amount": 2, "unit": "tbsp", "item": "unsalted butter", "note": "melted, plus more for the pan" },
+        { "amount": 1, "unit": "tbsp", "item": "granulated sugar" },
+        { "amount": 0.25, "unit": "tsp", "item": "salt" }
+      ]
+    },
+    {
+      "title": "Lemon cream filling",
+      "items": [
+        { "amount": 4, "unit": "oz", "item": "cream cheese", "note": "softened" },
+        { "amount": 0.33, "unit": "cup", "item": "powdered sugar" },
+        { "amount": 1, "unit": "tsp", "item": "lemon zest" },
+        { "amount": 1, "unit": "tsp", "item": "vanilla extract", "note": "optional" },
+        { "amount": 1, "unit": "cup", "item": "cold heavy cream" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cook the lemon curd",
+      "text": "In a small saucepan, whisk the 2 eggs and 1/2 cup sugar until smooth, then whisk in the lemon juice and zest. Add the butter. Cook over medium-low heat, whisking constantly, for 6 to 8 minutes, until the curd is thick enough to coat the back of a spoon and reaches 170°F on an instant-read thermometer. Do not let it boil."
+    },
+    {
+      "title": "Chill the curd",
+      "text": "Pour the curd through a fine mesh strainer into a bowl to catch any cooked egg bits and the zest. Press plastic wrap directly onto the surface and refrigerate for at least 30 minutes, until cold and set."
+    },
+    {
+      "title": "Blend the batter",
+      "text": "Put the flour, milk, 2 eggs, 2 tablespoons melted butter, 1 tablespoon sugar and salt in a blender. Blend for about 30 seconds, until smooth, scraping down the sides once. Let the batter rest at room temperature for 30 minutes while the curd chills. Resting relaxes the flour so the crepes are tender and do not tear."
+    },
+    {
+      "title": "Cook the crepes",
+      "text": "Heat an 8 inch nonstick skillet over medium heat and brush it with a little butter. Pour in about 3 tablespoons of batter and swirl the pan right away to coat the bottom in a thin layer. Cook for about 1 minute, until the edges are light golden and lift easily, then flip and cook 20 to 30 seconds more. Stack the crepes on a plate. You should get about 12 crepes."
+    },
+    {
+      "title": "Make the lemon cream",
+      "text": "Beat the softened cream cheese, powdered sugar, lemon zest and vanilla with a hand mixer until smooth. Add the cold heavy cream and beat on medium-high for 2 to 3 minutes, until it holds stiff peaks. Fold in half of the chilled lemon curd, about 1/2 cup, just until streaky."
+    },
+    {
+      "title": "Fill and serve",
+      "text": "Spread about 3 tablespoons of lemon cream over one half of each crepe, then fold it in half and in half again to make a triangle, or roll it up. Put 2 crepes on each plate and spoon the remaining lemon curd over the top. Serve right away."
+    }
+  ],
+  "tips": [
+    "The first crepe is often a test. Use it to adjust the heat and the amount of batter.",
+    "If the batter is thicker than heavy cream after resting, whisk in 1 to 2 tablespoons of milk.",
+    "Stack cooked crepes with a square of parchment between them if you are making them ahead, so they peel apart easily.",
+    "Dust the plates with powdered sugar or add a few fresh blueberries or raspberries for color."
+  ],
+  "substitutions": [
+    {
+      "swap": "Homemade lemon curd",
+      "with": "1 cup store-bought lemon curd. Pick one made with real lemon juice, butter and eggs."
+    },
+    {
+      "swap": "Cream cheese",
+      "with": "Mascarpone, the same amount, for a softer and richer filling."
+    },
+    {
+      "swap": "All-purpose flour",
+      "with": "A 1 to 1 gluten-free flour blend. Rest the batter for the full 30 minutes and cook the crepes a little longer before flipping."
+    },
+    {
+      "swap": "Lemons",
+      "with": "Limes or oranges for the curd and zest. With oranges, cut the sugar in the curd to 1/3 cup."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Crepes tear when you flip them",
+      "fix": "Let the batter rest for 30 minutes and wait until the edges look dry and lift on their own before flipping."
+    },
+    {
+      "mistake": "Thick, pancake-like crepes",
+      "fix": "Use only about 3 tablespoons of batter for an 8 inch pan and swirl it right away. Thin the batter with a little milk if needed."
+    },
+    {
+      "mistake": "Lemon curd tastes eggy or has lumps",
+      "fix": "Cook it over medium-low heat and whisk the whole time. Straining it at the end removes any small cooked bits."
+    },
+    {
+      "mistake": "Filling runs out of the crepes",
+      "fix": "Beat the cream to stiff peaks and fold in only half the curd. Fill the crepes right before serving."
+    }
+  ],
+  "serveWith": [
+    "Eggs Benedict with Smoked Salmon",
+    "Mixed Berry Smoothie",
+    "Overnight French Toast Casserole",
+    "Fresh berries"
+  ],
+  "storage": {
+    "fridge": "Store unfilled crepes, separated with parchment, in a zip-top bag for up to 3 days. Keep the lemon curd covered for up to 1 week and the lemon cream for up to 2 days. Filled crepes are best eaten within 1 day.",
+    "freezer": "Freeze unfilled crepes, stacked with parchment between them, in a freezer bag for up to 2 months. Lemon curd freezes for up to 3 months. Do not freeze the lemon cream.",
+    "reheat": "Thaw frozen crepes in the fridge overnight. Warm them in a dry skillet for 15 to 20 seconds a side, or serve them at room temperature, then fill."
+  },
+  "equipment": [
+    {
+      "name": "8 inch nonstick crepe pan",
+      "amazon": "8 inch nonstick crepe pan",
+      "why": "Low sides make it easy to swirl the batter thin and flip each crepe."
+    },
+    {
+      "name": "Blender",
+      "amazon": "countertop blender",
+      "why": "Makes a lump-free crepe batter in about 30 seconds."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer digital",
+      "why": "Shows when the lemon curd has thickened and reached 170°F."
+    },
+    {
+      "name": "Hand mixer",
+      "amazon": "electric hand mixer",
+      "why": "Whips the cream and cream cheese to stiff peaks in a few minutes."
+    }
+  ],
+  "nutrition": {
+    "calories": 578,
+    "protein": 10,
+    "carbs": 45,
+    "fat": 40,
+    "saturatedFat": 24,
+    "fiber": 1,
+    "sugar": 30,
+    "sodium": 225
+  },
+  "faqs": [
+    {
+      "q": "Can I make lemon cream crepes ahead of time?",
+      "a": "Yes. Cook the crepes and the lemon curd up to 3 days ahead and the lemon cream up to 1 day ahead. Keep them separate in the fridge and fill the crepes just before serving."
+    },
+    {
+      "q": "Why does crepe batter need to rest?",
+      "a": "Resting for 30 minutes lets the flour soak up the liquid and the bubbles from blending settle. The crepes cook more evenly and are less likely to tear."
+    },
+    {
+      "q": "How do I know when lemon curd is done?",
+      "a": "It coats the back of a spoon, a line drawn through it with your finger holds, and it reads 170°F on an instant-read thermometer. It thickens more as it chills."
+    },
+    {
+      "q": "Can I use store-bought lemon curd?",
+      "a": "Yes. Use 1 cup, folding half into the filling and spooning the rest on top. Read the ingredient list and choose a brand you trust."
+    },
+    {
+      "q": "Are these crepes halal friendly?",
+      "a": "Yes. There is no meat or alcohol in this recipe. If you use vanilla, pick one you are comfortable with or an alcohol-free vanilla flavoring."
+    }
+  ]
+}

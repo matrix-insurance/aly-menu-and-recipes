@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 72 recipes
+Total: 74 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -53,6 +53,7 @@ Total: 72 recipes
 - crispy-garlic-roast-potatoes
 - easy-chicken-pot-pie
 - easy-shakshuka
+- eggs-benedict-smoked-salmon
 - frozen-strawberry-lemonade
 - garlic-green-beans
 - greek-pasta-salad
@@ -60,6 +61,7 @@ Total: 72 recipes
 - honey-roasted-carrots
 - instant-pot-chicken-bone-broth
 - instant-pot-lentil-soup
+- lemon-cream-crepes
 - lemon-herb-roast-chicken
 - mango-lassi
 - mixed-berry-smoothie
@@ -101,5 +103,8 @@ plus bright overhead single-dish pins; seasonal roundups pinned weeks early; man
 Our version:
 - Roundup pages = collections in lib/collections.ts (title starts with the real count). Pins: `python3 scripts/make_roundup_pins.py` (designs 1-2 account 1, 3-4 account 2).
 - Live roundups: christmas-side-dishes (18), christmas-cookies-and-desserts (15), healthy-dinner-ideas (20). Pins scheduled in roundups-2026-11-28.csv and account2-roundups-2026-11-28.csv.
-- Next roundups once we have enough recipes: Christmas appetizers, Christmas breakfast, easy pasta recipes, ground beef dinners, chicken dinner ideas, New Year party food.
-- Recipes to add (their popular dishes, our own halal versions, 2 to 3 a day): salmon with mango salsa, lemon posset (no gelatin), Italian bow tie pasta salad, lemon cream crepes, eggs Benedict with smoked salmon, Christmas crack (saltine toffee), cranberry brie bites, garlic parmesan pull-apart bread, tuscan chicken pasta, beef and broccoli.
+- 2026-11-27: new roundup christmas-breakfast-recipes (13). Collage pins made (public/pins/collection-christmas-breakfast-recipes-1.jpg to -4.jpg), no CSV yet.
+- christmas-cookies-and-desserts kept at 15 because its pins with "15" are already scheduled; lemon-cream-crepes could be added later as number 16 together with new pins.
+- Next roundups once we have enough recipes: Christmas appetizers, easy pasta recipes, ground beef dinners, chicken dinner ideas, New Year party food.
+- Recipes to add (their popular dishes, our own halal versions, 2 to 3 a day): salmon with mango salsa, lemon posset (no gelatin), Italian bow tie pasta salad, lemon cream crepes (DONE 2026-11-27: lemon-cream-crepes), eggs Benedict with smoked salmon (DONE 2026-11-27: eggs-benedict-smoked-salmon), Christmas crack (saltine toffee), cranberry brie bites, garlic parmesan pull-apart bread, tuscan chicken pasta, beef and broccoli.
+- 2026-11-27: salmon with mango salsa, lemon posset and Italian bow tie pasta salad skipped for now, no suitable real Pexels photo found. Try again next run.

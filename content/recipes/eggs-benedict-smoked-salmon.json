@@ -1,0 +1,219 @@
+{
+  "slug": "eggs-benedict-smoked-salmon",
+  "title": "Eggs Benedict with Smoked Salmon",
+  "seoTitle": "Eggs Benedict with Smoked Salmon and Easy Hollandaise (Eggs Royale)",
+  "description": "Toasted English muffins topped with smoked salmon, soft poached eggs and a lemony hollandaise sauce, finished with arugula and a pinch of chili flakes. A special brunch ready in about 35 minutes.",
+  "category": "breakfast",
+  "extraCategories": ["seafood", "holiday"],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": [
+    "eggs benedict with smoked salmon",
+    "smoked salmon eggs benedict",
+    "eggs royale",
+    "salmon benedict",
+    "christmas brunch recipe"
+  ],
+  "datePublished": "2026-11-27",
+  "image": {
+    "src": "eggs-benedict-smoked-salmon/hero.webp",
+    "alt": "Close-up of an English muffin topped with smoked salmon, a poached egg, yellow hollandaise sauce, chili flakes and arugula on a gray plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 4869424",
+    "creditUrl": "https://www.pexels.com/photo/4869424/"
+  },
+  "prepTime": 15,
+  "cookTime": 20,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Medium",
+  "intro": [
+    "I make my eggs Benedict with smoked salmon, which is how a lot of cafes serve it as eggs royale. The salty, silky salmon goes so well with a runny yolk and a buttery lemon sauce that it has become our favorite holiday brunch.",
+    "Most people skip Benedict at home because of the hollandaise. This one is made in a bowl over simmering water, so you can check it with a thermometer and it does not need a blender or any special skill. It takes about 5 minutes and holds warm while you poach the eggs.",
+    "I make this for Christmas morning and birthdays. Toast the muffins, poach the eggs two or four at a time, stack everything up and bring it to the table while the sauce is still warm."
+  ],
+  "whyYoullLove": [
+    "A cafe-style brunch made at home in about 35 minutes",
+    "No meat to cook, just good smoked salmon",
+    "Hollandaise that is cooked to a safe temperature and does not need a blender",
+    "Easy to double for a holiday brunch"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Smoked salmon",
+      "text": "Use thin slices of cold-smoked salmon or lox. It is ready to eat from the package, so it only needs to come to room temperature for 10 minutes before serving."
+    },
+    {
+      "title": "Eggs",
+      "text": "The freshest eggs you can find poach best because the whites hold together. If you are serving young children, older adults or anyone pregnant, use pasteurized eggs for both the sauce and the poached eggs."
+    },
+    {
+      "title": "Butter",
+      "text": "Unsalted butter lets you control the salt, since smoked salmon is already salty. Melt it until hot and bubbling so the sauce stays warm."
+    },
+    {
+      "title": "English muffins",
+      "text": "Split them with a fork instead of a knife for more nooks that catch the sauce. Toast them until golden so they do not go soggy under the egg."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Hollandaise sauce",
+      "items": [
+        { "amount": 3, "item": "large egg yolks" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh lemon juice" },
+        { "amount": 1, "unit": "tbsp", "item": "water" },
+        { "amount": 0.5, "unit": "cup", "item": "unsalted butter", "note": "1 stick, melted and hot" },
+        { "amount": 0.25, "unit": "tsp", "item": "salt" },
+        { "item": "cayenne pepper", "note": "a small pinch" }
+      ]
+    },
+    {
+      "title": "Eggs Benedict",
+      "items": [
+        { "amount": 4, "item": "English muffins", "note": "split" },
+        { "amount": 1, "unit": "tbsp", "item": "softened butter", "note": "for the muffins" },
+        { "amount": 8, "item": "large eggs", "note": "very fresh" },
+        { "amount": 8, "unit": "oz", "item": "smoked salmon", "note": "thinly sliced" },
+        { "amount": 2, "unit": "cups", "item": "baby arugula" },
+        { "amount": 1, "unit": "tbsp", "item": "chopped chives" },
+        { "item": "red pepper flakes", "note": "to taste" },
+        { "item": "lemon wedges", "note": "for serving" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the water",
+      "text": "Fill a wide saucepan with about 3 inches of water and bring it to a gentle simmer, around 180 to 190°F, with small bubbles on the bottom of the pan. Set a second small pot with 1 inch of simmering water on another burner for the sauce."
+    },
+    {
+      "title": "Start the hollandaise",
+      "text": "In a heatproof bowl that sits over the small pot without touching the water, whisk the egg yolks, lemon juice and water. Set it over the simmering water and whisk constantly for 3 to 4 minutes, until the yolks turn pale, thick and foamy and reach 160°F on an instant-read thermometer. Lift the bowl off the heat now and then if the edges start to set."
+    },
+    {
+      "title": "Add the butter",
+      "text": "Take the bowl off the heat. Whisking all the time, pour in the hot melted butter in a thin stream until the sauce is thick and glossy. Whisk in the salt and cayenne. Set the bowl back over the pot with the heat turned off to keep it warm while you finish."
+    },
+    {
+      "title": "Toast the muffins",
+      "text": "Toast the English muffin halves until golden, then spread lightly with the softened butter. Keep them warm on a baking sheet in a 200°F oven."
+    },
+    {
+      "title": "Poach the eggs",
+      "text": "Crack one egg into a fine mesh strainer set over a small bowl and let the thin, watery white drain for a few seconds. Gently tip the egg into the simmering water. Repeat with 3 more eggs. Cook for 3 minutes for soft, runny yolks, or 5 minutes for firm yolks. Lift them out with a slotted spoon and blot on a paper towel. Poach the remaining 4 eggs the same way."
+    },
+    {
+      "title": "Build and serve",
+      "text": "Set 2 muffin halves on each plate. Top each half with smoked salmon and a poached egg, then spoon over the warm hollandaise. Finish with a handful of arugula, chives and a pinch of red pepper flakes. Serve right away with lemon wedges."
+    }
+  ],
+  "tips": [
+    "Keep the poaching water at a gentle simmer. A rolling boil tears the whites apart.",
+    "Poach the eggs up to 1 day ahead. Chill them in ice water, refrigerate in a container of water, then rewarm in hot tap water for 1 to 2 minutes before serving.",
+    "If the hollandaise gets too thick, whisk in warm water 1 teaspoon at a time.",
+    "Take the smoked salmon out of the fridge when you start the sauce so it is not ice cold on the plate."
+  ],
+  "substitutions": [
+    {
+      "swap": "Smoked salmon",
+      "with": "Thin slices of halal smoked turkey breast, or sauteed spinach for a vegetarian Eggs Florentine."
+    },
+    {
+      "swap": "English muffins",
+      "with": "Toasted bagel halves, thick slices of toasted sourdough or a gluten-free English muffin."
+    },
+    {
+      "swap": "Arugula",
+      "with": "Baby spinach, watercress or a few slices of avocado."
+    },
+    {
+      "swap": "Lemon juice in the hollandaise",
+      "with": "Fresh lime juice, the same amount, for a slightly sharper sauce."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Hollandaise turns lumpy or looks scrambled",
+      "fix": "The bowl got too hot. Keep the water at a low simmer, whisk constantly and lift the bowl off the heat for a few seconds if the edges start to cook."
+    },
+    {
+      "mistake": "Sauce splits and looks greasy",
+      "fix": "The butter went in too fast. Whisk 1 tablespoon of warm water into a clean bowl, then slowly whisk the broken sauce into it until it comes back together."
+    },
+    {
+      "mistake": "Wispy, ragged poached eggs",
+      "fix": "Use very fresh eggs and drain the thin white through a strainer before the egg goes into the water."
+    },
+    {
+      "mistake": "Soggy muffins",
+      "fix": "Toast them well and butter them so the egg and sauce do not soak straight in, and assemble right before serving."
+    }
+  ],
+  "serveWith": [
+    "Mixed Berry Smoothie",
+    "Cranberry Orange Scones",
+    "A simple fruit salad",
+    "Homemade Hot Chocolate"
+  ],
+  "storage": {
+    "fridge": "Eggs Benedict is best served right away. Store leftover poached eggs in water and leftover hollandaise in a sealed container in the fridge for up to 2 days. Keep the smoked salmon wrapped and use it within 3 days of opening.",
+    "freezer": "Do not freeze. The poached eggs turn rubbery and the hollandaise separates when thawed.",
+    "reheat": "Rewarm poached eggs in hot water for 1 to 2 minutes. Warm hollandaise in a bowl over hot water, whisking, or in 10 second bursts in the microwave, whisking between each, until it reaches 165°F."
+  },
+  "equipment": [
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer digital",
+      "why": "Tells you exactly when the hollandaise yolks reach 160°F."
+    },
+    {
+      "name": "Fine mesh strainer",
+      "amazon": "fine mesh strainer small stainless steel",
+      "why": "Drains the thin egg white so poached eggs come out neat and round."
+    },
+    {
+      "name": "Balloon whisk",
+      "amazon": "stainless steel balloon whisk",
+      "why": "Whips air into the yolks and keeps the sauce smooth as the butter goes in."
+    },
+    {
+      "name": "Slotted spoon",
+      "amazon": "slotted spoon stainless steel",
+      "why": "Lifts poached eggs out of the water without breaking them."
+    }
+  ],
+  "nutrition": {
+    "calories": 610,
+    "protein": 29,
+    "carbs": 27,
+    "fat": 43,
+    "saturatedFat": 22,
+    "fiber": 2,
+    "sugar": 2,
+    "sodium": 1210
+  },
+  "faqs": [
+    {
+      "q": "What is eggs Benedict with smoked salmon called?",
+      "a": "It is often called eggs royale or salmon Benedict: an English muffin, smoked salmon, a poached egg and hollandaise sauce."
+    },
+    {
+      "q": "Is homemade hollandaise safe to eat?",
+      "a": "In this recipe the yolks are whisked over simmering water until they reach 160°F, the temperature the USDA recommends for egg dishes. Check it with an instant-read thermometer, or use pasteurized eggs."
+    },
+    {
+      "q": "Are runny poached eggs safe?",
+      "a": "The USDA recommends cooking eggs until the yolk and white are firm. For runny yolks, use pasteurized eggs, especially for young children, older adults and anyone pregnant. Otherwise poach the eggs for 5 minutes for firm yolks."
+    },
+    {
+      "q": "Can I make eggs Benedict ahead for a crowd?",
+      "a": "Yes. Poach the eggs the day before, chill them in water and rewarm them in hot water. Make the hollandaise about 30 minutes ahead and keep it warm over hot water with the heat off."
+    },
+    {
+      "q": "Is this eggs Benedict halal friendly?",
+      "a": "Yes. The only protein is smoked salmon and eggs, and there is no alcohol in the recipe. Check the label on your smoked salmon if you want to be sure about how it was cured."
+    }
+  ]
+}

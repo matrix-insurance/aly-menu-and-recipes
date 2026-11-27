@@ -51,7 +51,7 @@ export const collections: Collection[] = [
       "Christmas Day 2026 falls on a Friday. Use the plan below to bake cookies early in the week, prep breakfast on Christmas Eve and keep the day itself relaxed.",
     ],
     groups: [
-      { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones"] },
+      { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "eggs-benedict-smoked-salmon", "lemon-cream-crepes"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "easy-roast-turkey", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
@@ -103,6 +103,28 @@ export const collections: Collection[] = [
       { title: "Christmas cookies", recipes: ["christmas-sugar-cookies", "soft-chewy-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chewy-chocolate-chip-cookies"] },
       { title: "Fudge, brownies and bars", recipes: ["chocolate-cashew-fudge", "fudgy-brownies", "copycat-starbucks-lemon-loaf"] },
       { title: "Pies and make-ahead desserts", recipes: ["classic-pecan-pie", "easy-pumpkin-pie", "classic-apple-pie", "southern-sweet-potato-pie", "easy-apple-crisp", "banana-pudding-cups"] },
+    ],
+  },
+  {
+    slug: "christmas-breakfast-recipes",
+    title: "13 Easy Christmas Breakfast Recipes",
+    seoTitle: "13 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
+    description:
+      "13 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, lemon cream crepes, smoked salmon eggs Benedict, shakshuka, oatmeal, smoothies and hot chocolate.",
+    intro: [
+      "Christmas morning should be about opening presents, not standing at the stove. These 13 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
+      "Pick one sweet dish and one savory dish, add a warm drink, and breakfast is done. Most of the baked recipes can be made or prepped a day ahead.",
+    ],
+    groups: [
+      { title: "Make-ahead bakes and sweet rolls", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "blueberry-muffins", "easy-banana-bread"] },
+      { title: "Pancakes and crepes", recipes: ["fluffy-buttermilk-pancakes", "lemon-cream-crepes"] },
+      { title: "Eggs and savory brunch", recipes: ["eggs-benedict-smoked-salmon", "easy-shakshuka", "smoked-salmon-bagel"] },
+      { title: "Lighter options and warm drinks", recipes: ["apple-cinnamon-oatmeal", "mixed-berry-smoothie", "homemade-hot-chocolate"] },
+    ],
+    plan: [
+      { when: "Up to 1 month before", tasks: ["Bake the blueberry muffins and banana bread and freeze them."] },
+      { when: "Christmas Eve", tasks: ["Assemble the French toast casserole or shape the cinnamon rolls and refrigerate overnight.", "Cut the scones and refrigerate them unbaked.", "Make the crepes and the lemon curd for the crepes.", "Thaw the muffins and banana bread on the counter."] },
+      { when: "Christmas morning", tasks: ["Bake the casserole, rolls or scones while the coffee brews.", "Make the hollandaise and poach the eggs for the eggs Benedict, or fill the crepes.", "Blend smoothies and warm the hot chocolate last."] },
     ],
   },
   {
