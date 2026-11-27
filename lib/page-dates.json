@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-11-25"
+  "modified": "2026-11-27"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -33,7 +33,7 @@
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
-  "modified": "2026-11-25"
+  "modified": "2026-11-27"
  },
  "/category/chicken/": {
   "published": "2026-11-05",
@@ -45,7 +45,7 @@
  },
  "/category/desserts/": {
   "published": "2026-11-06",
-  "modified": "2026-11-25"
+  "modified": "2026-11-27"
  },
  "/category/drinks-smoothies/": {
   "published": "2026-11-06",
@@ -53,7 +53,7 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-11-25"
+  "modified": "2026-11-27"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
@@ -65,7 +65,7 @@
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-11-22"
+  "modified": "2026-11-27"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -77,7 +77,11 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-11-25"
+  "modified": "2026-11-27"
+ },
+ "/collection/christmas-breakfast-recipes/": {
+  "published": "2026-11-27",
+  "modified": "2026-11-27"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
@@ -85,7 +89,7 @@
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-11-25"
+  "modified": "2026-11-27"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
@@ -97,7 +101,7 @@
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-11-25"
+  "modified": "2026-11-27"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -113,7 +117,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-11-25"
+  "modified": "2026-11-27"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -125,7 +129,7 @@
  },
  "/menu/chipotle/": {
   "published": "2026-11-10",
-  "modified": "2026-11-24"
+  "modified": "2026-11-27"
  },
  "/menu/five-guys/": {
   "published": "2026-11-15",
@@ -455,6 +459,10 @@
   "published": "2026-11-17",
   "modified": "2026-11-17"
  },
+ "/recipe/eggs-benedict-smoked-salmon/": {
+  "published": "2026-11-27",
+  "modified": "2026-11-27"
+ },
  "/recipe/fluffy-buttermilk-pancakes/": {
   "published": "2026-11-06",
   "modified": "2026-11-06"
@@ -530,6 +538,10 @@
  "/recipe/instant-pot-lentil-soup/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
+ },
+ "/recipe/lemon-cream-crepes/": {
+  "published": "2026-11-27",
+  "modified": "2026-11-27"
  },
  "/recipe/lemon-herb-roast-chicken/": {
   "published": "2026-11-17",
@@ -681,7 +693,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-11-25"
+  "modified": "2026-11-27"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
