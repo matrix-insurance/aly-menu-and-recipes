@@ -26,7 +26,7 @@ export const site = {
   pinterestUrl: "https://pin.it/36sC6Qvj0",
   tiktokUrl: "https://www.tiktok.com/@alymenuandrecipes",
   youtubeUrl: "https://www.youtube.com/channel/UC6I8tuAu3EA8m3o0mT_h12A",
-  pinterestVerify: "",
+  pinterestVerify: "7db84a530441610be3671347a8871897",
   yandexVerify: "310b60ca3d5ef4df",
   monetagVerify: "ab7199b319dc05bc067935a297f8ed0d",
   monetagZone: "12214227",
