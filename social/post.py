@@ -5,6 +5,21 @@ import json, os, sys, datetime, time
 from zoneinfo import ZoneInfo
 import requests
 
+def no_links(t):
+    """Captions carry no links: brand name and brand hashtag only."""
+    import re
+    out = []
+    for line in (t or "").split("\n"):
+        if re.search(r"(?i)^full recipe", line.strip()): continue
+        if re.search(r"https?://|www\.", line):
+            line = re.sub(r"\s*(https?://|www\.)\S+", "", line).rstrip(" :-")
+            if not line.strip(): continue
+        out.append(line)
+    t = re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+    if "#alysmenuandrecipes" not in t.lower(): t += "\n\nAly's Menu and Recipes\n#AlysMenuAndRecipes"
+    return t
+
+
 API = "https://api.upload-post.com/api"
 KEY = os.environ.get("UPLOAD_POST_API_KEY", "").strip()
 H = {"Authorization": f"Apikey {KEY}"}
@@ -78,7 +93,7 @@ for post in q["posts"]:
     if when < now + datetime.timedelta(minutes=20):
         when = (now + datetime.timedelta(minutes=30)).astimezone(tz).replace(second=0, microsecond=0)
         log(f"{post['slug']}: original time passed, moved to {when.isoformat()}")
-    form = [("user", q["profile"]), ("title", post["title"]), ("description", post["description"]),
+    form = [("user", q["profile"]), ("title", post["title"]), ("description", no_links(post["description"])),
             ("scheduled_date", when.strftime("%Y-%m-%dT%H:%M:%S")), ("timezone", post["timezone"]),
             ("youtube_title", post["youtube_title"]), ("privacyStatus", "public"), ("selfDeclaredMadeForKids", "false"),
             ("categoryId", "26"), ("facebook_title", post["facebook_title"]), ("facebook_media_type", "REELS")]
@@ -86,7 +101,7 @@ for post in q["posts"]:
     form += [("tags[]", t) for t in post["tags"]]
     if "pinterest" in plats:
         form += [("pinterest_board_id", q["pinterest_board_id"]), ("pinterest_title", post["pinterest_title"]),
-                 ("pinterest_description", post["pinterest_description"]), ("pinterest_link", post["link"]),
+                 ("pinterest_description", no_links(post["pinterest_description"])),
                  ("pinterest_cover_image_key_frame_time", "1")]
     with open(post["video"], "rb") as fh:
         r = requests.post(f"{API}/upload", headers=H, data=form, files={"video": (os.path.basename(post["video"]), fh, "video/mp4")}, timeout=600)

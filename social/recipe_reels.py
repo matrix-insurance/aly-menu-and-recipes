@@ -2,6 +2,21 @@
 (YouTube Shorts + Facebook Reels). Env: ZERNIO_API_KEY. Site content is read from ./site (main branch).
 Progress is committed after every recipe so a rerun never posts the same recipe twice."""
 import json, os, sys, datetime, time, subprocess, shutil, requests
+
+def no_links(t):
+    """Captions carry no links: brand name and brand hashtag only."""
+    import re
+    out = []
+    for line in (t or "").split("\n"):
+        if re.search(r"(?i)^full recipe", line.strip()): continue
+        if re.search(r"https?://|www\.", line):
+            line = re.sub(r"\s*(https?://|www\.)\S+", "", line).rstrip(" :-")
+            if not line.strip(): continue
+        out.append(line)
+    t = re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+    if "#alysmenuandrecipes" not in t.lower(): t += "\n\nAly's Menu and Recipes\n#AlysMenuAndRecipes"
+    return t
+
 API = "https://zernio.com/api/v1"
 KEY = os.environ.get("ZERNIO_API_KEY", "").strip()
 H = {"Authorization": f"Bearer {KEY}"}
@@ -52,7 +67,7 @@ for post in q["posts"]:
         when = slot.strftime("%Y-%m-%dT%H:%M:00")
         psd = {"youtube": {"title": post["youtube_title"][:100], "visibility": "public", "categoryId": "26", "madeForKids": False},
                "facebook": {"contentType": "reel", "title": post["title"][:100]}}
-        body = {"title": post["title"], "content": post["description"], "mediaItems": [{"type": "video", "url": pj["publicUrl"]}],
+        body = {"title": post["title"], "content": no_links(post["description"]), "mediaItems": [{"type": "video", "url": pj["publicUrl"]}],
                 "platforms": [{"platform": p, "accountId": a, "platformSpecificData": psd[p]} for p, a in amap.items()],
                 "scheduledFor": when, "timezone": post["timezone"], "tags": post.get("tags", [])}
         cr = requests.post(f"{API}/posts", headers={**H, "Content-Type": "application/json"}, json=body, timeout=180)

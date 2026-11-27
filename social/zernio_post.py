@@ -1,6 +1,21 @@
 """Schedules queued videos on Zernio (YouTube + Facebook Reels). Env: ZERNIO_API_KEY.
 Reads/writes social/zernio_queue.json and appends to social/log.md."""
 import json, os, sys, datetime, time, requests
+
+def no_links(t):
+    """Captions carry no links: brand name and brand hashtag only."""
+    import re
+    out = []
+    for line in (t or "").split("\n"):
+        if re.search(r"(?i)^full recipe", line.strip()): continue
+        if re.search(r"https?://|www\.", line):
+            line = re.sub(r"\s*(https?://|www\.)\S+", "", line).rstrip(" :-")
+            if not line.strip(): continue
+        out.append(line)
+    t = re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+    if "#alysmenuandrecipes" not in t.lower(): t += "\n\nAly's Menu and Recipes\n#AlysMenuAndRecipes"
+    return t
+
 API = "https://zernio.com/api/v1"
 KEY = os.environ.get("ZERNIO_API_KEY", "").strip()
 H = {"Authorization": f"Bearer {KEY}"}
@@ -37,7 +52,7 @@ for post in q["posts"]:
         post["media_url"] = pj["publicUrl"]
     psd = {"youtube": {"title": post["youtube_title"], "visibility": "public", "categoryId": "26", "madeForKids": False},
            "facebook": {"contentType": "reel", "title": post["title"]}}
-    body = {"title": post["title"], "content": post["description"],
+    body = {"title": post["title"], "content": no_links(post["description"]),
             "mediaItems": [{"type": "video", "url": post["media_url"]}],
             "platforms": [{"platform": p, "accountId": amap[p], "platformSpecificData": psd.get(p, {})} for p in plats],
             "scheduledFor": f"{post['date']}T{post['time']}:00", "timezone": post["timezone"],
