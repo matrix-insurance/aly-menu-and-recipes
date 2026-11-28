@@ -115,3 +115,8 @@ Our version:
 - 2026-11-28: new roundup christmas-appetizers (13). Collage pins made (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg), no CSV yet. The two new appetizers were also added to the christmas-recipes page (no number in its title).
 - christmas-side-dishes kept at 18 because its pins with "18" are already scheduled; burrata-caprese-salad could be added later as number 19 together with new pins.
 - Easy pasta recipes roundup: 12 real pasta dinners now (with easy-spaghetti-bolognese, not counting the meatball soup), so it can be made on a later run.
+
+## Recipe card pins (full recipe on the pin, no link, branding only)
+Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).
+CSV: `python3 scripts/make_recipe_card_csv.py --start=YYYY-MM-DD` (log pinterest/scheduled-recipecards.json, slots 12:00, 16:30, 19:30, 22:30 UTC, never used by the other CSVs).
+- 2026-11-28: recipe-cards-2026-11-29.csv, 130 pins, Nov 29 to Dec 31. Skipped: classic-greek-salad (red wine vinegar in the recipe).
