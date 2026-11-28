@@ -116,7 +116,20 @@ Our version:
 - christmas-side-dishes kept at 18 because its pins with "18" are already scheduled; burrata-caprese-salad could be added later as number 19 together with new pins.
 - Easy pasta recipes roundup: 12 real pasta dinners now (with easy-spaghetti-bolognese, not counting the meatball soup), so it can be made on a later run.
 
-## Recipe card pins (full recipe on the pin, no link, branding only)
+## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).
 CSV: `python3 scripts/make_recipe_card_csv.py --start=YYYY-MM-DD` (log pinterest/scheduled-recipecards.json, slots 12:00, 16:30, 19:30, 22:30 UTC, never used by the other CSVs).
-- 2026-11-28: recipe-cards-2026-11-29.csv, 130 pins, Nov 29 to Dec 31. Skipped: classic-greek-salad (red wine vinegar in the recipe).
+- 2026-11-28: tastyedits-recipe-cards-2026-11-29-part1.csv (99) + part2.csv (31), 130 pins, Nov 29 to Dec 31. Skipped: classic-greek-salad (red wine vinegar in the recipe).
+
+## THREE PINTEREST ACCOUNTS: each has its own style, wording and image crop. Never reuse one account's pin on another.
+Pinterest bulk upload: max 99 rows per CSV file (100+ fails). No links on new CSVs until the owner says so (Link column empty).
+1. Aly's Menu and Recipes: pin designs 1-3 (log scheduled.json) and 4-5 (log scheduled-account2.json), roundup collages. Branding alymenuandrecipes.com.
+2. The Tasty Edits: recipe card pins <slug>-card.jpg (cream + sage, serif titles, two-column ingredients, full steps, photo as is).
+   Script make_recipe_card_pins.py + make_recipe_card_csv.py, log scheduled-recipecards.json, slots 12:00, 16:30, 19:30, 22:30 UTC.
+   Titles "<Recipe> Recipe (Ingredients and Steps)", description starts with times, then "Ingredients:".
+3. USA Food Menu: recipe card pins <slug>-usa.jpg (navy header, red ribbon, Oswald + Lato, mirrored and zoomed photo,
+   ingredients and steps side by side, "USA FOOD MENU" footer). Script make_usa_card_pins.py + make_usa_card_csv.py (auto-splits at 99),
+   log scheduled-usafoodmenu.json, slots 13:30, 18:30, 21:00, 01:30 UTC. Titles "<Recipe>: Easy Homemade Recipe Card",
+   description "Make ... at home in ..., serves N. You'll need: ...".
+- 2026-11-28: usafoodmenu-2026-11-29-part1.csv (99 pins, Nov 29 to Dec 23) + part2.csv (31 pins, Dec 23 to Dec 31).
+Recipes skipped on card pins: classic-greek-salad (red wine vinegar).
