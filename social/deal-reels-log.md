@@ -49,3 +49,25 @@
 - 2026-11-27 21:09 UTC: STRIP 6b084bb047655b1336f2d796 (2026-11-28T02:00:00.000Z): HTTP 200 
 - 2026-11-27 21:09 UTC: STRIP 6b084ba947655b1336f2d783 (2026-11-28T00:00:00.000Z): HTTP 200 
 - 2026-11-27 21:09 UTC: STRIP 6b084ba247655b1336f2d760 (2026-11-27T22:00:00.000Z): HTTP 200 
+
+## Run 2026-11-28 18:30 UTC
+- 2026-11-28 18:21 UTC: ufm-en-1 reel: scheduled 2026-11-29T12:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-11-29T17:00:00.000Z)  chains: Del Taco, Scooter’s Coffee, First Watch, Bubba Gump
+- 2026-11-28 18:21 UTC: ufm-en-1 image post: scheduled 2026-11-29T15:00:00 America/New_York on ['facebook'] 
+- 2026-11-28 18:22 UTC: ufm-es-1 reel: scheduled 2026-11-30T19:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-01T00:00:00.000Z)  chains: Starbucks, Del Taco, Chick-fil-A, Dunkin'
+- 2026-11-28 18:22 UTC: ufm-es-1 image post: scheduled 2026-11-30T22:00:00 America/New_York on ['facebook'] 
+- 2026-11-28 18:23 UTC: mi-en-1 reel: scheduled 2026-12-01T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-01T20:00:00.000Z)  chains: Dunkin' Donuts, Starbucks, McDonald's, Outback Steakhouse
+- 2026-11-28 18:23 UTC: mi-en-1 image post: FAILED ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+- 2026-11-28 18:24 UTC: mi-es-1 reel: FAILED ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+- 2026-11-28 18:24 UTC: mi-es-1 image post: scheduled 2026-12-02T23:00:00 America/New_York on ['facebook'] 
+- 2026-11-28 18:25 UTC: mi-de-1 reel: FAILED ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+- 2026-11-28 18:25 UTC: mi-de-1 image post: FAILED ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+- 2026-11-28 18:26 UTC: mi-pl-1 reel: FAILED ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+- 2026-11-28 18:26 UTC: mi-pl-1 image post: scheduled 2026-12-04T21:30:00 Europe/Warsaw on ['facebook'] 
+- 2026-11-28 18:27 UTC: mi-fi-1 reel: scheduled 2026-12-05T18:00:00 Europe/Helsinki on ['youtube', 'facebook'] (utc 2026-12-05T16:00:00.000Z)  chains: McDonald's, Arnolds, Classic Pizza, Pancho Villa
+- 2026-11-28 18:27 UTC: mi-fi-1 image post: scheduled 2026-12-05T21:00:00 Europe/Helsinki on ['facebook'] 
+- 2026-11-28 18:28 UTC: mi-au-1 reel: scheduled 2026-11-29T18:00:00 Australia/Sydney on ['youtube', 'facebook'] (utc 2026-11-29T07:00:00.000Z)  chains: Krispy Kreme, Nando's, Red Rooster, Guzman y Gomez
+- 2026-11-28 18:28 UTC: mi-au-1 image post: FAILED ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+- 2026-11-28 18:29 UTC: ufm-en-2 reel: scheduled 2026-11-30T12:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-11-30T17:00:00.000Z)  chains: Buffalo Wild Wings, Fleming’s Steakhouse, Dave’s Hot Chicken, Morton’s Steakhouse
+- 2026-11-28 18:29 UTC: ufm-en-2 image post: scheduled 2026-11-30T15:00:00 America/New_York on ['facebook'] 
+- 2026-11-28 18:30 UTC: mi-en-2 reel: FAILED ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+- 2026-11-28 18:30 UTC: mi-en-2 image post: scheduled 2026-12-01T18:00:00 America/New_York on ['facebook'] 
