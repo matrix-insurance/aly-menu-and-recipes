@@ -1,0 +1,226 @@
+{
+  "slug": "crispy-shrimp-cocktail-cups",
+  "title": "Crispy Shrimp Cocktail Cups",
+  "seoTitle": "Crispy Shrimp Cocktail Cups (Easy Party Appetizer with Homemade Cocktail Sauce)",
+  "description": "Golden panko-crusted shrimp served standing in small cups over tangy homemade cocktail sauce. An easy, make-ahead-friendly finger food for Christmas parties and New Year's Eve, ready in 35 minutes.",
+  "category": "appetizers-snacks",
+  "extraCategories": ["seafood", "holiday"],
+  "cuisine": "American",
+  "course": "Appetizer",
+  "keywords": [
+    "shrimp cocktail cups",
+    "crispy shrimp appetizer",
+    "panko shrimp",
+    "christmas party appetizers",
+    "new years eve appetizers"
+  ],
+  "datePublished": "2026-11-28",
+  "image": {
+    "src": "crispy-shrimp-cocktail-cups/hero.webp",
+    "alt": "Rows of panko-breaded fried shrimp standing in clear plastic cups over red cocktail sauce, each garnished with a small green sprout, on a party buffet table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 34279949",
+    "creditUrl": "https://www.pexels.com/photo/34279949/"
+  },
+  "prepTime": 20,
+  "cookTime": 15,
+  "servings": 12,
+  "servingLabel": "cups",
+  "difficulty": "Easy",
+  "intro": [
+    "Shrimp cocktail is always the first thing to disappear at a holiday party, so I started making it a little more fun. Instead of a bowl of cold shrimp, each shrimp gets a crunchy panko coating and stands up in its own small cup with a spoonful of cocktail sauce at the bottom.",
+    "Guests can grab one cup and walk around without double dipping, and the tails make a handy little handle. The cocktail sauce takes 2 minutes to stir together and can be made days ahead.",
+    "I serve these on Christmas Eve and again on New Year's Eve, usually next to a dip and a cheese plate."
+  ],
+  "whyYoullLove": [
+    "Single-serve cups, so no double dipping",
+    "Homemade cocktail sauce in 2 minutes",
+    "Crispy shrimp in about 15 minutes of frying",
+    "Easy to double for a crowd"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Shrimp",
+      "text": "Use large shrimp, 21 to 25 per pound, peeled and deveined with the tails left on. The tails make them easy to pick up. Frozen shrimp are fine; thaw them in the fridge overnight or under cold running water."
+    },
+    {
+      "title": "Panko",
+      "text": "Japanese-style panko breadcrumbs fry up lighter and crunchier than regular breadcrumbs."
+    },
+    {
+      "title": "Horseradish",
+      "text": "Prepared horseradish from the refrigerated section gives cocktail sauce its kick. Start with 1 tablespoon and add more if you like it hotter."
+    },
+    {
+      "title": "Cups",
+      "text": "Use 2 to 3 ounce clear plastic or glass appetizer cups or shot glasses. Small juice glasses work for a family dinner."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Cocktail sauce",
+      "items": [
+        { "amount": 0.75, "unit": "cup", "item": "ketchup" },
+        { "amount": 1, "amountMax": 2, "unit": "tbsp", "item": "prepared horseradish" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh lemon juice" },
+        { "amount": 0.5, "unit": "tsp", "item": "hot sauce", "note": "optional" }
+      ]
+    },
+    {
+      "title": "Crispy shrimp",
+      "items": [
+        { "amount": 24, "item": "large shrimp", "note": "21 to 25 per lb, peeled and deveined, tails on" },
+        { "amount": 0.5, "unit": "cup", "item": "all-purpose flour" },
+        { "amount": 0.5, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 0.5, "unit": "tsp", "item": "paprika" },
+        { "amount": 0.75, "unit": "tsp", "item": "salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 2, "item": "large eggs" },
+        { "amount": 1.5, "unit": "cups", "item": "panko breadcrumbs" },
+        { "amount": 3, "unit": "cups", "item": "vegetable or canola oil", "note": "for frying" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "amount": 12, "item": "small appetizer cups", "note": "2 to 3 oz" },
+        { "amount": 0.25, "unit": "cup", "item": "microgreens, pea shoots or parsley leaves" },
+        { "amount": 1, "item": "lemon", "note": "cut into wedges" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the cocktail sauce",
+      "text": "Stir together the ketchup, horseradish, lemon juice and hot sauce in a small bowl. Taste and add more horseradish if you want more heat. Cover and refrigerate while you make the shrimp."
+    },
+    {
+      "title": "Set up the breading",
+      "text": "Pat the shrimp very dry with paper towels. In a shallow dish, mix the flour, garlic powder, paprika, salt and pepper. Beat the eggs in a second dish. Put the panko in a third dish."
+    },
+    {
+      "title": "Bread the shrimp",
+      "text": "Holding each shrimp by the tail, dredge it in the seasoned flour, dip it in the egg and let the extra drip off, then press it into the panko to coat. Leave the tail uncoated. Set the breaded shrimp on a baking sheet."
+    },
+    {
+      "title": "Heat the oil",
+      "text": "Pour the oil into a heavy medium pot or deep skillet to a depth of about 1 1/2 inches. Heat over medium-high heat to 350°F on a deep-fry thermometer. Line a sheet pan with paper towels or set a wire rack over it."
+    },
+    {
+      "title": "Fry in batches",
+      "text": "Fry 6 to 8 shrimp at a time for 2 to 3 minutes, turning once, until deep golden brown and the shrimp inside is opaque and reaches 145°F on an instant-read thermometer. Lift them out with a slotted spoon or spider and drain on the rack. Let the oil come back to 350°F between batches."
+    },
+    {
+      "title": "Fill the cups",
+      "text": "Spoon about 1 tablespoon of cocktail sauce into each cup. Stand 2 shrimp in each cup with the tails up, add a few microgreens or parsley leaves, and serve right away with lemon wedges."
+    }
+  ],
+  "tips": [
+    "Dry shrimp are the key to a coating that stays on. Pat them well before flouring.",
+    "Keep one hand for the dry dishes and one for the egg so your fingers do not get coated in breading.",
+    "Hold finished shrimp on a rack in a 200°F oven for up to 20 minutes while you fry the rest.",
+    "Fill the cups just before serving so the coating stays crisp; the shrimp only touch the sauce at the bottom."
+  ],
+  "substitutions": [
+    {
+      "swap": "Deep frying",
+      "with": "Air fry: spray the breaded shrimp with oil and cook at 400°F for 8 to 10 minutes, flipping halfway, until golden and 145°F inside. See our Crispy Air Fryer Shrimp for more detail."
+    },
+    {
+      "swap": "Panko",
+      "with": "Crushed cornflakes or gluten-free panko. Use a gluten-free flour blend too for gluten-free shrimp."
+    },
+    {
+      "swap": "Cocktail sauce",
+      "with": "Sweet chili sauce, or a quick lemon garlic mayo made with 1/2 cup mayonnaise, 1 tablespoon lemon juice and 1 small grated garlic clove."
+    },
+    {
+      "swap": "Appetizer cups",
+      "with": "Set the shrimp on a platter around a bowl of cocktail sauce."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Breading falls off in the oil",
+      "fix": "Dry the shrimp well, coat in flour first, and press the panko on firmly. Do not move the shrimp for the first 30 seconds in the oil."
+    },
+    {
+      "mistake": "Greasy, pale shrimp",
+      "fix": "The oil was not hot enough or the pot was crowded. Use a thermometer, fry in small batches and let the oil return to 350°F each time."
+    },
+    {
+      "mistake": "Tough, rubbery shrimp",
+      "fix": "Large shrimp cook in 2 to 3 minutes. Pull them as soon as they are golden and 145°F inside."
+    },
+    {
+      "mistake": "Soggy shrimp in the cups",
+      "fix": "Assemble right before serving and use only a spoonful of sauce in the bottom of each cup."
+    }
+  ],
+  "serveWith": [
+    "Spinach Artichoke Dip",
+    "Burrata Caprese Salad",
+    "Cheesy Garlic Stuffed Mushrooms",
+    "Classic Deviled Eggs"
+  ],
+  "storage": {
+    "fridge": "Store the cocktail sauce covered for up to 1 week. Keep leftover fried shrimp in an airtight container for up to 2 days.",
+    "freezer": "Freeze breaded, uncooked shrimp in a single layer on a sheet pan, then move them to a freezer bag for up to 2 months. Fry from frozen, adding about 1 minute.",
+    "reheat": "Reheat fried shrimp in a 400°F oven or air fryer for 4 to 5 minutes, until hot and crisp. The microwave makes the coating soft."
+  },
+  "equipment": [
+    {
+      "name": "Deep-fry thermometer",
+      "amazon": "deep fry candy thermometer clip",
+      "why": "Keeps the oil at 350°F so the shrimp fry crisp, not greasy."
+    },
+    {
+      "name": "Spider strainer",
+      "amazon": "spider strainer skimmer stainless steel",
+      "why": "Lifts a whole batch of shrimp out of the hot oil at once."
+    },
+    {
+      "name": "Clear appetizer cups",
+      "amazon": "clear plastic appetizer dessert cups 3 oz",
+      "why": "Single-serve cups for shrimp, dips and party desserts."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer digital",
+      "why": "Checks that the shrimp reach 145°F inside."
+    }
+  ],
+  "nutrition": {
+    "calories": 140,
+    "protein": 9,
+    "carbs": 14,
+    "fat": 5,
+    "saturatedFat": 1,
+    "fiber": 1,
+    "sugar": 5,
+    "sodium": 520
+  },
+  "faqs": [
+    {
+      "q": "Can I make shrimp cocktail cups ahead of time?",
+      "a": "Make the cocktail sauce up to 1 week ahead and bread the shrimp up to 4 hours ahead, keeping them on a sheet pan in the fridge. Fry close to serving time and fill the cups right before guests arrive."
+    },
+    {
+      "q": "What temperature should shrimp be cooked to?",
+      "a": "Cook shrimp until the flesh is opaque and firm, or 145°F on an instant-read thermometer, which is the FDA safe cooking temperature for fish and shellfish."
+    },
+    {
+      "q": "How many shrimp cocktail cups do I need for a party?",
+      "a": "Plan on 1 to 2 cups per person when there are several other appetizers. This recipe makes 12 cups with 2 shrimp each, so double it for a group of 15 to 20."
+    },
+    {
+      "q": "Can I use cooked shrimp?",
+      "a": "Cooked shrimp do not work well for breading because they overcook in the oil. For a no-fry version, serve chilled cooked shrimp in the cups over the cocktail sauce instead."
+    },
+    {
+      "q": "Is homemade cocktail sauce better than store-bought?",
+      "a": "It takes 2 minutes and you can make it as mild or as hot as you like with the horseradish. Store-bought works fine if you are short on time."
+    }
+  ]
+}

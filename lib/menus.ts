@@ -810,6 +810,7 @@ export const menus: ChainMenu[] = [
       { recipe: "slow-cooker-minestrone-soup", for: "A big pot of minestrone" },
       { recipe: "classic-baked-ziti", for: "A baked ziti for the family" },
       { recipe: "classic-beef-lasagna", for: "A homemade beef lasagna" },
+      { recipe: "easy-spaghetti-bolognese", for: "Spaghetti with a rich beef bolognese" },
     ],
     hours: [
       "Most restaurants open at 11 AM and close around 10 PM, a little later on Fridays and Saturdays.",

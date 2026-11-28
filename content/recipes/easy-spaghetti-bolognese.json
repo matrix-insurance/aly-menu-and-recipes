@@ -1,0 +1,222 @@
+{
+  "slug": "easy-spaghetti-bolognese",
+  "title": "Easy Spaghetti Bolognese",
+  "seoTitle": "Easy Spaghetti Bolognese with Ground Beef (Rich Meat Sauce)",
+  "description": "Spaghetti tossed with a slow-simmered ground beef sauce made with onion, carrot, celery, tomato paste, crushed tomatoes, beef broth and a splash of milk. A family dinner that tastes like it cooked all day, ready in about 1 hour 15 minutes.",
+  "category": "pasta",
+  "extraCategories": ["beef"],
+  "cuisine": "Italian",
+  "course": "Main Course",
+  "keywords": [
+    "spaghetti bolognese",
+    "easy bolognese sauce",
+    "spaghetti with meat sauce",
+    "ground beef bolognese",
+    "halal bolognese"
+  ],
+  "datePublished": "2026-11-28",
+  "image": {
+    "src": "easy-spaghetti-bolognese/hero.webp",
+    "alt": "Overhead view of spaghetti with crumbly ground beef sauce and grated Parmesan in a terracotta bowl on a gray stone surface",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 725990",
+    "creditUrl": "https://www.pexels.com/photo/725990/"
+  },
+  "prepTime": 15,
+  "cookTime": 60,
+  "servings": 6,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "This is the spaghetti bolognese I make on Sundays when I want a pot of sauce bubbling on the stove for an hour. It is a thick, meaty ground beef sauce, not a thin tomato sauce with a little meat in it.",
+    "The flavor comes from a few simple steps: cooking the onion, carrot and celery until soft and sweet, browning the beef well, toasting the tomato paste, then letting everything simmer slowly with beef broth and a little milk. The milk makes the sauce softer and rounder, and you cannot taste it on its own.",
+    "The sauce doubles easily and freezes well, so I usually make extra for a quick weeknight dinner later."
+  ],
+  "whyYoullLove": [
+    "Rich, meaty sauce made with pantry staples and ground beef",
+    "Mostly hands-off while it simmers",
+    "Freezes for up to 3 months, so one batch feeds you twice",
+    "Kid friendly and easy to make ahead"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Ground beef",
+      "text": "85% lean ground beef gives the best flavor without too much grease. 90% lean works too; add an extra tablespoon of olive oil when you brown it. Use halal ground beef if that matters to you."
+    },
+    {
+      "title": "Soffritto",
+      "text": "The finely chopped onion, carrot and celery melt into the sauce and add natural sweetness. Chop them small, or pulse them a few times in a food processor."
+    },
+    {
+      "title": "Tomatoes",
+      "text": "Crushed tomatoes give a smooth, thick sauce. Tomato paste, cooked for a couple of minutes before the liquid goes in, adds deep color and flavor."
+    },
+    {
+      "title": "Milk",
+      "text": "Whole milk is traditional in a bolognese sauce. It softens the acidity of the tomatoes and makes the meat tender."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Bolognese sauce",
+      "items": [
+        { "amount": 2, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 1, "item": "medium yellow onion", "note": "finely chopped" },
+        { "amount": 1, "item": "medium carrot", "note": "finely chopped" },
+        { "amount": 1, "item": "celery rib", "note": "finely chopped" },
+        { "amount": 3, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1.5, "unit": "lb", "item": "ground beef", "note": "85% lean" },
+        { "amount": 1, "unit": "tsp", "item": "salt", "note": "plus more to taste" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
+        { "amount": 3, "unit": "tbsp", "item": "tomato paste" },
+        { "amount": 1, "unit": "tsp", "item": "dried oregano" },
+        { "amount": 1, "item": "can crushed tomatoes", "note": "28 oz" },
+        { "amount": 1, "unit": "cup", "item": "low-sodium beef broth" },
+        { "amount": 0.5, "unit": "cup", "item": "whole milk" },
+        { "amount": 1, "item": "bay leaf" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "spaghetti" },
+        { "amount": 0.5, "unit": "cup", "item": "grated Parmesan cheese", "note": "plus more for serving" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh basil or parsley", "note": "chopped, optional" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soften the vegetables",
+      "text": "Heat the olive oil in a large Dutch oven or heavy pot over medium heat. Add the onion, carrot and celery and cook, stirring often, for 8 to 10 minutes, until soft and lightly golden. Add the garlic and cook 30 seconds, until fragrant."
+    },
+    {
+      "title": "Brown the beef",
+      "text": "Turn the heat to medium-high and add the ground beef, salt and pepper. Break the meat into small crumbles with a wooden spoon and cook for 8 to 10 minutes, until no pink remains and the beef starts to brown. Ground beef should reach 160°F on an instant-read thermometer. Spoon off excess fat if there is more than about 2 tablespoons."
+    },
+    {
+      "title": "Toast the tomato paste",
+      "text": "Stir in the tomato paste and oregano and cook for 2 minutes, stirring, until the paste darkens to a brick red color and coats the meat."
+    },
+    {
+      "title": "Simmer the sauce",
+      "text": "Stir in the crushed tomatoes, beef broth, milk and bay leaf. Bring to a gentle boil, then lower the heat to low, partly cover the pot and simmer for 45 minutes, stirring every 10 minutes, until the sauce is thick and the meat is very tender. If it gets too thick, add a splash of broth or water."
+    },
+    {
+      "title": "Cook the pasta",
+      "text": "About 15 minutes before the sauce is done, bring a large pot of well-salted water to a boil. Cook the spaghetti 1 minute less than the package directions for al dente. Scoop out 1 cup of the pasta water, then drain."
+    },
+    {
+      "title": "Toss and serve",
+      "text": "Remove the bay leaf and taste the sauce for salt. Add the drained spaghetti to the pot with the sauce, along with the Parmesan and 1/4 cup pasta water. Toss over low heat for 1 minute, adding more pasta water if needed, until the sauce clings to every strand. Serve with more Parmesan and chopped basil or parsley."
+    }
+  ],
+  "tips": [
+    "Let the beef sit in the pot without stirring for a minute or two at a time so it browns instead of steaming.",
+    "Tossing the pasta in the sauce with a little pasta water makes the sauce cling better than spooning sauce on top.",
+    "For an even richer sauce, simmer it for up to 1 1/2 hours on the lowest heat, adding broth as needed.",
+    "Make the sauce a day ahead. The flavor gets better overnight in the fridge."
+  ],
+  "substitutions": [
+    {
+      "swap": "Ground beef",
+      "with": "Half ground beef and half ground lamb, or all ground turkey (cook turkey to 165°F)."
+    },
+    {
+      "swap": "Spaghetti",
+      "with": "Tagliatelle, pappardelle, rigatoni or penne. Wide or tube shapes hold the meat sauce well."
+    },
+    {
+      "swap": "Whole milk",
+      "with": "Half-and-half for a creamier sauce, or leave it out and add 1/2 cup more broth."
+    },
+    {
+      "swap": "Beef broth",
+      "with": "Chicken broth or water with 1 teaspoon beef bouillon."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pale, gray meat",
+      "fix": "Use medium-high heat, do not overcrowd the pot, and let the beef cook until it browns in spots before adding the tomato paste."
+    },
+    {
+      "mistake": "Thin, watery sauce",
+      "fix": "Simmer it longer with the lid partly off so the liquid can reduce. It should be thick enough to hold a line when you drag a spoon through it."
+    },
+    {
+      "mistake": "Mushy pasta",
+      "fix": "Cook the spaghetti 1 minute short of the package time. It finishes cooking when you toss it with the hot sauce."
+    },
+    {
+      "mistake": "Sauce tastes flat",
+      "fix": "Add salt a little at a time at the end. A pinch of sugar helps if your canned tomatoes are very acidic."
+    }
+  ],
+  "serveWith": [
+    "Copycat Olive Garden Salad",
+    "Soft Dinner Rolls",
+    "Garlic Green Beans",
+    "Roasted Parmesan Cauliflower"
+  ],
+  "storage": {
+    "fridge": "Keep the sauce in an airtight container for up to 4 days. Store leftover sauced spaghetti for up to 3 days.",
+    "freezer": "Freeze the sauce without pasta in freezer bags or containers for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Warm the sauce in a pot over medium-low heat with a splash of water until it reaches 165°F, then toss with freshly cooked pasta. Reheat sauced spaghetti in the microwave with 1 tablespoon of water, covered, stirring halfway."
+  },
+  "equipment": [
+    {
+      "name": "Enameled cast iron Dutch oven",
+      "amazon": "enameled cast iron dutch oven 5.5 quart",
+      "why": "Holds steady low heat so the sauce simmers without scorching on the bottom."
+    },
+    {
+      "name": "Large pasta pot",
+      "amazon": "8 quart pasta pot with strainer lid",
+      "why": "Gives a full pound of spaghetti room to move so it cooks evenly."
+    },
+    {
+      "name": "Meat chopper",
+      "amazon": "ground beef meat chopper masher",
+      "why": "Breaks ground beef into fine, even crumbles for a proper bolognese texture."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer digital",
+      "why": "Confirms the ground beef has reached a safe 160°F."
+    }
+  ],
+  "nutrition": {
+    "calories": 640,
+    "protein": 34,
+    "carbs": 68,
+    "fat": 24,
+    "saturatedFat": 9,
+    "fiber": 5,
+    "sugar": 10,
+    "sodium": 780
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between bolognese and spaghetti meat sauce?",
+      "a": "Bolognese is mostly meat with a smaller amount of tomato, cooked slowly with soft vegetables and a little milk. A basic meat sauce is usually more tomato than meat and cooks faster. This recipe is closer to a bolognese."
+    },
+    {
+      "q": "Why put milk in bolognese sauce?",
+      "a": "Milk softens the sharp edge of the tomatoes and keeps the ground beef tender during the long simmer. It blends into the sauce and you will not see or taste it on its own."
+    },
+    {
+      "q": "Can I make spaghetti bolognese in a slow cooker?",
+      "a": "Yes. Cook the vegetables, brown the beef and toast the tomato paste on the stove first, then move everything to the slow cooker with the tomatoes, broth, milk and bay leaf. Cook on low for 6 to 7 hours or high for 3 to 4 hours."
+    },
+    {
+      "q": "How long does bolognese sauce need to simmer?",
+      "a": "At least 45 minutes on low heat. Longer is fine as long as you keep the heat very low and add a little broth if it gets too thick."
+    },
+    {
+      "q": "Is this bolognese halal friendly?",
+      "a": "Yes. It uses only ground beef, broth and no alcohol. Buy halal ground beef and halal beef broth if you need it to be fully halal."
+    }
+  ]
+}

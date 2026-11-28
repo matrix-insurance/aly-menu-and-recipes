@@ -1,0 +1,195 @@
+{
+  "slug": "burrata-caprese-salad",
+  "title": "Burrata Caprese Salad",
+  "seoTitle": "Burrata Caprese Salad with Tomatoes and Basil (10 Minute Appetizer)",
+  "description": "Creamy burrata in the middle of juicy tomato wedges, thin red onion, fresh basil, good olive oil and flaky salt. A no-cook appetizer or side salad that takes 10 minutes and looks beautiful on a holiday table.",
+  "category": "salads",
+  "extraCategories": ["appetizers-snacks", "vegetarian", "holiday"],
+  "cuisine": "Italian",
+  "course": "Appetizer",
+  "keywords": [
+    "burrata caprese salad",
+    "burrata salad",
+    "burrata with tomatoes",
+    "christmas appetizer",
+    "no cook appetizer"
+  ],
+  "datePublished": "2026-11-28",
+  "image": {
+    "src": "burrata-caprese-salad/hero.webp",
+    "alt": "A fork pulling creamy burrata cheese from the center of a gray bowl of tomato wedges, red onion and fresh basil leaves",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 11725599",
+    "creditUrl": "https://www.pexels.com/photo/11725599/"
+  },
+  "prepTime": 10,
+  "cookTime": 0,
+  "restTime": 10,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Burrata caprese is the dish I put out when guests are on their way and I have 10 minutes. There is no cooking at all. You cut tomatoes, slice a little red onion, tear some basil, and set a ball of burrata in the middle.",
+    "Burrata looks like fresh mozzarella on the outside, but inside it is filled with soft shreds of cheese and cream. When you cut into it at the table, the creamy center spills over the tomatoes and becomes part of the dressing.",
+    "The red, white and green also make it a pretty starter for Christmas dinner, next to a warm dip or a tray of shrimp."
+  ],
+  "whyYoullLove": [
+    "Ready in 10 minutes with no cooking",
+    "Only 7 main ingredients",
+    "Looks special enough for a holiday table",
+    "Vegetarian and naturally gluten-free"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Burrata",
+      "text": "Look for burrata in the specialty cheese case, usually sold in 4 or 8 ounce balls packed in liquid. Check the date and buy it as fresh as you can, since it is best within a day or two of opening."
+    },
+    {
+      "title": "Tomatoes",
+      "text": "Use the ripest tomatoes you can find. In winter, Campari, cherry or grape tomatoes usually taste better than large round tomatoes. A mix of colors looks lovely."
+    },
+    {
+      "title": "Olive oil",
+      "text": "This is a dish where good extra virgin olive oil makes a difference, since it is the main dressing."
+    },
+    {
+      "title": "Red onion",
+      "text": "Soaking the thin slices in cold water for 10 minutes takes away the sharp bite and keeps them crisp."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 1.5, "unit": "lb", "item": "ripe tomatoes", "note": "cut into wedges, or halved if small" },
+        { "amount": 0.25, "item": "small red onion", "note": "very thinly sliced" },
+        { "amount": 8, "unit": "oz", "item": "burrata", "note": "1 large or 2 small balls" },
+        { "amount": 3, "unit": "tbsp", "item": "extra virgin olive oil" },
+        { "amount": 2, "unit": "tsp", "item": "fresh lemon juice" },
+        { "amount": 0.5, "unit": "tsp", "item": "flaky sea salt", "note": "or 1/4 tsp fine salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper", "note": "freshly ground" },
+        { "amount": 0.5, "unit": "cup", "item": "fresh basil leaves", "note": "loosely packed" },
+        { "amount": 1, "unit": "tbsp", "item": "balsamic glaze", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soak the onion",
+      "text": "Put the sliced red onion in a small bowl of ice water and let it sit for 10 minutes. Drain and pat dry with a paper towel."
+    },
+    {
+      "title": "Season the tomatoes",
+      "text": "Put the tomato wedges in a bowl. Add 2 tablespoons of the olive oil, the lemon juice, half the salt and the pepper, and toss gently. Let them sit for 5 to 10 minutes so the juices start to run."
+    },
+    {
+      "title": "Take the chill off the burrata",
+      "text": "Lift the burrata out of its liquid, set it on a paper towel and let it sit at room temperature for 10 to 15 minutes while the tomatoes marinate. Cold burrata is firm and tastes muted."
+    },
+    {
+      "title": "Arrange the plate",
+      "text": "Spread the tomatoes and their juices on a wide shallow bowl or platter. Scatter the red onion over the top. Set the burrata in the center."
+    },
+    {
+      "title": "Finish and serve",
+      "text": "Drizzle the remaining 1 tablespoon olive oil over the burrata, sprinkle with the rest of the salt and tuck the basil leaves around it. Add a thin drizzle of balsamic glaze if you like. Cut the burrata open at the table and serve right away."
+    }
+  ],
+  "tips": [
+    "Salt the tomatoes before plating. It pulls out their juices, which mix with the olive oil and burrata cream to make the dressing.",
+    "Tear the basil by hand instead of cutting it so the edges do not turn dark.",
+    "Serve with toasted bread or crackers for scooping up the creamy center and tomato juices.",
+    "For a bigger platter, use 2 balls of burrata and add sliced cucumber or roasted red peppers."
+  ],
+  "substitutions": [
+    {
+      "swap": "Burrata",
+      "with": "Fresh mozzarella balls, torn into pieces. The salad will be less creamy but still very good."
+    },
+    {
+      "swap": "Lemon juice",
+      "with": "Apple cider vinegar, the same amount."
+    },
+    {
+      "swap": "Basil",
+      "with": "A spoonful of basil pesto thinned with a little olive oil, or fresh mint leaves."
+    },
+    {
+      "swap": "Balsamic glaze",
+      "with": "A drizzle of honey and a pinch of red pepper flakes, or leave it out."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Serving the burrata straight from the fridge",
+      "fix": "Let it sit out for 10 to 15 minutes. The center gets soft and creamy and the flavor comes through."
+    },
+    {
+      "mistake": "Bland, watery tomatoes",
+      "fix": "Pick ripe tomatoes and season them with salt and olive oil a few minutes before plating."
+    },
+    {
+      "mistake": "Assembling it too early",
+      "fix": "Plate it just before serving. Basil wilts and the tomatoes release too much liquid if it sits for more than 30 minutes."
+    }
+  ],
+  "serveWith": [
+    "Easy Spaghetti Bolognese",
+    "Basil Pesto Pasta",
+    "Garlic Herb Roast Beef",
+    "Toasted bread or crackers"
+  ],
+  "storage": {
+    "fridge": "This salad is best eaten right away. Store leftovers covered for up to 1 day. Keep unopened burrata in its liquid in the fridge and use it by the date on the package.",
+    "reheat": "Do not reheat. Let leftovers sit at room temperature for 10 minutes before eating."
+  },
+  "equipment": [
+    {
+      "name": "Serrated tomato knife",
+      "amazon": "serrated tomato knife",
+      "why": "Cuts ripe tomatoes into clean wedges without squashing them."
+    },
+    {
+      "name": "Shallow serving bowl",
+      "amazon": "ceramic shallow pasta serving bowl",
+      "why": "Holds the tomato juices and burrata cream so nothing runs off the plate."
+    },
+    {
+      "name": "Mandoline slicer",
+      "amazon": "mandoline slicer with hand guard",
+      "why": "Slices red onion paper thin in seconds."
+    }
+  ],
+  "nutrition": {
+    "calories": 290,
+    "protein": 11,
+    "carbs": 9,
+    "fat": 24,
+    "saturatedFat": 10,
+    "fiber": 2,
+    "sugar": 6,
+    "sodium": 360
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between burrata and mozzarella?",
+      "a": "Burrata is a pouch of fresh mozzarella filled with soft cheese shreds and cream. Mozzarella is solid all the way through. Burrata is softer, richer and spills open when you cut it."
+    },
+    {
+      "q": "Can I make burrata caprese ahead of time?",
+      "a": "You can slice the tomatoes and onion up to 2 hours ahead and keep them covered in the fridge. Season the tomatoes and add the burrata and basil right before serving."
+    },
+    {
+      "q": "How do you eat burrata?",
+      "a": "Cut it open at the table, then scoop some of the creamy center and the outer shell onto each plate with the tomatoes. It is great with toasted bread."
+    },
+    {
+      "q": "Is burrata safe to eat?",
+      "a": "Burrata sold in US stores is made with pasteurized milk. Check the label to be sure, keep it cold until about 15 minutes before serving, and do not leave it out for more than 2 hours."
+    },
+    {
+      "q": "Is burrata caprese vegetarian?",
+      "a": "It has no meat or fish. Some cheeses are made with animal rennet, so if that matters to you, look for a burrata labeled with microbial or vegetable rennet."
+    }
+  ]
+}

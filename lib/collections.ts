@@ -45,13 +45,14 @@ export const collections: Collection[] = [
     title: "Easy Christmas Recipes",
     seoTitle: "Easy Christmas Recipes 2026: Dinner, Breakfast, Cookies and Make-Ahead Plan",
     description:
-      "Easy Christmas recipes for the whole holiday: a garlic herb roast beef or roast turkey dinner with classic sides, a make-ahead Christmas morning breakfast, cookies and hot chocolate.",
+      "Easy Christmas recipes for the whole holiday: party appetizers, a garlic herb roast beef or roast turkey dinner with classic sides, a make-ahead Christmas morning breakfast, cookies and hot chocolate.",
     intro: [
       "Christmas is easier when most of the cooking happens before the day. Here is a full holiday menu, from a make-ahead Christmas morning breakfast to a roast dinner with sides and a tray of homemade cookies.",
       "Christmas Day 2026 falls on a Friday. Use the plan below to bake cookies early in the week, prep breakfast on Christmas Eve and keep the day itself relaxed.",
     ],
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "eggs-benedict-smoked-salmon", "lemon-cream-crepes"] },
+      { title: "To start", recipes: ["crispy-shrimp-cocktail-cups", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "easy-roast-turkey", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
@@ -125,6 +126,23 @@ export const collections: Collection[] = [
       { when: "Up to 1 month before", tasks: ["Bake the blueberry muffins and banana bread and freeze them."] },
       { when: "Christmas Eve", tasks: ["Assemble the French toast casserole or shape the cinnamon rolls and refrigerate overnight.", "Cut the scones and refrigerate them unbaked.", "Make the crepes and the lemon curd for the crepes.", "Thaw the muffins and banana bread on the counter."] },
       { when: "Christmas morning", tasks: ["Bake the casserole, rolls or scones while the coffee brews.", "Make the hollandaise and poach the eggs for the eggs Benedict, or fill the crepes.", "Blend smoothies and warm the hot chocolate last."] },
+    ],
+  },
+  {
+    slug: "christmas-appetizers",
+    title: "13 Easy Christmas Appetizers",
+    seoTitle: "13 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
+    description:
+      "13 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, hummus, guacamole, crispy shrimp cocktail cups, air fryer wings, empanadas, poppers, mozzarella sticks, stuffed mushrooms, deviled eggs and burrata caprese.",
+    intro: [
+      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 13 easy Christmas appetizers cover all of it, from creamy hot dips to crispy shrimp cocktail cups and a no-cook burrata caprese.",
+      "Pick one or two from each group and you have a full appetizer table for Christmas Eve or New Year's Eve. Many of the dips and cold bites can be made ahead, so you only need to bake or air fry a couple of things when guests arrive.",
+    ],
+    groups: [
+      { title: "Warm and creamy dips", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip"] },
+      { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "crispy-air-fryer-shrimp"] },
+      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "air-fryer-beef-empanadas", "air-fryer-jalapeno-poppers", "air-fryer-mozzarella-sticks", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "Cold, fresh and make-ahead", recipes: ["burrata-caprese-salad", "classic-deviled-eggs", "classic-hummus", "easy-homemade-guacamole"] },
     ],
   },
   {
