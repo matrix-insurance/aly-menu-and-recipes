@@ -1,8 +1,8 @@
 {
   "slug": "classic-greek-salad",
   "title": "Classic Greek Salad",
-  "seoTitle": "Classic Greek Salad with Easy Red Wine Vinaigrette",
-  "description": "Crisp cucumber, ripe tomatoes, bell pepper, red onion, Kalamata olives and a slab of feta with a simple oregano red wine vinaigrette. Ready in 15 minutes.",
+  "seoTitle": "Classic Greek Salad with Easy Oregano Vinaigrette",
+  "description": "Crisp cucumber, ripe tomatoes, bell pepper, red onion, Kalamata olives and a slab of feta with a simple oregano vinaigrette. Ready in 15 minutes.",
   "category": "salads",
   "cuisine": "Greek",
   "course": "Side Dish",
@@ -95,7 +95,7 @@
         {
           "amount": 2,
           "unit": "tbsp",
-          "item": "red wine vinegar"
+          "item": "apple cider vinegar"
         },
         {
           "amount": 1,
@@ -128,7 +128,7 @@
     },
     {
       "title": "Make the dressing",
-      "text": "In a jar or small bowl, shake or whisk together the olive oil, red wine vinegar, oregano, garlic, salt and pepper."
+      "text": "In a jar or small bowl, shake or whisk together the olive oil, apple cider vinegar, oregano, garlic, salt and pepper."
     },
     {
       "title": "Combine the vegetables",
@@ -155,7 +155,7 @@
       "with": "Red or yellow bell pepper for a sweeter flavor."
     },
     {
-      "swap": "Red wine vinegar",
+      "swap": "Apple cider vinegar",
       "with": "Fresh lemon juice."
     },
     {
@@ -225,7 +225,7 @@
     },
     {
       "q": "What dressing goes on a Greek salad?",
-      "a": "A simple vinaigrette of extra virgin olive oil, red wine vinegar, dried oregano, salt and pepper."
+      "a": "A simple vinaigrette of extra virgin olive oil, apple cider vinegar, dried oregano, salt and pepper."
     },
     {
       "q": "How do I make it a full meal?",
