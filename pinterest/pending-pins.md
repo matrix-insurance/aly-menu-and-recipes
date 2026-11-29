@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 77 recipes
+Total: 80 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -38,6 +38,7 @@ Total: 77 recipes
 - classic-beef-stew
 - classic-deviled-eggs
 - classic-hummus
+- classic-tomato-bruschetta
 - coconut-jam-thumbprint-cookies
 - copycat-burger-king-whopper
 - copycat-chipotle-chicken-burrito
@@ -65,10 +66,12 @@ Total: 77 recipes
 - instant-pot-chicken-bone-broth
 - instant-pot-lentil-soup
 - lemon-cream-crepes
+- lemon-garlic-butter-shrimp
 - lemon-herb-roast-chicken
 - mango-lassi
 - mixed-berry-smoothie
 - pan-seared-cod-lemon-cream-sauce
+- pan-seared-ribeye-steak-garlic-butter
 - pan-seared-salmon-lemon-green-beans
 - red-velvet-crinkle-cookies
 - sheet-pan-chicken-thighs-potatoes
@@ -115,6 +118,10 @@ Our version:
 - 2026-11-28: new roundup christmas-appetizers (13). Collage pins made (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg), no CSV yet. The two new appetizers were also added to the christmas-recipes page (no number in its title).
 - christmas-side-dishes kept at 18 because its pins with "18" are already scheduled; burrata-caprese-salad could be added later as number 19 together with new pins.
 - Easy pasta recipes roundup: 12 real pasta dinners now (with easy-spaghetti-bolognese, not counting the meatball soup), so it can be made on a later run.
+- 2026-11-29: searched Pexels a third time for every remaining dish on the list (salmon with mango salsa, lemon posset, bow tie pasta salad, Christmas crack, cranberry brie bites, garlic parmesan pull-apart bread, tuscan chicken pasta, beef and broccoli). Still no real photo of the actual dish, so all skipped. Added instead (own picks for Christmas and New Year, small categories): pan-seared-ribeye-steak-garlic-butter, lemon-garlic-butter-shrimp, classic-tomato-bruschetta.
+- 2026-11-29: christmas-appetizers updated from 13 to 15 (added lemon-garlic-butter-shrimp and classic-tomato-bruschetta). Its collage pins were rebuilt with "15" (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg), still no CSV. The three new recipes were also added to the christmas-recipes page.
+- 2026-11-29: new roundup easy-pasta-recipes (12). Collage pins made (public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg), no CSV yet. Done from the "Next roundups" list; still to come: ground beef dinners, chicken dinner ideas, New Year party food.
+- healthy-dinner-ideas kept at 20 because its pins with "20" are already scheduled; lemon-garlic-butter-shrimp (270 cal, 35 g protein) fits and could be added later as number 21 together with new pins.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

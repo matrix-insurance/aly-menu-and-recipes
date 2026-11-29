@@ -52,8 +52,8 @@ export const collections: Collection[] = [
     ],
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "eggs-benedict-smoked-salmon", "lemon-cream-crepes"] },
-      { title: "To start", recipes: ["crispy-shrimp-cocktail-cups", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
-      { title: "The main", recipes: ["garlic-herb-roast-beef", "easy-roast-turkey", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
+      { title: "To start", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
     ],
@@ -130,19 +130,37 @@ export const collections: Collection[] = [
   },
   {
     slug: "christmas-appetizers",
-    title: "13 Easy Christmas Appetizers",
-    seoTitle: "13 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
+    title: "15 Easy Christmas Appetizers",
+    seoTitle: "15 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
     description:
-      "13 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, hummus, guacamole, crispy shrimp cocktail cups, air fryer wings, empanadas, poppers, mozzarella sticks, stuffed mushrooms, deviled eggs and burrata caprese.",
+      "15 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, hummus, guacamole, crispy shrimp cocktail cups, lemon garlic butter shrimp, air fryer wings, empanadas, poppers, mozzarella sticks, stuffed mushrooms, deviled eggs, tomato bruschetta and burrata caprese.",
     intro: [
-      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 13 easy Christmas appetizers cover all of it, from creamy hot dips to crispy shrimp cocktail cups and a no-cook burrata caprese.",
+      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 15 easy Christmas appetizers cover all of it, from creamy hot dips to garlic butter shrimp, tomato bruschetta and a no-cook burrata caprese.",
       "Pick one or two from each group and you have a full appetizer table for Christmas Eve or New Year's Eve. Many of the dips and cold bites can be made ahead, so you only need to bake or air fry a couple of things when guests arrive.",
     ],
     groups: [
       { title: "Warm and creamy dips", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip"] },
-      { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "crispy-air-fryer-shrimp"] },
+      { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "crispy-air-fryer-shrimp", "lemon-garlic-butter-shrimp"] },
       { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "air-fryer-beef-empanadas", "air-fryer-jalapeno-poppers", "air-fryer-mozzarella-sticks", "cheesy-garlic-stuffed-mushrooms"] },
-      { title: "Cold, fresh and make-ahead", recipes: ["burrata-caprese-salad", "classic-deviled-eggs", "classic-hummus", "easy-homemade-guacamole"] },
+      { title: "Cold, fresh and make-ahead", recipes: ["classic-tomato-bruschetta", "burrata-caprese-salad", "classic-deviled-eggs", "classic-hummus", "easy-homemade-guacamole"] },
+    ],
+  },
+  {
+    slug: "easy-pasta-recipes",
+    title: "12 Easy Pasta Recipes",
+    seoTitle: "12 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
+    description:
+      "12 easy pasta recipes for family dinners: beef lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, garlic butter shrimp spaghetti, shrimp primavera, pesto pasta and Greek pasta salad.",
+    intro: [
+      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 12 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
+      "There is a group for every kind of night: baked pasta you can assemble ahead, rich beef sauces, creamy chicken pasta, quick shrimp dinners and two fresh options. Every recipe uses beef, chicken, seafood or vegetables only, with no alcohol in any sauce.",
+    ],
+    groups: [
+      { title: "Baked pasta for a crowd", recipes: ["classic-beef-lasagna", "classic-baked-ziti", "baked-mac-and-cheese"] },
+      { title: "Beef and meat sauce", recipes: ["easy-spaghetti-bolognese", "slow-cooker-beef-stroganoff", "beef-udon-stir-fry"] },
+      { title: "Creamy chicken pasta", recipes: ["copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
+      { title: "Quick shrimp pasta", recipes: ["garlic-butter-shrimp-spaghetti", "shrimp-pasta-primavera"] },
+      { title: "Fresh and light", recipes: ["basil-pesto-pasta", "greek-pasta-salad"] },
     ],
   },
   {

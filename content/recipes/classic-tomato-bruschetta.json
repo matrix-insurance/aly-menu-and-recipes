@@ -1,0 +1,217 @@
+{
+  "slug": "classic-tomato-bruschetta",
+  "title": "Classic Tomato Bruschetta",
+  "seoTitle": "Classic Tomato Bruschetta with Basil and Garlic (Easy Party Appetizer)",
+  "description": "Crisp toasted baguette rubbed with garlic and topped with juicy chopped tomatoes, fresh basil, olive oil and salt. An easy make-ahead appetizer for Christmas and New Year's Eve parties, ready in 30 minutes.",
+  "category": "appetizers-snacks",
+  "extraCategories": ["vegetarian", "holiday"],
+  "cuisine": "Italian",
+  "course": "Appetizer",
+  "keywords": [
+    "tomato bruschetta",
+    "classic bruschetta",
+    "bruschetta with basil",
+    "easy party appetizer",
+    "new year appetizer"
+  ],
+  "datePublished": "2026-11-29",
+  "image": {
+    "src": "classic-tomato-bruschetta/hero.webp",
+    "alt": "Toasted bread slices topped with chopped red tomatoes and fresh basil leaves on a wooden board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 7432991",
+    "creditUrl": "https://www.pexels.com/photo/7432991/"
+  },
+  "prepTime": 15,
+  "cookTime": 8,
+  "restTime": 15,
+  "servings": 8,
+  "servingLabel": "servings (about 24 pieces)",
+  "difficulty": "Easy",
+  "intro": [
+    "Bruschetta is the appetizer I make when I want something fresh next to all the warm, cheesy dips on a party table. It is just good tomatoes, basil, garlic and olive oil on crunchy toasted bread.",
+    "The trick is to keep the bread crisp. I salt the tomatoes and let them drain for 15 minutes, then spoon the topping on right before serving. That way the toasts stay crunchy instead of turning soggy.",
+    "Both parts can be made hours ahead, which makes it an easy one for Christmas Eve or New Year's Eve when the oven is busy with everything else."
+  ],
+  "whyYoullLove": [
+    "Fresh, bright and ready in about 30 minutes",
+    "Vegetarian and made with simple ingredients",
+    "Toasts and topping can both be made ahead",
+    "Makes about 24 pieces, enough for a party"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Tomatoes",
+      "text": "Roma tomatoes are the best choice in winter because they are meaty and less watery. In summer, use any ripe, red tomatoes. Cherry tomatoes, quartered, also work well year round."
+    },
+    {
+      "title": "Bread",
+      "text": "A French baguette gives small, round toasts that are easy to eat in one or two bites. A ciabatta loaf cut into slices works too."
+    },
+    {
+      "title": "Garlic",
+      "text": "Some goes into the tomato topping, and a whole clove is rubbed over the warm toasts. The rough toast acts like a grater and picks up just enough garlic flavor."
+    },
+    {
+      "title": "Basil and olive oil",
+      "text": "Fresh basil is a must; dried basil does not work here. Use a good extra virgin olive oil, since you will taste it."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Tomato topping",
+      "items": [
+        { "amount": 6, "item": "Roma tomatoes", "note": "about 1 1/2 lb, seeded and diced small" },
+        { "amount": 0.75, "unit": "tsp", "item": "kosher salt", "note": "divided" },
+        { "amount": 2, "item": "garlic cloves", "note": "minced" },
+        { "amount": 0.25, "unit": "cup", "item": "fresh basil leaves", "note": "thinly sliced, plus small leaves for garnish" },
+        { "amount": 3, "unit": "tbsp", "item": "extra virgin olive oil" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 1, "unit": "tsp", "item": "fresh lemon juice", "note": "optional" }
+      ]
+    },
+    {
+      "title": "Toasts",
+      "items": [
+        { "amount": 1, "item": "French baguette", "note": "about 12 oz, cut into 1/2-inch slices on a slight angle" },
+        { "amount": 3, "unit": "tbsp", "item": "extra virgin olive oil" },
+        { "amount": 1, "item": "garlic clove", "note": "peeled and halved" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Salt and drain the tomatoes",
+      "text": "Put the diced tomatoes in a fine mesh strainer set over a bowl. Toss with 1/2 teaspoon of the salt and let them drain for 15 minutes. Discard the liquid."
+    },
+    {
+      "title": "Heat the oven",
+      "text": "While the tomatoes drain, heat the oven to 400°F with a rack in the middle."
+    },
+    {
+      "title": "Toast the bread",
+      "text": "Arrange the baguette slices on a large baking sheet and brush the tops with the 3 tablespoons of olive oil. Bake for 6 to 8 minutes, until golden and crisp at the edges."
+    },
+    {
+      "title": "Rub with garlic",
+      "text": "While the toasts are still warm, rub the cut side of the halved garlic clove lightly over the top of each one."
+    },
+    {
+      "title": "Mix the topping",
+      "text": "In a bowl, stir together the drained tomatoes, minced garlic, sliced basil, olive oil, the remaining 1/4 teaspoon salt, pepper and lemon juice if using. Taste and add more salt if needed."
+    },
+    {
+      "title": "Top and serve",
+      "text": "Spoon about 1 tablespoon of the tomato mixture onto each toast, leaving most of the juice behind in the bowl. Garnish with small basil leaves and serve within 30 minutes."
+    }
+  ],
+  "tips": [
+    "Seed the tomatoes before dicing. Cut them in half and scoop out the seeds and juice with a small spoon so the topping is not watery.",
+    "Slice the basil just before mixing. It turns dark quickly once cut.",
+    "For a party, set out the toasts and a bowl of topping with a spoon and let guests build their own. The toasts stay crunchy longer.",
+    "Let the topping sit at room temperature for 15 to 30 minutes before serving. Cold tomatoes taste flat."
+  ],
+  "substitutions": [
+    {
+      "swap": "Roma tomatoes",
+      "with": "1 1/2 pints cherry or grape tomatoes, quartered."
+    },
+    {
+      "swap": "Baguette",
+      "with": "Ciabatta slices, or store-bought crostini toasts to skip the baking."
+    },
+    {
+      "swap": "Lemon juice",
+      "with": "1 teaspoon apple cider vinegar."
+    },
+    {
+      "swap": "Basil only",
+      "with": "Add 1/2 cup diced fresh mozzarella or crumbled feta to the topping for a cheesy version."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy toasts",
+      "fix": "Drain the tomatoes, use a slotted spoon to top the bread, and add the topping right before serving."
+    },
+    {
+      "mistake": "Bread too hard to bite",
+      "fix": "Slice the baguette 1/2 inch thick and pull it out as soon as the edges turn golden."
+    },
+    {
+      "mistake": "Bland topping",
+      "fix": "Salt the tomatoes well, use ripe ones, and let the topping sit for a few minutes so the flavors mix."
+    },
+    {
+      "mistake": "Raw garlic taste is too strong",
+      "fix": "Rub the garlic clove lightly over the toast, just 1 or 2 passes per slice."
+    }
+  ],
+  "serveWith": [
+    "Hot Spinach Artichoke Dip",
+    "Classic Creamy Hummus",
+    "Lemon Garlic Butter Shrimp",
+    "Creamy Tomato Basil Soup",
+    "Burrata Caprese Salad"
+  ],
+  "storage": {
+    "fridge": "Store the tomato topping in an airtight container for up to 2 days. Do not refrigerate assembled bruschetta, because the bread goes soft.",
+    "freezer": "Not recommended for the topping. Plain toasts can be frozen in a freezer bag for up to 1 month.",
+    "reheat": "Keep cooled toasts in an airtight container at room temperature for up to 2 days. Crisp them in a 350°F oven for 2 to 3 minutes if needed, then top with room temperature tomato mixture."
+  },
+  "equipment": [
+    {
+      "name": "Bread knife",
+      "amazon": "serrated bread knife 10 inch",
+      "why": "Slices a crusty baguette cleanly without squashing it."
+    },
+    {
+      "name": "Half sheet baking pan",
+      "amazon": "aluminum half sheet baking pan",
+      "why": "Fits a whole baguette of slices in one batch."
+    },
+    {
+      "name": "Fine mesh strainer",
+      "amazon": "fine mesh strainer stainless steel",
+      "why": "Drains the extra juice from the tomatoes so the toasts stay crisp."
+    },
+    {
+      "name": "Pastry brush",
+      "amazon": "silicone pastry basting brush",
+      "why": "Spreads a thin, even layer of olive oil on each slice."
+    }
+  ],
+  "nutrition": {
+    "calories": 200,
+    "protein": 5,
+    "carbs": 25,
+    "fat": 11,
+    "saturatedFat": 1.5,
+    "fiber": 2,
+    "sugar": 3,
+    "sodium": 420
+  },
+  "faqs": [
+    {
+      "q": "Can I make bruschetta ahead of time?",
+      "a": "Yes. Toast the bread up to 2 days ahead and keep it in an airtight container. Make the tomato topping up to 4 hours ahead, without the basil, and refrigerate it. Stir in the basil and top the toasts just before serving."
+    },
+    {
+      "q": "How do you keep bruschetta from getting soggy?",
+      "a": "Seed and drain the tomatoes, toast the bread until crisp and add the topping right before serving."
+    },
+    {
+      "q": "What is the difference between bruschetta and crostini?",
+      "a": "Bruschetta is usually larger slices of rustic bread grilled or toasted and rubbed with garlic. Crostini are smaller, thinner toasts. This recipe sits in between, with baguette slices that are easy to eat at a party."
+    },
+    {
+      "q": "What tomatoes are best for bruschetta?",
+      "a": "Roma tomatoes are meaty and less juicy, so they work best most of the year. Ripe summer tomatoes or quartered cherry tomatoes are also great."
+    },
+    {
+      "q": "Is bruschetta vegetarian?",
+      "a": "Yes. It is made with only bread, tomatoes, garlic, basil, olive oil and seasoning. Check that your baguette is dairy free if you need it to be vegan."
+    }
+  ]
+}

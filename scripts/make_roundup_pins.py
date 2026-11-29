@@ -188,6 +188,7 @@ SUBTITLES = {
     "christmas-breakfast-recipes": ("Make-Ahead Holiday Brunch Ideas", "holiday"),
     "christmas-appetizers": ("Party Dips and Finger Foods", "holiday"),
     "healthy-dinner-ideas": ("Under 500 Calories, High Protein", "healthy"),
+    "easy-pasta-recipes": ("Baked, Creamy and Quick Dinners", "holiday"),
 }
 
 

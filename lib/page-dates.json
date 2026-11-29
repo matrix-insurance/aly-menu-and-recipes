@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -21,7 +21,7 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
@@ -29,7 +29,7 @@
  },
  "/category/beef/": {
   "published": "2026-11-06",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
@@ -53,7 +53,7 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
@@ -61,11 +61,11 @@
  },
  "/category/salads/": {
   "published": "2026-11-06",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -77,35 +77,39 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
+ },
+ "/collection/easy-pasta-recipes/": {
+  "published": "2026-11-29",
+  "modified": "2026-11-29"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -333,7 +337,7 @@
  },
  "/recipe/classic-greek-salad/": {
   "published": "2026-11-06",
-  "modified": "2026-11-06"
+  "modified": "2026-11-29"
  },
  "/recipe/classic-green-bean-casserole/": {
   "published": "2026-11-06",
@@ -346,6 +350,10 @@
  "/recipe/classic-pecan-pie/": {
   "published": "2026-11-09",
   "modified": "2026-11-09"
+ },
+ "/recipe/classic-tomato-bruschetta/": {
+  "published": "2026-11-29",
+  "modified": "2026-11-29"
  },
  "/recipe/coconut-jam-thumbprint-cookies/": {
   "published": "2026-11-22",
@@ -559,6 +567,10 @@
   "published": "2026-11-27",
   "modified": "2026-11-27"
  },
+ "/recipe/lemon-garlic-butter-shrimp/": {
+  "published": "2026-11-29",
+  "modified": "2026-11-29"
+ },
  "/recipe/lemon-herb-roast-chicken/": {
   "published": "2026-11-17",
   "modified": "2026-11-17"
@@ -582,6 +594,10 @@
  "/recipe/pan-seared-cod-lemon-cream-sauce/": {
   "published": "2026-11-16",
   "modified": "2026-11-16"
+ },
+ "/recipe/pan-seared-ribeye-steak-garlic-butter/": {
+  "published": "2026-11-29",
+  "modified": "2026-11-29"
  },
  "/recipe/pan-seared-salmon-lemon-green-beans/": {
   "published": "2026-11-22",
@@ -709,7 +725,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-11-28"
+  "modified": "2026-11-29"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
