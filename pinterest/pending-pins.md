@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 80 recipes
+Total: 83 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -68,12 +68,15 @@ Total: 80 recipes
 - lemon-cream-crepes
 - lemon-garlic-butter-shrimp
 - lemon-herb-roast-chicken
+- lemon-posset
 - mango-lassi
 - mixed-berry-smoothie
 - pan-seared-cod-lemon-cream-sauce
 - pan-seared-ribeye-steak-garlic-butter
 - pan-seared-salmon-lemon-green-beans
+- pesto-bow-tie-pasta-salad
 - red-velvet-crinkle-cookies
+- salmon-tacos-mango-salsa
 - sheet-pan-chicken-thighs-potatoes
 - shrimp-avocado-salad
 - shrimp-corn-chowder
@@ -111,8 +114,8 @@ Our version:
 - Live roundups: christmas-side-dishes (18), christmas-cookies-and-desserts (15), healthy-dinner-ideas (20). Pins scheduled in roundups-2026-11-28.csv and account2-roundups-2026-11-28.csv.
 - 2026-11-27: new roundup christmas-breakfast-recipes (13). Collage pins made (public/pins/collection-christmas-breakfast-recipes-1.jpg to -4.jpg), no CSV yet.
 - christmas-cookies-and-desserts kept at 15 because its pins with "15" are already scheduled; lemon-cream-crepes could be added later as number 16 together with new pins.
-- Next roundups once we have enough recipes: easy pasta recipes, ground beef dinners, chicken dinner ideas, New Year party food.
-- Recipes to add (their popular dishes, our own halal versions, 2 to 3 a day): salmon with mango salsa, lemon posset (no gelatin), Italian bow tie pasta salad, lemon cream crepes (DONE 2026-11-27: lemon-cream-crepes), eggs Benedict with smoked salmon (DONE 2026-11-27: eggs-benedict-smoked-salmon), Christmas crack (saltine toffee), cranberry brie bites, garlic parmesan pull-apart bread, tuscan chicken pasta, beef and broccoli.
+- Next roundups once we have enough recipes: easy pasta recipes (DONE), ground beef dinners, chicken dinner ideas (DONE 2026-12-02), New Year party food.
+- Recipes to add (their popular dishes, our own halal versions, 2 to 3 a day): salmon with mango salsa (DONE 2026-12-02: salmon-tacos-mango-salsa), lemon posset (no gelatin) (DONE 2026-12-02: lemon-posset), Italian bow tie pasta salad (DONE 2026-12-02: pesto-bow-tie-pasta-salad), lemon cream crepes (DONE 2026-11-27: lemon-cream-crepes), eggs Benedict with smoked salmon (DONE 2026-11-27: eggs-benedict-smoked-salmon), Christmas crack (saltine toffee), cranberry brie bites, garlic parmesan pull-apart bread, tuscan chicken pasta, beef and broccoli.
 - 2026-11-27: salmon with mango salsa, lemon posset and Italian bow tie pasta salad skipped for now, no suitable real Pexels photo found. Try again next run.
 - 2026-11-28: searched Pexels again for every remaining dish on the list (salmon with mango salsa, lemon posset, bow tie pasta salad, Christmas crack, cranberry brie bites, garlic parmesan pull-apart bread, tuscan chicken pasta, beef and broccoli). No real photo that shows the actual dish, so all skipped again. Added instead (own picks for Christmas and New Year): crispy-shrimp-cocktail-cups, burrata-caprese-salad, easy-spaghetti-bolognese.
 - 2026-11-28: new roundup christmas-appetizers (13). Collage pins made (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg), no CSV yet. The two new appetizers were also added to the christmas-recipes page (no number in its title).
@@ -122,6 +125,11 @@ Our version:
 - 2026-11-29: christmas-appetizers updated from 13 to 15 (added lemon-garlic-butter-shrimp and classic-tomato-bruschetta). Its collage pins were rebuilt with "15" (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg), still no CSV. The three new recipes were also added to the christmas-recipes page.
 - 2026-11-29: new roundup easy-pasta-recipes (12). Collage pins made (public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg), no CSV yet. Done from the "Next roundups" list; still to come: ground beef dinners, chicken dinner ideas, New Year party food.
 - healthy-dinner-ideas kept at 20 because its pins with "20" are already scheduled; lemon-garlic-butter-shrimp (270 cal, 35 g protein) fits and could be added later as number 21 together with new pins.
+- 2026-12-02: real Pexels photos found this time (searched pexels.com search pages directly). Added from the list: salmon-tacos-mango-salsa (photo shows salmon tacos with mango salsa, so it is written as tacos), lemon-posset (served in lemon halves, no gelatin, no eggs), pesto-bow-tie-pasta-salad (vegetarian, no cured meat).
+- Next on the list: Christmas crack, cranberry brie bites, garlic parmesan pull-apart bread, tuscan chicken pasta, beef and broccoli. Good real photos already spotted for beef and broccoli (Pexels 35648025, 31867670). Christmas crack and cranberry brie bites still have no real photo of the dish (checked 2026-12-02).
+- 2026-12-02: easy-pasta-recipes updated from 12 to 13 (added pesto-bow-tie-pasta-salad). Collage pins rebuilt with "13" (public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg), still no CSV.
+- 2026-12-02: new roundup chicken-dinner-ideas (15). Collage pins made (public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), no CSV yet. Still to come: ground beef dinners (11 real ground beef dinners now, needs 1 more), New Year party food.
+- lemon-posset was added to the christmas-recipes page (no number). christmas-cookies-and-desserts kept at 15 (pins scheduled); lemon-posset could be number 16 later with lemon-cream-crepes. healthy-dinner-ideas kept at 20; salmon-tacos-mango-salsa (470 cal, 31 g protein) also fits later.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

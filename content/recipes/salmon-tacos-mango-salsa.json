@@ -1,0 +1,304 @@
+{
+  "slug": "salmon-tacos-mango-salsa",
+  "title": "Salmon Tacos with Mango Salsa",
+  "seoTitle": "Salmon Tacos with Mango Salsa (Easy 30 Minute Dinner)",
+  "description": "Spice-rubbed salmon seared in a hot skillet, flaked into warm corn tortillas and topped with a fresh mango, cucumber, red onion and cilantro salsa. A bright 30-minute dinner with plenty of protein.",
+  "category": "seafood",
+  "extraCategories": [],
+  "cuisine": "Mexican-American",
+  "course": "Main Course",
+  "keywords": [
+    "salmon tacos",
+    "salmon tacos with mango salsa",
+    "salmon with mango salsa",
+    "mango salsa",
+    "easy fish tacos",
+    "healthy salmon dinner"
+  ],
+  "datePublished": "2026-12-02",
+  "image": {
+    "src": "salmon-tacos-mango-salsa/hero.webp",
+    "alt": "Three corn tortilla tacos filled with seared salmon pieces and mango, cucumber and red onion salsa on a pale green plate, with a lime half and a small bowl of extra salsa",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 34429481",
+    "creditUrl": "https://www.pexels.com/photo/34429481/"
+  },
+  "prepTime": 15,
+  "cookTime": 8,
+  "servings": 4,
+  "servingLabel": "servings (2 tacos each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Salmon and mango are a great pair. The salmon is rich and a little smoky from the spice rub, and the mango salsa is cool, sweet and sharp from the lime and red onion. Put them together in a warm corn tortilla and dinner is done in about 30 minutes.",
+    "I make the salsa first so the flavors have a few minutes to come together, then sear the salmon in one piece and break it into chunks. Searing the fillets whole keeps them juicy, and it is much easier than flipping a pan full of small cubes.",
+    "If you like our Shrimp Tacos with Pineapple Salsa or Air Fryer Fish Tacos, this is the same idea with salmon. Serve the salsa on top of a plain fillet with rice if you would rather skip the tortillas."
+  ],
+  "whyYoullLove": [
+    "Ready in about 30 minutes, start to finish",
+    "Fresh mango salsa that you can also serve with chips",
+    "About 31 grams of protein in two tacos",
+    "Works with skin-on or skinless salmon, fresh or thawed"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Salmon",
+      "text": "Use center-cut fillets about 1 inch thick so they cook evenly. Skin-on fillets are fine; the skin slides off easily once the salmon is cooked. If you buy frozen salmon, thaw it overnight in the fridge and pat it very dry."
+    },
+    {
+      "title": "Mango",
+      "text": "Pick a mango that gives a little when you press it gently and smells sweet at the stem end. Ataulfo (honey) mangoes are less stringy than the large red-green ones. Frozen mango chunks, thawed and drained, work in a pinch."
+    },
+    {
+      "title": "Cucumber",
+      "text": "Cucumber adds crunch and keeps the salsa from tasting too sweet. Use an English or Persian cucumber so you do not need to peel or seed it."
+    },
+    {
+      "title": "Corn tortillas",
+      "text": "Small 6-inch corn tortillas are classic. Warm them in a dry skillet until soft and lightly spotted, or they crack when you fold them. Flour tortillas work too."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Mango salsa",
+      "items": [
+        {
+          "amount": 1,
+          "item": "large ripe mango",
+          "note": "peeled and diced (about 1 1/2 cups)"
+        },
+        {
+          "amount": 0.5,
+          "item": "English cucumber",
+          "note": "diced (about 3/4 cup)"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "red onion",
+          "note": "finely diced"
+        },
+        {
+          "amount": 0.5,
+          "item": "jalapeño",
+          "note": "seeded and minced, optional"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh cilantro",
+          "note": "chopped"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "lime juice",
+          "note": "from 1 lime"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    },
+    {
+      "title": "Salmon",
+      "items": [
+        {
+          "amount": 1.25,
+          "unit": "lb",
+          "item": "salmon fillets",
+          "note": "about 1 inch thick"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "chili powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        {
+          "amount": 8,
+          "item": "small corn tortillas",
+          "note": "6 inch"
+        },
+        {
+          "amount": 1,
+          "item": "lime",
+          "note": "cut into wedges"
+        },
+        {
+          "item": "extra cilantro",
+          "note": "for topping"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the salsa",
+      "text": "In a bowl, mix the mango, cucumber, red onion, jalapeño, cilantro, lime juice and 1/4 teaspoon salt. Let it sit while you cook the salmon so the onion softens a little."
+    },
+    {
+      "title": "Season the salmon",
+      "text": "Pat the salmon dry with paper towels. Mix the chili powder, smoked paprika, cumin, garlic powder, 3/4 teaspoon salt and pepper, and rub it over the flesh side of the fillets."
+    },
+    {
+      "title": "Sear the salmon",
+      "text": "Heat the olive oil in a large nonstick or cast iron skillet over medium-high heat until it shimmers. Add the salmon flesh side down (skin side up) and cook for 3 to 4 minutes without moving it, until a dark crust forms."
+    },
+    {
+      "title": "Finish cooking",
+      "text": "Flip the fillets and cook for another 3 to 4 minutes, until the salmon flakes easily with a fork. The USDA safe internal temperature for fish is 145°F in the thickest part. Move the salmon to a plate, lift off the skin if there is any, and break the fish into large flakes."
+    },
+    {
+      "title": "Warm the tortillas",
+      "text": "Wipe out the skillet and warm the tortillas over medium heat for about 30 seconds per side, until soft and lightly spotted. Stack them in a clean kitchen towel to keep them warm."
+    },
+    {
+      "title": "Build the tacos",
+      "text": "Divide the salmon between the tortillas, spoon the mango salsa on top and finish with extra cilantro. Serve with lime wedges right away."
+    }
+  ],
+  "tips": [
+    "Sear the salmon fillets whole and flake them after cooking. Small cubes stick, break apart and overcook quickly.",
+    "Double the salsa and serve the extra with tortilla chips. It keeps well for a day.",
+    "For a milder salsa, leave out the jalapeño or remove every seed and white rib.",
+    "Turn leftovers into a bowl: rice, black beans, salmon and salsa with a squeeze of lime."
+  ],
+  "substitutions": [
+    {
+      "swap": "Salmon",
+      "with": "Cod, mahi-mahi or large shrimp. Cook shrimp for 2 minutes per side, until opaque (145°F)."
+    },
+    {
+      "swap": "Mango",
+      "with": "Fresh pineapple, diced the same size."
+    },
+    {
+      "swap": "Corn tortillas",
+      "with": "Small flour tortillas, butter lettuce cups for a low-carb option, or a bowl of rice."
+    },
+    {
+      "swap": "Cilantro",
+      "with": "Fresh mint or flat-leaf parsley if cilantro tastes soapy to you."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Dry, chalky salmon",
+      "fix": "Take it off the heat as soon as it flakes and reaches 145°F. It only needs 6 to 8 minutes in total for a 1-inch fillet."
+    },
+    {
+      "mistake": "Salmon sticking to the pan",
+      "fix": "Let the pan and oil get hot before adding the fish, and do not move it until the crust forms. It releases on its own when it is ready."
+    },
+    {
+      "mistake": "Watery salsa",
+      "fix": "Dice the mango and cucumber small and drain off any extra liquid before spooning it onto the tacos."
+    },
+    {
+      "mistake": "Tortillas that crack",
+      "fix": "Always warm corn tortillas before filling them and keep them wrapped in a towel."
+    }
+  ],
+  "serveWith": [
+    "Easy Homemade Guacamole",
+    "Shrimp Avocado Salad",
+    "Watermelon Agua Fresca",
+    "Frozen Strawberry Lemonade"
+  ],
+  "storage": {
+    "fridge": "Store the salmon and salsa in separate airtight containers for up to 3 days. The salsa is best within 1 day.",
+    "freezer": "Cooked salmon can be frozen for up to 2 months. The salsa does not freeze well.",
+    "reheat": "Warm the salmon in a covered skillet over low heat for 3 to 4 minutes until hot (165°F), or eat it cold over a salad. Warm fresh tortillas just before serving."
+  },
+  "equipment": [
+    {
+      "name": "12-inch cast iron skillet",
+      "amazon": "12 inch cast iron skillet",
+      "why": "Gets very hot for a dark, crisp crust on the salmon."
+    },
+    {
+      "name": "Fish spatula",
+      "amazon": "slotted fish spatula",
+      "why": "Thin and flexible, so it slides under the fillets without breaking them."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Shows exactly when the salmon reaches 145°F."
+    },
+    {
+      "name": "Tortilla warmer",
+      "amazon": "tortilla warmer",
+      "why": "Keeps a stack of tortillas soft and warm at the table."
+    }
+  ],
+  "nutrition": {
+    "calories": 470,
+    "protein": 31,
+    "carbs": 38,
+    "fat": 21,
+    "saturatedFat": 4,
+    "fiber": 5,
+    "sugar": 13,
+    "sodium": 660
+  },
+  "faqs": [
+    {
+      "q": "How do I know when salmon is done?",
+      "a": "It turns from translucent to opaque and flakes easily with a fork. The USDA safe internal temperature for fish is 145°F, measured in the thickest part."
+    },
+    {
+      "q": "Can I make the mango salsa ahead?",
+      "a": "Yes. Make it up to 1 day ahead and keep it covered in the fridge. Stir it and drain any extra juice before serving."
+    },
+    {
+      "q": "Can I bake the salmon instead?",
+      "a": "Yes. Rub it with the spices, bake at 400°F for 12 to 15 minutes until it reaches 145°F, then flake it into the tortillas."
+    },
+    {
+      "q": "Can I use frozen salmon?",
+      "a": "Yes. Thaw it overnight in the fridge, then pat it very dry before seasoning so it sears instead of steaming."
+    },
+    {
+      "q": "Are these salmon tacos halal friendly?",
+      "a": "Yes. They use only fish, fruit, vegetables, spices and tortillas, with no alcohol of any kind. For flour tortillas, pick a brand made with vegetable oil."
+    }
+  ]
+}

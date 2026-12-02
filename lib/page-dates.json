@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -45,7 +45,7 @@
  },
  "/category/desserts/": {
   "published": "2026-11-06",
-  "modified": "2026-11-27"
+  "modified": "2026-12-02"
  },
  "/category/drinks-smoothies/": {
   "published": "2026-11-06",
@@ -53,19 +53,19 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
-  "modified": "2026-11-28"
+  "modified": "2026-12-02"
  },
  "/category/salads/": {
   "published": "2026-11-06",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -77,39 +77,43 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
+ },
+ "/collection/chicken-dinner-ideas/": {
+  "published": "2026-12-02",
+  "modified": "2026-12-02"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-29",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -125,7 +129,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-11-28"
+  "modified": "2026-12-02"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -137,7 +141,7 @@
  },
  "/menu/chipotle/": {
   "published": "2026-11-10",
-  "modified": "2026-11-27"
+  "modified": "2026-12-02"
  },
  "/menu/five-guys/": {
   "published": "2026-11-15",
@@ -145,11 +149,11 @@
  },
  "/menu/kfc/": {
   "published": "2026-11-12",
-  "modified": "2026-11-25"
+  "modified": "2026-12-02"
  },
  "/menu/mcdonalds/": {
   "published": "2026-11-08",
-  "modified": "2026-11-25"
+  "modified": "2026-12-02"
  },
  "/menu/olive-garden/": {
   "published": "2026-11-08",
@@ -161,7 +165,7 @@
  },
  "/menu/popeyes/": {
   "published": "2026-11-12",
-  "modified": "2026-11-25"
+  "modified": "2026-12-02"
  },
  "/menu/raising-canes/": {
   "published": "2026-11-12",
@@ -575,6 +579,10 @@
   "published": "2026-11-17",
   "modified": "2026-11-17"
  },
+ "/recipe/lemon-posset/": {
+  "published": "2026-12-02",
+  "modified": "2026-12-02"
+ },
  "/recipe/mango-lassi/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -603,6 +611,10 @@
   "published": "2026-11-22",
   "modified": "2026-11-22"
  },
+ "/recipe/pesto-bow-tie-pasta-salad/": {
+  "published": "2026-12-02",
+  "modified": "2026-12-02"
+ },
  "/recipe/red-velvet-crinkle-cookies/": {
   "published": "2026-11-09",
   "modified": "2026-11-09"
@@ -614,6 +626,10 @@
  "/recipe/roasted-squash-feta-cranberries/": {
   "published": "2026-11-15",
   "modified": "2026-11-15"
+ },
+ "/recipe/salmon-tacos-mango-salsa/": {
+  "published": "2026-12-02",
+  "modified": "2026-12-02"
  },
  "/recipe/sheet-pan-chicken-thighs-potatoes/": {
   "published": "2026-11-14",
@@ -725,7 +741,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-11-29"
+  "modified": "2026-12-02"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
