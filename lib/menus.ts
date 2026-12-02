@@ -526,9 +526,8 @@ export const menus: ChainMenu[] = [
       { name: "Big Mac Meal", price: 10.49 },
       { name: "10 Piece McNuggets Meal", price: 10.49 },
       { name: "Quarter Pounder with Cheese Meal", price: 11.19 },
-      { name: "$8 Quarter Pounder with Cheese Meal (app deal)", price: 8.0, note: "with medium fries and a Coke, in the McDonald's app for a limited time, not valid for delivery" },
     ],
-    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant. In the app, Rewards members can also get free medium fries once a week with a $1 or more purchase through December 31, 2026.",
+    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant. In the app, Rewards members can also get free medium fries once a week with a $1 or more purchase through December 31, 2026, and $5 off a McDelivery order of $20 or more this holiday season. From December 1, 2026, participating restaurants also sell the limited-time Home Alone Meal, while supplies last: your choice of entree, such as a Big Mac, with medium Little Nero's Pizza McShaker Fries and a pair of collectible socks. Prices vary by restaurant.",
     budget: [
       {
         title: "Around $5",
@@ -1063,7 +1062,6 @@ export const menus: ChainMenu[] = [
       "Hours vary by location, so check the Chipotle app before you go.",
     ],
     faqs: [
-      { q: "Does Chipotle have a Cyber Weekend deal in 2026?", a: "Yes. From November 27 to 30, 2026, code CYBER26 takes off the delivery fee on Chipotle app or chipotle.com delivery orders of $10 or more." },
       { q: "Is a bowl or a burrito cheaper at Chipotle?", a: "They cost the same. The price depends on the protein, so a chicken bowl and a chicken burrito are both about $9.79." },
       { q: "Does guacamole cost extra at Chipotle?", a: "Yes, on most entrees. It is included at no extra charge when you order the Veggie bowl, burrito, salad or tacos." },
       { q: "What toppings are free at Chipotle?", a: "Rice, beans, all the salsas, fajita veggies, cheese, sour cream and lettuce are included. You can also ask for extra rice, beans and salsa at no charge." },
@@ -1235,7 +1233,6 @@ export const menus: ChainMenu[] = [
       { section: "Kids", name: "Kids Tenders Meal", price: 5.99, note: "500 to 720 calories" },
     ],
     combos: [
-      { name: "$5 Faves", price: 5.0, note: "a rotating list of $5 items, check the Popeyes app for what your location offers" },
       { name: "3 pc. Tenders Combo", price: 8.99 },
       { name: "Bigger Box", price: 9.99, note: "chicken, a side, a biscuit and a drink" },
       { name: "2 pc. Chicken Combo", price: 9.99 },
@@ -1246,14 +1243,17 @@ export const menus: ChainMenu[] = [
       { name: "8 pc. Family Meal", price: 22.99, note: "8 pieces, 2 large sides and 4 biscuits" },
       { name: "12 pc. Family Meal", price: 30.99, note: "12 pieces, 3 large sides and 6 biscuits" },
       { name: "16 pc. Family Meal", price: 39.99, note: "16 pieces, 4 large sides and 8 biscuits" },
+      { name: "5 pc. Tenders + Regular Side (offer)", price: 10.0, note: "Classic, Spicy or Blackened tenders with a regular side; from $10, Popeyes online and app offer" },
+      { name: "2 Can Dine (offer)", price: 13.99, note: "5 pc. chicken, 6 pc. tenders, or 6 wings and 3 tenders, with 2 regular sides and 2 biscuits; from $13.99 for pickup, $14.99 for delivery" },
+      { name: "10 pc. Family Meal (offer)", price: 26.99, note: "10 pieces, 2 large sides and 5 biscuits; from $26.99 for pickup, $27.99 for delivery" },
+      { name: "12 pc. Wings + 6 pc. Tenders Family Bundle (offer)", price: 26.99, note: "12 wings, 6 tenders and 2 large sides; from $26.99 for pickup" },
     ],
-    comboNote: "Deals such as $5 Faves change often and vary by restaurant. Check the Popeyes app for what your location offers.",
+    comboNote: "Offers marked (offer) are listed on the Popeyes website and app, change often and vary by restaurant. Check the Popeyes app for what your location offers.",
     budget: [
       {
         title: "About $5",
         spend: "A cheap lunch",
         picks: [
-          { items: ["$5 Faves"], why: "$5 for a chicken or side pick from the rotating $5 list, while the deal runs." },
           { items: ["Classic Chicken Sandwich"], why: "$5.49 for the famous sandwich, about 700 calories." },
         ],
       },
@@ -1263,6 +1263,7 @@ export const menus: ChainMenu[] = [
         picks: [
           { items: ["Bigger Box"], why: "$9.99 for chicken, a side, a biscuit and a drink." },
           { items: ["Chicken Sandwich Combo"], why: "$10.49 for the sandwich meal." },
+          { items: ["5 pc. Tenders + Regular Side (offer)"], why: "From $10 for five tenders and a side when you order online or in the app." },
         ],
       },
       {
@@ -1295,7 +1296,7 @@ export const menus: ChainMenu[] = [
     ],
     faqs: [
       { q: "How much is the Popeyes chicken sandwich?", a: "About $5.49 for the Classic or Spicy Chicken Sandwich on its own, or about $10.49 as a combo." },
-      { q: "What is the cheapest meal at Popeyes?", a: "The $5 Faves deal when it is available, or the Bigger Box at about $9.99 for chicken, a side, a biscuit and a drink." },
+      { q: "What is the cheapest meal at Popeyes?", a: "The Classic Chicken Sandwich at about $5.49 on its own, or the Bigger Box at about $9.99 for chicken, a side, a biscuit and a drink." },
       { q: "What is the lowest calorie item at Popeyes?", a: "The 3 piece Blackened Tenders at about 170 calories, or the Blackened Chicken Sandwich at about 450 calories." },
       { q: "How much is a Popeyes family meal?", a: "About $22.99 for 8 pieces, $30.99 for 12 pieces and $39.99 for 16 pieces, each with large sides and biscuits." },
       { q: "Does Popeyes serve breakfast?", a: "Most Popeyes locations open around 10:30 AM and do not serve a breakfast menu." },
@@ -1516,12 +1517,13 @@ export const menus: ChainMenu[] = [
       { name: "3 pc. Chicken Combo", price: 11.19 },
       { name: "Fill Up Box", price: 20.0, note: "fried chicken, nuggets and more for the family" },
       { name: "$20 Taste of KFC Fried Chicken Meal", price: 20.0, note: "fried chicken, 4 sides and biscuits" },
+      { name: "$20 Weekday Bucket (8 pc. Tenders Meal)", price: 20.0, note: "8 Original Recipe tenders, 2 large sides, 4 biscuits and 4 dipping sauces; while supplies last, not on third-party delivery apps" },
       { name: "Build-A-Bucket", price: 20.0, note: "8 pieces of dark meat chicken or 8 Original Recipe tenders, 4 sides, 4 dipping sauces and 4 biscuits" },
       { name: "8 pc. Chicken Meal", price: 29.99, note: "8 pieces, 2 large sides and 4 biscuits" },
       { name: "12 pc. Chicken Meal", price: 39.99, note: "12 pieces, 3 large sides and 6 biscuits" },
       { name: "16 pc. Chicken Meal", price: 47.99, note: "16 pieces, 4 large sides and 8 biscuits" },
     ],
-    comboNote: "Box Feasts, Taste of KFC deals and Build-A-Bucket are promotions that change and vary by restaurant. Check the KFC app for your location.",
+    comboNote: "Box Feasts, Taste of KFC deals, the $20 Weekday Bucket and Build-A-Bucket are promotions that change and vary by restaurant. Check the KFC app for your location.",
     budget: [
       {
         title: "About $5",
