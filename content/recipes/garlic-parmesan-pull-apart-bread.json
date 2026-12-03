@@ -1,0 +1,302 @@
+{
+  "slug": "garlic-parmesan-pull-apart-bread",
+  "title": "Garlic Parmesan Pull-Apart Bread",
+  "seoTitle": "Cheesy Garlic Parmesan Pull-Apart Bread (Mozzarella Stuffed Rolls)",
+  "description": "Soft homemade rolls, each hiding a cube of melty mozzarella, baked close together in one pan and brushed with garlic herb butter and Parmesan. Pull them apart warm for a holiday dinner or game night.",
+  "category": "baking-bread",
+  "extraCategories": [
+    "appetizers-snacks",
+    "holiday"
+  ],
+  "cuisine": "American",
+  "course": "Side Dish",
+  "keywords": [
+    "garlic parmesan pull apart bread",
+    "pull apart bread",
+    "cheesy pull apart rolls",
+    "mozzarella stuffed rolls",
+    "garlic cheese bread",
+    "christmas bread"
+  ],
+  "datePublished": "2026-12-03",
+  "image": {
+    "src": "garlic-parmesan-pull-apart-bread/hero.webp",
+    "alt": "Golden brown cheesy pull-apart rolls flecked with green herbs, baked close together in a parchment-lined glass baking dish, with melted cheese between the rolls",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 34300132",
+    "creditUrl": "https://www.pexels.com/photo/34300132/"
+  },
+  "prepTime": 35,
+  "cookTime": 25,
+  "restTime": 90,
+  "servings": 20,
+  "servingLabel": "rolls",
+  "difficulty": "Medium",
+  "intro": [
+    "This garlic Parmesan pull-apart bread is what I bake when I want the bread basket to be the star of the table. Each soft roll has a cube of mozzarella tucked inside, they bake snug in one pan, and the whole thing gets brushed twice with garlic herb butter and Parmesan. Everyone pulls off their own roll and finds the melted cheese in the middle.",
+    "The dough is a simple, soft milk dough that does not need any special skills. You can knead it by hand or with a stand mixer, and it rises in about an hour. Shaping the rolls around the cheese takes 15 minutes, and after a short second rise they bake in 25 minutes.",
+    "It is perfect next to a holiday roast, with a big pot of Classic Beef Chili or Creamy Tomato Basil Soup, or on its own as a party appetizer with a bowl of warm marinara for dipping. If you love our Soft Dinner Rolls, this is the cheesy, garlicky version."
+  ],
+  "whyYoullLove": [
+    "Every roll has a melty mozzarella center",
+    "Garlic herb butter and Parmesan on top, brushed on twice",
+    "Can be shaped the night before and baked in the morning",
+    "Great as a side for holiday dinners or as a party appetizer"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Low-moisture mozzarella",
+      "text": "Use a block of low-moisture mozzarella and cut it into 1/2-inch cubes. Fresh mozzarella in water is too wet and makes the rolls soggy. Many cheeses are made with animal rennet, so look for a brand labeled with microbial or vegetable rennet if you need it."
+    },
+    {
+      "title": "Parmesan",
+      "text": "Finely grated Parmesan melts into the butter and gives the tops their savory, golden crust. Traditional Parmigiano-Reggiano is made with animal rennet; several American brands use microbial rennet, so check the label if that matters to you."
+    },
+    {
+      "title": "Instant yeast",
+      "text": "Instant (rapid rise) yeast mixes straight into the flour. Active dry yeast works too: stir it into the warm milk with the sugar and wait 5 to 10 minutes until foamy before adding the rest."
+    },
+    {
+      "title": "Fresh herbs",
+      "text": "Parsley and a little dill give the butter fresh flavor and the green flecks you see on top. Chives or dried Italian seasoning are good too."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Dough",
+      "items": [
+        {
+          "amount": 1.25,
+          "unit": "cups",
+          "item": "whole milk",
+          "note": "warmed to about 110°F"
+        },
+        {
+          "amount": 2.25,
+          "unit": "tsp",
+          "item": "instant yeast",
+          "note": "1 packet"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 4,
+          "unit": "tbsp",
+          "item": "unsalted butter",
+          "note": "melted and slightly cooled"
+        },
+        {
+          "amount": 1,
+          "item": "large egg",
+          "note": "room temperature"
+        },
+        {
+          "amount": 1.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "all-purpose flour",
+          "note": "480 g, plus more for dusting"
+        }
+      ]
+    },
+    {
+      "title": "Filling",
+      "items": [
+        {
+          "amount": 8,
+          "unit": "oz",
+          "item": "low-moisture mozzarella",
+          "note": "cut into 20 cubes, about 1/2 inch"
+        }
+      ]
+    },
+    {
+      "title": "Garlic Parmesan butter",
+      "items": [
+        {
+          "amount": 6,
+          "unit": "tbsp",
+          "item": "unsalted butter",
+          "note": "melted"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "finely grated or minced"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh parsley",
+          "note": "finely chopped"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh dill",
+          "note": "finely chopped, optional"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "Parmesan cheese",
+          "note": "finely grated, divided"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the dough",
+      "text": "In a large bowl or the bowl of a stand mixer, whisk the warm milk, yeast, sugar, melted butter, egg and salt. Add 3 1/2 cups of the flour and mix until a shaggy dough forms. Add the remaining flour a little at a time until the dough pulls away from the bowl but is still soft and slightly tacky."
+    },
+    {
+      "title": "Knead",
+      "text": "Knead on a lightly floured surface for 7 to 8 minutes by hand, or 5 to 6 minutes with a dough hook on medium-low, until smooth and stretchy."
+    },
+    {
+      "title": "First rise",
+      "text": "Place the dough in a greased bowl, cover and let it rise in a warm spot for about 1 hour, until doubled in size."
+    },
+    {
+      "title": "Make the garlic butter",
+      "text": "Stir the melted butter, garlic, parsley, dill and 1/4 teaspoon salt together. Line a 9x13 inch baking dish with parchment paper and brush the bottom with 1 tablespoon of the garlic butter."
+    },
+    {
+      "title": "Shape the rolls",
+      "text": "Punch down the dough and divide it into 20 equal pieces (about 50 g each). Flatten each piece into a 3-inch circle, set a mozzarella cube in the center and pinch the dough closed around it. Roll it seam side down under your cupped hand to make a smooth ball. Arrange the rolls in the dish in 4 rows of 5, seam side down."
+    },
+    {
+      "title": "Second rise",
+      "text": "Cover and let the rolls rise for 30 minutes, until puffy and touching. Heat the oven to 375°F (190°C) during this rise."
+    },
+    {
+      "title": "Bake",
+      "text": "Brush the rolls with half of the remaining garlic butter and sprinkle with 1/4 cup of the Parmesan. Bake for 22 to 25 minutes, until deep golden brown. The center of a roll should read about 190°F (88°C) on an instant-read thermometer. If the tops brown too quickly, cover loosely with foil for the last 5 minutes."
+    },
+    {
+      "title": "Finish and serve",
+      "text": "Brush the hot rolls with the rest of the garlic butter and sprinkle with the remaining Parmesan. Cool in the dish for 10 minutes, then lift out with the parchment and serve warm."
+    }
+  ],
+  "tips": [
+    "Pinch the seams tightly around the cheese. Any gap lets the mozzarella leak out and burn on the bottom of the dish.",
+    "Use a kitchen scale to divide the dough so all the rolls bake evenly.",
+    "To make ahead, shape the rolls, cover and refrigerate overnight. In the morning, let them sit at room temperature for 45 to 60 minutes until puffy, then bake.",
+    "Serve with warm marinara or pizza sauce for dipping when you put it out as an appetizer."
+  ],
+  "substitutions": [
+    {
+      "swap": "Homemade dough",
+      "with": "2 pounds of store-bought frozen bread dough, thawed. Divide into 20 pieces and continue from the shaping step."
+    },
+    {
+      "swap": "Mozzarella",
+      "with": "Cubes of mild cheddar, Monterey Jack or pepper jack."
+    },
+    {
+      "swap": "Fresh parsley and dill",
+      "with": "1 1/2 teaspoons dried Italian seasoning or dried parsley."
+    },
+    {
+      "swap": "Whole milk",
+      "with": "2% milk or unsweetened oat milk."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Dense, heavy rolls",
+      "fix": "Let the dough fully double in the first rise and get puffy in the second. A cold kitchen can add 20 to 30 minutes."
+    },
+    {
+      "mistake": "Cheese leaking out",
+      "fix": "Keep the cheese cubes small and seal each roll well, with the seam on the bottom."
+    },
+    {
+      "mistake": "Burnt garlic on top",
+      "fix": "Grate the garlic finely so it melts into the butter, and tent the pan with foil if the tops get dark before the rolls are done."
+    },
+    {
+      "mistake": "Too much flour",
+      "fix": "Stop adding flour as soon as the dough pulls away from the bowl. A slightly tacky dough bakes into softer rolls."
+    }
+  ],
+  "serveWith": [
+    "Classic Beef Chili",
+    "Creamy Tomato Basil Soup",
+    "Garlic Herb Roast Beef",
+    "Classic Beef Lasagna"
+  ],
+  "storage": {
+    "fridge": "Keep leftover rolls covered in the fridge for up to 3 days, since they have cheese inside.",
+    "freezer": "Freeze baked, cooled rolls in a freezer bag for up to 2 months. Thaw at room temperature.",
+    "reheat": "Wrap in foil and warm in a 350°F oven for 10 to 12 minutes, until the cheese melts again, or microwave a single roll for 15 to 20 seconds."
+  },
+  "equipment": [
+    {
+      "name": "9x13 inch glass baking dish",
+      "amazon": "9x13 glass baking dish",
+      "why": "Holds all 20 rolls snug so they rise up into a pull-apart loaf."
+    },
+    {
+      "name": "Stand mixer",
+      "amazon": "stand mixer with dough hook",
+      "why": "Kneads the soft dough for you in about 6 minutes."
+    },
+    {
+      "name": "Digital kitchen scale",
+      "amazon": "digital kitchen scale grams",
+      "why": "Divides the dough into even 50 g pieces."
+    },
+    {
+      "name": "Silicone pastry brush",
+      "amazon": "silicone pastry brush",
+      "why": "Spreads the garlic butter over the rolls without tearing them."
+    }
+  ],
+  "nutrition": {
+    "calories": 200,
+    "protein": 7,
+    "carbs": 22,
+    "fat": 9,
+    "saturatedFat": 6,
+    "fiber": 1,
+    "sugar": 3,
+    "sodium": 280
+  },
+  "faqs": [
+    {
+      "q": "Can I make garlic Parmesan pull-apart bread ahead?",
+      "a": "Yes. Shape the rolls, cover the dish and refrigerate overnight. Let them sit at room temperature for 45 to 60 minutes until puffy, then bake as written."
+    },
+    {
+      "q": "Can I use store-bought dough?",
+      "a": "Yes. About 2 pounds of frozen bread dough, thawed, works well. Divide it into 20 pieces and fill each one with cheese."
+    },
+    {
+      "q": "How do I know the rolls are baked through?",
+      "a": "They are deep golden brown and a roll in the center reads about 190°F (88°C) on an instant-read thermometer."
+    },
+    {
+      "q": "Is this bread halal friendly?",
+      "a": "It contains no meat and no alcohol. Cheese can be made with animal rennet, so choose mozzarella and Parmesan labeled with microbial or vegetable rennet, or a halal-certified brand."
+    },
+    {
+      "q": "What can I serve it with?",
+      "a": "It goes with soups, chili, pasta and holiday roasts, or set it out on its own as an appetizer with warm marinara for dipping."
+    }
+  ]
+}

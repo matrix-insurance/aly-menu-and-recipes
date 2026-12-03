@@ -54,7 +54,7 @@ export const collections: Collection[] = [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "eggs-benedict-smoked-salmon", "lemon-cream-crepes"] },
       { title: "To start", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
-      { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls"] },
+      { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "lemon-posset", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
     ],
     plan: [
@@ -130,18 +130,18 @@ export const collections: Collection[] = [
   },
   {
     slug: "christmas-appetizers",
-    title: "15 Easy Christmas Appetizers",
-    seoTitle: "15 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
+    title: "16 Easy Christmas Appetizers",
+    seoTitle: "16 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
     description:
-      "15 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, hummus, guacamole, crispy shrimp cocktail cups, lemon garlic butter shrimp, air fryer wings, empanadas, poppers, mozzarella sticks, stuffed mushrooms, deviled eggs, tomato bruschetta and burrata caprese.",
+      "16 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, hummus, guacamole, crispy shrimp cocktail cups, lemon garlic butter shrimp, air fryer wings, empanadas, poppers, mozzarella sticks, stuffed mushrooms, garlic Parmesan pull-apart bread, deviled eggs, tomato bruschetta and burrata caprese.",
     intro: [
-      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 15 easy Christmas appetizers cover all of it, from creamy hot dips to garlic butter shrimp, tomato bruschetta and a no-cook burrata caprese.",
+      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 16 easy Christmas appetizers cover all of it, from creamy hot dips to garlic butter shrimp, cheesy pull-apart bread, tomato bruschetta and a no-cook burrata caprese.",
       "Pick one or two from each group and you have a full appetizer table for Christmas Eve or New Year's Eve. Many of the dips and cold bites can be made ahead, so you only need to bake or air fry a couple of things when guests arrive.",
     ],
     groups: [
       { title: "Warm and creamy dips", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "crispy-air-fryer-shrimp", "lemon-garlic-butter-shrimp"] },
-      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "air-fryer-beef-empanadas", "air-fryer-jalapeno-poppers", "air-fryer-mozzarella-sticks", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "air-fryer-beef-empanadas", "air-fryer-jalapeno-poppers", "air-fryer-mozzarella-sticks", "cheesy-garlic-stuffed-mushrooms", "garlic-parmesan-pull-apart-bread"] },
       { title: "Cold, fresh and make-ahead", recipes: ["classic-tomato-bruschetta", "burrata-caprese-salad", "classic-deviled-eggs", "classic-hummus", "easy-homemade-guacamole"] },
     ],
   },
@@ -197,6 +197,23 @@ export const collections: Collection[] = [
       { title: "Chicken pasta", recipes: ["copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
       { title: "Takeout favorites at home", recipes: ["chicken-fajitas", "copycat-chipotle-chicken-burrito", "copycat-panda-express-orange-chicken"] },
       { title: "Salads and soup", recipes: ["chicken-caesar-salad", "grilled-chicken-salad-honey-mustard", "homemade-chicken-noodle-soup"] },
+    ],
+  },
+  {
+    slug: "ground-beef-dinners",
+    title: "12 Easy Ground Beef Dinners",
+    seoTitle: "12 Easy Ground Beef Dinners (Quick Weeknight Meals the Whole Family Likes)",
+    description:
+      "12 easy ground beef dinners for busy weeknights: beef lasagna, baked ziti, spaghetti bolognese, beef chili, Italian meatball soup, baked meatballs, ground beef tacos, taco salad, Thai basil beef, beef kofta kebabs, air fryer burgers and a homemade Whopper-style burger.",
+    intro: [
+      "A pound of ground beef is one of the easiest things to turn into dinner, and it is usually the most budget-friendly meat in the store. These 12 easy ground beef dinners go from big baked pastas for a crowd to 20-minute tacos and stir fries for a busy Tuesday.",
+      "There is a group for every kind of night: pasta and comfort food, chili and soup, tacos and bowls, and burgers and kebabs. Whichever you make, ground beef is done when it reaches the USDA safe internal temperature of 160°F, and every recipe works with halal ground beef.",
+    ],
+    groups: [
+      { title: "Pasta and comfort food", recipes: ["classic-beef-lasagna", "classic-baked-ziti", "easy-spaghetti-bolognese", "baked-meatballs-tomato-pepper-sauce"] },
+      { title: "Chili and soup", recipes: ["classic-beef-chili", "slow-cooker-italian-meatball-soup"] },
+      { title: "Tacos and bowls", recipes: ["ground-beef-tacos", "copycat-wendys-taco-salad", "thai-basil-beef"] },
+      { title: "Burgers and kebabs", recipes: ["air-fryer-burgers", "copycat-burger-king-whopper", "beef-kofta-kebabs"] },
     ],
   },
 ];

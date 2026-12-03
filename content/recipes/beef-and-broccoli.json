@@ -1,0 +1,318 @@
+{
+  "slug": "beef-and-broccoli",
+  "title": "Beef and Broccoli",
+  "seoTitle": "Easy Beef and Broccoli Stir Fry (Better Than Takeout, 30 Minutes)",
+  "description": "Thin slices of tender flank steak and crisp broccoli tossed in a glossy garlic, ginger and soy sauce. A 30-minute takeout-style dinner made in one pan, with no alcohol in the sauce.",
+  "category": "beef",
+  "extraCategories": [
+    "copycat-recipes"
+  ],
+  "cuisine": "Chinese-American",
+  "course": "Main Course",
+  "keywords": [
+    "beef and broccoli",
+    "beef and broccoli stir fry",
+    "easy beef and broccoli",
+    "beef broccoli recipe",
+    "takeout beef and broccoli",
+    "flank steak stir fry"
+  ],
+  "datePublished": "2026-12-03",
+  "image": {
+    "src": "beef-and-broccoli/hero.webp",
+    "alt": "Bowl of beef and broccoli stir fry with tender beef slices, long-stem broccoli, red bell pepper and onion in a glossy brown sauce, topped with sesame seeds",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 35648025",
+    "creditUrl": "https://www.pexels.com/photo/35648025/"
+  },
+  "prepTime": 15,
+  "cookTime": 12,
+  "servings": 4,
+  "servingLabel": "servings (about 1 1/4 cups each, without rice)",
+  "difficulty": "Easy",
+  "intro": [
+    "Beef and broccoli is the takeout order that never goes out of style, and it is one of the easiest stir fries to make at home. Thin slices of steak, bright green broccoli and a glossy sauce that clings to everything. Serve it over a bowl of steamed rice and dinner is ready in about 30 minutes.",
+    "The trick to tender, restaurant-style beef is slicing it thin against the grain and coating it with a little cornstarch before it hits the pan. The cornstarch protects the meat in the high heat and helps the sauce thicken around it. I also add red bell pepper and onion for color and a little sweetness, but they are optional.",
+    "The sauce is soy sauce, oyster sauce, garlic, ginger, brown sugar and beef broth. Nothing else, and nothing you need to hunt for. If you like our Beef Udon Stir Fry or Copycat Panda Express Fried Rice, this belongs in the same weeknight rotation."
+  ],
+  "whyYoullLove": [
+    "Ready in about 30 minutes, made in one pan",
+    "Tender beef every time thanks to a simple cornstarch coating",
+    "A savory, glossy sauce with no alcohol of any kind",
+    "About 32 grams of protein per serving"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Flank steak",
+      "text": "Flank steak is the classic choice: lean, full of flavor and easy to slice thin. Sirloin or skirt steak also work. Put the steak in the freezer for 20 minutes before slicing; it firms up and is much easier to cut into thin strips."
+    },
+    {
+      "title": "Broccoli",
+      "text": "Use regular broccoli florets cut into bite-size pieces, or long-stem broccoli (broccolini) like in the photo. A quick steam in the pan keeps it bright green and crisp-tender."
+    },
+    {
+      "title": "Oyster sauce",
+      "text": "Oyster sauce gives the sauce its body and rich, savory flavor. It is made from oyster extract, sugar and salt. Check the label if you avoid certain additives, or see the substitutions below."
+    },
+    {
+      "title": "Low-sodium soy sauce",
+      "text": "Oyster sauce is already salty, so low-sodium soy sauce keeps the dish balanced. With regular soy sauce, start with 2 tablespoons and add more at the end if needed."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Beef",
+      "items": [
+        {
+          "amount": 1.25,
+          "unit": "lb",
+          "item": "flank steak",
+          "note": "sliced thin against the grain"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "cornstarch"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "low-sodium soy sauce"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "baking soda",
+          "note": "optional, for extra tender beef"
+        }
+      ]
+    },
+    {
+      "title": "Sauce",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "low-sodium beef broth"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "low-sodium soy sauce"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "oyster sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "brown sugar",
+          "note": "packed"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "cornstarch"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "toasted sesame oil"
+        }
+      ]
+    },
+    {
+      "title": "Stir fry",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "neutral oil",
+          "note": "such as avocado or canola, divided"
+        },
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "broccoli",
+          "note": "cut into bite-size florets, or broccolini (about 5 cups)"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "water"
+        },
+        {
+          "amount": 1,
+          "item": "small yellow onion",
+          "note": "cut into thin wedges"
+        },
+        {
+          "amount": 1,
+          "item": "red bell pepper",
+          "note": "cut into small pieces, optional"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh ginger",
+          "note": "grated"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "sesame seeds",
+          "note": "for topping"
+        },
+        {
+          "item": "steamed white or brown rice",
+          "note": "for serving"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Coat the beef",
+      "text": "In a bowl, toss the sliced flank steak with 1 tablespoon cornstarch, 1 tablespoon soy sauce and the baking soda, if using. Set aside for 10 minutes while you prepare the vegetables."
+    },
+    {
+      "title": "Mix the sauce",
+      "text": "In a small bowl or measuring cup, whisk the beef broth, 3 tablespoons soy sauce, oyster sauce, brown sugar, 1 tablespoon cornstarch and sesame oil until the cornstarch dissolves."
+    },
+    {
+      "title": "Steam the broccoli",
+      "text": "Heat 1 teaspoon of the oil in a large skillet or wok over medium-high heat. Add the broccoli and 3 tablespoons water, cover and cook for 2 to 3 minutes, until bright green and crisp-tender. Move the broccoli to a plate."
+    },
+    {
+      "title": "Sear the beef",
+      "text": "Wipe the pan dry and add 1 tablespoon oil over high heat until it shimmers. Add half the beef in a single layer and sear for 1 to 2 minutes per side, until browned. Move it to the plate and repeat with the rest of the beef. The USDA safe internal temperature for whole cuts of beef is 145°F; thin slices get there quickly."
+    },
+    {
+      "title": "Cook the aromatics",
+      "text": "Add the remaining oil, the onion and the red bell pepper to the pan and stir fry for 2 minutes. Add the garlic and ginger and stir for 30 seconds, until fragrant."
+    },
+    {
+      "title": "Add the sauce",
+      "text": "Whisk the sauce again and pour it into the pan. Let it bubble for about 1 minute, stirring, until it turns glossy and thick enough to coat a spoon."
+    },
+    {
+      "title": "Toss and serve",
+      "text": "Return the beef and broccoli to the pan and toss for 1 minute until everything is coated and hot. Sprinkle with sesame seeds and serve right away over rice."
+    }
+  ],
+  "tips": [
+    "Slice against the grain. Look for the long lines running through the steak and cut across them, not along them. This keeps every bite tender.",
+    "Cook the beef in two batches. A crowded pan steams the meat instead of browning it.",
+    "Have every ingredient ready before you turn on the heat. A stir fry moves fast once it starts.",
+    "For a thicker sauce, simmer it 30 seconds longer. For a thinner sauce, add a splash of broth."
+  ],
+  "substitutions": [
+    {
+      "swap": "Flank steak",
+      "with": "Sirloin, skirt steak or boneless chicken thighs sliced thin. Cook chicken until it reaches 165°F."
+    },
+    {
+      "swap": "Oyster sauce",
+      "with": "Hoisin sauce for a sweeter sauce, or 1 extra tablespoon soy sauce plus 1 teaspoon brown sugar."
+    },
+    {
+      "swap": "Beef broth",
+      "with": "Chicken broth or water."
+    },
+    {
+      "swap": "Soy sauce",
+      "with": "Tamari or coconut aminos for a gluten-free version. Check that your oyster sauce is gluten-free too."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Chewy beef",
+      "fix": "Slice the steak thin (about 1/4 inch) against the grain and do not skip the cornstarch coating. Sear it quickly over high heat."
+    },
+    {
+      "mistake": "Soggy, gray broccoli",
+      "fix": "Steam it for only 2 to 3 minutes and take it out of the pan. It warms through again when you toss everything at the end."
+    },
+    {
+      "mistake": "Lumpy or thin sauce",
+      "fix": "Whisk the sauce right before adding it, since the cornstarch settles. Let it bubble for a full minute so it can thicken."
+    },
+    {
+      "mistake": "Too salty",
+      "fix": "Use low-sodium soy sauce and low-sodium broth. You can always add a little salt at the end, but you cannot take it out."
+    }
+  ],
+  "serveWith": [
+    "Steamed jasmine or brown rice",
+    "Copycat Panda Express Fried Rice",
+    "Cucumber salad with rice vinegar",
+    "Mango Lassi"
+  ],
+  "storage": {
+    "fridge": "Store in an airtight container for up to 4 days. The broccoli softens a little but still tastes great.",
+    "freezer": "Freeze for up to 3 months. Thaw overnight in the fridge. The broccoli will be softer after freezing.",
+    "reheat": "Reheat in a skillet over medium heat with a splash of water for 3 to 4 minutes, or microwave covered in 1-minute bursts, until hot (165°F)."
+  },
+  "equipment": [
+    {
+      "name": "Wok or large skillet",
+      "amazon": "carbon steel wok flat bottom",
+      "why": "Room to toss the beef and broccoli over high heat without spilling."
+    },
+    {
+      "name": "Chef's knife",
+      "amazon": "8 inch chef knife",
+      "why": "A sharp knife makes thin, even slices of steak."
+    },
+    {
+      "name": "Wok spatula",
+      "amazon": "stainless steel wok spatula",
+      "why": "Its curved edge scoops and flips food quickly in a stir fry."
+    },
+    {
+      "name": "Rice cooker",
+      "amazon": "rice cooker 6 cup",
+      "why": "Makes the rice on its own while you cook the stir fry."
+    }
+  ],
+  "nutrition": {
+    "calories": 370,
+    "protein": 32,
+    "carbs": 20,
+    "fat": 18,
+    "saturatedFat": 5,
+    "fiber": 4,
+    "sugar": 7,
+    "sodium": 890
+  },
+  "faqs": [
+    {
+      "q": "What cut of beef is best for beef and broccoli?",
+      "a": "Flank steak is the most common choice because it is lean, flavorful and slices thin easily. Sirloin and skirt steak are good options too."
+    },
+    {
+      "q": "How do restaurants make the beef so tender?",
+      "a": "They slice it thin against the grain and coat it in cornstarch, sometimes with a little baking soda, before cooking it very fast over high heat. This recipe uses the same method."
+    },
+    {
+      "q": "Can I use frozen broccoli?",
+      "a": "Yes. Skip the steaming step and add the frozen florets with the onion. Cook them 3 to 4 minutes until hot, then continue with the recipe."
+    },
+    {
+      "q": "Is this beef and broccoli halal friendly?",
+      "a": "Yes, when you use halal beef. The sauce has no alcohol of any kind; it is made from broth, soy sauce, oyster sauce, garlic, ginger and brown sugar."
+    },
+    {
+      "q": "Does the nutrition include rice?",
+      "a": "No. The numbers are for the stir fry only. One cup of cooked white rice adds about 205 calories."
+    }
+  ]
+}

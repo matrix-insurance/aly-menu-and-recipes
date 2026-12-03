@@ -1,0 +1,301 @@
+{
+  "slug": "thai-basil-beef",
+  "title": "Thai Basil Beef (Ground Beef Pad Kra Pao)",
+  "seoTitle": "Thai Basil Beef with Ground Beef (Pad Kra Pao in 20 Minutes)",
+  "description": "Ground beef stir-fried with garlic, chilies and a savory soy and oyster sauce, then tossed with a big handful of fresh basil. Served over jasmine rice with a crispy fried egg. A 20-minute ground beef dinner.",
+  "category": "beef",
+  "extraCategories": [],
+  "cuisine": "Thai",
+  "course": "Main Course",
+  "keywords": [
+    "thai basil beef",
+    "pad kra pao",
+    "ground beef stir fry",
+    "thai ground beef",
+    "basil beef with fried egg",
+    "easy ground beef dinner"
+  ],
+  "datePublished": "2026-12-03",
+  "image": {
+    "src": "thai-basil-beef/hero.webp",
+    "alt": "Bowl of Thai basil ground beef next to white rice and a fried egg with a bright orange yolk, with fresh basil leaves, chopsticks and a small bowl of green and red chilies on a dark tile table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 32436970",
+    "creditUrl": "https://www.pexels.com/photo/32436970/"
+  },
+  "prepTime": 10,
+  "cookTime": 10,
+  "servings": 4,
+  "servingLabel": "servings (with rice and 1 egg each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Thai basil beef, or pad kra pao, is the dish I make when I have a pound of ground beef and no plan. It is salty, a little sweet and as spicy as you want it, and the basil goes in right at the end so the whole kitchen smells amazing. From chopping the garlic to sitting down, it takes about 20 minutes.",
+    "In Thailand it is often made with holy basil and served over rice with a crispy fried egg on top. Holy basil can be hard to find in regular grocery stores, so I use Thai basil or even Italian basil, and it is still delicious. The egg is not optional in my house: the runny yolk mixes into the rice and the sauce.",
+    "This is an easy way to change up ground beef night. If your family likes Ground Beef Tacos and Easy Spaghetti Bolognese, try this next, and make extra rice."
+  ],
+  "whyYoullLove": [
+    "Ready in about 20 minutes with one pound of ground beef",
+    "Big, bold flavor from a short list of pantry sauces",
+    "Spice level is easy to adjust for kids or heat lovers",
+    "About 30 grams of protein per serving with the egg"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Ground beef",
+      "text": "85% lean ground beef has enough fat to brown well and stay juicy. With 90% lean, add an extra teaspoon of oil. Ground chicken also works; see the substitutions."
+    },
+    {
+      "title": "Basil",
+      "text": "Holy basil is the traditional choice and has a peppery, clove-like taste. Thai basil, with its purple stems and light licorice flavor, is easier to find at Asian markets. Regular sweet basil works too. Use a lot: about 2 packed cups of leaves."
+    },
+    {
+      "title": "Thai chilies",
+      "text": "Small Thai bird's eye chilies are very hot. Two give a gentle kick and four or more make it properly spicy. For a mild version, use half a red bell pepper and a pinch of red pepper flakes instead."
+    },
+    {
+      "title": "Sauces",
+      "text": "Soy sauce for salt, oyster sauce for body, dark soy sauce for color and a little sugar to balance. Fish sauce adds depth but is optional; leave it out and add 1 more teaspoon of soy sauce."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Sauce",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "tbsp",
+          "item": "oyster sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "low-sodium soy sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "dark soy sauce",
+          "note": "optional, for color"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "fish sauce",
+          "note": "optional"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "brown sugar"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "water"
+        }
+      ]
+    },
+    {
+      "title": "Beef",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "neutral oil",
+          "note": "such as avocado or canola"
+        },
+        {
+          "amount": 6,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 2,
+          "amountMax": 4,
+          "item": "Thai bird's eye chilies",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 1,
+          "item": "small shallot",
+          "note": "thinly sliced, optional"
+        },
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "ground beef",
+          "note": "85% lean"
+        },
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "fresh Thai or holy basil leaves",
+          "note": "packed"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        {
+          "amount": 4,
+          "item": "large eggs"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "neutral oil",
+          "note": "for frying the eggs"
+        },
+        {
+          "amount": 4,
+          "unit": "cup",
+          "item": "cooked jasmine rice",
+          "note": "hot"
+        },
+        {
+          "item": "extra sliced chilies",
+          "note": "for topping, optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Mix the sauce",
+      "text": "In a small bowl, stir together the oyster sauce, soy sauce, dark soy sauce, fish sauce if using, brown sugar and water until the sugar dissolves."
+    },
+    {
+      "title": "Fry the eggs",
+      "text": "Heat 2 tablespoons oil in a large nonstick skillet over medium-high heat. Crack in the eggs and fry for 2 to 3 minutes, spooning a little hot oil over the whites, until the edges are crisp and golden and the whites are fully set. Move the eggs to a plate. For fully cooked yolks, flip and cook 1 more minute, or cook until the yolks are firm."
+    },
+    {
+      "title": "Cook the aromatics",
+      "text": "Wipe out the skillet, add 1 tablespoon oil and set it over medium-high heat. Add the garlic, chilies and shallot and stir for 30 to 45 seconds, until fragrant but not browned."
+    },
+    {
+      "title": "Brown the beef",
+      "text": "Add the ground beef and break it up with a spatula. Cook for 5 to 6 minutes, stirring now and then, until browned with no pink left. The USDA safe internal temperature for ground beef is 160°F. Spoon off extra fat if there is a lot."
+    },
+    {
+      "title": "Add the sauce",
+      "text": "Pour the sauce over the beef and stir for 1 to 2 minutes, until it is absorbed and the beef looks glossy."
+    },
+    {
+      "title": "Stir in the basil",
+      "text": "Turn off the heat, add the basil and stir for about 30 seconds, just until the leaves wilt."
+    },
+    {
+      "title": "Serve",
+      "text": "Spoon the beef next to the rice in four bowls and top each with a fried egg. Add extra chilies at the table for anyone who wants more heat."
+    }
+  ],
+  "tips": [
+    "Do not crowd the beef. Let it sit for a minute before stirring so it gets brown, crispy bits.",
+    "Add the basil off the heat. Cooking it too long turns it dark and dulls the flavor.",
+    "Use day-old rice? Reheat it with a splash of water and cover so it steams soft again.",
+    "Wear gloves or wash your hands right after slicing Thai chilies, and keep them away from your eyes."
+  ],
+  "substitutions": [
+    {
+      "swap": "Ground beef",
+      "with": "Ground chicken or ground turkey. Cook until it reaches 165°F."
+    },
+    {
+      "swap": "Thai or holy basil",
+      "with": "Italian sweet basil, or a mix of basil and fresh mint."
+    },
+    {
+      "swap": "Oyster sauce",
+      "with": "Hoisin sauce, using 1 teaspoon less sugar."
+    },
+    {
+      "swap": "Jasmine rice",
+      "with": "Brown rice, cauliflower rice or rice noodles."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Burnt, bitter garlic",
+      "fix": "Keep the heat at medium-high and add the beef as soon as the garlic smells fragrant, after 30 to 45 seconds."
+    },
+    {
+      "mistake": "Watery, gray beef",
+      "fix": "Use a large skillet and a hot pan so the beef browns instead of steaming."
+    },
+    {
+      "mistake": "Too spicy",
+      "fix": "Start with 2 chilies and remove the seeds. Serve extra sliced chilies on the side instead."
+    },
+    {
+      "mistake": "Dark, limp basil",
+      "fix": "Stir it in after you turn off the heat and serve right away."
+    }
+  ],
+  "serveWith": [
+    "Cucumber slices with lime",
+    "Steamed green beans",
+    "Mango Lassi",
+    "Fresh pineapple"
+  ],
+  "storage": {
+    "fridge": "Store the beef in an airtight container for up to 3 days. Fry fresh eggs when you reheat it.",
+    "freezer": "Freeze the cooked beef for up to 3 months. The basil darkens but the flavor stays good.",
+    "reheat": "Warm in a skillet over medium heat with a splash of water for 3 to 4 minutes, or microwave covered, until hot (165°F)."
+  },
+  "equipment": [
+    {
+      "name": "12-inch nonstick skillet",
+      "amazon": "12 inch nonstick skillet",
+      "why": "Fries the eggs without sticking and has room to brown the beef."
+    },
+    {
+      "name": "Rice cooker",
+      "amazon": "rice cooker 6 cup",
+      "why": "Makes fluffy jasmine rice while you cook."
+    },
+    {
+      "name": "Garlic press",
+      "amazon": "garlic press stainless steel",
+      "why": "Six cloves of garlic go fast with a press."
+    },
+    {
+      "name": "Meat chopper",
+      "amazon": "ground meat chopper tool",
+      "why": "Breaks ground beef into small, even crumbles."
+    }
+  ],
+  "nutrition": {
+    "calories": 585,
+    "protein": 30,
+    "carbs": 48,
+    "fat": 27,
+    "saturatedFat": 9,
+    "fiber": 1,
+    "sugar": 4,
+    "sodium": 760
+  },
+  "faqs": [
+    {
+      "q": "What is pad kra pao?",
+      "a": "It is a Thai stir fry of minced meat with garlic, chilies and holy basil in a savory sauce, usually served over rice with a fried egg. This version uses ground beef."
+    },
+    {
+      "q": "Can I use regular basil?",
+      "a": "Yes. Italian sweet basil tastes a little different from Thai or holy basil, but the dish is still very good. Use the same amount."
+    },
+    {
+      "q": "How do I make it less spicy for kids?",
+      "a": "Leave out the Thai chilies and use half a diced red bell pepper for color. Put sliced chilies or chili sauce on the table for the adults."
+    },
+    {
+      "q": "Is Thai basil beef halal friendly?",
+      "a": "Yes, with halal ground beef. There is no alcohol in the sauce, which is made from oyster sauce, soy sauce, an optional splash of fish sauce and brown sugar."
+    },
+    {
+      "q": "How do I know the ground beef is cooked?",
+      "a": "It should have no pink left and reach 160°F, the USDA safe internal temperature for ground beef, measured with an instant-read thermometer."
+    }
+  ]
+}

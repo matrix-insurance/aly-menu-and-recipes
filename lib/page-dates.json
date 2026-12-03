@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -21,15 +21,15 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
-  "modified": "2026-11-29"
+  "modified": "2026-12-03"
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
-  "modified": "2026-11-25"
+  "modified": "2026-12-03"
  },
  "/category/beef/": {
   "published": "2026-11-06",
-  "modified": "2026-11-29"
+  "modified": "2026-12-03"
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
@@ -41,7 +41,7 @@
  },
  "/category/copycat-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-11-15"
+  "modified": "2026-12-03"
  },
  "/category/desserts/": {
   "published": "2026-11-06",
@@ -53,7 +53,7 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
@@ -81,39 +81,43 @@
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/collection/easy-pasta-recipes/": {
-  "published": "2026-11-29",
-  "modified": "2026-12-02"
+  "published": "2026-11-28",
+  "modified": "2026-12-03"
+ },
+ "/collection/ground-beef-dinners/": {
+  "published": "2026-12-03",
+  "modified": "2026-12-03"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -129,7 +133,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -181,7 +185,7 @@
  },
  "/menu/wendys/": {
   "published": "2026-11-08",
-  "modified": "2026-11-24"
+  "modified": "2026-12-03"
  },
  "/menu/whataburger/": {
   "published": "2026-11-12",
@@ -250,6 +254,10 @@
  "/recipe/basil-pesto-pasta/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
+ },
+ "/recipe/beef-and-broccoli/": {
+  "published": "2026-12-03",
+  "modified": "2026-12-03"
  },
  "/recipe/beef-kofta-kebabs/": {
   "published": "2026-11-21",
@@ -519,6 +527,10 @@
   "published": "2026-11-07",
   "modified": "2026-11-07"
  },
+ "/recipe/garlic-parmesan-pull-apart-bread/": {
+  "published": "2026-12-03",
+  "modified": "2026-12-03"
+ },
  "/recipe/greek-pasta-salad/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -723,6 +735,10 @@
   "published": "2026-11-06",
   "modified": "2026-11-06"
  },
+ "/recipe/thai-basil-beef/": {
+  "published": "2026-12-03",
+  "modified": "2026-12-03"
+ },
  "/recipe/thai-steak-salad/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -741,7 +757,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-12-02"
+  "modified": "2026-12-03"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",

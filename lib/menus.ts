@@ -254,9 +254,9 @@ export const menus: ChainMenu[] = [
       { name: "3 pc Chicken Tenders Combo", price: 9.49 },
       { name: "Spicy Chicken Sandwich Combo", price: 9.69 },
       { name: "Dave's Double Combo", price: 11.09 },
-      { name: "Holiday Box", price: 11.99, note: "starting price; Dave's Double or 10 pc Crispy or Spicy Nuggets, small fries, a small drink and a knit hat, limited time while supplies last" },
+      { name: "Holiday Box", price: 11.99, note: "starting price; Dave's Double or 10 pc Nuggets, small fries, a small drink and 1 of 4 retro knit hats, through January 11, 2027 or while supplies last" },
     ],
-    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal and the Holiday Box come with small fries and a small drink and are limited time offers. Biggie deals and their choices vary by restaurant. Wendy's is also selling a $3 Frosty Key Tag that gets you a free Jr. Classic Frosty with any in-restaurant purchase, once per visit, through December 31, 2027.",
+    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal and the Holiday Box come with small fries and a small drink and are limited time offers. Biggie deals and their choices vary by restaurant. Wendy's is also selling a $3 Frosty Key Tag that gets you a free Jr. Classic Frosty with a purchase once a day, through December 31, 2027.",
     budget: [
       {
         title: "Around $6",
