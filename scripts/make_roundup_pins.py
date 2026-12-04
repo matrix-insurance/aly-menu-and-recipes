@@ -191,6 +191,7 @@ SUBTITLES = {
     "easy-pasta-recipes": ("Baked, Creamy and Quick Dinners", "holiday"),
     "chicken-dinner-ideas": ("Baked, Creamy and Weeknight Meals", "holiday"),
     "ground-beef-dinners": ("Quick Weeknight Family Meals", "holiday"),
+    "new-years-eve-party-food": ("Appetizers, Finger Foods and Sweets", "holiday"),
 }
 
 

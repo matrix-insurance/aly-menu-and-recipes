@@ -1,0 +1,301 @@
+{
+  "slug": "crispy-vegetable-spring-rolls",
+  "title": "Crispy Vegetable Spring Rolls",
+  "seoTitle": "Crispy Vegetable Spring Rolls (Fried or Air Fryer, Freezer Friendly)",
+  "description": "Golden, crackly spring rolls filled with cabbage, carrots, bean sprouts and glass noodles in a garlicky soy and ginger seasoning. Fry them or make them in the air fryer, and serve with sweet chili sauce. Makes 20.",
+  "category": "vegetarian",
+  "extraCategories": [
+    "appetizers-snacks"
+  ],
+  "cuisine": "Asian",
+  "course": "Appetizer",
+  "keywords": [
+    "vegetable spring rolls",
+    "crispy spring rolls",
+    "fried spring rolls",
+    "air fryer spring rolls",
+    "vegetarian appetizer",
+    "new years eve appetizer",
+    "party finger food"
+  ],
+  "datePublished": "2026-12-04",
+  "image": {
+    "src": "crispy-vegetable-spring-rolls/hero.webp",
+    "alt": "Golden fried spring rolls in a black bowl with fresh pea shoots and lettuce, with a small white cup of sweet chili sauce behind them on a dark wood table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 11041855",
+    "creditUrl": "https://www.pexels.com/photo/11041855/"
+  },
+  "prepTime": 40,
+  "cookTime": 20,
+  "servings": 10,
+  "servingLabel": "servings (2 rolls each, 20 rolls total)",
+  "difficulty": "Medium",
+  "intro": [
+    "Homemade spring rolls taste so much better than the frozen box, and they are easier than they look. The filling is mostly cabbage and carrots, cooked quickly with garlic, ginger and soy sauce, plus a handful of glass noodles that soak up all the flavor. Once you roll the first two, the rest go fast.",
+    "The key is a dry filling. I let it cool in a colander so any extra liquid drains away, which keeps the wrappers crackly instead of soggy. Then they fry for about 4 minutes until deep golden. If you would rather not deep fry, the air fryer version is right below.",
+    "These are on my New Year's Eve table every year with a bowl of sweet chili sauce. I roll a double batch and freeze half, so I can fry them straight from the freezer whenever we have guests. They go great next to Chicken Satay with Peanut Sauce."
+  ],
+  "whyYoullLove": [
+    "Crispy, golden wrappers with a savory vegetable filling",
+    "Fully vegetarian and made with everyday vegetables",
+    "Freeze uncooked rolls and fry them straight from frozen",
+    "Can be fried or made in the air fryer"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Spring roll wrappers",
+      "text": "Look for thin square wheat spring roll wrappers, about 8 inches, in the freezer section of Asian markets. They are different from egg roll wrappers, which are thicker and bubbly, and from rice paper, which is for fresh rolls. Thaw them in the package and keep them covered with a damp towel while rolling."
+    },
+    {
+      "title": "Glass noodles",
+      "text": "Mung bean glass noodles (also called bean thread or cellophane noodles) hold the filling together and soak up the seasoning. Soak them in hot water for 10 minutes, drain and cut them into short pieces with scissors."
+    },
+    {
+      "title": "Cabbage and carrots",
+      "text": "Green cabbage stays crunchy. A bag of coleslaw mix is a fine shortcut; use about 4 cups."
+    },
+    {
+      "title": "Oil for frying",
+      "text": "Use a neutral oil with a high smoke point, such as canola, peanut or vegetable oil."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Filling",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "oz",
+          "item": "dried glass noodles",
+          "note": "soaked and cut short"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "neutral oil"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh ginger",
+          "note": "grated"
+        },
+        {
+          "amount": 3,
+          "unit": "cup",
+          "item": "green cabbage",
+          "note": "finely shredded"
+        },
+        {
+          "amount": 1,
+          "item": "large carrot",
+          "note": "shredded"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "bean sprouts"
+        },
+        {
+          "amount": 3,
+          "item": "green onions",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tbsp",
+          "item": "low-sodium soy sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "toasted sesame oil"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "sugar"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "ground white pepper"
+        }
+      ]
+    },
+    {
+      "title": "Rolling and frying",
+      "items": [
+        {
+          "amount": 20,
+          "item": "spring roll wrappers",
+          "note": "8-inch square, thawed"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "water"
+        },
+        {
+          "amount": 4,
+          "unit": "cup",
+          "item": "neutral oil",
+          "note": "for frying, about 2 inches deep"
+        },
+        {
+          "item": "sweet chili sauce",
+          "note": "for dipping"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cook the filling",
+      "text": "Heat 1 tablespoon oil in a large skillet or wok over medium-high heat. Add the garlic and ginger and stir for 30 seconds. Add the cabbage and carrot and stir-fry for 3 to 4 minutes, until just wilted but still a little crisp. Add the bean sprouts, glass noodles, green onions, soy sauce, sesame oil, sugar and white pepper and toss for 1 minute."
+    },
+    {
+      "title": "Cool and drain",
+      "text": "Spread the filling in a colander set over a bowl and let it cool for 15 to 20 minutes. Press lightly to drain any liquid. A dry, cool filling keeps the rolls crisp."
+    },
+    {
+      "title": "Make the sealing paste",
+      "text": "Stir the flour and water together in a small bowl until smooth."
+    },
+    {
+      "title": "Roll",
+      "text": "Place a wrapper on the counter with one corner pointing toward you. Spoon about 2 tablespoons of filling into a log just below the center. Fold the bottom corner up over the filling, fold in both sides, then roll up tightly toward the top corner. Brush the last corner with flour paste and press to seal. Keep finished rolls covered with a damp towel."
+    },
+    {
+      "title": "Fry",
+      "text": "Heat the oil in a heavy pot or deep skillet to 350°F. Fry 4 or 5 rolls at a time for 4 to 5 minutes, turning, until deep golden and crisp. Move them to a rack set over paper towels. Let the oil come back to 350°F between batches."
+    },
+    {
+      "title": "Air fryer option",
+      "text": "Brush or spray the rolls all over with oil and air fry at 390°F for 8 to 10 minutes in a single layer, flipping halfway, until golden and crisp."
+    },
+    {
+      "title": "Serve",
+      "text": "Let the rolls cool for 2 to 3 minutes, then serve hot with sweet chili sauce."
+    }
+  ],
+  "tips": [
+    "Roll snugly with no air pockets. Loose rolls soak up oil and can burst.",
+    "Use a thermometer to keep the oil at 350°F. Too cool and the rolls get greasy, too hot and they brown before the inside heats through.",
+    "Drain on a wire rack instead of only paper towels so the bottoms stay crisp.",
+    "To freeze, set uncooked rolls on a parchment-lined sheet so they do not touch, freeze until hard, then move them to a freezer bag."
+  ],
+  "substitutions": [
+    {
+      "swap": "Glass noodles",
+      "with": "Thin rice vermicelli, soaked the same way."
+    },
+    {
+      "swap": "Bean sprouts",
+      "with": "Thinly sliced shiitake mushrooms, cooked with the cabbage."
+    },
+    {
+      "swap": "Spring roll wrappers",
+      "with": "Egg roll wrappers. They are thicker and give a chewier, bubbly crust; fry 1 minute longer."
+    },
+    {
+      "swap": "Low-sodium soy sauce",
+      "with": "Tamari or coconut aminos for a gluten-free filling (the wrappers still contain wheat)."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy rolls",
+      "fix": "Cool and drain the filling well before rolling, and do not overfill the wrappers."
+    },
+    {
+      "mistake": "Wrappers drying out and cracking",
+      "fix": "Keep the stack under a damp towel and roll one at a time."
+    },
+    {
+      "mistake": "Greasy spring rolls",
+      "fix": "Keep the oil at 350°F and fry in small batches."
+    },
+    {
+      "mistake": "Rolls opening in the oil",
+      "fix": "Seal the last corner with flour paste and fry seam side down first."
+    }
+  ],
+  "serveWith": [
+    "Sweet chili sauce",
+    "Chicken Satay with Peanut Sauce",
+    "Beef and Broccoli",
+    "Copycat Panda Express Fried Rice"
+  ],
+  "storage": {
+    "fridge": "Store cooked spring rolls in an airtight container for up to 3 days.",
+    "freezer": "Freeze uncooked rolls for up to 3 months. Fry from frozen at 350°F for 6 to 7 minutes, or air fry at 390°F for 12 to 14 minutes.",
+    "reheat": "Reheat cooked rolls in the air fryer at 375°F for 4 to 5 minutes or in a 400°F oven for 8 to 10 minutes, until crisp and hot (165°F). The microwave makes them soft."
+  },
+  "equipment": [
+    {
+      "name": "Deep-fry thermometer",
+      "amazon": "deep fry thermometer clip",
+      "why": "Keeps the oil right at 350°F for crisp, not greasy, rolls."
+    },
+    {
+      "name": "Dutch oven",
+      "amazon": "enameled cast iron dutch oven 5 quart",
+      "why": "Heavy pot that holds the oil temperature steady."
+    },
+    {
+      "name": "Spider strainer",
+      "amazon": "spider strainer skimmer",
+      "why": "Lifts several rolls out of the hot oil at once."
+    },
+    {
+      "name": "Air fryer",
+      "amazon": "air fryer 6 quart",
+      "why": "For a lighter version with much less oil."
+    }
+  ],
+  "nutrition": {
+    "calories": 190,
+    "protein": 4,
+    "carbs": 24,
+    "fat": 9,
+    "saturatedFat": 1,
+    "fiber": 2,
+    "sugar": 2,
+    "sodium": 340
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between spring rolls and egg rolls?",
+      "a": "Spring roll wrappers are thinner and fry up light and crackly. Egg roll wrappers are thicker with a bubbly, chewy crust."
+    },
+    {
+      "q": "Can I make spring rolls in the air fryer?",
+      "a": "Yes. Brush them with oil and air fry at 390°F for 8 to 10 minutes, flipping halfway, until golden."
+    },
+    {
+      "q": "Can I make them ahead for a party?",
+      "a": "Yes. Roll them up to 1 day ahead and keep them covered in the fridge, or freeze them uncooked for up to 3 months and fry from frozen."
+    },
+    {
+      "q": "Are these spring rolls vegetarian?",
+      "a": "Yes. The filling is vegetables and glass noodles seasoned with soy sauce, sesame oil and ginger. Check the wrapper package; most are made from flour, water and salt."
+    },
+    {
+      "q": "How do I keep spring rolls crispy?",
+      "a": "Use a dry, cooled filling, fry at 350°F and drain the rolls on a wire rack."
+    }
+  ]
+}

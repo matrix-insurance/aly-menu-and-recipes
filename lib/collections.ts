@@ -52,7 +52,7 @@ export const collections: Collection[] = [
     ],
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "eggs-benedict-smoked-salmon", "lemon-cream-crepes"] },
-      { title: "To start", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "lemon-posset", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
@@ -130,18 +130,18 @@ export const collections: Collection[] = [
   },
   {
     slug: "christmas-appetizers",
-    title: "16 Easy Christmas Appetizers",
-    seoTitle: "16 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
+    title: "19 Easy Christmas Appetizers",
+    seoTitle: "19 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
     description:
-      "16 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, hummus, guacamole, crispy shrimp cocktail cups, lemon garlic butter shrimp, air fryer wings, empanadas, poppers, mozzarella sticks, stuffed mushrooms, garlic Parmesan pull-apart bread, deviled eggs, tomato bruschetta and burrata caprese.",
+      "19 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, baked brie with honey cashews, hummus, guacamole, crispy shrimp cocktail cups, lemon garlic butter shrimp, air fryer wings, chicken satay, vegetable spring rolls, empanadas, poppers, mozzarella sticks, stuffed mushrooms, garlic Parmesan pull-apart bread, deviled eggs, tomato bruschetta and burrata caprese.",
     intro: [
-      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 16 easy Christmas appetizers cover all of it, from creamy hot dips to garlic butter shrimp, cheesy pull-apart bread, tomato bruschetta and a no-cook burrata caprese.",
-      "Pick one or two from each group and you have a full appetizer table for Christmas Eve or New Year's Eve. Many of the dips and cold bites can be made ahead, so you only need to bake or air fry a couple of things when guests arrive.",
+      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 19 easy Christmas appetizers cover all of it, from creamy hot dips and a baked brie piled with honey cashews to chicken satay, crispy spring rolls, garlic butter shrimp and a no-cook burrata caprese.",
+      "Pick one or two from each group and you have a full appetizer table for Christmas Eve or New Year's Eve. Many of the dips and cold bites can be made ahead, and the spring rolls can be frozen uncooked, so you only need to bake, fry or air fry a couple of things when guests arrive.",
     ],
     groups: [
-      { title: "Warm and creamy dips", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip"] },
+      { title: "Warm dips and baked brie", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip", "baked-brie-honey-cashews"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "crispy-air-fryer-shrimp", "lemon-garlic-butter-shrimp"] },
-      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "air-fryer-beef-empanadas", "air-fryer-jalapeno-poppers", "air-fryer-mozzarella-sticks", "cheesy-garlic-stuffed-mushrooms", "garlic-parmesan-pull-apart-bread"] },
+      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "chicken-satay-peanut-sauce", "crispy-vegetable-spring-rolls", "air-fryer-beef-empanadas", "air-fryer-jalapeno-poppers", "air-fryer-mozzarella-sticks", "cheesy-garlic-stuffed-mushrooms", "garlic-parmesan-pull-apart-bread"] },
       { title: "Cold, fresh and make-ahead", recipes: ["classic-tomato-bruschetta", "burrata-caprese-salad", "classic-deviled-eggs", "classic-hummus", "easy-homemade-guacamole"] },
     ],
   },
@@ -215,6 +215,26 @@ export const collections: Collection[] = [
       { title: "Tacos and bowls", recipes: ["ground-beef-tacos", "copycat-wendys-taco-salad", "thai-basil-beef"] },
       { title: "Burgers and kebabs", recipes: ["air-fryer-burgers", "copycat-burger-king-whopper", "beef-kofta-kebabs"] },
     ],
+  },
+  {
+    slug: "new-years-eve-party-food",
+    title: "20 Easy New Year's Eve Party Food Ideas",
+    seoTitle: "20 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
+    description:
+      "20 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, chicken satay, beef empanadas, vegetable spring rolls, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, fudge, brownies and hot chocolate.",
+    intro: [
+      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 20 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece and something sweet for midnight.",
+      "Pick a few from each group and you have a full party spread. The dips, deviled eggs and bruschetta topping can be made in the afternoon, the spring rolls and empanadas can wait in the freezer, and the wings, satay and mozzarella sticks cook in minutes once guests arrive.",
+    ],
+    groups: [
+      { title: "Dips for the table", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip", "classic-hummus", "easy-homemade-guacamole"] },
+      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "chicken-satay-peanut-sauce", "air-fryer-beef-empanadas", "crispy-vegetable-spring-rolls", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp"] },
+      { title: "Make-ahead and a little fancy", recipes: ["baked-brie-honey-cashews", "classic-tomato-bruschetta", "classic-deviled-eggs", "garlic-parmesan-pull-apart-bread"] },
+      { title: "Sweets and a warm drink for midnight", recipes: ["chocolate-cashew-fudge", "fudgy-brownies", "homemade-hot-chocolate"] },
+    ],
+    featureFrom: "2026-12-26",
+    featureUntil: "2027-01-01",
   },
 ];
 

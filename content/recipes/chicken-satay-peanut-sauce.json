@@ -1,0 +1,355 @@
+{
+  "slug": "chicken-satay-peanut-sauce",
+  "title": "Chicken Satay with Peanut Sauce",
+  "seoTitle": "Chicken Satay with Peanut Sauce (Easy Skewers on the Grill or Oven Broiler)",
+  "description": "Juicy chicken thigh skewers marinated in coconut milk, curry powder and turmeric, grilled or broiled until lightly charred and served with a creamy peanut sauce and a quick cucumber relish. Great as a party appetizer or a dinner with rice.",
+  "category": "chicken",
+  "extraCategories": [
+    "appetizers-snacks"
+  ],
+  "cuisine": "Southeast Asian",
+  "course": "Appetizer",
+  "keywords": [
+    "chicken satay",
+    "chicken satay with peanut sauce",
+    "chicken skewers",
+    "peanut sauce",
+    "party appetizer",
+    "new years eve appetizer",
+    "grilled chicken skewers"
+  ],
+  "datePublished": "2026-12-04",
+  "image": {
+    "src": "chicken-satay-peanut-sauce/hero.webp",
+    "alt": "Yellow turmeric chicken satay skewers on a white sectioned plate around a bowl of peanut sauce topped with crushed peanuts, with cucumber, carrot, red onion and red chili relish, on a wooden table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 19792082",
+    "creditUrl": "https://www.pexels.com/photo/19792082/"
+  },
+  "prepTime": 25,
+  "cookTime": 12,
+  "restTime": 60,
+  "servings": 6,
+  "servingLabel": "servings (3 skewers each, about 18 skewers)",
+  "difficulty": "Easy",
+  "intro": [
+    "Chicken satay is the appetizer that disappears first at every party I host. The chicken soaks in coconut milk, curry powder and turmeric, so it turns that pretty golden yellow and stays juicy, then it gets a quick char on the grill or under the broiler. Dip it in a warm peanut sauce and you will understand why people keep coming back to the plate.",
+    "I use boneless chicken thighs because they stay tender even if they cook a minute too long. Breast works too, but you have to watch it more closely. The peanut sauce is made in one small pot in about 5 minutes, and the cucumber relish on the side is crunchy, a little sweet and cuts through the rich sauce.",
+    "Serve the skewers on a big platter for New Year's Eve or game night, or pile them over jasmine rice for dinner. If you like this, try my Air Fryer Chicken Wings and Thai Basil Beef next."
+  ],
+  "whyYoullLove": [
+    "Tender, juicy chicken thighs with a golden turmeric color",
+    "Creamy peanut sauce made in 5 minutes from pantry ingredients",
+    "Works on an outdoor grill, a grill pan or the oven broiler",
+    "Party-friendly: marinate ahead and cook right before guests arrive"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken thighs",
+      "text": "Boneless, skinless thighs stay moist and forgiving. Cut them into long strips about 1 inch wide and 1/2 inch thick so they thread easily and cook evenly. Use halal chicken if that matters to you."
+    },
+    {
+      "title": "Coconut milk",
+      "text": "Use full-fat canned coconut milk, not the carton kind. Shake the can well, since part goes in the marinade and part in the peanut sauce."
+    },
+    {
+      "title": "Curry powder and turmeric",
+      "text": "Mild yellow curry powder plus a little extra turmeric gives the classic color and warm flavor. Ground coriander and cumin add a bit more depth."
+    },
+    {
+      "title": "Peanut butter",
+      "text": "Creamy, unsweetened natural peanut butter works best. If you use a sweetened brand like regular supermarket peanut butter, cut the brown sugar in the sauce in half."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Chicken and marinade",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "lb",
+          "item": "boneless, skinless chicken thighs",
+          "note": "cut into strips about 1 inch wide"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "full-fat coconut milk"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "neutral oil",
+          "note": "plus more for the grill"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "low-sodium soy sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "brown sugar"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "mild yellow curry powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground turmeric"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground coriander"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "salt"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "grated"
+        },
+        {
+          "amount": 18,
+          "item": "bamboo skewers",
+          "note": "8 to 10 inch, soaked in water for 30 minutes"
+        }
+      ]
+    },
+    {
+      "title": "Peanut sauce",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "creamy natural peanut butter"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "full-fat coconut milk"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "low-sodium soy sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "brown sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lime juice"
+        },
+        {
+          "amount": 1,
+          "amountMax": 2,
+          "unit": "tsp",
+          "item": "sriracha or chili garlic sauce"
+        },
+        {
+          "amount": 2,
+          "amountMax": 4,
+          "unit": "tbsp",
+          "item": "water",
+          "note": "to thin"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "roasted peanuts",
+          "note": "chopped, for topping"
+        }
+      ]
+    },
+    {
+      "title": "Cucumber relish",
+      "items": [
+        {
+          "amount": 1,
+          "item": "English cucumber",
+          "note": "halved and thinly sliced"
+        },
+        {
+          "amount": 0.25,
+          "item": "small red onion",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 1,
+          "item": "small red chili",
+          "note": "sliced, optional"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "rice vinegar"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "sugar"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "salt"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Marinate the chicken",
+      "text": "In a large bowl, whisk the coconut milk, oil, soy sauce, brown sugar, curry powder, turmeric, coriander, cumin, salt and garlic. Add the chicken strips and toss to coat. Cover and refrigerate for at least 1 hour, or up to 24 hours."
+    },
+    {
+      "title": "Make the cucumber relish",
+      "text": "Stir the rice vinegar, sugar and salt in a bowl until dissolved. Add the cucumber, red onion and chili, toss and refrigerate until serving."
+    },
+    {
+      "title": "Make the peanut sauce",
+      "text": "In a small saucepan over medium-low heat, whisk the peanut butter, coconut milk, soy sauce, brown sugar and sriracha for 3 to 4 minutes, until smooth and warm. Take it off the heat, stir in the lime juice and thin with water 1 tablespoon at a time until it is pourable. Taste and add more sriracha or lime if you like."
+    },
+    {
+      "title": "Thread the skewers",
+      "text": "Thread 2 or 3 chicken strips onto each soaked skewer in a loose zigzag, leaving a little space so the heat can reach all sides. Discard the leftover marinade."
+    },
+    {
+      "title": "Grill or broil",
+      "text": "Heat a grill or grill pan to medium-high (about 425°F to 450°F) and brush it with oil. Cook the skewers for 4 to 5 minutes per side, until lightly charred. To broil instead, set the oven rack 4 inches from the broiler, place the skewers on a foil-lined sheet pan and broil on high for 5 to 6 minutes per side."
+    },
+    {
+      "title": "Check the temperature",
+      "text": "The chicken is done when an instant-read thermometer reads 165°F in the thickest piece, the USDA safe internal temperature for chicken. Thighs stay juicy even a few degrees above that."
+    },
+    {
+      "title": "Serve",
+      "text": "Pile the skewers on a platter, sprinkle the peanut sauce with chopped peanuts and serve with the cucumber relish and lime wedges."
+    }
+  ],
+  "tips": [
+    "Soak the bamboo skewers for 30 minutes so they do not burn on the grill.",
+    "Wear gloves or use a spoon when handling turmeric marinade, since it stains hands and cutting boards.",
+    "The peanut sauce thickens as it cools. Stir in warm water a spoonful at a time to loosen it again.",
+    "For a party, marinate the chicken the night before and thread the skewers in the morning, then keep them covered in the fridge until it is time to cook."
+  ],
+  "substitutions": [
+    {
+      "swap": "Chicken thighs",
+      "with": "Chicken breast, cut a little thicker, cooked 3 to 4 minutes per side to 165°F. Halal beef sirloin strips also work, cooked to at least 145°F."
+    },
+    {
+      "swap": "Peanut butter",
+      "with": "Almond butter or sunflower seed butter for a peanut-free sauce."
+    },
+    {
+      "swap": "Coconut milk",
+      "with": "Plain whole milk yogurt in the marinade and warm water in the sauce, although the flavor will be less rich."
+    },
+    {
+      "swap": "Sriracha",
+      "with": "A pinch of red pepper flakes, or leave it out for kids."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Dry, tough chicken",
+      "fix": "Use thighs, cut the strips evenly and pull them as soon as they reach 165°F."
+    },
+    {
+      "mistake": "Burnt skewer ends",
+      "fix": "Soak the skewers and leave the bare ends hanging off the edge of the grill or wrap them in a little foil."
+    },
+    {
+      "mistake": "Thick, pasty peanut sauce",
+      "fix": "Keep the heat low and add water a tablespoon at a time until it drips off a spoon."
+    },
+    {
+      "mistake": "Pale chicken with no char",
+      "fix": "Get the grill or broiler fully hot first and do not move the skewers for the first 3 minutes."
+    }
+  ],
+  "serveWith": [
+    "Jasmine rice",
+    "Crispy Vegetable Spring Rolls",
+    "Mango Lassi",
+    "Fresh pineapple"
+  ],
+  "storage": {
+    "fridge": "Store the chicken, sauce and relish in separate airtight containers for up to 3 days. The relish gets softer after the first day.",
+    "freezer": "Freeze the cooked chicken (off the skewers) for up to 3 months. Freeze the peanut sauce separately for up to 2 months.",
+    "reheat": "Warm the chicken in a 350°F oven for 8 to 10 minutes or in a covered skillet until it reaches 165°F. Reheat the peanut sauce over low heat with a splash of water."
+  },
+  "equipment": [
+    {
+      "name": "Bamboo skewers",
+      "amazon": "bamboo skewers 10 inch",
+      "why": "Long enough to hold 2 or 3 strips with room to hold the end."
+    },
+    {
+      "name": "Cast iron grill pan",
+      "amazon": "cast iron grill pan",
+      "why": "Gives nice char marks indoors when it is too cold to grill outside."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "The easiest way to know the chicken has reached 165°F."
+    },
+    {
+      "name": "Small saucepan",
+      "amazon": "stainless steel saucepan 1.5 quart",
+      "why": "The right size for warming the peanut sauce without scorching it."
+    }
+  ],
+  "nutrition": {
+    "calories": 375,
+    "protein": 28,
+    "carbs": 12,
+    "fat": 24,
+    "saturatedFat": 8,
+    "fiber": 2,
+    "sugar": 7,
+    "sodium": 575
+  },
+  "faqs": [
+    {
+      "q": "Can I make chicken satay in the oven?",
+      "a": "Yes. Broil the skewers on a foil-lined sheet pan 4 inches from the broiler on high for 5 to 6 minutes per side, until the chicken reaches 165°F."
+    },
+    {
+      "q": "How long should I marinate the chicken?",
+      "a": "At least 1 hour and up to 24 hours in the fridge. Longer marinating gives deeper color and flavor."
+    },
+    {
+      "q": "Is this chicken satay halal friendly?",
+      "a": "Yes, with halal chicken. The marinade and peanut sauce use coconut milk, spices, soy sauce, peanut butter and lime, with no alcohol."
+    },
+    {
+      "q": "Can I make the peanut sauce ahead?",
+      "a": "Yes. Make it up to 4 days ahead and keep it in the fridge. Warm it gently with a little water before serving."
+    },
+    {
+      "q": "How many skewers do I need for a party?",
+      "a": "Plan on 2 or 3 skewers per person when there are other appetizers. This recipe makes about 18 skewers."
+    }
+  ]
+}
