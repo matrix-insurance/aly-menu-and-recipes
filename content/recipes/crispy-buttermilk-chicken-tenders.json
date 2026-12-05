@@ -1,0 +1,250 @@
+{
+  "slug": "crispy-buttermilk-chicken-tenders",
+  "title": "Crispy Buttermilk Chicken Tenders",
+  "seoTitle": "Crispy Buttermilk Chicken Tenders (Extra Crunchy Homemade Chicken Strips)",
+  "description": "Chicken tenders soaked in seasoned buttermilk, tossed in a craggy flour and cornstarch coating and fried until golden and extra crunchy. Served with a quick garlic yogurt dip and sweet chili sauce.",
+  "category": "chicken",
+  "extraCategories": ["appetizers-snacks"],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": [
+    "crispy chicken tenders",
+    "buttermilk chicken tenders",
+    "homemade chicken strips",
+    "fried chicken tenders",
+    "extra crispy chicken tenders",
+    "chicken tenders for a party"
+  ],
+  "datePublished": "2026-12-05",
+  "image": {
+    "src": "crispy-buttermilk-chicken-tenders/hero.webp",
+    "alt": "A big pile of golden, extra crispy fried chicken tenders on a wooden board with a small bowl of red chili sauce and a bowl of white creamy dip on a dark placemat",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 33068077",
+    "creditUrl": "https://www.pexels.com/photo/33068077/"
+  },
+  "prepTime": 20,
+  "cookTime": 20,
+  "restTime": 60,
+  "servings": 4,
+  "servingLabel": "servings (about 4 tenders each)",
+  "difficulty": "Easy",
+  "intro": [
+    "These are the chicken tenders my family asks for on movie nights and the ones I make by the platter for parties. The chicken soaks in seasoned buttermilk, then goes into a flour coating with a few spoonfuls of buttermilk mixed in. That little trick makes the rough, flaky bits that turn extra crunchy in the hot oil.",
+    "The buttermilk keeps the chicken juicy and gives it a gentle tang, and a little cornstarch in the flour keeps the crust crisp long after frying. You only need about an hour of soaking, so you can start them after work and still have dinner on the table at a normal time.",
+    "Serve them with my quick garlic yogurt dip and a bowl of sweet chili sauce, like in the photo. For a full party spread, put them next to Air Fryer Chicken Wings and Air Fryer Mozzarella Sticks, and for a weeknight dinner add Copycat Five Guys Cajun Fries and a simple salad."
+  ],
+  "whyYoullLove": [
+    "Extra crunchy coating with lots of crispy, flaky edges",
+    "Juicy, tender chicken thanks to a 1 hour buttermilk soak",
+    "Kids love them and they are just as good on a party platter",
+    "Comes with a 2 minute garlic yogurt dip"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken tenderloins",
+      "text": "Use halal chicken tenderloins, or cut boneless skinless chicken breasts into strips about 3/4 inch thick. Even thickness means every piece is done at the same time."
+    },
+    {
+      "title": "Buttermilk",
+      "text": "Buttermilk tenderizes the chicken and helps the coating stick. No buttermilk? Stir 1 tablespoon lemon juice into 1 cup of milk and let it stand for 5 minutes."
+    },
+    {
+      "title": "Flour and cornstarch",
+      "text": "All-purpose flour builds the crust and cornstarch keeps it light and crisp. Drizzling a few tablespoons of the buttermilk into the flour mix makes the small clumps that give these tenders their craggy look."
+    },
+    {
+      "title": "Frying oil",
+      "text": "Use a neutral oil with a high smoke point, such as peanut, canola or vegetable oil. You need about 1 1/2 inches in a heavy pot, which is about 6 cups in a 5 to 6 quart Dutch oven."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Buttermilk soak",
+      "items": [
+        { "amount": 1.5, "unit": "lb", "item": "chicken tenderloins", "note": "about 16 pieces" },
+        { "amount": 1, "unit": "cup", "item": "buttermilk" },
+        { "amount": 1, "unit": "tsp", "item": "fine salt" },
+        { "amount": 1, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 1, "unit": "tbsp", "item": "hot sauce", "note": "optional" }
+      ]
+    },
+    {
+      "title": "Crispy coating",
+      "items": [
+        { "amount": 1.5, "unit": "cup", "item": "all-purpose flour" },
+        { "amount": 0.5, "unit": "cup", "item": "cornstarch" },
+        { "amount": 2, "unit": "tsp", "item": "paprika" },
+        { "amount": 1, "unit": "tsp", "item": "garlic powder" },
+        { "amount": 1, "unit": "tsp", "item": "onion powder" },
+        { "amount": 1, "unit": "tsp", "item": "fine salt" },
+        { "amount": 1, "unit": "tsp", "item": "black pepper" },
+        { "amount": 0.5, "unit": "tsp", "item": "baking powder" },
+        { "amount": 6, "unit": "cup", "item": "neutral oil", "note": "for frying" }
+      ]
+    },
+    {
+      "title": "Garlic yogurt dip and to serve",
+      "items": [
+        { "amount": 0.5, "unit": "cup", "item": "plain Greek yogurt" },
+        { "amount": 2, "unit": "tbsp", "item": "mayonnaise" },
+        { "amount": 1, "item": "small garlic clove", "note": "finely grated" },
+        { "amount": 1, "unit": "tsp", "item": "lemon juice" },
+        { "amount": 1, "unit": "tsp", "item": "dried dill or chopped fresh parsley" },
+        { "amount": 0.25, "unit": "tsp", "item": "salt" },
+        { "amount": 0.5, "unit": "cup", "item": "sweet chili sauce", "note": "for dipping" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soak the chicken",
+      "text": "In a large bowl, whisk the buttermilk, 1 teaspoon salt, 1 teaspoon garlic powder and the hot sauce. Add the chicken and turn to coat. Cover and refrigerate for at least 1 hour and up to 8 hours."
+    },
+    {
+      "title": "Make the dip",
+      "text": "Stir the Greek yogurt, mayonnaise, grated garlic, lemon juice, dill and salt in a small bowl. Cover and refrigerate until serving."
+    },
+    {
+      "title": "Mix the coating",
+      "text": "In a wide shallow dish, whisk the flour, cornstarch, paprika, garlic powder, onion powder, salt, pepper and baking powder. Drizzle in 3 tablespoons of the buttermilk from the chicken bowl and rub it in with your fingertips until you have lots of small, shaggy clumps."
+    },
+    {
+      "title": "Heat the oil",
+      "text": "Pour about 1 1/2 inches of oil into a heavy 5 to 6 quart pot or Dutch oven. Clip on a thermometer and heat over medium-high to 350°F. Set a wire rack over a sheet pan next to the stove and heat the oven to 200°F to keep the first batches warm."
+    },
+    {
+      "title": "Coat the tenders",
+      "text": "Lift a few tenders from the buttermilk and let the extra drip off. Press them firmly into the coating on all sides, squeezing so the clumps stick. Set them on a plate and coat the rest. Let them sit for 5 minutes so the coating sets."
+    },
+    {
+      "title": "Fry in batches",
+      "text": "Carefully lower 4 or 5 tenders into the oil, laying them away from you. Fry for 4 to 5 minutes, turning once, until deep golden brown and the thickest piece reads 165°F on an instant-read thermometer, the USDA safe internal temperature for chicken. Keep the oil between 325°F and 350°F."
+    },
+    {
+      "title": "Drain and keep warm",
+      "text": "Move the tenders to the wire rack and sprinkle with a pinch of salt right away. Keep the finished batches in the 200°F oven while you fry the rest."
+    },
+    {
+      "title": "Serve",
+      "text": "Pile the tenders on a board or platter and serve hot with the garlic yogurt dip and sweet chili sauce."
+    }
+  ],
+  "tips": [
+    "Use a thermometer for the oil. If it is too cool the coating soaks up oil, and if it is too hot the outside browns before the chicken is cooked.",
+    "Fry in small batches. Adding too many tenders at once drops the oil temperature fast.",
+    "Drain on a wire rack, not paper towels. Steam gets trapped under paper towels and softens the bottom crust.",
+    "Keep one hand for the wet chicken and one hand for the dry coating so your fingers do not get caked with batter."
+  ],
+  "substitutions": [
+    {
+      "swap": "Chicken tenderloins",
+      "with": "Boneless skinless chicken breasts cut into 3/4 inch strips, or boneless thighs cut into strips (fry 1 minute longer)."
+    },
+    {
+      "swap": "Buttermilk",
+      "with": "1 cup milk mixed with 1 tablespoon lemon juice or white vinegar, rested for 5 minutes, or thinned plain yogurt."
+    },
+    {
+      "swap": "Cornstarch",
+      "with": "Potato starch or rice flour, in the same amount."
+    },
+    {
+      "swap": "Garlic yogurt dip",
+      "with": "Honey mustard, barbecue sauce or a copycat Chick-fil-A sauce."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Coating falls off in the oil",
+      "fix": "Press the coating on firmly, let the tenders rest 5 minutes before frying, and turn them only once."
+    },
+    {
+      "mistake": "Greasy, pale tenders",
+      "fix": "The oil was too cool. Wait until it is back at 350°F before adding the next batch."
+    },
+    {
+      "mistake": "Dark outside, undercooked inside",
+      "fix": "The oil was too hot or the pieces were too thick. Keep the oil under 350°F and cut thick pieces in half lengthwise."
+    },
+    {
+      "mistake": "Soft bottoms",
+      "fix": "Drain on a wire rack set over a sheet pan instead of on paper towels or a plate."
+    }
+  ],
+  "serveWith": [
+    "Copycat Five Guys Cajun Fries",
+    "Copycat Chick-fil-A Lemonade",
+    "Classic Greek Salad",
+    "Corn on the cob"
+  ],
+  "storage": {
+    "fridge": "Cool completely, then store in an airtight container for up to 3 days. Keep the dip in a separate container for up to 4 days.",
+    "freezer": "Freeze cooled tenders in a single layer on a sheet pan, then move them to a freezer bag for up to 2 months. Reheat from frozen.",
+    "reheat": "Bake on a rack at 400°F for 8 to 10 minutes (12 to 15 minutes from frozen), or air fry at 375°F for 4 to 6 minutes, until hot and crisp (165°F)."
+  },
+  "equipment": [
+    {
+      "name": "Enameled cast iron Dutch oven",
+      "amazon": "enameled cast iron dutch oven 5.5 quart",
+      "why": "Heavy and deep, so the oil stays at a steady temperature and does not splash over."
+    },
+    {
+      "name": "Clip-on deep fry thermometer",
+      "amazon": "deep fry candy thermometer clip",
+      "why": "The only reliable way to keep the oil at 350°F."
+    },
+    {
+      "name": "Wire cooling rack and sheet pan",
+      "amazon": "half sheet pan with wire cooling rack set",
+      "why": "Lets air reach every side so the tenders stay crunchy."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer digital",
+      "why": "Checks that the chicken has reached 165°F without cutting into it."
+    },
+    {
+      "name": "Spider strainer",
+      "amazon": "spider strainer skimmer stainless steel",
+      "why": "Lifts tenders out of the hot oil safely."
+    }
+  ],
+  "nutrition": {
+    "calories": 445,
+    "protein": 41,
+    "carbs": 24,
+    "fat": 19,
+    "saturatedFat": 3,
+    "fiber": 1,
+    "sugar": 6,
+    "sodium": 840
+  },
+  "faqs": [
+    {
+      "q": "Can I make these chicken tenders in the air fryer?",
+      "a": "Yes. Coat them the same way, spray both sides well with oil and air fry at 400°F for 10 to 12 minutes, turning once, until 165°F inside. They will be crisp but less craggy than fried tenders."
+    },
+    {
+      "q": "How long should chicken soak in buttermilk?",
+      "a": "At least 1 hour and up to 8 hours in the fridge. Longer than that and the texture can turn soft."
+    },
+    {
+      "q": "What temperature should the oil be for chicken tenders?",
+      "a": "Heat it to 350°F and keep it between 325°F and 350°F while frying. Tenders take 4 to 5 minutes."
+    },
+    {
+      "q": "How do I know chicken tenders are done?",
+      "a": "The coating should be deep golden and the thickest tender should read 165°F on an instant-read thermometer, the USDA safe internal temperature for chicken."
+    },
+    {
+      "q": "Can I make them ahead for a party?",
+      "a": "Fry them up to 1 hour ahead and keep them on a rack in a 200°F oven, or fry them a day ahead, refrigerate and reheat at 400°F for 8 to 10 minutes."
+    },
+    {
+      "q": "Are these chicken tenders halal friendly?",
+      "a": "Yes, when you use halal chicken. The soak, coating and dip have no alcohol. Check the label of your sweet chili sauce if you buy it ready-made."
+    }
+  ]
+}

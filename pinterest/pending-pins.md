@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 89 recipes
+Total: 91 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -49,6 +49,7 @@ Total: 89 recipes
 - copycat-panda-express-fried-rice
 - copycat-starbucks-iced-matcha-latte
 - copycat-wendys-taco-salad
+- crispy-buttermilk-chicken-tenders
 - couscous-stuffed-peppers
 - cranberry-orange-scones
 - creamy-cauliflower-soup
@@ -59,6 +60,7 @@ Total: 89 recipes
 - crispy-shrimp-cocktail-cups
 - crispy-vegetable-spring-rolls
 - easy-chicken-pot-pie
+- easy-chocolate-truffles
 - easy-shakshuka
 - easy-spaghetti-bolognese
 - eggs-benedict-smoked-salmon
@@ -144,6 +146,9 @@ Our version:
 - 2026-12-04: own picks for New Year party food added instead: baked-brie-honey-cashews (Pexels 41093247, brie baked in phyllo under honey cashews), chicken-satay-peanut-sauce (Pexels 19792082) and crispy-vegetable-spring-rolls (Pexels 11041855).
 - 2026-12-04: new roundup new-years-eve-party-food (20), featured on the homepage Dec 26 to Jan 1. Collage pins made (public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), no CSV yet. All "Next roundups" are now done.
 - 2026-12-04: christmas-appetizers updated from 16 to 19 (added baked-brie-honey-cashews, chicken-satay-peanut-sauce, crispy-vegetable-spring-rolls). Collage pins rebuilt with "19" (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg), still no CSV. The baked brie was also added to the christmas-recipes page (no number). chicken-dinner-ideas kept at 15; chicken-satay-peanut-sauce could be number 16 later.
+- 2026-12-05: searched Pexels again for the three dishes left on the list. Christmas crack: no saltine toffee (only plain crackers). Cranberry brie bites: still only brie wedges and the baked brie we already use. Tuscan chicken pasta: only pesto chicken pasta and plain creamy pasta, nothing with sun-dried tomatoes and spinach. All three stay on the list.
+- 2026-12-05: own picks added instead: crispy-buttermilk-chicken-tenders (Pexels 33068077, fried tenders on a board with two dips) and easy-chocolate-truffles (Pexels 10313341, cocoa-dusted truffles in a blue bowl). Only 2 this run.
+- 2026-12-05: new-years-eve-party-food updated from 20 to 22 (added crispy-buttermilk-chicken-tenders and easy-chocolate-truffles) and chicken-dinner-ideas from 15 to 16 (added crispy-buttermilk-chicken-tenders). Collage pins rebuilt with "22" and "16" (public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. easy-chocolate-truffles also added to the christmas-recipes page (no number). christmas-cookies-and-desserts kept at 15 (pins scheduled); the truffles could join lemon-cream-crepes and lemon-posset later with new pins.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).
