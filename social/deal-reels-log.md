@@ -71,3 +71,23 @@
 - 2026-11-28 18:29 UTC: ufm-en-2 image post: scheduled 2026-11-30T15:00:00 America/New_York on ['facebook'] 
 - 2026-11-28 18:30 UTC: mi-en-2 reel: FAILED ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 - 2026-11-28 18:30 UTC: mi-en-2 image post: scheduled 2026-12-01T18:00:00 America/New_York on ['facebook'] 
+
+## Run 2026-12-05 18:59 UTC
+- 2026-12-05 18:52 UTC: ufm-en-1 reel: scheduled 2026-12-06T12:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-06T17:00:00.000Z)  chains: Dunkin’ Donuts, Bonefish Grill, Buffalo Wild Wings, Carrabba’s
+- 2026-12-05 18:52 UTC: ufm-en-1 image post: scheduled 2026-12-06T15:00:00 America/New_York on ['facebook'] 
+- 2026-12-05 18:53 UTC: mi-en-1 reel: scheduled 2026-12-07T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-07T20:00:00.000Z)  chains: Taco Bell, Dunkin' Donuts, Wendy's, Krispy Kreme
+- 2026-12-05 18:53 UTC: mi-en-1 image post: scheduled 2026-12-07T18:00:00 America/New_York on ['facebook'] 
+- 2026-12-05 18:54 UTC: mi-es-1 reel: scheduled 2026-12-08T20:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-09T01:00:00.000Z)  chains: Dunkin', Taco Bell, Wendy's, Domino's
+- 2026-12-05 18:54 UTC: mi-es-1 image post: scheduled 2026-12-08T23:00:00 America/New_York on ['facebook'] 
+- 2026-12-05 18:55 UTC: mi-de-1 reel: scheduled 2026-12-09T18:00:00 Europe/Berlin on ['youtube', 'facebook'] (utc 2026-12-09T17:00:00.000Z)  chains: Block House, Café Extrablatt, Nordsee, dean&david
+- 2026-12-05 18:55 UTC: mi-de-1 image post: scheduled 2026-12-09T21:00:00 Europe/Berlin on ['facebook'] 
+- 2026-12-05 18:56 UTC: mi-pl-1 reel: scheduled 2026-12-10T18:30:00 Europe/Warsaw on ['youtube', 'facebook'] (utc 2026-12-10T17:30:00.000Z)  chains: McDonald's, KFC, Domino's, Bistro Charlotte
+- 2026-12-05 18:56 UTC: mi-pl-1 image post: scheduled 2026-12-10T21:30:00 Europe/Warsaw on ['facebook'] 
+- 2026-12-05 18:56 UTC: mi-fi-1 reel: scheduled 2026-12-11T18:00:00 Europe/Helsinki on ['youtube', 'facebook'] (utc 2026-12-11T16:00:00.000Z)  chains: Friends & Brgrs, Burger King, Arnolds, Pancho Villa
+- 2026-12-05 18:56 UTC: mi-fi-1 image post: scheduled 2026-12-11T21:00:00 Europe/Helsinki on ['facebook'] 
+- 2026-12-05 18:57 UTC: mi-au-1 reel: scheduled 2026-12-12T18:00:00 Australia/Sydney on ['youtube', 'facebook'] (utc 2026-12-12T07:00:00.000Z)  chains: Mad Mex, Hungry Jack's, Hello Harry, Belles Hot Chicken
+- 2026-12-05 18:57 UTC: mi-au-1 image post: scheduled 2026-12-12T21:00:00 Australia/Sydney on ['facebook'] 
+- 2026-12-05 18:58 UTC: ufm-en-2 reel: scheduled 2026-12-06T12:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-06T17:00:00.000Z)  chains: Cheesecake Factory, Chili’s, Cracker Barrel, Dave’s Hot Chicken
+- 2026-12-05 18:58 UTC: ufm-en-2 image post: scheduled 2026-12-06T15:00:00 America/New_York on ['facebook'] 
+- 2026-12-05 18:59 UTC: mi-en-2 reel: scheduled 2026-12-07T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-07T20:00:00.000Z)  chains: Panera, Domino's, White Castle, Chipotle
+- 2026-12-05 18:59 UTC: mi-en-2 image post: scheduled 2026-12-07T18:00:00 America/New_York on ['facebook'] 
