@@ -51,7 +51,7 @@ export const collections: Collection[] = [
       "Christmas Day 2026 falls on a Friday. Use the plan below to bake cookies early in the week, prep breakfast on Christmas Eve and keep the day itself relaxed.",
     ],
     groups: [
-      { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "eggs-benedict-smoked-salmon", "lemon-cream-crepes"] },
+      { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "lemon-cream-crepes"] },
       { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread"] },
@@ -108,24 +108,24 @@ export const collections: Collection[] = [
   },
   {
     slug: "christmas-breakfast-recipes",
-    title: "13 Easy Christmas Breakfast Recipes",
-    seoTitle: "13 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
+    title: "14 Easy Christmas Breakfast Recipes",
+    seoTitle: "14 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
     description:
-      "13 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, lemon cream crepes, smoked salmon eggs Benedict, shakshuka, oatmeal, smoothies and hot chocolate.",
+      "14 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, crispy waffles, lemon cream crepes, smoked salmon eggs Benedict, shakshuka, oatmeal, smoothies and hot chocolate.",
     intro: [
-      "Christmas morning should be about opening presents, not standing at the stove. These 13 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
+      "Christmas morning should be about opening presents, not standing at the stove. These 14 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
       "Pick one sweet dish and one savory dish, add a warm drink, and breakfast is done. Most of the baked recipes can be made or prepped a day ahead.",
     ],
     groups: [
       { title: "Make-ahead bakes and sweet rolls", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "blueberry-muffins", "easy-banana-bread"] },
-      { title: "Pancakes and crepes", recipes: ["fluffy-buttermilk-pancakes", "lemon-cream-crepes"] },
+      { title: "Pancakes, waffles and crepes", recipes: ["fluffy-buttermilk-pancakes", "easy-homemade-waffles", "lemon-cream-crepes"] },
       { title: "Eggs and savory brunch", recipes: ["eggs-benedict-smoked-salmon", "easy-shakshuka", "smoked-salmon-bagel"] },
       { title: "Lighter options and warm drinks", recipes: ["apple-cinnamon-oatmeal", "mixed-berry-smoothie", "homemade-hot-chocolate"] },
     ],
     plan: [
       { when: "Up to 1 month before", tasks: ["Bake the blueberry muffins and banana bread and freeze them."] },
-      { when: "Christmas Eve", tasks: ["Assemble the French toast casserole or shape the cinnamon rolls and refrigerate overnight.", "Cut the scones and refrigerate them unbaked.", "Make the crepes and the lemon curd for the crepes.", "Thaw the muffins and banana bread on the counter."] },
-      { when: "Christmas morning", tasks: ["Bake the casserole, rolls or scones while the coffee brews.", "Make the hollandaise and poach the eggs for the eggs Benedict, or fill the crepes.", "Blend smoothies and warm the hot chocolate last."] },
+      { when: "Christmas Eve", tasks: ["Assemble the French toast casserole or shape the cinnamon rolls and refrigerate overnight.", "Cut the scones and refrigerate them unbaked.", "Make the crepes and the lemon curd for the crepes, or mix the waffle batter and refrigerate it.", "Thaw the muffins and banana bread on the counter."] },
+      { when: "Christmas morning", tasks: ["Bake the casserole, rolls or scones while the coffee brews.", "Make the hollandaise and poach the eggs for the eggs Benedict, fill the crepes or cook the waffles.", "Blend smoothies and warm the hot chocolate last."] },
     ],
   },
   {
@@ -147,20 +147,20 @@ export const collections: Collection[] = [
   },
   {
     slug: "easy-pasta-recipes",
-    title: "13 Easy Pasta Recipes",
-    seoTitle: "13 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
+    title: "14 Easy Pasta Recipes",
+    seoTitle: "14 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
     description:
-      "13 easy pasta recipes for family dinners: beef lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, garlic butter shrimp spaghetti, shrimp primavera, pesto pasta, Greek pasta salad and pesto bow tie pasta salad.",
+      "14 easy pasta recipes for family dinners: beef lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, garlic butter shrimp spaghetti, shrimp primavera, spaghetti aglio e olio, pesto pasta, Greek pasta salad and pesto bow tie pasta salad.",
     intro: [
-      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 13 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
-      "There is a group for every kind of night: baked pasta you can assemble ahead, rich beef sauces, creamy chicken pasta, quick shrimp dinners and three fresh options. Every recipe uses beef, chicken, seafood or vegetables only, with no alcohol in any sauce.",
+      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 14 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
+      "There is a group for every kind of night: baked pasta you can assemble ahead, rich beef sauces, creamy chicken pasta, quick shrimp dinners and four fresh and simple options. Every recipe uses beef, chicken, seafood or vegetables only, with no alcohol in any sauce.",
     ],
     groups: [
       { title: "Baked pasta for a crowd", recipes: ["classic-beef-lasagna", "classic-baked-ziti", "baked-mac-and-cheese"] },
       { title: "Beef and meat sauce", recipes: ["easy-spaghetti-bolognese", "slow-cooker-beef-stroganoff", "beef-udon-stir-fry"] },
       { title: "Creamy chicken pasta", recipes: ["copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
       { title: "Quick shrimp pasta", recipes: ["garlic-butter-shrimp-spaghetti", "shrimp-pasta-primavera"] },
-      { title: "Fresh and light", recipes: ["basil-pesto-pasta", "greek-pasta-salad", "pesto-bow-tie-pasta-salad"] },
+      { title: "Fresh, light and simple", recipes: ["spaghetti-aglio-e-olio", "basil-pesto-pasta", "greek-pasta-salad", "pesto-bow-tie-pasta-salad"] },
     ],
   },
   {

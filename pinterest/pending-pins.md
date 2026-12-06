@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 91 recipes
+Total: 94 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -49,24 +49,26 @@ Total: 91 recipes
 - copycat-panda-express-fried-rice
 - copycat-starbucks-iced-matcha-latte
 - copycat-wendys-taco-salad
-- crispy-buttermilk-chicken-tenders
 - couscous-stuffed-peppers
 - cranberry-orange-scones
+- creamy-broccoli-soup
 - creamy-cauliflower-soup
 - creamy-mushroom-risotto
 - creamy-tomato-basil-soup
 - crispy-air-fryer-shrimp
+- crispy-buttermilk-chicken-tenders
 - crispy-garlic-roast-potatoes
 - crispy-shrimp-cocktail-cups
 - crispy-vegetable-spring-rolls
 - easy-chicken-pot-pie
 - easy-chocolate-truffles
+- easy-homemade-waffles
 - easy-shakshuka
 - easy-spaghetti-bolognese
 - eggs-benedict-smoked-salmon
 - frozen-strawberry-lemonade
-- garlic-parmesan-pull-apart-bread
 - garlic-green-beans
+- garlic-parmesan-pull-apart-bread
 - greek-pasta-salad
 - grilled-chicken-salad-honey-mustard
 - honey-roasted-carrots
@@ -95,6 +97,7 @@ Total: 91 recipes
 - slow-cooker-vegetable-beef-soup
 - smoked-salmon-bagel
 - soft-chewy-sugar-cookies
+- spaghetti-aglio-e-olio
 - spinach-quinoa-salad
 - spinach-stuffed-chicken-breast
 - thai-basil-beef
@@ -149,6 +152,9 @@ Our version:
 - 2026-12-05: searched Pexels again for the three dishes left on the list. Christmas crack: no saltine toffee (only plain crackers). Cranberry brie bites: still only brie wedges and the baked brie we already use. Tuscan chicken pasta: only pesto chicken pasta and plain creamy pasta, nothing with sun-dried tomatoes and spinach. All three stay on the list.
 - 2026-12-05: own picks added instead: crispy-buttermilk-chicken-tenders (Pexels 33068077, fried tenders on a board with two dips) and easy-chocolate-truffles (Pexels 10313341, cocoa-dusted truffles in a blue bowl). Only 2 this run.
 - 2026-12-05: new-years-eve-party-food updated from 20 to 22 (added crispy-buttermilk-chicken-tenders and easy-chocolate-truffles) and chicken-dinner-ideas from 15 to 16 (added crispy-buttermilk-chicken-tenders). Collage pins rebuilt with "22" and "16" (public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. easy-chocolate-truffles also added to the christmas-recipes page (no number). christmas-cookies-and-desserts kept at 15 (pins scheduled); the truffles could join lemon-cream-crepes and lemon-posset later with new pins.
+- 2026-12-06: searched Pexels again for the three dishes left on the list. Christmas crack: only plain caramel candies with crackers (Pexels 14631349, not saltine toffee). Cranberry brie bites: still only brie wedges and wheels. Tuscan chicken pasta: only a dark plate of plain spaghetti with sun-dried tomatoes and greens (Pexels 9304090, no chicken, no cream sauce). All three stay on the list.
+- 2026-12-06: own picks added instead (small categories, Christmas morning): easy-homemade-waffles (Pexels 4109460, waffles with sliced strawberries), spaghetti-aglio-e-olio (Pexels 11654236) and creamy-broccoli-soup (Pexels 5644942, green soup with yogurt and pumpkin seeds).
+- 2026-12-06: christmas-breakfast-recipes updated from 13 to 14 (added easy-homemade-waffles) and easy-pasta-recipes from 13 to 14 (added spaghetti-aglio-e-olio). Collage pins rebuilt with "14" (public/pins/collection-christmas-breakfast-recipes-1.jpg to -4.jpg, public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg), still no CSV. The waffles were also added to the christmas-recipes page (no number). No new roundup this run: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

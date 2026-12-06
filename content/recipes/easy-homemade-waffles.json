@@ -1,0 +1,234 @@
+{
+  "slug": "easy-homemade-waffles",
+  "title": "Easy Homemade Waffles",
+  "seoTitle": "Easy Homemade Waffles (Crispy Outside, Fluffy Inside, No Mix Needed)",
+  "description": "Crispy, golden homemade waffles with a soft, fluffy center, made from scratch with pantry staples in about 30 minutes. Top them with fresh strawberries and maple syrup for an easy Christmas morning breakfast or weekend brunch.",
+  "category": "breakfast",
+  "extraCategories": ["holiday", "vegetarian"],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": [
+    "easy homemade waffles",
+    "crispy waffles",
+    "fluffy waffles from scratch",
+    "waffle recipe without mix",
+    "christmas morning waffles",
+    "freezer waffles"
+  ],
+  "datePublished": "2026-12-06",
+  "image": {
+    "src": "easy-homemade-waffles/hero.webp",
+    "alt": "Two golden homemade waffles topped with sliced fresh strawberries on a cream plate, with a fork lifting a piece and a knife cutting in",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 4109460",
+    "creditUrl": "https://www.pexels.com/photo/4109460/"
+  },
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 6,
+  "servingLabel": "servings (about 8 round 7 inch waffles)",
+  "difficulty": "Easy",
+  "intro": [
+    "Waffles are what my family asks for on Christmas morning and on lazy Saturdays, and I like that they feel special without any real work. This recipe is the one I keep coming back to: crisp, golden edges, a light and fluffy middle, and a batter you stir together in one bowl while the waffle iron heats.",
+    "The trick is two small things. A little cornstarch in the flour gives the outside a crunch that lasts, and melted butter plus a bit of oil keeps them from turning soft and bready as they sit. You do not need a stand mixer or a boxed mix, and the batter is ready in about 10 minutes.",
+    "Pile them with fresh strawberries and warm maple syrup, or set up a little topping bar for Christmas brunch next to Overnight French Toast Casserole, Homemade Cinnamon Rolls and a pot of Homemade Hot Chocolate. Leftovers freeze beautifully and go straight into the toaster on school mornings."
+  ],
+  "whyYoullLove": [
+    "Crispy outside and soft inside, with no boxed mix",
+    "One bowl batter made with everyday pantry staples",
+    "Ready in about 30 minutes from start to finish",
+    "Freezes well, so you can make a double batch for busy mornings"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Flour and cornstarch",
+      "text": "All-purpose flour gives the structure. Swapping a little of it for cornstarch is what makes the outside extra crispy, so do not skip it if you can help it."
+    },
+    {
+      "title": "Buttermilk",
+      "text": "Buttermilk makes the waffles tender and adds a light tang. If you do not have any, stir 1 tablespoon of lemon juice into 1 3/4 cups of regular milk and let it sit for 5 minutes."
+    },
+    {
+      "title": "Butter and oil",
+      "text": "Melted butter gives the flavor and a neutral oil keeps the waffles crisp longer. Let the butter cool for a few minutes so it does not cook the eggs."
+    },
+    {
+      "title": "Vanilla",
+      "text": "Regular vanilla extract contains alcohol, so I use alcohol-free vanilla flavoring or a pinch of vanilla bean powder. You can also leave it out and add cinnamon instead."
+    },
+    {
+      "title": "Toppings",
+      "text": "Fresh strawberries and maple syrup are our favorite, but whipped cream, sliced bananas, blueberries, Nutella or a dusting of powdered sugar all work."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Dry ingredients",
+      "items": [
+        { "amount": 1.75, "unit": "cups", "item": "all-purpose flour" },
+        { "amount": 0.25, "unit": "cup", "item": "cornstarch" },
+        { "amount": 2, "unit": "tbsp", "item": "granulated sugar" },
+        { "amount": 2, "unit": "tsp", "item": "baking powder" },
+        { "amount": 0.5, "unit": "tsp", "item": "baking soda" },
+        { "amount": 0.5, "unit": "tsp", "item": "fine salt" },
+        { "amount": 0.5, "unit": "tsp", "item": "ground cinnamon", "note": "optional" }
+      ]
+    },
+    {
+      "title": "Wet ingredients",
+      "items": [
+        { "amount": 1.75, "unit": "cups", "item": "buttermilk", "note": "room temperature" },
+        { "amount": 2, "item": "large eggs", "note": "room temperature" },
+        { "amount": 6, "unit": "tbsp", "item": "unsalted butter", "note": "melted and cooled" },
+        { "amount": 2, "unit": "tbsp", "item": "neutral oil", "note": "such as canola or avocado oil, plus more for the iron" },
+        { "amount": 1, "unit": "tsp", "item": "alcohol-free vanilla flavoring", "note": "optional" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "fresh strawberries", "note": "hulled and sliced" },
+        { "amount": 0.5, "unit": "cup", "item": "pure maple syrup", "note": "warmed" },
+        { "amount": 1, "item": "powdered sugar or whipped cream", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the waffle iron",
+      "text": "Plug in the waffle iron and set it to medium-high so it is fully hot by the time the batter is ready. Set the oven to 200°F and put a wire rack on a sheet pan inside to keep finished waffles warm and crisp."
+    },
+    {
+      "title": "Mix the dry ingredients",
+      "text": "In a large bowl, whisk together the flour, cornstarch, sugar, baking powder, baking soda, salt and cinnamon until evenly mixed."
+    },
+    {
+      "title": "Mix the wet ingredients",
+      "text": "In a medium bowl or large measuring jug, whisk the buttermilk, eggs, melted butter, oil and vanilla until smooth."
+    },
+    {
+      "title": "Combine gently",
+      "text": "Pour the wet ingredients into the dry ingredients and stir with a spatula just until no dry flour is left. Small lumps are fine. Let the batter rest for 5 minutes while the iron finishes heating."
+    },
+    {
+      "title": "Cook the waffles",
+      "text": "Brush the hot iron lightly with oil. Pour in about 1/2 cup of batter for a 7 inch round iron (check your iron's manual for its size), spread it almost to the edges and close the lid. Cook for 3 to 5 minutes, until the steam slows to almost nothing and the waffle is deep golden brown."
+    },
+    {
+      "title": "Keep them crisp",
+      "text": "Lift the waffle out with a fork or tongs and set it in a single layer on the rack in the warm oven. Do not stack them, or the steam will make them soft. Repeat with the rest of the batter."
+    },
+    {
+      "title": "Serve",
+      "text": "Serve the waffles hot, topped with sliced strawberries, warm maple syrup and a dusting of powdered sugar or a spoon of whipped cream."
+    }
+  ],
+  "tips": [
+    "Watch the steam, not the clock. When the waffle stops steaming, it is done and crisp.",
+    "Do not open the lid in the first 2 minutes. The waffle can tear in half if it is not set.",
+    "Stir the batter as little as possible. Overmixing makes chewy, flat waffles.",
+    "Room temperature buttermilk and eggs keep the melted butter from clumping into little bits."
+  ],
+  "substitutions": [
+    {
+      "swap": "Buttermilk",
+      "with": "1 3/4 cups milk with 1 tablespoon lemon juice or white vinegar, rested for 5 minutes, or 1 cup plain yogurt thinned with 3/4 cup milk."
+    },
+    {
+      "swap": "All-purpose flour",
+      "with": "Half whole wheat flour for a heartier waffle, or a 1:1 gluten-free baking flour blend."
+    },
+    {
+      "swap": "Butter",
+      "with": "The same amount of melted coconut oil or more neutral oil."
+    },
+    {
+      "swap": "Strawberries",
+      "with": "Blueberries, raspberries, sliced bananas or warm cinnamon apples."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Waffles stick to the iron",
+      "fix": "The iron was not hot enough or needed oil. Heat it fully and brush a thin layer of oil on both plates before each of the first few waffles."
+    },
+    {
+      "mistake": "Soft, floppy waffles",
+      "fix": "Cook them until the steam stops and keep them in a single layer on a rack in a 200°F oven. Stacking traps steam."
+    },
+    {
+      "mistake": "Pale outside and raw middle",
+      "fix": "Turn the iron up a notch and give each waffle another minute. Very thick batter can also need a splash more buttermilk."
+    },
+    {
+      "mistake": "Batter overflows",
+      "fix": "Use a little less batter next time. Every iron holds a different amount."
+    }
+  ],
+  "serveWith": [
+    "Mixed Berry Smoothie",
+    "Homemade Hot Chocolate",
+    "Scrambled eggs",
+    "Fresh fruit salad"
+  ],
+  "storage": {
+    "fridge": "Cool completely on a rack, then store in a zip-top bag for up to 3 days.",
+    "freezer": "Freeze cooled waffles in a single layer on a sheet pan for 1 hour, then move them to a freezer bag with parchment between layers for up to 3 months.",
+    "reheat": "Toast from frozen in a toaster for 2 to 4 minutes, or bake on a rack at 375°F for 8 to 10 minutes until hot and crisp. The microwave makes them soft."
+  },
+  "equipment": [
+    {
+      "name": "Round waffle maker",
+      "amazon": "round waffle maker nonstick",
+      "why": "Heats evenly and makes classic round waffles."
+    },
+    {
+      "name": "Mixing bowls",
+      "amazon": "stainless steel mixing bowls set",
+      "why": "One large bowl for the dry ingredients and one for the wet."
+    },
+    {
+      "name": "Silicone spatula",
+      "amazon": "silicone spatula set heat resistant",
+      "why": "Folds the batter gently without overmixing."
+    },
+    {
+      "name": "Wire cooling rack and sheet pan",
+      "amazon": "half sheet pan with wire cooling rack set",
+      "why": "Keeps finished waffles crisp in a warm oven."
+    }
+  ],
+  "nutrition": {
+    "calories": 455,
+    "protein": 8,
+    "carbs": 64,
+    "fat": 19,
+    "saturatedFat": 8,
+    "fiber": 2,
+    "sugar": 27,
+    "sodium": 530
+  },
+  "faqs": [
+    {
+      "q": "How do I make waffles crispy?",
+      "a": "Use a little cornstarch in the flour, add some oil along with the butter, cook until the steam stops and keep the waffles on a rack in a 200°F oven instead of stacking them."
+    },
+    {
+      "q": "Can I make the batter the night before?",
+      "a": "Yes. Cover and refrigerate it for up to 12 hours. It will be a bit thicker, so stir in 1 to 2 tablespoons of buttermilk and let it sit out for 15 minutes before cooking."
+    },
+    {
+      "q": "What is the difference between waffle and pancake batter?",
+      "a": "Waffle batter usually has more fat and a little more sugar, which helps the outside brown and turn crisp in the hot iron. Pancake batter cooked in a waffle iron tends to come out softer."
+    },
+    {
+      "q": "Can I freeze homemade waffles?",
+      "a": "Yes. Freeze them flat first, then bag them for up to 3 months and reheat straight from frozen in the toaster or oven."
+    },
+    {
+      "q": "Are these waffles made without alcohol?",
+      "a": "Yes. The recipe uses alcohol-free vanilla flavoring, which is optional, so there is no alcohol in the batter."
+    }
+  ]
+}
