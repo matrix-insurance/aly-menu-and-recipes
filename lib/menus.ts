@@ -256,7 +256,7 @@ export const menus: ChainMenu[] = [
       { name: "Dave's Double Combo", price: 11.09 },
       { name: "Holiday Box", price: 11.99, note: "starting price; Dave's Double or 10 pc Nuggets, small fries, a small drink and 1 of 4 retro knit hats, through January 11, 2027 or while supplies last" },
     ],
-    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal and the Holiday Box come with small fries and a small drink and are limited time offers. Biggie deals and their choices vary by restaurant. Wendy's is also selling a $3 Frosty Key Tag that gets you a free Jr. Classic Frosty with a purchase once a day, through December 31, 2027.",
+    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal and the Holiday Box come with small fries and a small drink and are limited time offers. Biggie deals and their choices vary by restaurant. Wendy's is also selling a $3 Frosty Key Tag that gets you a free Jr. Classic Frosty with a purchase once a day, through December 31, 2027. From November 29, 2026 to January 3, 2027, every Biggie Bag delivery order placed in the Wendy's app is $2 off (delivery orders do not earn Wendy's Rewards points).",
     budget: [
       {
         title: "Around $6",
