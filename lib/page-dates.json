@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -33,7 +33,7 @@
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/category/chicken/": {
   "published": "2026-11-05",
@@ -65,7 +65,7 @@
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-12-02"
+  "modified": "2026-12-08"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -77,51 +77,51 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/ground-beef-dinners/": {
   "published": "2026-12-03",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/new-years-eve-party-food/": {
   "published": "2026-12-04",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -137,7 +137,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -185,7 +185,7 @@
  },
  "/menu/taco-bell/": {
   "published": "2026-11-08",
-  "modified": "2026-11-18"
+  "modified": "2026-12-08"
  },
  "/menu/wendys/": {
   "published": "2026-11-08",
@@ -298,6 +298,10 @@
  "/recipe/butternut-squash-soup/": {
   "published": "2026-11-06",
   "modified": "2026-11-06"
+ },
+ "/recipe/chana-masala/": {
+  "published": "2026-12-08",
+  "modified": "2026-12-08"
  },
  "/recipe/cheesy-garlic-stuffed-mushrooms/": {
   "published": "2026-11-16",
@@ -639,6 +643,10 @@
   "published": "2026-11-08",
   "modified": "2026-11-08"
  },
+ "/recipe/mushroom-cheese-frittata/": {
+  "published": "2026-12-08",
+  "modified": "2026-12-08"
+ },
  "/recipe/overnight-french-toast-casserole/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -650,6 +658,10 @@
  "/recipe/pan-seared-ribeye-steak-garlic-butter/": {
   "published": "2026-11-29",
   "modified": "2026-11-29"
+ },
+ "/recipe/pan-seared-salmon-dill-yogurt-sauce/": {
+  "published": "2026-12-08",
+  "modified": "2026-12-08"
  },
  "/recipe/pan-seared-salmon-lemon-green-beans/": {
   "published": "2026-11-22",
@@ -793,7 +805,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-12-06"
+  "modified": "2026-12-08"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
