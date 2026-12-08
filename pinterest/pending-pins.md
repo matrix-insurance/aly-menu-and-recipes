@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 94 recipes
+Total: 97 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -31,6 +31,7 @@ Total: 94 recipes
 - beef-udon-stir-fry
 - blueberry-muffins
 - burrata-caprese-salad
+- chana-masala
 - cheesy-garlic-stuffed-mushrooms
 - chicken-fajitas
 - chicken-satay-peanut-sauce
@@ -80,8 +81,10 @@ Total: 94 recipes
 - lemon-posset
 - mango-lassi
 - mixed-berry-smoothie
+- mushroom-cheese-frittata
 - pan-seared-cod-lemon-cream-sauce
 - pan-seared-ribeye-steak-garlic-butter
+- pan-seared-salmon-dill-yogurt-sauce
 - pan-seared-salmon-lemon-green-beans
 - pesto-bow-tie-pasta-salad
 - red-velvet-crinkle-cookies
@@ -155,6 +158,9 @@ Our version:
 - 2026-12-06: searched Pexels again for the three dishes left on the list. Christmas crack: only plain caramel candies with crackers (Pexels 14631349, not saltine toffee). Cranberry brie bites: still only brie wedges and wheels. Tuscan chicken pasta: only a dark plate of plain spaghetti with sun-dried tomatoes and greens (Pexels 9304090, no chicken, no cream sauce). All three stay on the list.
 - 2026-12-06: own picks added instead (small categories, Christmas morning): easy-homemade-waffles (Pexels 4109460, waffles with sliced strawberries), spaghetti-aglio-e-olio (Pexels 11654236) and creamy-broccoli-soup (Pexels 5644942, green soup with yogurt and pumpkin seeds).
 - 2026-12-06: christmas-breakfast-recipes updated from 13 to 14 (added easy-homemade-waffles) and easy-pasta-recipes from 13 to 14 (added spaghetti-aglio-e-olio). Collage pins rebuilt with "14" (public/pins/collection-christmas-breakfast-recipes-1.jpg to -4.jpg, public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg), still no CSV. The waffles were also added to the christmas-recipes page (no number). No new roundup this run: every roundup on the "Next roundups" list is done.
+- 2026-12-08: searched Pexels again for the three dishes left on the list. Christmas crack: the saltine search only shows plain and savory crackers. Cranberry brie bites: the cranberry search shows only fresh berries and drinks. Tuscan chicken pasta: still only 9304090 (no chicken, no cream) and pesto pasta with sun-dried tomatoes. All three stay on the list.
+- 2026-12-08: own picks added instead (smallest categories: vegetarian, seafood, breakfast): chana-masala (Pexels 9287035, chickpea curry in a clay bowl with mint), mushroom-cheese-frittata (Pexels 5639255, cheesy mushroom frittata in a small cast iron skillet) and pan-seared-salmon-dill-yogurt-sauce (Pexels 842142, seared salmon with herb yogurt sauce and roasted peppers).
+- 2026-12-08: christmas-breakfast-recipes updated from 14 to 15 (added mushroom-cheese-frittata). Collage pins rebuilt with "15" (public/pins/collection-christmas-breakfast-recipes-1.jpg to -4.jpg), still no CSV. The frittata was also added to the christmas-recipes page (no number). healthy-dinner-ideas kept at 20 (pins scheduled); pan-seared-salmon-dill-yogurt-sauce (450 cal, 39 g protein) also fits later.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

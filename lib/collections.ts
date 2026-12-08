@@ -51,7 +51,7 @@ export const collections: Collection[] = [
       "Christmas Day 2026 falls on a Friday. Use the plan below to bake cookies early in the week, prep breakfast on Christmas Eve and keep the day itself relaxed.",
     ],
     groups: [
-      { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "lemon-cream-crepes"] },
+      { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "lemon-cream-crepes"] },
       { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread"] },
@@ -108,24 +108,24 @@ export const collections: Collection[] = [
   },
   {
     slug: "christmas-breakfast-recipes",
-    title: "14 Easy Christmas Breakfast Recipes",
-    seoTitle: "14 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
+    title: "15 Easy Christmas Breakfast Recipes",
+    seoTitle: "15 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
     description:
-      "14 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, crispy waffles, lemon cream crepes, smoked salmon eggs Benedict, shakshuka, oatmeal, smoothies and hot chocolate.",
+      "15 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, crispy waffles, lemon cream crepes, smoked salmon eggs Benedict, a mushroom and cheese frittata, shakshuka, oatmeal, smoothies and hot chocolate.",
     intro: [
-      "Christmas morning should be about opening presents, not standing at the stove. These 14 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
+      "Christmas morning should be about opening presents, not standing at the stove. These 15 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
       "Pick one sweet dish and one savory dish, add a warm drink, and breakfast is done. Most of the baked recipes can be made or prepped a day ahead.",
     ],
     groups: [
       { title: "Make-ahead bakes and sweet rolls", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "blueberry-muffins", "easy-banana-bread"] },
       { title: "Pancakes, waffles and crepes", recipes: ["fluffy-buttermilk-pancakes", "easy-homemade-waffles", "lemon-cream-crepes"] },
-      { title: "Eggs and savory brunch", recipes: ["eggs-benedict-smoked-salmon", "easy-shakshuka", "smoked-salmon-bagel"] },
+      { title: "Eggs and savory brunch", recipes: ["eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "easy-shakshuka", "smoked-salmon-bagel"] },
       { title: "Lighter options and warm drinks", recipes: ["apple-cinnamon-oatmeal", "mixed-berry-smoothie", "homemade-hot-chocolate"] },
     ],
     plan: [
       { when: "Up to 1 month before", tasks: ["Bake the blueberry muffins and banana bread and freeze them."] },
       { when: "Christmas Eve", tasks: ["Assemble the French toast casserole or shape the cinnamon rolls and refrigerate overnight.", "Cut the scones and refrigerate them unbaked.", "Make the crepes and the lemon curd for the crepes, or mix the waffle batter and refrigerate it.", "Thaw the muffins and banana bread on the counter."] },
-      { when: "Christmas morning", tasks: ["Bake the casserole, rolls or scones while the coffee brews.", "Make the hollandaise and poach the eggs for the eggs Benedict, fill the crepes or cook the waffles.", "Blend smoothies and warm the hot chocolate last."] },
+      { when: "Christmas morning", tasks: ["Bake the casserole, rolls or scones while the coffee brews.", "Make the hollandaise and poach the eggs for the eggs Benedict, bake the frittata, fill the crepes or cook the waffles.", "Blend smoothies and warm the hot chocolate last."] },
     ],
   },
   {

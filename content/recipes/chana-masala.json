@@ -1,0 +1,235 @@
+{
+  "slug": "chana-masala",
+  "title": "Easy Chana Masala",
+  "seoTitle": "Easy Chana Masala (One-Pot Chickpea Curry With Canned Chickpeas)",
+  "description": "A thick, warmly spiced chickpea curry made in one pot with onion, ginger, garlic, tomatoes and everyday spices. Canned chickpeas keep it quick, and mashing a few of them makes the gravy rich without any cream. Ready in about 40 minutes.",
+  "category": "vegetarian",
+  "cuisine": "Indian",
+  "course": "Main Course",
+  "keywords": [
+    "chana masala",
+    "easy chana masala",
+    "chickpea curry",
+    "chana masala with canned chickpeas",
+    "vegan chickpea curry",
+    "one pot chickpea curry"
+  ],
+  "datePublished": "2026-12-08",
+  "image": {
+    "src": "chana-masala/hero.webp",
+    "alt": "Close-up of chana masala, whole chickpeas in a thick golden brown gravy in a clay bowl, topped with fresh mint leaves and thin red onion slices, on a white cloth with embroidered pine branches",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 9287035",
+    "creditUrl": "https://www.pexels.com/photo/9287035/"
+  },
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 4,
+  "servingLabel": "servings (about 1 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Chana masala is the curry I make when the fridge is almost empty. Two cans of chickpeas, an onion, a can of tomatoes and the spice jars I always have, and dinner is on the table in about 40 minutes.",
+    "The secret to a thick gravy is patience with the onions and a quick mash. I cook the onions until they are deep golden, fry the spices for a minute so they lose their raw taste, then mash a handful of chickpeas right in the pot. The starch thickens the sauce, so there is no cream and no flour.",
+    "Serve it with basmati rice, warm naan or roti, and a spoon of plain yogurt. It is naturally vegan if you skip the yogurt, and it tastes even better the next day. If you love curry night, try our Chicken Tikka Masala too."
+  ],
+  "whyYoullLove": [
+    "One pot and about 40 minutes, made with canned chickpeas",
+    "Thick, rich gravy with no cream or flour",
+    "Vegan and gluten-free as written",
+    "Even better the next day, so it is great for meal prep"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chickpeas",
+      "text": "Two 15 oz cans give about 3 cups. Drain and rinse them well. If you cook dried chickpeas, use 3 cups cooked and save some of the cooking water to use instead of plain water."
+    },
+    {
+      "title": "Onion",
+      "text": "A large yellow onion, finely chopped, is the base of the gravy. Cook it until deep golden; pale onions make a thin, sharp tasting sauce."
+    },
+    {
+      "title": "Tomatoes",
+      "text": "Canned crushed tomatoes give the most even sauce. Two ripe fresh tomatoes, grated on a box grater, also work."
+    },
+    {
+      "title": "Spices",
+      "text": "Cumin seeds, ground coriander, ground turmeric, Kashmiri chili powder (mild, with good color) and garam masala. If you have chana masala spice mix, use 2 teaspoons of it in place of the garam masala."
+    },
+    {
+      "title": "Ginger and garlic",
+      "text": "Freshly grated is best. Store-bought ginger garlic paste works too; use 1 tablespoon."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Curry",
+      "items": [
+        { "amount": 3, "unit": "tbsp", "item": "neutral oil (avocado or canola)" },
+        { "amount": 1, "unit": "tsp", "item": "cumin seeds" },
+        { "amount": 1, "item": "large yellow onion", "note": "finely chopped" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh ginger", "note": "grated" },
+        { "amount": 4, "item": "garlic cloves", "note": "grated or minced" },
+        { "amount": 1, "item": "green chili", "note": "slit lengthwise, optional" },
+        { "amount": 2, "unit": "tsp", "item": "ground coriander" },
+        { "amount": 0.5, "unit": "tsp", "item": "ground turmeric" },
+        { "amount": 1, "unit": "tsp", "item": "Kashmiri chili powder", "note": "or 1/2 tsp paprika plus a pinch of cayenne" },
+        { "amount": 1, "unit": "can", "item": "crushed tomatoes", "note": "14.5 oz" },
+        { "amount": 1, "unit": "tsp", "item": "kosher salt", "note": "plus more to taste" },
+        { "amount": 2, "unit": "cans", "item": "chickpeas", "note": "15 oz each, drained and rinsed" },
+        { "amount": 1.5, "unit": "cups", "item": "hot water" },
+        { "amount": 1, "unit": "tsp", "item": "garam masala" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh lemon juice" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "amount": 0.25, "item": "small red onion", "note": "thinly sliced" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh mint or cilantro leaves" },
+        { "amount": 1, "item": "cooked basmati rice, naan or roti", "note": "for serving" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Bloom the cumin",
+      "text": "Heat the oil in a large heavy pot or deep skillet over medium heat. Add the cumin seeds and let them sizzle for 20 to 30 seconds, until they darken slightly and smell toasty."
+    },
+    {
+      "title": "Brown the onion",
+      "text": "Add the chopped onion and a pinch of the salt. Cook for 10 to 12 minutes, stirring often, until deep golden brown. Lower the heat a little if the edges start to burn."
+    },
+    {
+      "title": "Add ginger, garlic and spices",
+      "text": "Stir in the ginger, garlic and green chili and cook for 1 minute. Add the coriander, turmeric and chili powder and stir for 30 seconds. Add a splash of water if the spices stick."
+    },
+    {
+      "title": "Cook the tomatoes",
+      "text": "Pour in the crushed tomatoes and add the salt. Cook for 6 to 8 minutes, stirring now and then, until the sauce thickens and you see oil shining around the edges."
+    },
+    {
+      "title": "Simmer the chickpeas",
+      "text": "Add the chickpeas and the hot water and bring to a boil. Lower the heat, cover partly and simmer for 10 minutes."
+    },
+    {
+      "title": "Mash and thicken",
+      "text": "Mash about 1/2 cup of the chickpeas against the side of the pot with a potato masher or the back of a spoon. Stir in the garam masala and simmer uncovered for 3 to 5 minutes more, until the gravy is thick and creamy."
+    },
+    {
+      "title": "Finish and serve",
+      "text": "Turn off the heat and stir in the lemon juice. Taste and add more salt if needed. Top with sliced red onion and mint or cilantro and serve hot with rice, naan or roti."
+    }
+  ],
+  "tips": [
+    "Do not rush the onions. Deep golden onions give the gravy its color and sweet, rounded flavor.",
+    "Use hot water, not cold, so the simmer does not stop and the chickpeas soak up the spices faster.",
+    "If the gravy gets too thick as it sits, loosen it with a splash of hot water.",
+    "Add garam masala near the end so its aroma stays fresh."
+  ],
+  "substitutions": [
+    {
+      "swap": "Canned chickpeas",
+      "with": "3 cups home-cooked chickpeas, using some of their cooking liquid in place of the water."
+    },
+    {
+      "swap": "Crushed tomatoes",
+      "with": "2 ripe tomatoes, grated, or 3 tbsp tomato paste mixed with 1 cup water."
+    },
+    {
+      "swap": "Kashmiri chili powder",
+      "with": "1/2 tsp sweet paprika plus a pinch of cayenne."
+    },
+    {
+      "swap": "Lemon juice",
+      "with": "1/2 tsp amchur (dried mango powder), stirred in with the garam masala."
+    },
+    {
+      "swap": "Make it creamy",
+      "with": "Stir in 1/4 cup full-fat coconut milk at the end for a milder, richer curry."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Thin, watery gravy",
+      "fix": "Mash more chickpeas and simmer uncovered a few minutes longer."
+    },
+    {
+      "mistake": "Raw, harsh spice taste",
+      "fix": "Fry the ground spices in the oil for at least 30 seconds before the tomatoes go in."
+    },
+    {
+      "mistake": "Pale, flat flavor",
+      "fix": "The onions were not browned enough. Next time cook them the full 10 to 12 minutes, and for now add a little more salt and lemon."
+    },
+    {
+      "mistake": "Burnt spices",
+      "fix": "Keep the heat at medium and add a splash of water as soon as the spices start to stick."
+    }
+  ],
+  "serveWith": [
+    "Basmati rice",
+    "Warm naan or roti",
+    "Plain yogurt or cucumber raita",
+    "Mango Lassi"
+  ],
+  "storage": {
+    "fridge": "Cool and store in an airtight container for up to 4 days. The flavor gets better by the next day.",
+    "freezer": "Freeze in airtight containers for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Warm in a pot over medium heat with a splash of water, stirring often, until steaming hot (165°F), about 6 to 8 minutes, or microwave in 1 minute bursts, stirring between."
+  },
+  "equipment": [
+    {
+      "name": "Enameled cast iron Dutch oven",
+      "amazon": "enameled cast iron dutch oven 5.5 quart",
+      "why": "Browns the onions evenly and holds the full pot of curry."
+    },
+    {
+      "name": "Potato masher",
+      "amazon": "stainless steel potato masher",
+      "why": "Mashes a few chickpeas right in the pot to thicken the gravy."
+    },
+    {
+      "name": "Microplane grater",
+      "amazon": "microplane zester grater",
+      "why": "Grates fresh ginger and garlic into a fine paste in seconds."
+    },
+    {
+      "name": "Spice jars with labels",
+      "amazon": "glass spice jars with labels set",
+      "why": "Keeps cumin, coriander and garam masala fresh and easy to grab."
+    }
+  ],
+  "nutrition": {
+    "calories": 330,
+    "protein": 11,
+    "carbs": 44,
+    "fat": 13,
+    "saturatedFat": 1,
+    "fiber": 12,
+    "sugar": 8,
+    "sodium": 590
+  },
+  "faqs": [
+    {
+      "q": "What is chana masala?",
+      "a": "Chana masala is a North Indian curry of chickpeas (chana) simmered in a spiced onion and tomato gravy. It is usually served with rice, naan, roti or bhature."
+    },
+    {
+      "q": "Can I make chana masala with canned chickpeas?",
+      "a": "Yes. This recipe uses two 15 oz cans. Rinse them well and simmer for about 15 minutes so they absorb the spices."
+    },
+    {
+      "q": "Is chana masala vegan?",
+      "a": "Yes, as written it is vegan and gluten-free. Serve it with rice or a gluten-free flatbread and leave out the yogurt for a fully vegan meal."
+    },
+    {
+      "q": "How do I make chana masala thicker?",
+      "a": "Mash about 1/2 cup of the chickpeas into the gravy and simmer uncovered for a few more minutes."
+    },
+    {
+      "q": "How spicy is this chana masala?",
+      "a": "It is mild to medium. Kashmiri chili powder adds color more than heat. Add the green chili or a pinch of cayenne for more spice."
+    }
+  ]
+}
