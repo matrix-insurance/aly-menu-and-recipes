@@ -17,7 +17,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ["scripts/video_sync.py", ".github/workflows/video-sync.yml"]
+    paths: ["scripts/video_sync.py", "scripts/youtube_audience_fix.py", ".github/workflows/video-sync.yml"]
 
 concurrency: video-sync
 
@@ -41,11 +41,18 @@ jobs:
           ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
           FULL_SYNC: ${{ (github.event_name == 'push' || inputs.full) && '1' || '0' }}
         run: python scripts/video_sync.py
+      - name: Set YouTube videos to "not made for kids"
+        # Scheduled Zernio posts come out on YouTube as "made for kids"; this sets madeForKids=false after publish.
+        continue-on-error: true
+        env:
+          ZERNIO_API_KEY: ${{ secrets.ZERNIO_API_KEY }}
+        run: python scripts/youtube_audience_fix.py
       - name: Commit changes
         run: |
           git config user.name "video-bot"
           git config user.email "video-bot@users.noreply.github.com"
           git add content/videos.json pinterest/video-media.json
+          git add scripts/social/youtube-audience-fixed.json 2>/dev/null || true
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "Video sync: update YouTube embeds and Pinterest media list"
+          git commit -m "Video sync: update YouTube embeds, Pinterest media list and YouTube audience fixes"
           for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
