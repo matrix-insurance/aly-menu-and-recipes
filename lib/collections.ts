@@ -45,7 +45,7 @@ export const collections: Collection[] = [
     title: "Easy Christmas Recipes",
     seoTitle: "Easy Christmas Recipes 2026: Dinner, Breakfast, Cookies and Make-Ahead Plan",
     description:
-      "Easy Christmas recipes for the whole holiday: party appetizers, a garlic herb roast beef or roast turkey dinner with classic sides, a make-ahead Christmas morning breakfast, cookies and hot chocolate.",
+      "Easy Christmas recipes for the whole holiday: party appetizers, a garlic herb roast beef or roast turkey dinner with classic sides, a make-ahead Christmas morning breakfast, cookies, hot chocolate and a sparkling cranberry mocktail.",
     intro: [
       "Christmas is easier when most of the cooking happens before the day. Here is a full holiday menu, from a make-ahead Christmas morning breakfast to a roast dinner with sides and a tray of homemade cookies.",
       "Christmas Day 2026 falls on a Friday. Use the plan below to bake cookies early in the week, prep breakfast on Christmas Eve and keep the day itself relaxed.",
@@ -53,9 +53,9 @@ export const collections: Collection[] = [
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "lemon-cream-crepes"] },
       { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
-      { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
+      { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "garlic-butter-lobster-tails", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread"] },
-      { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "easy-chocolate-truffles", "lemon-posset", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate"] },
+      { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "easy-chocolate-truffles", "lemon-posset", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate", "sparkling-cranberry-mocktail"] },
     ],
     plan: [
       { when: "1 to 2 weeks before", tasks: ["Order your roast or a halal turkey.", "Make the sugar cookie, gingerbread and red velvet crinkle doughs and freeze them.", "Bake the dinner rolls and freeze them."] },
@@ -201,16 +201,16 @@ export const collections: Collection[] = [
   },
   {
     slug: "ground-beef-dinners",
-    title: "12 Easy Ground Beef Dinners",
-    seoTitle: "12 Easy Ground Beef Dinners (Quick Weeknight Meals the Whole Family Likes)",
+    title: "13 Easy Ground Beef Dinners",
+    seoTitle: "13 Easy Ground Beef Dinners (Quick Weeknight Meals the Whole Family Likes)",
     description:
-      "12 easy ground beef dinners for busy weeknights: beef lasagna, baked ziti, spaghetti bolognese, beef chili, Italian meatball soup, baked meatballs, ground beef tacos, taco salad, Thai basil beef, beef kofta kebabs, air fryer burgers and a homemade Whopper-style burger.",
+      "13 easy ground beef dinners for busy weeknights: beef lasagna, baked ziti, spaghetti bolognese, Turkish stuffed eggplant, beef chili, Italian meatball soup, baked meatballs, ground beef tacos, taco salad, Thai basil beef, beef kofta kebabs, air fryer burgers and a homemade Whopper-style burger.",
     intro: [
-      "A pound of ground beef is one of the easiest things to turn into dinner, and it is usually the most budget-friendly meat in the store. These 12 easy ground beef dinners go from big baked pastas for a crowd to 20-minute tacos and stir fries for a busy Tuesday.",
+      "A pound of ground beef is one of the easiest things to turn into dinner, and it is usually the most budget-friendly meat in the store. These 13 easy ground beef dinners go from big baked pastas for a crowd to 20-minute tacos and stir fries for a busy Tuesday.",
       "There is a group for every kind of night: pasta and comfort food, chili and soup, tacos and bowls, and burgers and kebabs. Whichever you make, ground beef is done when it reaches the USDA safe internal temperature of 160°F, and every recipe works with halal ground beef.",
     ],
     groups: [
-      { title: "Pasta and comfort food", recipes: ["classic-beef-lasagna", "classic-baked-ziti", "easy-spaghetti-bolognese", "baked-meatballs-tomato-pepper-sauce"] },
+      { title: "Pasta and comfort food", recipes: ["classic-beef-lasagna", "classic-baked-ziti", "easy-spaghetti-bolognese", "baked-meatballs-tomato-pepper-sauce", "turkish-stuffed-eggplant"] },
       { title: "Chili and soup", recipes: ["classic-beef-chili", "slow-cooker-italian-meatball-soup"] },
       { title: "Tacos and bowls", recipes: ["ground-beef-tacos", "copycat-wendys-taco-salad", "thai-basil-beef"] },
       { title: "Burgers and kebabs", recipes: ["air-fryer-burgers", "copycat-burger-king-whopper", "beef-kofta-kebabs"] },
@@ -218,12 +218,12 @@ export const collections: Collection[] = [
   },
   {
     slug: "new-years-eve-party-food",
-    title: "22 Easy New Year's Eve Party Food Ideas",
-    seoTitle: "22 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
+    title: "23 Easy New Year's Eve Party Food Ideas",
+    seoTitle: "23 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
     description:
-      "22 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, beef empanadas, vegetable spring rolls, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, fudge, chocolate truffles, brownies and hot chocolate.",
+      "23 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, beef empanadas, vegetable spring rolls, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, fudge, chocolate truffles, brownies, hot chocolate and a sparkling cranberry mocktail.",
     intro: [
-      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 22 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece and something sweet for midnight.",
+      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 23 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
       "Pick a few from each group and you have a full party spread. The dips, deviled eggs and bruschetta topping can be made in the afternoon, the spring rolls and empanadas can wait in the freezer, and the wings, satay and mozzarella sticks cook in minutes once guests arrive.",
     ],
     groups: [
@@ -231,7 +231,7 @@ export const collections: Collection[] = [
       { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "air-fryer-beef-empanadas", "crispy-vegetable-spring-rolls", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp"] },
       { title: "Make-ahead and a little fancy", recipes: ["baked-brie-honey-cashews", "classic-tomato-bruschetta", "classic-deviled-eggs", "garlic-parmesan-pull-apart-bread"] },
-      { title: "Sweets and a warm drink for midnight", recipes: ["chocolate-cashew-fudge", "easy-chocolate-truffles", "fudgy-brownies", "homemade-hot-chocolate"] },
+      { title: "Sweets and drinks for midnight", recipes: ["chocolate-cashew-fudge", "easy-chocolate-truffles", "fudgy-brownies", "homemade-hot-chocolate", "sparkling-cranberry-mocktail"] },
     ],
     featureFrom: "2026-12-26",
     featureUntil: "2027-01-01",

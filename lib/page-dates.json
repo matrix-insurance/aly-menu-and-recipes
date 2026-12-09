@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -29,7 +29,7 @@
  },
  "/category/beef/": {
   "published": "2026-11-06",
-  "modified": "2026-12-03"
+  "modified": "2026-12-09"
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
@@ -49,11 +49,11 @@
  },
  "/category/drinks-smoothies/": {
   "published": "2026-11-06",
-  "modified": "2026-11-10"
+  "modified": "2026-12-09"
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-12-06"
+  "modified": "2026-12-09"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
@@ -65,7 +65,7 @@
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -81,47 +81,47 @@
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/collection/ground-beef-dinners/": {
   "published": "2026-12-03",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/collection/new-years-eve-party-food/": {
   "published": "2026-12-04",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -551,6 +551,10 @@
   "published": "2026-11-06",
   "modified": "2026-11-06"
  },
+ "/recipe/garlic-butter-lobster-tails/": {
+  "published": "2026-12-09",
+  "modified": "2026-12-09"
+ },
  "/recipe/garlic-butter-shrimp-spaghetti/": {
   "published": "2026-11-06",
   "modified": "2026-11-06"
@@ -767,6 +771,10 @@
   "published": "2026-12-06",
   "modified": "2026-12-06"
  },
+ "/recipe/sparkling-cranberry-mocktail/": {
+  "published": "2026-12-09",
+  "modified": "2026-12-09"
+ },
  "/recipe/spinach-artichoke-dip/": {
   "published": "2026-11-06",
   "modified": "2026-11-06"
@@ -795,6 +803,10 @@
   "published": "2026-11-08",
   "modified": "2026-11-08"
  },
+ "/recipe/turkish-stuffed-eggplant/": {
+  "published": "2026-12-09",
+  "modified": "2026-12-09"
+ },
  "/recipe/watermelon-agua-fresca/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -805,7 +817,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
