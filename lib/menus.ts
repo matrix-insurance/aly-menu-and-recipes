@@ -256,7 +256,7 @@ export const menus: ChainMenu[] = [
       { name: "Dave's Double Combo", price: 11.09 },
       { name: "Holiday Box", price: 11.99, note: "starting price; Dave's Double or 10 pc Nuggets, small fries, a small drink and 1 of 4 retro knit hats, through January 11, 2027 or while supplies last" },
     ],
-    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal and the Holiday Box come with small fries and a small drink and are limited time offers. Biggie deals and their choices vary by restaurant. Wendy's is also selling a $3 Frosty Key Tag that gets you a free Jr. Classic Frosty with a purchase once a day, through December 31, 2027. From November 29, 2026 to January 3, 2027, every Biggie Bag delivery order placed in the Wendy's app is $2 off (delivery orders do not earn Wendy's Rewards points).",
+    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal and the Holiday Box come with small fries and a small drink and are limited time offers. Biggie deals and their choices vary by restaurant. Wendy's is also selling a $3 Frosty Key Tag that gets you a free Jr. Classic Frosty with a purchase once a day, through December 31, 2027.",
     budget: [
       {
         title: "Around $6",
@@ -519,7 +519,8 @@ export const menus: ChainMenu[] = [
       { section: "Drinks", name: "Strawberry Banana Smoothie, medium", price: 4.49, cal: 250, veg: true },
     ],
     combos: [
-      { name: "$5 McChicken Meal Deal", price: 5.0, note: "McChicken or McDouble, 4 piece McNuggets, small fries and a small drink; Meal Deals start at $5 and the price varies by restaurant" },
+      { name: "$5 McChicken Meal Deal", price: 5.0, note: "McChicken, 4 piece McNuggets, small fries and a small drink; price and participation vary by restaurant" },
+      { name: "$6 McDouble Meal Deal", price: 6.0, note: "McDouble, 4 piece McNuggets, small fries and a small drink; price and participation vary by restaurant" },
       { name: "6 Piece McNuggets Meal", price: 9.19 },
       { name: "McCrispy Meal", price: 9.99 },
       { name: "Triple Cheeseburger Meal", price: 9.99 },
@@ -528,7 +529,7 @@ export const menus: ChainMenu[] = [
       { name: "10 Piece McNuggets Meal", price: 10.49 },
       { name: "Quarter Pounder with Cheese Meal", price: 11.19 },
     ],
-    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant. In the app, Rewards members can also get free medium fries once a week with a $1 or more purchase through December 31, 2026, and $5 off a McDelivery order of $20 or more this holiday season. From December 1, 2026, participating restaurants also sell the limited-time Home Alone Meal, while supplies last: your choice of entree, such as a Big Mac, with medium Little Nero's Pizza McShaker Fries and a pair of collectible socks. Prices vary by restaurant.",
+    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant. In the app, Rewards members can also get free medium fries once a week with a $1 or more purchase through December 31, 2026, and $5 off a McDelivery order of $20 or more this holiday season. From December 1, 2026, participating restaurants also sell the limited-time Home Alone Meal, while supplies last: your choice of entree, such as a Big Mac, with medium Little Nero's Pizza McShaker Fries, Lovely Cheese Pizza Dipping Sauce and a pair of collectible socks. Prices vary by restaurant.",
     budget: [
       {
         title: "Around $5",
@@ -573,7 +574,7 @@ export const menus: ChainMenu[] = [
     ],
     faqs: [
       { q: "What is the cheapest thing at McDonald's?", a: "Apple Slices at about $1.39. The cheapest hot item is the Hamburger at about $2.39." },
-      { q: "What comes in the McDonald's $5 Meal Deal?", a: "The $5 McChicken Meal Deal includes a McChicken, a 4 piece McNuggets, small fries and a small drink. You can also pick a McDouble instead of the McChicken. McDonald's lists these Meal Deals as starting at $5, so the price can be higher at some restaurants." },
+      { q: "What comes in the McDonald's $5 Meal Deal?", a: "The $5 McChicken Meal Deal includes a McChicken, a 4 piece McNuggets, small fries and a small drink. The $6 McDouble Meal Deal has the same sides with a McDouble instead. Prices and participation vary, so the price can be higher at some restaurants and for McDelivery." },
       { q: "Is a McDonald's meal cheaper than ordering separately?", a: "Yes. A Big Mac Meal is about $2.48 cheaper than buying the Big Mac, medium fries and a medium drink on their own." },
       { q: "Does McDonald's serve breakfast all day?", a: "No. Most restaurants serve breakfast until 10:30 AM on weekdays and 11 AM on weekends." },
       { q: "What is a lighter option at McDonald's?", a: "A Hamburger (about 250 calories) or a Ranch Snack Wrap (about 320 calories), with Apple Slices instead of fries." },
@@ -637,7 +638,7 @@ export const menus: ChainMenu[] = [
       { name: "Panda Bundle Plate", price: 12.9, note: "Plate with a drink; bundle extras vary by restaurant" },
       { name: "Family Meal", price: 45.0, note: "3 large entrees and 2 large sides, feeds 4 to 5" },
     ],
-    comboNote: "Premium entrees such as Honey Walnut Shrimp and Black Pepper Angus Steak cost about $1.50 extra in any format. Prices vary by restaurant.",
+    comboNote: "Premium entrees such as Honey Walnut Shrimp and Black Pepper Angus Steak cost about $1.50 extra in any format. Prices vary by restaurant. Holiday gift card bonus: buy $50 or more in Panda Express gift cards online at PandaExpress.com from December 7 to December 26, 2026 and get a $10 bonus card by email, while supplies last. The bonus card can be used once from January 1 to January 31, 2027.",
     budget: [
       {
         title: "Around $9",
@@ -763,7 +764,7 @@ export const menus: ChainMenu[] = [
       { section: "Drinks", name: "Italian Soda", price: 3.99, cal: 130, veg: true },
     ],
     combos: [
-      { name: "Take Home Entree", price: 6.0, note: "A chilled classic such as Fettuccine Alfredo or Five Cheese Ziti al Forno, added to an entree order: up to 5 per dine-in entree, 1 per To Go entree" },
+      { name: "Take Home Entree", price: 6.0, note: "A chilled classic (Fettuccine Alfredo, Five Cheese Ziti al Forno or Spaghetti with Meat Sauce), added to an entree order: up to 5 per dine-in entree, 1 per To Go entree" },
       { name: "Family Meal: Spaghetti with Marinara", price: 34.99, note: "Serves 4 to 6" },
       { name: "Family Meal: Fettuccine Alfredo", price: 38.99, note: "Serves 4 to 6" },
       { name: "Family Meal: Five Cheese Ziti al Forno", price: 44.99, note: "Serves 4 to 6" },
@@ -819,7 +820,7 @@ export const menus: ChainMenu[] = [
     ],
     faqs: [
       { q: "Do Olive Garden entrees come with unlimited soup, salad and breadsticks?", a: "Yes. Dinner entrees include unlimited soup or salad and breadsticks. You can also order Unlimited Soup, Salad and Breadsticks on its own for about $10.99." },
-      { q: "What is the Olive Garden Take Home Entree?", a: "When you order an entree, you can add a freshly made, chilled classic to take home for $6, such as Fettuccine Alfredo or Five Cheese Ziti al Forno. Dine-in guests can add up to 5 per entree and To Go orders 1 per entree. Prices vary by location." },
+      { q: "What is the Olive Garden Take Home Entree?", a: "When you order an entree, you can add a freshly made, chilled classic to take home for $6: Fettuccine Alfredo, Five Cheese Ziti al Forno or Spaghetti with Meat Sauce. Dine-in guests can add up to 5 per entree and To Go orders 1 per entree. Prices vary by location." },
       { q: "What is the cheapest meal at Olive Garden?", a: "Unlimited Soup, Salad and Breadsticks at about $10.99, or a lighter portion such as Fettuccine Alfredo for about $11.79." },
       { q: "What are the lighter options at Olive Garden?", a: "The 6 oz Sirloin (about 280 calories), Sicilian Scallops (about 380 calories), Herb-Grilled Salmon (about 460 calories) and the lighter portions menu." },
       { q: "How many people does an Olive Garden family meal feed?", a: "Most family meals serve 4 to 6 people. Prices start at about $34.99." },
@@ -970,7 +971,6 @@ export const menus: ChainMenu[] = [
       { section: "Bowls, burritos and salads", name: "Chicken Salad", price: 9.79, cal: 245, note: "romaine, fajita veggies, two salsas, no dressing" },
       { section: "Bowls, burritos and salads", name: "Sofritas Salad", price: 9.79, cal: 215, veg: true, note: "romaine, fajita veggies, two salsas, no dressing" },
       { section: "Bowls, burritos and salads", name: "Chicken al Pastor Bowl", price: 10.15, cal: 660 },
-      { section: "Bowls, burritos and salads", name: "Honey Chicken Bowl", price: 10.39, cal: 680 },
       { section: "Bowls, burritos and salads", name: "Steak Bowl", price: 11.68, cal: 630 },
       { section: "Bowls, burritos and salads", name: "Steak Burrito", price: 11.68, cal: 950 },
       { section: "Bowls, burritos and salads", name: "Barbacoa Bowl", price: 11.68, cal: 650 },
@@ -1386,7 +1386,7 @@ export const menus: ChainMenu[] = [
       { name: "3 pc. Whatachick'n Strips Whatameal", price: 9.19, note: "with medium fries and a medium drink" },
       { name: "Double Meat Whataburger Whatameal", price: 10.19, note: "No. 2 with medium fries and a medium drink" },
     ],
-    comboNote: "Any sandwich becomes a Whatameal with medium fries and a medium drink for about $3.20 more.",
+    comboNote: "Any sandwich becomes a Whatameal with medium fries and a medium drink for about $3.20 more. For the holidays, participating locations also have two limited-time treats: the Sleigh Berry Whatafresher (cranberry and citrus with soft whip) starting at $3.69 and the White Chocolate Raspberry Shake starting at $3.99. Prices vary by location.",
     budget: [
       {
         title: "About $3",

@@ -13,7 +13,6 @@ const formats: Opt[] = [
 const proteins: (Opt & { price: number; side: number })[] = [
   { id: "chicken", label: "Chicken", cal: 180, price: 9.79, side: 4.95 },
   { id: "pastor", label: "Chicken al Pastor", cal: 180, price: 10.15, side: 4.95 },
-  { id: "honey", label: "Honey Chicken", cal: 200, price: 10.39, side: 4.95 },
   { id: "steak", label: "Steak", cal: 150, price: 11.68, side: 6.55 },
   { id: "barbacoa", label: "Barbacoa", cal: 170, price: 11.68, side: 6.55 },
   { id: "sofritas", label: "Sofritas", cal: 150, price: 9.79, side: 4.95 },

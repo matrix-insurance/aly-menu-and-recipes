@@ -137,7 +137,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-12-08"
+  "modified": "2026-12-09"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -149,7 +149,7 @@
  },
  "/menu/chipotle/": {
   "published": "2026-11-10",
-  "modified": "2026-12-02"
+  "modified": "2026-12-09"
  },
  "/menu/five-guys/": {
   "published": "2026-11-15",
@@ -161,15 +161,15 @@
  },
  "/menu/mcdonalds/": {
   "published": "2026-11-08",
-  "modified": "2026-12-02"
+  "modified": "2026-12-09"
  },
  "/menu/olive-garden/": {
   "published": "2026-11-08",
-  "modified": "2026-11-28"
+  "modified": "2026-12-09"
  },
  "/menu/panda-express/": {
   "published": "2026-11-08",
-  "modified": "2026-11-18"
+  "modified": "2026-12-09"
  },
  "/menu/popeyes/": {
   "published": "2026-11-12",
@@ -189,11 +189,11 @@
  },
  "/menu/wendys/": {
   "published": "2026-11-08",
-  "modified": "2026-12-06"
+  "modified": "2026-12-09"
  },
  "/menu/whataburger/": {
   "published": "2026-11-12",
-  "modified": "2026-11-12"
+  "modified": "2026-12-09"
  },
  "/privacy-policy/": {
   "published": "2026-11-06",
