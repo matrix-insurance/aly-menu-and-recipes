@@ -26,13 +26,29 @@ except Exception:
     fixed = {}
 
 
+def save():
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    with open(STATE, "w") as fh:
+        json.dump(fixed, fh, indent=2, sort_keys=True); fh.write("\n")
+
+
+def call(method, url, **kw):
+    """HTTP call with retries: Zernio sometimes resets the connection."""
+    for i in range(4):
+        try:
+            return requests.request(method, url, headers={**H, "Content-Type": "application/json"}, timeout=120, **kw)
+        except requests.RequestException as ex:
+            print("retry", i + 1, url, str(ex)[:120]); time.sleep(5 * (i + 1))
+    return None
+
+
 def youtube_posts():
     """Every Zernio post that went to YouTube, newest first."""
     page = 1
     while True:
-        r = requests.get(f"{API}/posts", headers=H, params={"platform": "youtube", "limit": 50, "page": page}, timeout=60)
-        if r.status_code != 200:
-            print("list HTTP", r.status_code, r.text[:300]); return
+        r = call("GET", f"{API}/posts", params={"platform": "youtube", "limit": 50, "page": page})
+        if r is None or r.status_code != 200:
+            print("list failed", r and r.status_code, r and r.text[:300]); return
         js = r.json()
         posts = js.get("posts", [])
         yield from posts
@@ -61,21 +77,19 @@ for p in youtube_posts():
         if done >= LIMIT:
             continue
         body = {"platform": "youtube", "madeForKids": False}
-        r = requests.post(f"{API}/posts/{pid}/update-metadata", headers={**H, "Content-Type": "application/json"}, json=body, timeout=120)
-        if r.status_code == 409 and acc:  # post went to several YouTube accounts
-            r = requests.post(f"{API}/posts/{pid}/update-metadata", headers={**H, "Content-Type": "application/json"},
-                              json={**body, "accountId": acc}, timeout=120)
+        r = call("POST", f"{API}/posts/{pid}/update-metadata", json=body)
+        if r is not None and r.status_code == 409 and acc:  # post went to several YouTube accounts
+            r = call("POST", f"{API}/posts/{pid}/update-metadata", json={**body, "accountId": acc})
         url = pl.get("platformPostUrl") or ""
-        if r.status_code == 200:
+        if r is not None and r.status_code == 200:
             fixed[key] = {"url": url, "fixed_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}
             done += 1
             print(f"fixed {pid} {url}")
+            save()
         else:
             failed += 1
-            print(f"FAILED {pid} {url} HTTP {r.status_code} {r.text[:300]}")
+            print(f"FAILED {pid} {url} HTTP {r and r.status_code} {r.text[:300] if r is not None else 'no response'}")
         time.sleep(1)
 
-os.makedirs(os.path.dirname(STATE), exist_ok=True)
-json.dump(fixed, open(STATE, "w"), indent=2, sort_keys=True)
-open(STATE, "a").write("\n")
+save()
 print(f"madeForKids=false set on {done} videos this run, {skipped} not published yet, {failed} failed, {len(fixed)} fixed in total")
