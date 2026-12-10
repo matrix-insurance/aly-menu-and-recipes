@@ -1,0 +1,217 @@
+{
+  "slug": "slow-cooker-chicken-curry",
+  "title": "Slow Cooker Chicken Curry",
+  "seoTitle": "Slow Cooker Chicken Curry (Bone-In, Homestyle and Easy)",
+  "description": "Tender bone-in chicken slow cooked in a rich onion, tomato, ginger and garlic curry with garam masala, cumin and turmeric, finished with yogurt and cilantro. About 25 minutes of hands-on time, then 6 hours on low. Serves 6.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": ["chicken"],
+  "cuisine": "Indian",
+  "course": "Main Course",
+  "keywords": [
+    "slow cooker chicken curry",
+    "crockpot chicken curry",
+    "bone in chicken curry",
+    "easy chicken curry",
+    "homestyle chicken curry",
+    "chicken drumstick curry",
+    "halal chicken curry"
+  ],
+  "datePublished": "2026-12-10",
+  "image": {
+    "src": "slow-cooker-chicken-curry/hero.webp",
+    "alt": "Chicken curry with a whole drumstick in a dark red sauce in a copper bowl, with a bowl of basmati rice, lime wedges and mint",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 7353487",
+    "creditUrl": "https://www.pexels.com/photo/7353487/"
+  },
+  "prepTime": 25,
+  "cookTime": 360,
+  "servings": 6,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "This is a homestyle chicken curry, the everyday kind with bone-in chicken and a thick onion and tomato gravy, not a creamy restaurant sauce. The slow cooker does almost all the work, and the chicken comes out so tender it falls off the bone.",
+    "The one step I never skip is browning the onions in a skillet first. Raw onions in a slow cooker taste flat and sweet. Ten minutes of browning with the ginger, garlic and spices gives the curry its deep color and flavor, and then everything goes into the pot for the day.",
+    "Serve it with basmati rice or warm naan and a glass of Mango Lassi. If you like a creamier curry, try Slow Cooker Butter Chicken or Chicken Tikka Masala next."
+  ],
+  "whyYoullLove": [
+    "Only about 25 minutes of hands-on time",
+    "Bone-in chicken stays juicy and falls off the bone",
+    "A rich, thick homestyle gravy with no cream",
+    "Tastes even better the next day"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken",
+      "text": "Use 3 pounds of bone-in, skinless chicken drumsticks and thighs from a halal butcher. The bones add flavor to the gravy and dark meat stays juicy during the long cook. Pull the skin off with a paper towel for grip."
+    },
+    {
+      "title": "Onions",
+      "text": "Two large yellow onions, finely chopped, make the base of the gravy. Brown them well. The color of the onions is the color of your curry."
+    },
+    {
+      "title": "Spices",
+      "text": "Garam masala, cumin, coriander, turmeric and Kashmiri chili powder are the spices here. Kashmiri chili gives a deep red color with mild heat; use 1/2 teaspoon cayenne instead if you want it spicier."
+    },
+    {
+      "title": "Yogurt",
+      "text": "Plain whole milk yogurt goes in at the end to make the gravy rich and a little tangy. Stir a few spoons of hot gravy into it first so it does not split."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        { "amount": 3, "unit": "lb", "item": "bone-in skinless chicken drumsticks and thighs", "note": "halal, about 8 pieces" },
+        { "amount": 2, "unit": "tbsp", "item": "neutral oil or ghee" },
+        { "amount": 2, "item": "large yellow onions", "note": "finely chopped" },
+        { "amount": 6, "item": "garlic cloves", "note": "minced" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh ginger", "note": "finely grated" },
+        { "amount": 2, "unit": "tsp", "item": "garam masala", "note": "divided" },
+        { "amount": 2, "unit": "tsp", "item": "ground cumin" },
+        { "amount": 2, "unit": "tsp", "item": "ground coriander" },
+        { "amount": 1, "unit": "tsp", "item": "ground turmeric" },
+        { "amount": 1, "unit": "tsp", "item": "Kashmiri chili powder" },
+        { "amount": 2, "unit": "tbsp", "item": "tomato paste" },
+        { "amount": 1, "unit": "can", "item": "diced tomatoes", "note": "14.5 oz, with juice" },
+        { "amount": 1.5, "unit": "tsp", "item": "kosher salt" },
+        { "amount": 0.5, "unit": "cup", "item": "plain whole milk yogurt", "note": "room temperature" },
+        { "amount": 0.25, "unit": "cup", "item": "fresh cilantro", "note": "chopped" },
+        { "amount": 1, "item": "lime", "note": "cut into wedges" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Brown the onions",
+      "text": "Heat the oil in a large skillet over medium-high heat. Add the onions and cook for 10 to 12 minutes, stirring often, until deep golden brown. Turn the heat down if they brown too fast at the edges."
+    },
+    {
+      "title": "Cook the aromatics and spices",
+      "text": "Add the garlic and ginger and cook for 1 minute. Stir in 1 teaspoon of the garam masala, the cumin, coriander, turmeric and chili powder and cook for 30 seconds, until fragrant. Stir in the tomato paste and cook for 1 minute more."
+    },
+    {
+      "title": "Fill the slow cooker",
+      "text": "Pour the diced tomatoes into the skillet and scrape up the browned bits from the bottom. Put the chicken in a 6 quart slow cooker, sprinkle with the salt and pour the onion and tomato mixture over it. Turn the pieces so they are coated. Do not add water; the chicken releases plenty of juice."
+    },
+    {
+      "title": "Slow cook",
+      "text": "Cover and cook on LOW for 6 hours or on HIGH for 3 1/2 hours, until the chicken is very tender and reads at least 165°F in the thickest part, not touching the bone."
+    },
+    {
+      "title": "Finish with yogurt",
+      "text": "Turn the slow cooker off. Put the yogurt in a small bowl and stir in 1/4 cup of the hot gravy, then stir this into the pot with the remaining 1 teaspoon garam masala. If the gravy is thin, remove the chicken, cook the gravy uncovered on HIGH for 15 to 20 minutes, then return the chicken."
+    },
+    {
+      "title": "Serve",
+      "text": "Taste and add salt if needed. Scatter with cilantro and serve with rice or naan and lime wedges for squeezing."
+    }
+  ],
+  "tips": [
+    "Brown the onions until they are deep golden, not just soft. This is where the flavor comes from.",
+    "Cut 2 or 3 shallow slashes into each drumstick so the spices reach the meat.",
+    "Adding half the garam masala at the end keeps its aroma fresh after the long cook.",
+    "Make it a day ahead. The flavor gets deeper overnight in the fridge."
+  ],
+  "substitutions": [
+    {
+      "swap": "Bone-in chicken",
+      "with": "2 1/2 pounds boneless skinless chicken thighs. Cook on LOW for 4 to 5 hours."
+    },
+    {
+      "swap": "Kashmiri chili powder",
+      "with": "1 teaspoon sweet paprika plus 1/4 to 1/2 teaspoon cayenne."
+    },
+    {
+      "swap": "Yogurt",
+      "with": "1/2 cup canned coconut milk for a dairy-free curry."
+    },
+    {
+      "swap": "Diced tomatoes",
+      "with": "3 medium fresh tomatoes, finely chopped."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pale, flat gravy",
+      "fix": "The onions were not browned enough or went in raw. Brown them for the full 10 to 12 minutes before they go into the slow cooker."
+    },
+    {
+      "mistake": "Watery curry",
+      "fix": "Water was added or the chicken released extra juice. Leave out the water and reduce the gravy uncovered on HIGH at the end."
+    },
+    {
+      "mistake": "Yogurt split into flecks",
+      "fix": "It went in cold or while the curry was bubbling. Use room temperature yogurt, temper it with hot gravy and stir it in with the heat off."
+    },
+    {
+      "mistake": "Dry chicken breast pieces",
+      "fix": "Breast meat dries out over 6 hours. Use thighs and drumsticks for this recipe."
+    }
+  ],
+  "serveWith": [
+    "Fluffy basmati rice",
+    "Warm naan or roti",
+    "Mango Lassi",
+    "Sliced cucumber and onion with lemon"
+  ],
+  "storage": {
+    "fridge": "Keep in an airtight container for up to 4 days.",
+    "freezer": "Freeze in portions for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Reheat in a covered pan over medium-low heat with a splash of water, stirring now and then, until the chicken reaches 165°F. Do not let it boil hard or the yogurt can split."
+  },
+  "equipment": [
+    {
+      "name": "6 quart slow cooker",
+      "amazon": "crock pot 6 quart programmable slow cooker",
+      "why": "Fits 3 pounds of bone-in chicken in an even layer."
+    },
+    {
+      "name": "Large skillet",
+      "amazon": "12 inch stainless steel skillet",
+      "why": "Browns the onions well and lets you scrape up all the flavor."
+    },
+    {
+      "name": "Microplane grater",
+      "amazon": "microplane zester grater",
+      "why": "Grates fresh ginger and garlic into a smooth paste."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "thermoworks thermopop instant read thermometer",
+      "why": "Checks that the chicken has reached 165°F."
+    }
+  ],
+  "nutrition": {
+    "calories": 290,
+    "protein": 32,
+    "carbs": 11,
+    "fat": 13,
+    "saturatedFat": 3,
+    "fiber": 3,
+    "sugar": 6,
+    "sodium": 720
+  },
+  "faqs": [
+    {
+      "q": "What temperature should the chicken reach?",
+      "a": "At least 165°F in the thickest part, not touching the bone. That is the USDA safe minimum for chicken. After 6 hours on LOW, bone-in thighs and drumsticks are well past that and very tender."
+    },
+    {
+      "q": "Do I have to brown the onions first?",
+      "a": "It is the one step I would not skip. Raw onions in a slow cooker stay pale and sweet. Browning them gives the curry its deep color and flavor."
+    },
+    {
+      "q": "Can I use chicken breast?",
+      "a": "You can, but cut it into large pieces and cook on LOW for only 3 to 4 hours, until it reaches 165°F. Breast meat dries out with longer cooking."
+    },
+    {
+      "q": "Is this curry spicy?",
+      "a": "It is mild to medium. Kashmiri chili powder adds color more than heat. Add 1/2 teaspoon cayenne or 1 or 2 slit green chilies for more heat."
+    },
+    {
+      "q": "How do I thicken the gravy?",
+      "a": "Lift out the chicken and cook the gravy uncovered on HIGH for 15 to 20 minutes, or simmer it in a pan on the stove for 5 to 8 minutes, then add the chicken back."
+    }
+  ]
+}

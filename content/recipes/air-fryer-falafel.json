@@ -1,0 +1,226 @@
+{
+  "slug": "air-fryer-falafel",
+  "title": "Air Fryer Falafel With Lemon Tahini Sauce",
+  "seoTitle": "Crispy Air Fryer Falafel (From Dried Chickpeas, With Tahini Sauce)",
+  "description": "Crispy, bright green falafel made from soaked dried chickpeas, fresh parsley, cilantro and cumin, cooked in the air fryer with a light spray of oil. Served with an easy lemon tahini sauce. About 20 falafel, ready in 40 minutes after soaking.",
+  "category": "air-fryer",
+  "extraCategories": ["vegetarian"],
+  "cuisine": "Middle Eastern",
+  "course": "Main Course",
+  "keywords": [
+    "air fryer falafel",
+    "falafel recipe",
+    "homemade falafel",
+    "baked falafel",
+    "falafel with tahini sauce",
+    "vegan falafel",
+    "falafel from dried chickpeas"
+  ],
+  "datePublished": "2026-12-10",
+  "image": {
+    "src": "air-fryer-falafel/hero.webp",
+    "alt": "Golden brown falafel balls in a white bowl, one broken open to show the bright green herb filling",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 4722529",
+    "creditUrl": "https://www.pexels.com/photo/4722529/"
+  },
+  "prepTime": 20,
+  "cookTime": 16,
+  "restTime": 30,
+  "servings": 4,
+  "servingLabel": "servings (about 5 falafel each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Good falafel is crisp on the outside and bright green and fluffy inside, and it does not need a pot of oil to get there. I make it in the air fryer with a light spray of oil, and the outside still comes out golden and crunchy.",
+    "The one thing that matters is the chickpeas. Use dried chickpeas soaked overnight, not canned. Soaked raw chickpeas grind into a coarse mix that holds together and cooks up light. Canned chickpeas are already cooked and turn the mix into mush that falls apart.",
+    "Tuck them into warm pita with tomatoes, cucumbers and the lemon tahini sauce, or serve them on a plate with Classic Hummus and Classic Greek Salad. They are also great next to Beef Kofta Kebabs for a bigger spread."
+  ],
+  "whyYoullLove": [
+    "Crispy outside and green and fluffy inside",
+    "Uses a fraction of the oil of deep frying",
+    "Vegan, and the mix can be made a day ahead",
+    "The tahini sauce takes 5 minutes"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Dried chickpeas",
+      "text": "Soak 1 cup dried chickpeas in plenty of cold water for 12 to 24 hours. They will more than double. Drain and dry them well. Do not cook them, and do not use canned chickpeas."
+    },
+    {
+      "title": "Fresh herbs",
+      "text": "Parsley and cilantro give falafel its green color and fresh taste. Use the leaves and thin upper stems and pat them dry so the mix is not wet."
+    },
+    {
+      "title": "Baking powder",
+      "text": "A little baking powder makes the inside lighter. Add it right before shaping so it is still active."
+    },
+    {
+      "title": "Tahini",
+      "text": "Stir the jar well before measuring, since the oil separates. A runny, smooth tahini makes the creamiest sauce."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Falafel",
+      "items": [
+        { "amount": 1, "unit": "cup", "item": "dried chickpeas", "note": "soaked 12 to 24 hours, drained and patted dry" },
+        { "amount": 0.5, "item": "small yellow onion", "note": "roughly chopped" },
+        { "amount": 4, "item": "garlic cloves" },
+        { "amount": 1, "unit": "cup", "item": "fresh parsley leaves", "note": "lightly packed" },
+        { "amount": 0.5, "unit": "cup", "item": "fresh cilantro leaves", "note": "lightly packed" },
+        { "amount": 1.5, "unit": "tsp", "item": "ground cumin" },
+        { "amount": 1, "unit": "tsp", "item": "ground coriander" },
+        { "amount": 1, "unit": "tsp", "item": "kosher salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "cayenne pepper" },
+        { "amount": 2, "unit": "tbsp", "item": "chickpea flour or all-purpose flour" },
+        { "amount": 0.5, "unit": "tsp", "item": "baking powder" },
+        { "amount": 1, "unit": "tbsp", "item": "sesame seeds", "note": "optional" },
+        { "amount": 1, "unit": "tbsp", "item": "olive oil", "note": "or olive oil spray" }
+      ]
+    },
+    {
+      "title": "Lemon tahini sauce",
+      "items": [
+        { "amount": 0.25, "unit": "cup", "item": "tahini" },
+        { "amount": 3, "unit": "tbsp", "item": "fresh lemon juice" },
+        { "amount": 1, "item": "small garlic clove", "note": "finely grated" },
+        { "amount": 3, "amountMax": 5, "unit": "tbsp", "item": "cold water" },
+        { "amount": 0.25, "unit": "tsp", "item": "kosher salt" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Pulse the falafel mix",
+      "text": "Put the soaked chickpeas, onion, garlic, parsley, cilantro, cumin, coriander, salt and cayenne in a food processor. Pulse 15 to 20 times, scraping down the sides, until the mix looks like coarse sand and holds together when you squeeze a little in your hand. Do not blend it into a paste."
+    },
+    {
+      "title": "Rest the mix",
+      "text": "Scrape the mix into a bowl and stir in the flour and sesame seeds. Cover and refrigerate for 30 minutes so it firms up and is easier to shape."
+    },
+    {
+      "title": "Make the sauce",
+      "text": "While the mix rests, whisk the tahini, lemon juice, garlic and salt in a small bowl. It will look thick and seized at first. Whisk in cold water 1 tablespoon at a time until it is smooth and pourable."
+    },
+    {
+      "title": "Shape",
+      "text": "Stir the baking powder into the chilled mix. Scoop level tablespoons, about 1 1/2 tablespoons each, and press them firmly into balls, then flatten slightly into thick patties. You should get about 20."
+    },
+    {
+      "title": "Air fry",
+      "text": "Heat the air fryer to 375°F for 3 minutes. Brush or spray the basket and the falafel generously with olive oil. Add the falafel in a single layer with space between them, working in 2 batches if needed. Air fry for 14 to 16 minutes, flipping halfway and spraying the second side, until deep golden and crisp."
+    },
+    {
+      "title": "Serve",
+      "text": "Let the falafel rest for 2 minutes so the outside firms up, then serve warm with the lemon tahini sauce."
+    }
+  ],
+  "tips": [
+    "Pat the soaked chickpeas and herbs dry with a towel. Extra water is the main reason falafel falls apart.",
+    "If the mix does not hold together when squeezed, pulse it 3 or 4 more times or add 1 more tablespoon of flour.",
+    "Slightly flattened patties cook more evenly in the air fryer than round balls and get more crispy surface.",
+    "The shaped, uncooked falafel can be frozen on a tray, then bagged. Air fry from frozen for 18 to 20 minutes."
+  ],
+  "substitutions": [
+    {
+      "swap": "Cilantro",
+      "with": "More parsley, so you use 1 1/2 cups parsley in total."
+    },
+    {
+      "swap": "Chickpea flour",
+      "with": "All-purpose flour, or a gluten-free flour blend for gluten-free falafel."
+    },
+    {
+      "swap": "Fresh onion",
+      "with": "3 green onions, roughly chopped."
+    },
+    {
+      "swap": "Tahini sauce",
+      "with": "Plain Greek yogurt mixed with lemon juice, garlic and a pinch of salt."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Falafel fall apart",
+      "fix": "Canned or cooked chickpeas were used, or the mix is too wet. Use soaked dried chickpeas, dry everything well and chill the mix before shaping."
+    },
+    {
+      "mistake": "Dense, pasty inside",
+      "fix": "The mix was blended too long. Pulse only until it looks like coarse sand."
+    },
+    {
+      "mistake": "Pale and dry outside",
+      "fix": "Not enough oil. Spray or brush both sides well before and after flipping. The oil is what makes them golden."
+    },
+    {
+      "mistake": "Uneven cooking",
+      "fix": "The basket was crowded. Leave space between each one and cook in batches."
+    }
+  ],
+  "serveWith": [
+    "Classic Hummus",
+    "Classic Greek Salad",
+    "Warm pita with tomato, cucumber and pickles",
+    "Beef Kofta Kebabs"
+  ],
+  "storage": {
+    "fridge": "Keep cooked falafel in an airtight container for up to 4 days. The sauce keeps for up to 5 days; it thickens in the fridge, so whisk in a splash of water.",
+    "freezer": "Freeze cooked or uncooked falafel in a single layer, then move to a freezer bag for up to 3 months.",
+    "reheat": "Air fry cooked falafel at 350°F for 4 to 5 minutes, or 8 to 10 minutes from frozen, until hot and crisp. The microwave makes them soft."
+  },
+  "equipment": [
+    {
+      "name": "Air fryer",
+      "amazon": "cosori air fryer 5.8 quart",
+      "why": "A wide basket fits about 10 falafel in one layer."
+    },
+    {
+      "name": "Food processor",
+      "amazon": "cuisinart food processor 8 cup",
+      "why": "Pulses the soaked chickpeas and herbs to the right coarse texture in seconds."
+    },
+    {
+      "name": "Cookie scoop",
+      "amazon": "cookie scoop 1.5 tablespoon",
+      "why": "Makes every falafel the same size so they cook evenly."
+    },
+    {
+      "name": "Oil sprayer",
+      "amazon": "olive oil sprayer mister for cooking",
+      "why": "Coats the falafel with a thin, even layer of oil for a golden crust."
+    }
+  ],
+  "nutrition": {
+    "calories": 320,
+    "protein": 12,
+    "carbs": 36,
+    "fat": 15,
+    "saturatedFat": 2,
+    "fiber": 10,
+    "sugar": 6,
+    "sodium": 640
+  },
+  "faqs": [
+    {
+      "q": "Can I use canned chickpeas for falafel?",
+      "a": "Not for this recipe. Canned chickpeas are cooked and too soft, so the mix turns to paste and falls apart. Soaked dried chickpeas give the right texture."
+    },
+    {
+      "q": "What temperature do I air fry falafel at?",
+      "a": "Air fry at 375°F for 14 to 16 minutes, flipping halfway, until deep golden on both sides."
+    },
+    {
+      "q": "Why is my falafel green inside?",
+      "a": "That is the fresh parsley and cilantro. The more herbs you add, the greener and fresher tasting the falafel will be."
+    },
+    {
+      "q": "Is this falafel vegan?",
+      "a": "Yes. The falafel and the lemon tahini sauce are both made without any animal products."
+    },
+    {
+      "q": "Can I make the mix ahead?",
+      "a": "Yes. Keep the mix covered in the fridge for up to 1 day, and stir in the baking powder right before shaping."
+    }
+  ]
+}

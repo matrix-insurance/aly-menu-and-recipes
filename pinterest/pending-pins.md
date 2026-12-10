@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 100 recipes
+Total: 103 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -17,6 +17,7 @@ Total: 100 recipes
 - air-fryer-beef-empanadas
 - air-fryer-burgers
 - air-fryer-churros
+- air-fryer-falafel
 - air-fryer-fish-tacos
 - air-fryer-jalapeno-poppers
 - air-fryer-mozzarella-sticks
@@ -96,6 +97,7 @@ Total: 100 recipes
 - shrimp-pasta-primavera
 - shrimp-tacos-pineapple-salsa
 - slow-cooker-beef-stroganoff
+- slow-cooker-chicken-curry
 - slow-cooker-garlic-parmesan-chicken-pasta
 - slow-cooker-italian-meatball-soup
 - slow-cooker-vegetable-beef-soup
@@ -110,6 +112,7 @@ Total: 100 recipes
 - tuna-green-bean-salad
 - turkish-stuffed-eggplant
 - watermelon-agua-fresca
+- white-chocolate-cranberry-pistachio-bark
 - whole-roasted-sea-bream
 
 ## Video pins (recipe reels), CSV made 2026-11-21
@@ -167,6 +170,9 @@ Our version:
 - 2026-12-09: searched Pexels again for the three dishes left on the list. Christmas crack: only toffee candy (14631349) and Christmas crackers, no saltine toffee. Cranberry brie bites: only fresh cranberries and cranberry bread. Tuscan chicken pasta: only pesto chicken pasta (4730661) and plain creamy chicken pasta (10165873), nothing with sun-dried tomatoes and spinach. All three stay on the list.
 - 2026-12-09: own picks added instead (Christmas and New Year, small categories): sparkling-cranberry-mocktail (Pexels 5947009, alcohol-free, drinks + holiday), garlic-butter-lobster-tails (Pexels 33748244, split tails broiled, seafood + holiday) and turkish-stuffed-eggplant (Pexels 29040190, karniyarik with ground beef).
 - 2026-12-09: ground-beef-dinners updated from 12 to 13 (added turkish-stuffed-eggplant) and new-years-eve-party-food from 22 to 23 (added sparkling-cranberry-mocktail). Collage pins rebuilt with "13" and "23" (public/pins/collection-ground-beef-dinners-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. The mocktail and the lobster tails were also added to the christmas-recipes page (no number). christmas-cookies-and-desserts kept at 15 (pins scheduled).
+- 2026-12-10: searched Pexels again for the three dishes left on the list. Christmas crack: only Christmas crackers, hot chocolate and plain chocolate squares. Cranberry brie bites: no Pexels result at all. Tuscan chicken pasta: still only 9304090 (no chicken, no cream). All three stay on the list.
+- 2026-12-10: own picks added instead (air-fryer and slow-cooker were the smallest categories at 10, plus a Christmas candy): white-chocolate-cranberry-pistachio-bark (Pexels 17498805, white chocolate bark with cranberries and pistachios), air-fryer-falafel (Pexels 4722529, falafel in a white bowl, one broken open) and slow-cooker-chicken-curry (Pexels 7353487, drumstick curry with basmati rice, cropped from portrait).
+- 2026-12-10: chicken-dinner-ideas updated from 16 to 17 (added slow-cooker-chicken-curry; group "Creamy curries" renamed "Chicken curries") and new-years-eve-party-food from 23 to 25 (added air-fryer-falafel and white-chocolate-cranberry-pistachio-bark). Collage pins rebuilt with "17" and "25" (public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. The bark was also added to the christmas-recipes page (no number). christmas-cookies-and-desserts kept at 15 (pins scheduled); the bark could join lemon-cream-crepes, lemon-posset and the truffles later with new pins.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).
