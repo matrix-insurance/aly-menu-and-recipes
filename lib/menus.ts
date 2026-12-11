@@ -397,7 +397,7 @@ export const menus: ChainMenu[] = [
       { name: "Taco Party Pack, 12 tacos", price: 23.99 },
       { name: "Supreme Taco Party Pack, 12 tacos", price: 26.49 },
     ],
-    comboNote: "Combos and Luxe Boxes include a drink. Luxe Boxes are a limited time offer at participating restaurants, and prices and combo items vary by restaurant.",
+    comboNote: "Combos and Luxe Boxes include a drink. Luxe Boxes are a limited time offer at participating restaurants, and prices and combo items vary by restaurant. Holiday gift card deal: Taco Bell is taking 20% off when you spend $50 or more on eGift Cards at TacoBell.com this holiday season. eGift Cards can be used only in the Taco Bell app or on the website, not in the restaurant.",
     budget: [
       {
         title: "Under $5",

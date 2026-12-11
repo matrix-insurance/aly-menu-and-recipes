@@ -54,7 +54,7 @@ export const collections: Collection[] = [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "lemon-cream-crepes"] },
       { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "garlic-butter-lobster-tails", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
-      { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread"] },
+      { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread", "kale-pomegranate-walnut-salad"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "lemon-posset", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate", "sparkling-cranberry-mocktail"] },
     ],
     plan: [
@@ -218,19 +218,19 @@ export const collections: Collection[] = [
   },
   {
     slug: "new-years-eve-party-food",
-    title: "25 Easy New Year's Eve Party Food Ideas",
-    seoTitle: "25 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
+    title: "26 Easy New Year's Eve Party Food Ideas",
+    seoTitle: "26 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
     description:
-      "25 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, beef empanadas, air fryer falafel, vegetable spring rolls, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, hot chocolate and a sparkling cranberry mocktail.",
+      "26 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, beef empanadas, air fryer falafel, vegetable spring rolls, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, hot chocolate and a sparkling cranberry mocktail.",
     intro: [
-      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 25 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
-      "Pick a few from each group and you have a full party spread. The dips, deviled eggs and bruschetta topping can be made in the afternoon, the spring rolls and empanadas can wait in the freezer, and the wings, satay and mozzarella sticks cook in minutes once guests arrive.",
+      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 26 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
+      "Pick a few from each group and you have a full party spread. The dips, deviled eggs, bruschetta topping and crispy chickpeas can be made in the afternoon, the spring rolls and empanadas can wait in the freezer, and the wings, satay and mozzarella sticks cook in minutes once guests arrive.",
     ],
     groups: [
       { title: "Dips for the table", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip", "classic-hummus", "easy-homemade-guacamole"] },
       { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "air-fryer-beef-empanadas", "air-fryer-falafel", "crispy-vegetable-spring-rolls", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp"] },
-      { title: "Make-ahead and a little fancy", recipes: ["baked-brie-honey-cashews", "classic-tomato-bruschetta", "classic-deviled-eggs", "garlic-parmesan-pull-apart-bread"] },
+      { title: "Make-ahead and a little fancy", recipes: ["baked-brie-honey-cashews", "classic-tomato-bruschetta", "classic-deviled-eggs", "garlic-parmesan-pull-apart-bread", "crispy-air-fryer-chickpeas"] },
       { title: "Sweets and drinks for midnight", recipes: ["chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "fudgy-brownies", "homemade-hot-chocolate", "sparkling-cranberry-mocktail"] },
     ],
     featureFrom: "2026-12-26",

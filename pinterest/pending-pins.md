@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 103 recipes
+Total: 105 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -57,6 +57,7 @@ Total: 103 recipes
 - creamy-cauliflower-soup
 - creamy-mushroom-risotto
 - creamy-tomato-basil-soup
+- crispy-air-fryer-chickpeas
 - crispy-air-fryer-shrimp
 - crispy-buttermilk-chicken-tenders
 - crispy-garlic-roast-potatoes
@@ -77,6 +78,7 @@ Total: 103 recipes
 - honey-roasted-carrots
 - instant-pot-chicken-bone-broth
 - instant-pot-lentil-soup
+- kale-pomegranate-walnut-salad
 - lemon-cream-crepes
 - lemon-garlic-butter-shrimp
 - lemon-herb-roast-chicken
@@ -173,6 +175,9 @@ Our version:
 - 2026-12-10: searched Pexels again for the three dishes left on the list. Christmas crack: only Christmas crackers, hot chocolate and plain chocolate squares. Cranberry brie bites: no Pexels result at all. Tuscan chicken pasta: still only 9304090 (no chicken, no cream). All three stay on the list.
 - 2026-12-10: own picks added instead (air-fryer and slow-cooker were the smallest categories at 10, plus a Christmas candy): white-chocolate-cranberry-pistachio-bark (Pexels 17498805, white chocolate bark with cranberries and pistachios), air-fryer-falafel (Pexels 4722529, falafel in a white bowl, one broken open) and slow-cooker-chicken-curry (Pexels 7353487, drumstick curry with basmati rice, cropped from portrait).
 - 2026-12-10: chicken-dinner-ideas updated from 16 to 17 (added slow-cooker-chicken-curry; group "Creamy curries" renamed "Chicken curries") and new-years-eve-party-food from 23 to 25 (added air-fryer-falafel and white-chocolate-cranberry-pistachio-bark). Collage pins rebuilt with "17" and "25" (public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. The bark was also added to the christmas-recipes page (no number). christmas-cookies-and-desserts kept at 15 (pins scheduled); the bark could join lemon-cream-crepes, lemon-posset and the truffles later with new pins.
+- 2026-12-11: searched Pexels again for the three dishes left on the list. Christmas crack: the saltine toffee search shows only a single saltine cracker close-up and caramel toffee with crackers (14631349). Cranberry brie bites: only brie and croissant, cheese boards and cured-meat tapas. Tuscan chicken pasta: only grilled chicken, roast chicken and salads, no creamy sun-dried tomato pasta. All three stay on the list.
+- 2026-12-11: own picks added instead (air-fryer at 11 and salads at 12 were among the smallest categories, plus Christmas): crispy-air-fryer-chickpeas (Pexels 20556455, roasted chickpeas in a white bowl on a plaid cloth, cropped from square) and kale-pomegranate-walnut-salad (Pexels 4899800, kale salad with pomegranate seeds and walnuts). Only 2 this run: the hot apple cider photos were tea or mulled wine, so a slow cooker cider was skipped.
+- 2026-12-11: new-years-eve-party-food updated from 25 to 26 (added crispy-air-fryer-chickpeas to "Make-ahead and a little fancy"). Collage pins rebuilt with "26" (public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. kale-pomegranate-walnut-salad added to the christmas-recipes page sides (no number). christmas-side-dishes kept at 18 (pins scheduled); the kale salad could join it later as number 19 with burrata-caprese-salad and the pull-apart bread, together with new pins.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).
