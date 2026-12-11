@@ -2,7 +2,7 @@
   "slug": "beef-udon-stir-fry",
   "title": "Beef Udon Stir Fry",
   "seoTitle": "Beef Udon Stir Fry with Vegetables (25 Minute Dinner)",
-  "description": "Thick, chewy udon noodles tossed with tender strips of flank steak, broccoli, peppers and carrots in a quick soy garlic sauce. A 25 minute one-pan dinner with no rice wine or mirin.",
+  "description": "Thick, chewy udon noodles tossed with tender strips of flank steak, broccoli, peppers and carrots in a quick soy garlic sauce. A 25 minute one-pan dinner with no mirin or cooking alcohol.",
   "category": "beef",
   "extraCategories": [
     "pasta"
@@ -32,14 +32,14 @@
   "difficulty": "Easy",
   "intro": [
     "Udon noodles are thick and chewy, and they soak up a savory stir fry sauce better than almost any other noodle. A pack of udon, a small flank steak and whatever vegetables are in the crisper drawer turn into dinner in about 25 minutes.",
-    "The beef gets a quick cornstarch coating so it stays tender in a very hot pan. The sauce is soy sauce, oyster sauce, garlic, ginger and a little brown sugar. Many restaurant versions add mirin or rice wine; this one does not, and you will not miss it.",
+    "The beef gets a quick cornstarch coating so it stays tender in a very hot pan. The sauce is soy sauce, oyster sauce, garlic, ginger and a little brown sugar. Many restaurant versions add mirin; this one does not, and you will not miss it.",
     "Have everything sliced before you turn on the stove. Once the pan is hot, the whole thing comes together in about 12 minutes."
   ],
   "whyYoullLove": [
     "Ready in about 25 minutes",
     "Tender beef and chewy noodles in one pan",
     "Uses everyday vegetables",
-    "No mirin, rice wine or cooking alcohol"
+    "No mirin or cooking alcohol"
   ],
   "ingredientNotes": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "title": "Oyster sauce",
-      "text": "Oyster sauce adds depth and a little sweetness. Read the label, since a few brands add wine; vegetarian mushroom stir fry sauce is a good swap."
+      "text": "Oyster sauce adds depth and a little sweetness. Read the label, since a few brands add alcohol; vegetarian mushroom stir fry sauce is a good swap."
     }
   ],
   "ingredients": [
@@ -89,7 +89,7 @@
           "amount": 2,
           "unit": "tbsp",
           "item": "oyster sauce",
-          "note": "check the label for wine"
+          "note": "check the label for alcohol"
         },
         {
           "amount": 1,
@@ -301,7 +301,7 @@
     },
     {
       "q": "Can I make yaki udon without mirin?",
-      "a": "Yes. This recipe uses soy sauce, oyster sauce and a little brown sugar for the same savory sweet balance, with no mirin or rice wine."
+      "a": "Yes. This recipe uses soy sauce, oyster sauce and a little brown sugar for the same savory sweet balance, with no mirin or cooking alcohol."
     },
     {
       "q": "Can I add more vegetables?",

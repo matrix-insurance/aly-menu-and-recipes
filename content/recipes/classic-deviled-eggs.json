@@ -47,7 +47,7 @@
     },
     {
       "title": "Mustard",
-      "text": "Plain yellow mustard gives the classic flavor and has no wine in it. Many Dijon mustards are made with white wine, so if you prefer Dijon, pick a wine-free brand."
+      "text": "Plain yellow mustard gives the classic flavor and has no alcohol in it. Some Dijon mustards contain alcohol, so if you prefer Dijon, pick an alcohol-free brand."
     },
     {
       "title": "Dill",
@@ -152,7 +152,7 @@
     },
     {
       "swap": "Yellow mustard",
-      "with": "Wine-free Dijon-style mustard, or 1/4 teaspoon mustard powder."
+      "with": "Alcohol-free Dijon-style mustard, or 1/4 teaspoon mustard powder."
     },
     {
       "swap": "Lemon juice",

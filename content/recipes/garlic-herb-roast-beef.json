@@ -48,7 +48,7 @@
         { "amount": 1, "unit": "tbsp", "item": "fresh rosemary", "note": "finely chopped" },
         { "amount": 1, "unit": "tbsp", "item": "fresh thyme leaves" },
         { "amount": 2, "unit": "tbsp", "item": "olive oil" },
-        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "wine-free, optional" }
+        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "alcohol-free, optional" }
       ]
     }
   ],

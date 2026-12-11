@@ -34,7 +34,7 @@
   ],
   "ingredientNotes": [
     { "title": "Quinoa", "text": "Rinse it in a fine mesh strainer before cooking to remove the natural coating that can taste bitter. 1 cup dry makes about 3 cups cooked." },
-    { "title": "Mustard", "text": "Many Dijon mustards are made with white wine, so pick a wine-free brand, or use plain yellow mustard." }
+    { "title": "Mustard", "text": "Some Dijon mustards contain alcohol, so pick an alcohol-free brand, or use plain yellow mustard." }
   ],
   "ingredients": [
     {
@@ -56,7 +56,7 @@
         { "amount": 0.25, "unit": "cup", "item": "extra virgin olive oil" },
         { "amount": 3, "unit": "tbsp", "item": "fresh lemon juice" },
         { "amount": 1, "unit": "tbsp", "item": "honey" },
-        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "wine-free" },
+        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "alcohol-free" },
         { "amount": 0.5, "unit": "tsp", "item": "salt" },
         { "amount": 0.25, "unit": "tsp", "item": "black pepper" }
       ]

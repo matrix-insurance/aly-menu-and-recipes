@@ -36,7 +36,7 @@
   "ingredientNotes": [
     { "title": "Tuna", "text": "Tuna packed in olive oil is richer and more tender than water-packed. Drain it and break it into chunks." },
     { "title": "Eggs", "text": "Boil 9 minutes for jammy yolks or 11 minutes for fully set yolks." },
-    { "title": "Mustard", "text": "Pick a wine-free Dijon-style mustard or use yellow mustard." }
+    { "title": "Mustard", "text": "Pick an alcohol-free Dijon-style mustard or use yellow mustard." }
   ],
   "ingredients": [
     {
@@ -56,7 +56,7 @@
       "items": [
         { "amount": 0.25, "unit": "cup", "item": "extra virgin olive oil" },
         { "amount": 2, "unit": "tbsp", "item": "fresh lemon juice" },
-        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "wine-free" },
+        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "alcohol-free" },
         { "amount": 1, "item": "small garlic clove", "note": "grated" },
         { "amount": 0.5, "unit": "tsp", "item": "salt" },
         { "amount": 0.25, "unit": "tsp", "item": "black pepper" }

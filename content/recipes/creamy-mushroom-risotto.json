@@ -30,7 +30,7 @@
   "difficulty": "Medium",
   "intro": [
     "Risotto has a reputation for being fussy, but it really only asks for one thing: about 20 minutes of standing at the stove and stirring. In return you get a pot of rice so creamy it tastes like it has cream in it, even though it does not.",
-    "Most risotto recipes start with a splash of white wine. I never use it. A little lemon juice at the end gives the same bright edge, and a good vegetable broth carries the rest of the flavor. The mushrooms get browned in their own pan first so they stay meaty and golden instead of turning gray in the rice.",
+    "I never cook with alcohol, so this risotto has none. A little lemon juice at the end gives the same bright edge, and a good vegetable broth carries the rest of the flavor. The mushrooms get browned in their own pan first so they stay meaty and golden instead of turning gray in the rice.",
     "I make this as a meatless main on busy weeknights, and as a side next to roast chicken when we have people over during the holidays. It is best eaten right away, while it still moves slowly when you tilt the plate."
   ],
   "whyYoullLove": [
@@ -54,7 +54,7 @@
     },
     {
       "title": "Lemon juice",
-      "text": "This takes the place of the wine most recipes call for. Add it at the end with the cheese so it stays fresh and bright."
+      "text": "It adds a bright, tangy note that keeps the rich rice from tasting flat. Add it at the end with the cheese so it stays fresh and bright."
     }
   ],
   "ingredients": [
@@ -127,10 +127,6 @@
     "For a stronger mushroom flavor, soak 1/4 ounce dried porcini in 1 cup hot water for 20 minutes, chop them into the mushrooms, and use the strained soaking water as part of the broth."
   ],
   "substitutions": [
-    {
-      "swap": "White wine",
-      "with": "Not needed. The 1 tablespoon lemon juice at the end gives the same brightness. A teaspoon of apple cider vinegar also works."
-    },
     {
       "swap": "Vegetable broth",
       "with": "Low-sodium chicken broth if you do not need it vegetarian."

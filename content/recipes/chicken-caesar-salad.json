@@ -35,7 +35,7 @@
     "Easy to prep ahead for lunches"
   ],
   "ingredientNotes": [
-    { "title": "Mustard", "text": "Dijon-style mustard gives the best flavor, but many Dijon brands are made with white wine. Check the label and pick a wine-free one, or use plain yellow mustard." },
+    { "title": "Mustard", "text": "Dijon-style mustard gives the best flavor, but some Dijon brands contain alcohol. Check the label and pick an alcohol-free one, or use plain yellow mustard." },
     { "title": "Anchovy paste", "text": "Optional, but it adds the deep, savory flavor of a classic Caesar without tasting fishy. Leave it out if you prefer." },
     { "title": "Bread", "text": "Day-old crusty bread, like a baguette or Italian loaf, makes the crispiest croutons." }
   ],
@@ -65,7 +65,7 @@
         { "amount": 0.5, "unit": "cup", "item": "mayonnaise" },
         { "amount": 0.33, "unit": "cup", "item": "finely grated Parmesan" },
         { "amount": 2, "unit": "tbsp", "item": "lemon juice" },
-        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "wine-free" },
+        { "amount": 1, "unit": "tsp", "item": "Dijon-style mustard", "note": "alcohol-free" },
         { "amount": 2, "item": "garlic cloves", "note": "finely grated" },
         { "amount": 1, "unit": "tsp", "item": "anchovy paste", "note": "optional" },
         { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
