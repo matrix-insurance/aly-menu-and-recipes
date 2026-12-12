@@ -333,6 +333,7 @@ export const menus: ChainMenu[] = [
       { section: "Tacos", name: "Cantina Chicken Crispy Taco", price: 3.19, cal: 360 },
       { section: "Tacos", name: "Chalupa Supreme", price: 5.69, cal: 350 },
       { section: "Tacos", name: "Cheesy Gordita Crunch", price: 5.69, cal: 480 },
+      { section: "Tacos", name: "Butter Chicken Chalupa", price: 5.99, note: "new, limited time: grilled chicken in a mildly spiced tomato sauce with lettuce, cheddar, onions and cilantro" },
 
       { section: "Burritos", name: "Cheesy Bean and Rice Burrito", price: 1.49, cal: 400, veg: true },
       { section: "Burritos", name: "Bean Burrito", price: 1.99, cal: 360, veg: true },
@@ -355,6 +356,8 @@ export const menus: ChainMenu[] = [
       { section: "Quesadillas", name: "Chicken Quesadilla", price: 6.49, cal: 490 },
       { section: "Quesadillas", name: "Steak Quesadilla", price: 6.79, cal: 520 },
       { section: "Quesadillas", name: "Cantina Chicken Rolled Quesadilla", price: 6.99, cal: 700 },
+      { section: "Quesadillas", name: "Birria Dipping Quesadilla", price: 5.49, note: "new, limited time: rolled quesadilla with shredded beef and cheese and a beef dipping broth" },
+      { section: "Quesadillas", name: "Butter Chicken Quesadilla", price: 5.99, note: "new, limited time" },
 
       { section: "Bowls", name: "Cantina Chicken Bowl", price: 8.39, cal: 530 },
       { section: "Bowls", name: "Veggie Bowl", price: 8.69, cal: 510, veg: true },
@@ -390,7 +393,7 @@ export const menus: ChainMenu[] = [
       { name: "$7 Supreme Luxe Box", price: 7.0, note: "Chicken Chalupa Supreme, Beefy 5-Layer Burrito, Crunchy Taco, Cinnamon Twists and a medium fountain drink, limited time" },
       { name: "Burrito Supreme Combo", price: 8.49 },
       { name: "3 Crunchy Tacos Combo", price: 8.99 },
-      { name: "$9 Discovery Luxe Box", price: 9.0, note: "Flamin' Hot Grilled Cheese Burrito, Chicken Chalupa Supreme, Crunchy Taco, Chips and Nacho Cheese Sauce and a medium fountain drink, limited time" },
+      { name: "$9 Discovery Luxe Box", price: 9.0, note: "Birria Dipping Quesadilla, Beef Chalupa Supreme, Chips and Nacho Cheese Sauce and a medium fountain drink, limited time" },
       { name: "Crunchwrap Supreme Combo", price: 9.49 },
       { name: "Chalupa Supreme Combo", price: 9.29 },
       { name: "Chicken Quesadilla Combo", price: 9.59 },
