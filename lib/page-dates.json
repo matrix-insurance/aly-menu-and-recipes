@@ -21,11 +21,11 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
-  "modified": "2026-12-11"
+  "modified": "2026-12-12"
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
-  "modified": "2026-12-03"
+  "modified": "2026-12-12"
  },
  "/category/beef/": {
   "published": "2026-11-06",
@@ -37,7 +37,7 @@
  },
  "/category/chicken/": {
   "published": "2026-11-05",
-  "modified": "2026-12-11"
+  "modified": "2026-12-12"
  },
  "/category/copycat-recipes/": {
   "published": "2026-11-06",
@@ -699,9 +699,17 @@
   "published": "2026-11-15",
   "modified": "2026-11-15"
  },
+ "/recipe/rosemary-focaccia/": {
+  "published": "2026-12-12",
+  "modified": "2026-12-12"
+ },
  "/recipe/salmon-tacos-mango-salsa/": {
   "published": "2026-12-02",
   "modified": "2026-12-02"
+ },
+ "/recipe/sheet-pan-chicken-shawarma/": {
+  "published": "2026-12-12",
+  "modified": "2026-12-12"
  },
  "/recipe/sheet-pan-chicken-thighs-potatoes/": {
   "published": "2026-11-14",
@@ -794,6 +802,10 @@
  "/recipe/spinach-artichoke-dip/": {
   "published": "2026-11-06",
   "modified": "2026-11-06"
+ },
+ "/recipe/spinach-feta-puff-pastry-pie/": {
+  "published": "2026-12-12",
+  "modified": "2026-12-12"
  },
  "/recipe/spinach-quinoa-salad/": {
   "published": "2026-11-08",

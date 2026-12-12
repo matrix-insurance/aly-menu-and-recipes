@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 105 recipes
+Total: 108 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -92,7 +92,9 @@ Total: 105 recipes
 - pan-seared-salmon-lemon-green-beans
 - pesto-bow-tie-pasta-salad
 - red-velvet-crinkle-cookies
+- rosemary-focaccia
 - salmon-tacos-mango-salsa
+- sheet-pan-chicken-shawarma
 - sheet-pan-chicken-thighs-potatoes
 - shrimp-avocado-salad
 - shrimp-corn-chowder
@@ -107,6 +109,7 @@ Total: 105 recipes
 - soft-chewy-sugar-cookies
 - spaghetti-aglio-e-olio
 - sparkling-cranberry-mocktail
+- spinach-feta-puff-pastry-pie
 - spinach-quinoa-salad
 - spinach-stuffed-chicken-breast
 - thai-basil-beef
@@ -178,6 +181,9 @@ Our version:
 - 2026-12-11: searched Pexels again for the three dishes left on the list. Christmas crack: the saltine toffee search shows only a single saltine cracker close-up and caramel toffee with crackers (14631349). Cranberry brie bites: only brie and croissant, cheese boards and cured-meat tapas. Tuscan chicken pasta: only grilled chicken, roast chicken and salads, no creamy sun-dried tomato pasta. All three stay on the list.
 - 2026-12-11: own picks added instead (air-fryer at 11 and salads at 12 were among the smallest categories, plus Christmas): crispy-air-fryer-chickpeas (Pexels 20556455, roasted chickpeas in a white bowl on a plaid cloth, cropped from square) and kale-pomegranate-walnut-salad (Pexels 4899800, kale salad with pomegranate seeds and walnuts). Only 2 this run: the hot apple cider photos were tea or mulled wine, so a slow cooker cider was skipped.
 - 2026-12-11: new-years-eve-party-food updated from 25 to 26 (added crispy-air-fryer-chickpeas to "Make-ahead and a little fancy"). Collage pins rebuilt with "26" (public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. kale-pomegranate-walnut-salad added to the christmas-recipes page sides (no number). christmas-side-dishes kept at 18 (pins scheduled); the kale salad could join it later as number 19 with burrata-caprese-salad and the pull-apart bread, together with new pins.
+- 2026-12-12: searched Pexels again for the three dishes left on the list. Christmas crack: the saltine search shows only plain crackers and Christmas crackers. Cranberry brie bites: only puff pastry snacks and cranberry scones, no brie bites. Tuscan chicken pasta: only plain creamy chicken penne and fettuccine (12866988, 2703468), no sun-dried tomatoes or spinach. All three stay on the list.
+- 2026-12-12: own picks added instead (smallest categories: vegetarian 7, chicken 9, baking-bread 9, plus Christmas and New Year): spinach-feta-puff-pastry-pie (Pexels 18884737, two slices of spinach feta pie on brown paper), sheet-pan-chicken-shawarma (Pexels 32845317, chopped chicken shawarma on a white plate with garlic sauce, cropped from portrait) and rosemary-focaccia (Pexels 30666809, sliced rosemary focaccia close-up).
+- 2026-12-12: christmas-appetizers updated from 19 to 20 (added spinach-feta-puff-pastry-pie), chicken-dinner-ideas from 17 to 18 (added sheet-pan-chicken-shawarma) and new-years-eve-party-food from 26 to 27 (added spinach-feta-puff-pastry-pie). Collage pins rebuilt with "20", "18" and "27" (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. rosemary-focaccia (sides) and spinach-feta-puff-pastry-pie (to start) also added to the christmas-recipes page (no number). christmas-side-dishes kept at 18 (pins scheduled); the focaccia could join it later with new pins.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

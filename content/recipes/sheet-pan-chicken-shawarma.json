@@ -1,0 +1,244 @@
+{
+  "slug": "sheet-pan-chicken-shawarma",
+  "title": "Sheet Pan Chicken Shawarma With Garlic Yogurt Sauce",
+  "seoTitle": "Sheet Pan Chicken Shawarma (Easy Oven Recipe With Garlic Sauce)",
+  "description": "Boneless chicken thighs marinated in yogurt, lemon, garlic and warm shawarma spices, roasted on one sheet pan until browned at the edges, then sliced and served with a cool garlic yogurt sauce. Great in pita, over rice or on a big platter.",
+  "category": "chicken",
+  "cuisine": "Middle Eastern",
+  "course": "Main Course",
+  "keywords": [
+    "chicken shawarma",
+    "sheet pan chicken shawarma",
+    "oven chicken shawarma",
+    "homemade chicken shawarma",
+    "shawarma spice blend",
+    "garlic yogurt sauce",
+    "halal chicken dinner"
+  ],
+  "datePublished": "2026-12-12",
+  "image": {
+    "src": "sheet-pan-chicken-shawarma/hero.webp",
+    "alt": "White plate piled with chopped, browned chicken shawarma on a red and white checked cloth, with a small bowl of white garlic sauce and a whole tomato on a dark table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 32845317",
+    "creditUrl": "https://www.pexels.com/photo/32845317/"
+  },
+  "prepTime": 15,
+  "cookTime": 30,
+  "restTime": 60,
+  "servings": 6,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Chicken shawarma is the takeout order I crave most, and this is how I make it at home without a vertical spit. Boneless thighs soak in a yogurt and lemon marinade full of cumin, paprika, coriander, cinnamon and garlic, then roast on one hot sheet pan until the edges char a little.",
+    "The real trick comes at the end: I slice the chicken thin and slide it back under the broiler for 2 minutes. Those crispy, browned edges are what make it taste like shawarma from the shop instead of plain baked chicken.",
+    "Pile it into warm pita with the garlic yogurt sauce, tomatoes and cucumbers, or serve it as a platter with rice, Classic Creamy Hummus and Classic Greek Salad. Leftovers make the best lunch the next day."
+  ],
+  "whyYoullLove": [
+    "One sheet pan and no special equipment",
+    "Juicy thighs with crispy, browned edges",
+    "Easy to double for a crowd or a party platter",
+    "Works for pita wraps, rice bowls and salads"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Boneless, skinless chicken thighs",
+      "text": "Thighs stay juicy at high heat and give the most shop-style result. Use halal chicken if you follow a halal diet. Breasts work too, but cook them only until they reach 165°F so they do not dry out."
+    },
+    {
+      "title": "Plain yogurt",
+      "text": "Yogurt tenderizes the chicken and helps the spices cling. Whole milk plain yogurt or Greek yogurt both work. Use it in the sauce too."
+    },
+    {
+      "title": "Shawarma spices",
+      "text": "Cumin, smoked paprika, ground coriander, turmeric, cinnamon and a pinch of cayenne. The small amount of cinnamon is what gives that warm, familiar shawarma flavor, so do not leave it out."
+    },
+    {
+      "title": "Red onion",
+      "text": "Roasting thick onion wedges on the same pan gives you sweet, soft onions to tuck into the wraps."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Chicken and marinade",
+      "items": [
+        { "amount": 2, "unit": "lb", "item": "boneless, skinless chicken thighs", "note": "about 8 thighs" },
+        { "amount": 0.33, "unit": "cup", "item": "plain yogurt" },
+        { "amount": 3, "unit": "tbsp", "item": "olive oil", "note": "divided" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh lemon juice" },
+        { "amount": 4, "item": "garlic cloves", "note": "grated" },
+        { "amount": 2, "unit": "tsp", "item": "ground cumin" },
+        { "amount": 2, "unit": "tsp", "item": "smoked paprika" },
+        { "amount": 1, "unit": "tsp", "item": "ground coriander" },
+        { "amount": 0.5, "unit": "tsp", "item": "ground turmeric" },
+        { "amount": 0.25, "unit": "tsp", "item": "ground cinnamon" },
+        { "amount": 0.25, "unit": "tsp", "item": "cayenne pepper", "note": "optional" },
+        { "amount": 1.5, "unit": "tsp", "item": "kosher salt" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
+        { "amount": 1, "item": "large red onion", "note": "cut into 8 wedges" }
+      ]
+    },
+    {
+      "title": "Garlic yogurt sauce",
+      "items": [
+        { "amount": 1, "unit": "cup", "item": "plain Greek yogurt" },
+        { "amount": 1, "item": "garlic clove", "note": "finely grated" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh lemon juice" },
+        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 0.25, "unit": "tsp", "item": "kosher salt" },
+        { "amount": 1, "unit": "tbsp", "item": "chopped fresh parsley or dill", "note": "optional" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "amount": 6, "item": "pita breads or flatbreads", "note": "warmed" },
+        { "amount": 2, "item": "tomatoes", "note": "sliced" },
+        { "amount": 1, "item": "cucumber", "note": "sliced" },
+        { "amount": 1, "item": "handful fresh parsley" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Marinate",
+      "text": "In a large bowl, stir together the yogurt, 2 tablespoons of the olive oil, the lemon juice, garlic, cumin, smoked paprika, coriander, turmeric, cinnamon, cayenne, salt and pepper. Add the chicken and turn to coat every piece. Cover and refrigerate for at least 1 hour, or up to 24 hours."
+    },
+    {
+      "title": "Heat the oven",
+      "text": "Set an oven rack in the upper third and heat the oven to 425°F (220°C). Line a large rimmed sheet pan with foil or parchment and brush it lightly with oil."
+    },
+    {
+      "title": "Make the sauce",
+      "text": "Stir the Greek yogurt, garlic, lemon juice, olive oil, salt and herbs together in a small bowl. Refrigerate until serving so the garlic flavor can mellow."
+    },
+    {
+      "title": "Arrange the pan",
+      "text": "Lay the chicken thighs flat on the pan in a single layer, leaving a little space between them. Toss the onion wedges with the remaining 1 tablespoon olive oil and a pinch of salt and tuck them around the chicken."
+    },
+    {
+      "title": "Roast",
+      "text": "Roast for 25 to 30 minutes, until the chicken is browned at the edges and an instant-read thermometer in the thickest piece reads at least 165°F (74°C), the USDA safe temperature for chicken. Thighs are even more tender at 175°F."
+    },
+    {
+      "title": "Slice and crisp",
+      "text": "Let the chicken rest for 5 minutes, then slice it into thin strips on a cutting board. Spread the strips back on the pan with the onions, turn the oven to broil and broil for 2 to 3 minutes, watching closely, until the edges are crisp and darker."
+    },
+    {
+      "title": "Serve",
+      "text": "Warm the pitas. Fill them with chicken, roasted onions, tomato, cucumber and parsley, and spoon on plenty of garlic yogurt sauce. Or serve everything on a platter with rice."
+    }
+  ],
+  "tips": [
+    "Give the chicken room on the pan. Crowded thighs steam and stay pale; use two pans if you double the recipe.",
+    "Pat off any thick blobs of marinade before roasting so the surface browns instead of stewing.",
+    "Do not skip the broil after slicing. Two minutes is what gives the crispy shawarma edges.",
+    "Marinating overnight gives the deepest flavor, but even 1 hour makes a big difference."
+  ],
+  "substitutions": [
+    {
+      "swap": "Chicken thighs",
+      "with": "Chicken breasts, sliced in half horizontally. Roast for 18 to 22 minutes, to 165°F."
+    },
+    {
+      "swap": "Plain yogurt in the marinade",
+      "with": "2 more tablespoons olive oil and 1 extra tablespoon lemon juice for a dairy-free marinade."
+    },
+    {
+      "swap": "Garlic yogurt sauce",
+      "with": "Tahini sauce: 1/3 cup tahini, 3 tablespoons lemon juice, 1 small grated garlic clove, salt and enough cold water to make it pourable."
+    },
+    {
+      "swap": "Pita",
+      "with": "Basmati rice, a big chopped salad, or lettuce leaves for a lighter meal."
+    },
+    {
+      "swap": "Smoked paprika",
+      "with": "Sweet paprika. The flavor is a little less smoky but still very good."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Chicken looks pale and watery",
+      "fix": "The pan was too crowded or the oven was not fully heated. Spread the pieces out, use a hot 425°F oven and finish under the broiler."
+    },
+    {
+      "mistake": "Spices taste burnt",
+      "fix": "The chicken sat too close to the broiler or stayed under it too long. Broil for only 2 to 3 minutes and keep an eye on it."
+    },
+    {
+      "mistake": "Dry chicken",
+      "fix": "Breasts were overcooked, or the chicken was not marinated. Use thighs when you can and check the temperature early."
+    },
+    {
+      "mistake": "Garlic sauce is too sharp",
+      "fix": "Use only 1 small clove and make the sauce at least 15 minutes ahead so the raw garlic softens in the yogurt."
+    }
+  ],
+  "serveWith": [
+    "Classic Creamy Hummus",
+    "Classic Greek Salad",
+    "Basmati rice or warm pita",
+    "Air Fryer Falafel With Lemon Tahini Sauce"
+  ],
+  "storage": {
+    "fridge": "Keep the chicken in an airtight container for up to 4 days. Store the sauce separately for up to 4 days.",
+    "freezer": "Freeze cooked, cooled chicken in a freezer bag for up to 3 months. Thaw overnight in the fridge. The yogurt sauce does not freeze well.",
+    "reheat": "Spread the chicken on a sheet pan and reheat at 400°F (200°C) for 6 to 8 minutes, or in a hot skillet for 3 to 4 minutes, until it reaches 165°F."
+  },
+  "equipment": [
+    {
+      "name": "Large rimmed sheet pan",
+      "amazon": "half sheet pan rimmed aluminum",
+      "why": "Gives the chicken enough room to brown instead of steam."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Tells you exactly when the chicken reaches 165°F."
+    },
+    {
+      "name": "Microplane grater",
+      "amazon": "microplane zester grater",
+      "why": "Grates the garlic into a paste for the marinade and sauce."
+    },
+    {
+      "name": "Glass meal prep containers",
+      "amazon": "glass meal prep containers with lids",
+      "why": "Keeps leftover chicken and sauce ready for quick lunches."
+    }
+  ],
+  "nutrition": {
+    "calories": 470,
+    "protein": 38,
+    "carbs": 36,
+    "fat": 19,
+    "saturatedFat": 5,
+    "fiber": 3,
+    "sugar": 6,
+    "sodium": 880
+  },
+  "faqs": [
+    {
+      "q": "Can I make chicken shawarma without a rotisserie?",
+      "a": "Yes. Roasting marinated thighs on a sheet pan at 425°F, then slicing and broiling them for 2 to 3 minutes, gives the same browned, crispy edges."
+    },
+    {
+      "q": "How long should chicken shawarma marinate?",
+      "a": "At least 1 hour and up to 24 hours in the fridge. Longer than a day can make the texture soft because of the lemon and yogurt."
+    },
+    {
+      "q": "What temperature should chicken shawarma be cooked to?",
+      "a": "Cook it to at least 165°F (74°C) in the thickest part, the USDA safe internal temperature for chicken. Thighs are juiciest around 175°F."
+    },
+    {
+      "q": "Is this recipe halal?",
+      "a": "Yes, when you use halal chicken. The marinade and sauce are made only with yogurt, lemon, garlic, oil and spices."
+    },
+    {
+      "q": "Can I cook chicken shawarma in an air fryer?",
+      "a": "Yes. Air fry the marinated thighs in a single layer at 380°F for 16 to 20 minutes, flipping halfway, until they reach 165°F, then slice and serve."
+    }
+  ]
+}

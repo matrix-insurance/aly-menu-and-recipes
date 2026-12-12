@@ -52,9 +52,9 @@ export const collections: Collection[] = [
     ],
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "lemon-cream-crepes"] },
-      { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-feta-puff-pastry-pie", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "garlic-butter-lobster-tails", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
-      { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread", "kale-pomegranate-walnut-salad"] },
+      { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread", "rosemary-focaccia", "kale-pomegranate-walnut-salad"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "lemon-posset", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate", "sparkling-cranberry-mocktail"] },
     ],
     plan: [
@@ -130,18 +130,18 @@ export const collections: Collection[] = [
   },
   {
     slug: "christmas-appetizers",
-    title: "19 Easy Christmas Appetizers",
-    seoTitle: "19 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
+    title: "20 Easy Christmas Appetizers",
+    seoTitle: "20 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
     description:
-      "19 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, baked brie with honey cashews, hummus, guacamole, crispy shrimp cocktail cups, lemon garlic butter shrimp, air fryer wings, chicken satay, vegetable spring rolls, empanadas, poppers, mozzarella sticks, stuffed mushrooms, garlic Parmesan pull-apart bread, deviled eggs, tomato bruschetta and burrata caprese.",
+      "20 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, baked brie with honey cashews, hummus, guacamole, crispy shrimp cocktail cups, lemon garlic butter shrimp, air fryer wings, chicken satay, vegetable spring rolls, empanadas, poppers, mozzarella sticks, stuffed mushrooms, garlic Parmesan pull-apart bread, spinach feta puff pastry pie, deviled eggs, tomato bruschetta and burrata caprese.",
     intro: [
-      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 19 easy Christmas appetizers cover all of it, from creamy hot dips and a baked brie piled with honey cashews to chicken satay, crispy spring rolls, garlic butter shrimp and a no-cook burrata caprese.",
+      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 20 easy Christmas appetizers cover all of it, from creamy hot dips and a baked brie piled with honey cashews to chicken satay, crispy spring rolls, garlic butter shrimp and a no-cook burrata caprese.",
       "Pick one or two from each group and you have a full appetizer table for Christmas Eve or New Year's Eve. Many of the dips and cold bites can be made ahead, and the spring rolls can be frozen uncooked, so you only need to bake, fry or air fry a couple of things when guests arrive.",
     ],
     groups: [
       { title: "Warm dips and baked brie", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip", "baked-brie-honey-cashews"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "crispy-air-fryer-shrimp", "lemon-garlic-butter-shrimp"] },
-      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "chicken-satay-peanut-sauce", "crispy-vegetable-spring-rolls", "air-fryer-beef-empanadas", "air-fryer-jalapeno-poppers", "air-fryer-mozzarella-sticks", "cheesy-garlic-stuffed-mushrooms", "garlic-parmesan-pull-apart-bread"] },
+      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "chicken-satay-peanut-sauce", "crispy-vegetable-spring-rolls", "air-fryer-beef-empanadas", "air-fryer-jalapeno-poppers", "air-fryer-mozzarella-sticks", "cheesy-garlic-stuffed-mushrooms", "garlic-parmesan-pull-apart-bread", "spinach-feta-puff-pastry-pie"] },
       { title: "Cold, fresh and make-ahead", recipes: ["classic-tomato-bruschetta", "burrata-caprese-salad", "classic-deviled-eggs", "classic-hummus", "easy-homemade-guacamole"] },
     ],
   },
@@ -183,19 +183,19 @@ export const collections: Collection[] = [
   },
   {
     slug: "chicken-dinner-ideas",
-    title: "17 Easy Chicken Dinner Ideas",
-    seoTitle: "17 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
+    title: "18 Easy Chicken Dinner Ideas",
+    seoTitle: "18 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
     description:
-      "17 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, burritos, orange chicken, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad and chicken noodle soup.",
+      "18 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad and chicken noodle soup.",
     intro: [
-      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 17 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
+      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 18 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
       "There is a group for every kind of night: baked and roasted chicken, chicken curries, chicken pasta, takeout favorites made at home, and lighter salads and soup. Whichever you pick, raw chicken is done when it reaches the USDA safe internal temperature of 165°F in the thickest part.",
     ],
     groups: [
       { title: "Baked and roasted chicken", recipes: ["lemon-herb-roast-chicken", "garlic-butter-baked-chicken-thighs", "sheet-pan-chicken-thighs-potatoes", "spinach-stuffed-chicken-breast", "easy-chicken-pot-pie"] },
       { title: "Chicken curries", recipes: ["chicken-tikka-masala", "slow-cooker-butter-chicken", "slow-cooker-chicken-curry"] },
       { title: "Chicken pasta", recipes: ["copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
-      { title: "Takeout favorites at home", recipes: ["chicken-fajitas", "copycat-chipotle-chicken-burrito", "copycat-panda-express-orange-chicken", "crispy-buttermilk-chicken-tenders"] },
+      { title: "Takeout favorites at home", recipes: ["chicken-fajitas", "copycat-chipotle-chicken-burrito", "copycat-panda-express-orange-chicken", "sheet-pan-chicken-shawarma", "crispy-buttermilk-chicken-tenders"] },
       { title: "Salads and soup", recipes: ["chicken-caesar-salad", "grilled-chicken-salad-honey-mustard", "homemade-chicken-noodle-soup"] },
     ],
   },
@@ -218,19 +218,19 @@ export const collections: Collection[] = [
   },
   {
     slug: "new-years-eve-party-food",
-    title: "26 Easy New Year's Eve Party Food Ideas",
-    seoTitle: "26 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
+    title: "27 Easy New Year's Eve Party Food Ideas",
+    seoTitle: "27 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
     description:
-      "26 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, beef empanadas, air fryer falafel, vegetable spring rolls, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, hot chocolate and a sparkling cranberry mocktail.",
+      "27 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, beef empanadas, air fryer falafel, vegetable spring rolls, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, spinach feta puff pastry pie, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, hot chocolate and a sparkling cranberry mocktail.",
     intro: [
-      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 26 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
+      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 27 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
       "Pick a few from each group and you have a full party spread. The dips, deviled eggs, bruschetta topping and crispy chickpeas can be made in the afternoon, the spring rolls and empanadas can wait in the freezer, and the wings, satay and mozzarella sticks cook in minutes once guests arrive.",
     ],
     groups: [
       { title: "Dips for the table", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip", "classic-hummus", "easy-homemade-guacamole"] },
       { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "air-fryer-beef-empanadas", "air-fryer-falafel", "crispy-vegetable-spring-rolls", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp"] },
-      { title: "Make-ahead and a little fancy", recipes: ["baked-brie-honey-cashews", "classic-tomato-bruschetta", "classic-deviled-eggs", "garlic-parmesan-pull-apart-bread", "crispy-air-fryer-chickpeas"] },
+      { title: "Make-ahead and a little fancy", recipes: ["baked-brie-honey-cashews", "classic-tomato-bruschetta", "classic-deviled-eggs", "garlic-parmesan-pull-apart-bread", "spinach-feta-puff-pastry-pie", "crispy-air-fryer-chickpeas"] },
       { title: "Sweets and drinks for midnight", recipes: ["chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "fudgy-brownies", "homemade-hot-chocolate", "sparkling-cranberry-mocktail"] },
     ],
     featureFrom: "2026-12-26",

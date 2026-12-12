@@ -1,0 +1,235 @@
+{
+  "slug": "spinach-feta-puff-pastry-pie",
+  "title": "Spinach Feta Puff Pastry Pie",
+  "seoTitle": "Spinach Feta Puff Pastry Pie (Easy Spanakopita-Style Slab Pie)",
+  "description": "A golden puff pastry slab filled with garlicky spinach, crumbled feta, ricotta, green onions and dill. An easy spanakopita-style vegetarian pie you can cut into squares for a holiday appetizer or serve with salad as a meatless dinner.",
+  "category": "vegetarian",
+  "extraCategories": ["appetizers-snacks", "holiday"],
+  "cuisine": "Greek",
+  "course": "Appetizer",
+  "keywords": [
+    "spinach feta puff pastry",
+    "spinach feta pie",
+    "easy spanakopita",
+    "spinach puff pastry pie",
+    "vegetarian christmas appetizer",
+    "spinach and feta slab pie",
+    "puff pastry appetizer"
+  ],
+  "datePublished": "2026-12-12",
+  "image": {
+    "src": "spinach-feta-puff-pastry-pie/hero.webp",
+    "alt": "Two thick slices of golden pastry pie stacked on brown paper, showing a dark green spinach filling with white chunks of feta",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 18884737",
+    "creditUrl": "https://www.pexels.com/photo/18884737/"
+  },
+  "prepTime": 25,
+  "cookTime": 40,
+  "restTime": 15,
+  "servings": 12,
+  "servingLabel": "appetizer squares (or 6 main servings)",
+  "difficulty": "Easy",
+  "intro": [
+    "I love spanakopita, but brushing sheet after sheet of phyllo is not something I want to do the week of Christmas. This pie gives me the same salty, garlicky spinach and feta filling with two sheets of store-bought puff pastry, and it bakes up tall, flaky and golden.",
+    "The one thing that really matters is squeezing the spinach dry. Frozen spinach holds a lot of water, and if it goes into the filling wet, the bottom crust turns soggy. Squeeze it hard in a clean towel and the pastry stays crisp.",
+    "Cut it into small squares for a party next to Hot Spinach Artichoke Dip and Classic Tomato Bruschetta, or serve bigger slices with Classic Greek Salad for a meatless dinner."
+  ],
+  "whyYoullLove": [
+    "All the flavor of spanakopita with no phyllo to brush",
+    "Can be assembled a day ahead and baked when guests arrive",
+    "Vegetarian and filling enough for a main dish",
+    "Tastes great warm or at room temperature"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Puff pastry",
+      "text": "One 17.3 ounce box has 2 sheets, which is exactly what you need. All-butter puff pastry has the best flavor; read the label to pick a brand you are happy with. Thaw it in the fridge overnight or on the counter for about 40 minutes."
+    },
+    {
+      "title": "Frozen spinach",
+      "text": "Two 10 ounce packages, thawed. Frozen spinach is already chopped and cooked down, which saves a lot of time. It must be squeezed very dry."
+    },
+    {
+      "title": "Feta",
+      "text": "Buy a block packed in brine and crumble it yourself. It is creamier and tastes better than pre-crumbled feta. Taste it before salting the filling, because some feta is very salty."
+    },
+    {
+      "title": "Ricotta and eggs",
+      "text": "Whole milk ricotta makes the filling creamy, and the eggs bind it so the squares hold their shape when cut."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Filling",
+      "items": [
+        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 1, "item": "bunch green onions", "note": "thinly sliced" },
+        { "amount": 3, "item": "garlic cloves", "note": "minced" },
+        { "amount": 20, "unit": "oz", "item": "frozen chopped spinach", "note": "2 packages, thawed and squeezed very dry" },
+        { "amount": 8, "unit": "oz", "item": "feta cheese", "note": "crumbled, about 1 1/2 cups" },
+        { "amount": 1, "unit": "cup", "item": "whole milk ricotta" },
+        { "amount": 2, "item": "large eggs" },
+        { "amount": 2, "unit": "tbsp", "item": "chopped fresh dill", "note": "or 2 tsp dried" },
+        { "amount": 1, "unit": "tsp", "item": "lemon zest" },
+        { "amount": 0.25, "unit": "tsp", "item": "ground nutmeg" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
+        { "amount": 0.25, "unit": "tsp", "item": "kosher salt", "note": "optional, taste first" }
+      ]
+    },
+    {
+      "title": "Pastry",
+      "items": [
+        { "amount": 1, "item": "box frozen puff pastry", "note": "17.3 oz, 2 sheets, thawed" },
+        { "amount": 1, "item": "large egg", "note": "beaten with 1 tbsp water, for brushing" },
+        { "amount": 1, "unit": "tsp", "item": "sesame seeds", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Set a rack in the lower third of the oven and heat it to 400°F (200°C). Line a large rimmed baking sheet with parchment paper."
+    },
+    {
+      "title": "Squeeze the spinach",
+      "text": "Put the thawed spinach in the middle of a clean kitchen towel, twist the towel closed and squeeze over the sink until almost no more liquid comes out. You should end up with about 1 1/2 cups of dense, dry spinach."
+    },
+    {
+      "title": "Cook the aromatics",
+      "text": "Warm the olive oil in a skillet over medium heat. Add the green onions and cook for 2 to 3 minutes until soft, then add the garlic and cook for 30 seconds more. Let it cool for a few minutes."
+    },
+    {
+      "title": "Make the filling",
+      "text": "In a large bowl, beat the 2 eggs. Add the spinach, onion mixture, feta, ricotta, dill, lemon zest, nutmeg and pepper and stir until evenly mixed. Taste a little before the eggs go in if you like, and add salt only if needed."
+    },
+    {
+      "title": "Roll the pastry",
+      "text": "On a lightly floured surface, roll one pastry sheet into a rectangle about 10 by 12 inches and lay it on the lined baking sheet. Roll the second sheet to the same size."
+    },
+    {
+      "title": "Fill and close",
+      "text": "Spread the filling over the bottom sheet, leaving a 1 inch border. Brush the border with egg wash, lay the second sheet on top and press the edges firmly with a fork to seal. Brush the top with egg wash, sprinkle with sesame seeds and cut 5 or 6 small slits so steam can escape."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake for 35 to 40 minutes, until the pastry is puffed and deep golden on top and the bottom is browned when you lift a corner. The filling should reach 160°F (71°C) in the center, the USDA safe temperature for egg dishes."
+    },
+    {
+      "title": "Rest and cut",
+      "text": "Let the pie rest on the baking sheet for 15 minutes so the filling sets, then cut it into 12 squares with a sharp serrated knife."
+    }
+  ],
+  "tips": [
+    "Squeeze the spinach until your hands hurt. Dry spinach is the difference between a crisp crust and a soggy one.",
+    "Keep the puff pastry cold. If it gets soft and sticky while you work, put it back in the fridge for 10 minutes.",
+    "Bake on the lower rack so the bottom gets enough heat to turn golden.",
+    "To make ahead, assemble the pie without the egg wash, cover and refrigerate for up to 24 hours. Brush and bake straight from the fridge, adding 5 minutes."
+  ],
+  "substitutions": [
+    {
+      "swap": "Frozen spinach",
+      "with": "2 pounds fresh spinach, wilted in a large pan, cooled, chopped and squeezed dry."
+    },
+    {
+      "swap": "Ricotta",
+      "with": "Cottage cheese, drained, or 4 ounces softened cream cheese."
+    },
+    {
+      "swap": "Puff pastry",
+      "with": "10 sheets of phyllo for the bottom and 10 for the top, each brushed with melted butter. Bake at 375°F for 45 to 50 minutes."
+    },
+    {
+      "swap": "Dill",
+      "with": "Fresh mint or parsley, or a mix of both."
+    },
+    {
+      "swap": "Feta",
+      "with": "Half feta and half shredded mozzarella for a milder, stretchier filling."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy bottom crust",
+      "fix": "The spinach was not squeezed enough or the pie baked on a high rack. Squeeze it very dry and bake on the lower rack."
+    },
+    {
+      "mistake": "Filling leaks out the sides",
+      "fix": "The border was too thin or not sealed. Leave a full 1 inch border, brush it with egg wash and press firmly with a fork."
+    },
+    {
+      "mistake": "Too salty",
+      "fix": "The feta was very salty and extra salt was added. Taste the feta first and skip the salt if it is already salty."
+    },
+    {
+      "mistake": "Squares fall apart when cut",
+      "fix": "It was cut straight from the oven. Let it rest 15 minutes so the eggs and cheese set."
+    }
+  ],
+  "serveWith": [
+    "Classic Greek Salad",
+    "Creamy Tomato Basil Soup",
+    "Hot Spinach Artichoke Dip",
+    "Classic Tomato Bruschetta"
+  ],
+  "storage": {
+    "fridge": "Keep leftovers covered in the fridge for up to 4 days.",
+    "freezer": "Freeze baked, cooled squares wrapped in foil in a freezer bag for up to 2 months. Reheat from frozen.",
+    "reheat": "Reheat squares on a baking sheet at 350°F (175°C) for 10 to 12 minutes (18 to 20 minutes from frozen) until hot and crisp. The microwave makes the pastry soft."
+  },
+  "equipment": [
+    {
+      "name": "Rimmed baking sheet",
+      "amazon": "half sheet pan rimmed aluminum",
+      "why": "Holds the slab pie and catches any butter from the pastry."
+    },
+    {
+      "name": "Parchment paper sheets",
+      "amazon": "precut parchment paper sheets half sheet",
+      "why": "Stops the pastry from sticking and makes it easy to slide the pie off."
+    },
+    {
+      "name": "Pastry brush",
+      "amazon": "silicone pastry brush",
+      "why": "Brushes on the egg wash for a shiny, golden top."
+    },
+    {
+      "name": "Rolling pin",
+      "amazon": "french rolling pin wood",
+      "why": "Rolls the pastry sheets out to the right size."
+    }
+  ],
+  "nutrition": {
+    "calories": 290,
+    "protein": 9,
+    "carbs": 18,
+    "fat": 21,
+    "saturatedFat": 8,
+    "fiber": 2,
+    "sugar": 1,
+    "sodium": 420
+  },
+  "faqs": [
+    {
+      "q": "Is this the same as spanakopita?",
+      "a": "It has the same spinach and feta filling, but it uses puff pastry instead of layered phyllo. It is quicker to make and bakes up taller and flakier."
+    },
+    {
+      "q": "Can I make spinach feta pie ahead of time?",
+      "a": "Yes. Assemble it, cover and refrigerate for up to 24 hours, then brush with egg wash and bake straight from the fridge, adding about 5 minutes."
+    },
+    {
+      "q": "How do I keep the bottom from getting soggy?",
+      "a": "Squeeze the spinach very dry and bake the pie on the lower oven rack at 400°F until the bottom is browned."
+    },
+    {
+      "q": "Can I serve it at room temperature?",
+      "a": "Yes. It is good warm or at room temperature, which makes it easy for a party. Do not leave it out for more than 2 hours."
+    },
+    {
+      "q": "Is this recipe vegetarian?",
+      "a": "Yes. It contains cheese and eggs but no meat. If you avoid animal rennet, choose feta and ricotta labeled with microbial or vegetable rennet."
+    }
+  ]
+}
