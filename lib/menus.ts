@@ -118,7 +118,7 @@ export const menus: ChainMenu[] = [
       { name: "Spicy Deluxe Meal", price: 10.65 },
       { name: "Grilled Chicken Sandwich Meal", price: 10.69 },
     ],
-    comboNote: "Meals come with medium Waffle Potato Fries and a medium drink.",
+    comboNote: "Meals come with medium Waffle Potato Fries and a medium drink. For the holidays, Chick-fil-A has brought back the Peppermint Chip Milkshake and Chicken Tortilla Soup, along with seasonal peppermint coffees (Peppermint Chip Frosted Coffee, Peppermint Iced Coffee and Peppermint Hot Coffee) and the new limited-time Peppermint Cream Cold Brew. Prices vary by restaurant.",
     budget: [
       {
         title: "Around $6",
@@ -256,7 +256,7 @@ export const menus: ChainMenu[] = [
       { name: "Dave's Double Combo", price: 11.09 },
       { name: "Holiday Box", price: 11.99, note: "starting price; Dave's Double or 10 pc Nuggets, small fries, a small drink and 1 of 4 retro knit hats, through January 11, 2027 or while supplies last" },
     ],
-    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal and the Holiday Box come with small fries and a small drink and are limited time offers. Biggie deals and their choices vary by restaurant. Wendy's is also selling a $3 Frosty Key Tag that gets you a free Jr. Classic Frosty with a purchase once a day, through December 31, 2027.",
+    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal and the Holiday Box come with small fries and a small drink and are limited time offers. Biggie deals and their choices vary by restaurant. For the holidays, Wendy's also has the limited-time Peppermint Frosty Swirl and Peppermint Brownie Frosty Fusion. The $3 Frosty Key Tag is on sale through January 31, 2027 and gets you a free Jr. Classic Frosty with any in-restaurant purchase, once per visit, through December 31, 2027.",
     budget: [
       {
         title: "Around $6",

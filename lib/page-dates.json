@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -21,7 +21,7 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
@@ -53,11 +53,11 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
-  "modified": "2026-12-11"
+  "modified": "2026-12-13"
  },
  "/category/salads/": {
   "published": "2026-11-06",
@@ -65,7 +65,7 @@
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -73,55 +73,55 @@
  },
  "/category/soups-stews/": {
   "published": "2026-11-06",
-  "modified": "2026-12-06"
+  "modified": "2026-12-13"
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/ground-beef-dinners/": {
   "published": "2026-12-03",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/new-years-eve-party-food/": {
   "published": "2026-12-04",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -137,7 +137,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -145,7 +145,7 @@
  },
  "/menu/chick-fil-a/": {
   "published": "2026-11-08",
-  "modified": "2026-11-08"
+  "modified": "2026-12-13"
  },
  "/menu/chipotle/": {
   "published": "2026-11-10",
@@ -189,7 +189,7 @@
  },
  "/menu/wendys/": {
   "published": "2026-11-08",
-  "modified": "2026-12-09"
+  "modified": "2026-12-13"
  },
  "/menu/whataburger/": {
   "published": "2026-11-12",
@@ -306,6 +306,10 @@
  "/recipe/chana-masala/": {
   "published": "2026-12-08",
   "modified": "2026-12-08"
+ },
+ "/recipe/cheese-and-pepper-quesadillas/": {
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
  },
  "/recipe/cheesy-garlic-stuffed-mushrooms/": {
   "published": "2026-11-16",
@@ -471,9 +475,17 @@
   "published": "2026-11-24",
   "modified": "2026-12-12"
  },
+ "/recipe/creamy-mushroom-soup/": {
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
+ },
  "/recipe/creamy-tomato-basil-soup/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
+ },
+ "/recipe/creamy-tomato-shrimp-pasta/": {
+  "published": "2026-12-13",
+  "modified": "2026-12-13"
  },
  "/recipe/crispy-air-fryer-chickpeas/": {
   "published": "2026-12-11",
@@ -849,7 +861,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-12-12"
+  "modified": "2026-12-13"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
