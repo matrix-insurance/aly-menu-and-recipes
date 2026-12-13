@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 108 recipes
+Total: 111 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -33,6 +33,7 @@ Total: 108 recipes
 - blueberry-muffins
 - burrata-caprese-salad
 - chana-masala
+- cheese-and-pepper-quesadillas
 - cheesy-garlic-stuffed-mushrooms
 - chicken-fajitas
 - chicken-satay-peanut-sauce
@@ -56,7 +57,9 @@ Total: 108 recipes
 - creamy-broccoli-soup
 - creamy-cauliflower-soup
 - creamy-mushroom-risotto
+- creamy-mushroom-soup
 - creamy-tomato-basil-soup
+- creamy-tomato-shrimp-pasta
 - crispy-air-fryer-chickpeas
 - crispy-air-fryer-shrimp
 - crispy-buttermilk-chicken-tenders
@@ -184,6 +187,9 @@ Our version:
 - 2026-12-12: searched Pexels again for the three dishes left on the list. Christmas crack: the saltine search shows only plain crackers and Christmas crackers. Cranberry brie bites: only puff pastry snacks and cranberry scones, no brie bites. Tuscan chicken pasta: only plain creamy chicken penne and fettuccine (12866988, 2703468), no sun-dried tomatoes or spinach. All three stay on the list.
 - 2026-12-12: own picks added instead (smallest categories: vegetarian 7, chicken 9, baking-bread 9, plus Christmas and New Year): spinach-feta-puff-pastry-pie (Pexels 18884737, two slices of spinach feta pie on brown paper), sheet-pan-chicken-shawarma (Pexels 32845317, chopped chicken shawarma on a white plate with garlic sauce, cropped from portrait) and rosemary-focaccia (Pexels 30666809, sliced rosemary focaccia close-up).
 - 2026-12-12: christmas-appetizers updated from 19 to 20 (added spinach-feta-puff-pastry-pie), chicken-dinner-ideas from 17 to 18 (added sheet-pan-chicken-shawarma) and new-years-eve-party-food from 26 to 27 (added spinach-feta-puff-pastry-pie). Collage pins rebuilt with "20", "18" and "27" (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. rosemary-focaccia (sides) and spinach-feta-puff-pastry-pie (to start) also added to the christmas-recipes page (no number). christmas-side-dishes kept at 18 (pins scheduled); the focaccia could join it later with new pins.
+- 2026-12-13: searched Pexels again for the three dishes left on the list (pexels.com search pages could not be opened this run, so searched Pexels through web search). Christmas crack: only toffee candy (14631349) and chocolate Santas. Cranberry brie bites: only puff pastry snacks, cheese platters and cranberry bread. Tuscan chicken pasta: only pesto pasta, plain chicken pasta (10165859, 10165873) and a creamy tomato shrimp pasta (29160624, no chicken, no spinach). All three stay on the list.
+- 2026-12-13: own picks added instead (smallest categories: pasta 8, appetizers-snacks 8, soups-stews 9, vegetarian 8, plus Christmas and New Year): creamy-tomato-shrimp-pasta (Pexels 29160624, casarecce with shrimp in creamy tomato sauce, cropped from portrait), creamy-mushroom-soup (Pexels 39927805, bowl of creamy mushroom soup with browned mushroom slices on a wooden table) and cheese-and-pepper-quesadillas (Pexels 4955210, quesadilla wedges with lime and red and green salsa).
+- 2026-12-13: easy-pasta-recipes updated from 14 to 15 (added creamy-tomato-shrimp-pasta) and new-years-eve-party-food from 27 to 28 (added cheese-and-pepper-quesadillas). Collage pins rebuilt with "15" and "28" (public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. creamy-mushroom-soup added to the christmas-recipes page (to start, no number). No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

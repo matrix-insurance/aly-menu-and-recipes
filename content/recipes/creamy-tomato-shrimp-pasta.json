@@ -1,0 +1,229 @@
+{
+  "slug": "creamy-tomato-shrimp-pasta",
+  "title": "Creamy Tomato Shrimp Pasta",
+  "seoTitle": "Creamy Tomato Shrimp Pasta (30-Minute Pink Sauce Pasta)",
+  "description": "Short pasta and juicy shrimp in a creamy tomato sauce with garlic, Parmesan and a little chili heat. A 30 minute weeknight dinner made in one skillet while the pasta boils, with no cooking alcohol.",
+  "category": "pasta",
+  "extraCategories": ["seafood"],
+  "cuisine": "Italian-American",
+  "course": "Main Course",
+  "keywords": [
+    "creamy tomato shrimp pasta",
+    "shrimp pasta with tomato cream sauce",
+    "pink sauce pasta with shrimp",
+    "easy shrimp pasta",
+    "30 minute shrimp pasta",
+    "shrimp pasta with cream sauce"
+  ],
+  "datePublished": "2026-12-13",
+  "image": {
+    "src": "creamy-tomato-shrimp-pasta/hero.webp",
+    "alt": "Overhead view of casarecce pasta with shrimp in a creamy tomato sauce, topped with grated Parmesan and chopped parsley on a white plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 29160624",
+    "creditUrl": "https://www.pexels.com/photo/29160624/"
+  },
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "difficulty": "Easy",
+  "intro": [
+    "This is the pasta I make when I want something that feels like a restaurant dinner but I only have half an hour. Shrimp get a quick sear in garlic and olive oil, then crushed tomatoes and cream turn into a soft pink sauce that clings to every piece of pasta.",
+    "The trick is to cook the shrimp first and take them out of the pan. They go back in at the very end, so they stay plump and tender instead of turning rubbery while the sauce simmers. A splash of starchy pasta water makes the sauce glossy without adding more cream.",
+    "A spoon of tomato paste cooked until it darkens, a pinch of smoked paprika and a squeeze of lemon give the sauce real depth. I like it with Garlic Parmesan Pull-Apart Bread and a simple green salad, and it is fancy enough for a holiday weeknight."
+  ],
+  "whyYoullLove": [
+    "On the table in 30 minutes",
+    "Juicy shrimp that never overcook",
+    "Creamy sauce with no cooking alcohol",
+    "Uses pantry staples: canned tomatoes, pasta and garlic"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Shrimp",
+      "text": "Large shrimp (26 to 30 per pound), peeled and deveined, are the easiest to cook evenly. Frozen raw shrimp work well; thaw them in the fridge overnight or in a bowl of cold water for 10 minutes, then pat them very dry."
+    },
+    {
+      "title": "Pasta",
+      "text": "Casarecce, penne or rigatoni all hold the sauce well. Any short shape with ridges or curls is a good choice."
+    },
+    {
+      "title": "Crushed tomatoes",
+      "text": "A 14.5 ounce can of crushed tomatoes gives a smooth sauce with a little texture. Tomato puree (passata) makes it silkier."
+    },
+    {
+      "title": "Heavy cream",
+      "text": "Heavy cream will not curdle when it meets the acidic tomatoes. Half-and-half can split, so add it off the heat if you use it."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Pasta and shrimp",
+      "items": [
+        { "amount": 12, "unit": "oz", "item": "casarecce or penne pasta" },
+        { "amount": 1, "unit": "lb", "item": "large raw shrimp", "note": "peeled and deveined, patted dry" },
+        { "amount": 0.5, "unit": "tsp", "item": "smoked paprika" },
+        { "amount": 0.5, "unit": "tsp", "item": "kosher salt", "note": "plus more for the pasta water" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 2, "unit": "tbsp", "item": "olive oil", "note": "divided" }
+      ]
+    },
+    {
+      "title": "Creamy tomato sauce",
+      "items": [
+        { "amount": 1, "unit": "tbsp", "item": "unsalted butter" },
+        { "amount": 1, "item": "small shallot", "note": "finely chopped" },
+        { "amount": 4, "item": "garlic cloves", "note": "minced" },
+        { "amount": 0.25, "amountMax": 0.5, "unit": "tsp", "item": "red pepper flakes" },
+        { "amount": 2, "unit": "tbsp", "item": "tomato paste" },
+        { "amount": 14.5, "unit": "oz", "item": "can crushed tomatoes" },
+        { "amount": 0.75, "unit": "cup", "item": "heavy cream" },
+        { "amount": 0.5, "unit": "cup", "item": "grated Parmesan", "note": "plus more to serve" },
+        { "amount": 1, "unit": "tsp", "item": "fresh lemon juice" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh parsley", "note": "chopped" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Boil the pasta",
+      "text": "Bring a large pot of water to a boil and add 1 tablespoon of kosher salt. Cook the pasta 1 minute less than the package says, usually 9 to 11 minutes. Before draining, scoop out 1 cup of the pasta water and set it aside."
+    },
+    {
+      "title": "Season and sear the shrimp",
+      "text": "While the water heats, toss the shrimp with the smoked paprika, 1/2 teaspoon salt and the pepper. Heat 1 tablespoon of the olive oil in a large skillet over medium-high heat. Add the shrimp in a single layer and cook for 1 to 2 minutes per side, just until pink and opaque. They should reach 145°F (63°C) inside. Move them to a plate."
+    },
+    {
+      "title": "Start the sauce",
+      "text": "Lower the heat to medium. Add the remaining 1 tablespoon olive oil and the butter to the same skillet. Add the shallot and cook for 2 minutes, until soft. Stir in the garlic and red pepper flakes and cook for 30 seconds, until fragrant."
+    },
+    {
+      "title": "Cook the tomatoes",
+      "text": "Stir in the tomato paste and cook for 1 minute, until it darkens slightly. Add the crushed tomatoes, scrape up any browned bits from the shrimp and simmer for 5 minutes, stirring now and then, until slightly thickened."
+    },
+    {
+      "title": "Add the cream",
+      "text": "Lower the heat to medium-low and stir in the heavy cream. Simmer gently for 2 minutes, then stir in the Parmesan until melted. Taste and add salt if needed."
+    },
+    {
+      "title": "Toss everything together",
+      "text": "Add the drained pasta to the skillet with 1/4 cup of the reserved pasta water and toss for 1 minute, until the sauce coats every piece. Add more pasta water a splash at a time if it looks thick. Return the shrimp and any juices on the plate, then stir in the lemon juice and cook for 30 seconds just to warm the shrimp."
+    },
+    {
+      "title": "Serve",
+      "text": "Sprinkle with parsley and extra Parmesan and serve right away."
+    }
+  ],
+  "tips": [
+    "Pat the shrimp very dry before seasoning. Wet shrimp steam instead of searing and leave no browned bits for the sauce.",
+    "Take the shrimp out as soon as they turn opaque. They finish cooking when they go back into the hot sauce.",
+    "Undercook the pasta by 1 minute. It finishes in the sauce and soaks up flavor without going soft.",
+    "Grate the Parmesan yourself. Pre-shredded cheese has anti-caking powder that can make the sauce grainy."
+  ],
+  "substitutions": [
+    {
+      "swap": "Shrimp",
+      "with": "1 pound boneless, skinless chicken breast cut into 1 inch pieces. Cook until the center reads 165°F (74°C)."
+    },
+    {
+      "swap": "Heavy cream",
+      "with": "Half-and-half, stirred in off the heat so it does not split. The sauce will be a little thinner."
+    },
+    {
+      "swap": "Shallot",
+      "with": "1/4 of a small yellow onion, finely chopped."
+    },
+    {
+      "swap": "Casarecce",
+      "with": "Penne, rigatoni, fusilli or spaghetti."
+    },
+    {
+      "swap": "Fresh parsley",
+      "with": "Torn fresh basil leaves."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Rubbery shrimp",
+      "fix": "They cooked too long. Sear them only until opaque, take them out, and add them back at the very end."
+    },
+    {
+      "mistake": "Sauce split or looks grainy",
+      "fix": "The heat was too high after the cream went in, or pre-shredded cheese was used. Keep it at a gentle simmer and use freshly grated Parmesan."
+    },
+    {
+      "mistake": "Sauce too thick or dry",
+      "fix": "Pasta keeps absorbing liquid. Loosen it with a splash of the reserved pasta water right before serving."
+    },
+    {
+      "mistake": "Sauce tastes flat",
+      "fix": "It needs salt or acid. Add a pinch of salt and a little more lemon juice, then taste again."
+    }
+  ],
+  "serveWith": [
+    "Garlic Parmesan Pull-Apart Bread",
+    "Burrata Caprese Salad",
+    "Garlic Green Beans",
+    "Copycat Olive Garden Salad"
+  ],
+  "storage": {
+    "fridge": "Store leftovers in an airtight container in the fridge for up to 2 days. Shrimp are best eaten soon after cooking.",
+    "freezer": "Freezing is not recommended. The cream sauce can separate and the shrimp turn tough when thawed.",
+    "reheat": "Warm in a skillet over medium-low heat with 2 to 3 tablespoons of water or milk, stirring gently, until it reaches 165°F (74°C). Or microwave covered in 45 second bursts."
+  },
+  "equipment": [
+    {
+      "name": "12 inch stainless steel skillet",
+      "amazon": "12 inch stainless steel skillet",
+      "why": "Big enough to sear the shrimp in one layer and toss all the pasta in the sauce."
+    },
+    {
+      "name": "Large pasta pot",
+      "amazon": "8 quart stock pot with lid",
+      "why": "Gives the pasta room to cook evenly without sticking."
+    },
+    {
+      "name": "Microplane grater",
+      "amazon": "microplane zester grater",
+      "why": "Grates Parmesan finely so it melts smoothly into the sauce."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Confirms the shrimp reached 145°F without overcooking them."
+    }
+  ],
+  "nutrition": {
+    "calories": 720,
+    "protein": 38,
+    "carbs": 70,
+    "fat": 31,
+    "saturatedFat": 15,
+    "fiber": 4,
+    "sugar": 7,
+    "sodium": 900
+  },
+  "faqs": [
+    {
+      "q": "How do I know when shrimp are cooked?",
+      "a": "They turn pink and opaque all the way through and curl into a loose C shape. The USDA safe internal temperature for shrimp is 145°F (63°C). A tight O shape means they are overcooked."
+    },
+    {
+      "q": "Can I use frozen shrimp?",
+      "a": "Yes. Use frozen raw shrimp, thaw them in the fridge overnight or under cold running water for about 10 minutes, then pat them very dry before seasoning."
+    },
+    {
+      "q": "Can I make this without heavy cream?",
+      "a": "You can use half-and-half added off the heat, or stir in 1/2 cup of whole milk with 2 tablespoons of cream cheese. The sauce will be lighter but still creamy."
+    },
+    {
+      "q": "What gives the sauce its flavor?",
+      "a": "Tomato paste cooked until it darkens, a pinch of smoked paprika, garlic, Parmesan and a squeeze of lemon. The browned bits left from searing the shrimp add the rest."
+    },
+    {
+      "q": "Can I make it ahead?",
+      "a": "You can make the sauce up to 2 days ahead and keep it in the fridge. Reheat it gently, cook the pasta and shrimp fresh, then toss everything together."
+    }
+  ]
+}

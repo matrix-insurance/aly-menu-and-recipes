@@ -1,0 +1,231 @@
+{
+  "slug": "cheese-and-pepper-quesadillas",
+  "title": "Cheese and Pepper Quesadillas",
+  "seoTitle": "Cheese and Pepper Quesadillas (Crispy Vegetarian Quesadillas in 20 Minutes)",
+  "description": "Crispy, golden flour tortillas filled with melted Monterey Jack and cheddar, sweet red pepper, spinach and green onion. Cut into wedges and served with salsa and lime. A 20 minute vegetarian snack, party appetizer or easy dinner.",
+  "category": "appetizers-snacks",
+  "extraCategories": ["vegetarian"],
+  "cuisine": "Tex-Mex",
+  "course": "Appetizer",
+  "keywords": [
+    "cheese quesadillas",
+    "vegetable quesadillas",
+    "pepper quesadillas",
+    "vegetarian quesadillas",
+    "easy quesadilla recipe",
+    "crispy quesadillas",
+    "party appetizer"
+  ],
+  "datePublished": "2026-12-13",
+  "image": {
+    "src": "cheese-and-pepper-quesadillas/hero.webp",
+    "alt": "Golden quesadilla wedges with red pepper, topped with chili flakes, sesame seeds and cilantro, on parchment with lime wedges and small bowls of red and green salsa",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 4955210",
+    "creditUrl": "https://www.pexels.com/photo/4955210/"
+  },
+  "prepTime": 10,
+  "cookTime": 12,
+  "servings": 6,
+  "servingLabel": "servings (2 wedges each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Quesadillas are what I make when friends drop by and I need something hot on the table fast. Everyone loves melted cheese in a crispy tortilla, and these take about 20 minutes from start to finish.",
+    "The filling is simple: two cheeses for the best melt, diced red pepper softened for a couple of minutes, a handful of spinach and some green onion. I brush the outside with a little butter so the tortillas turn evenly golden, then sprinkle chili flakes and sesame seeds on top for crunch and color.",
+    "Cut them into wedges and set them out with salsa, lime and a bowl of Easy Homemade Guacamole for a New Year's Eve or game day spread. They also make a quick meatless dinner with a side salad."
+  ],
+  "whyYoullLove": [
+    "Ready in about 20 minutes",
+    "Crispy outside, gooey inside, no soggy tortillas",
+    "Vegetarian and easy to change up with what you have",
+    "Cuts into 12 wedges for a party platter"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Flour tortillas",
+      "text": "Large 10 inch flour tortillas fold in half neatly and hold plenty of filling. Soft, fresh tortillas fold without cracking."
+    },
+    {
+      "title": "Cheese",
+      "text": "Monterey Jack melts smoothly and cheddar adds flavor. Shred it yourself from a block if you can; it melts better than pre-shredded cheese."
+    },
+    {
+      "title": "Red bell pepper",
+      "text": "A quick 2 minute saute softens the pepper and cooks off extra moisture, so the tortillas stay crisp."
+    },
+    {
+      "title": "Chili flakes and sesame seeds",
+      "text": "Optional, but they toast on the buttered tortilla and add crunch. Red pepper flakes or a pinch of chili powder both work."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Filling",
+      "items": [
+        { "amount": 1, "unit": "tsp", "item": "olive oil" },
+        { "amount": 1, "item": "large red bell pepper", "note": "finely diced" },
+        { "amount": 1, "unit": "cup", "item": "baby spinach", "note": "chopped" },
+        { "amount": 2, "item": "green onions", "note": "thinly sliced" },
+        { "amount": 0.5, "unit": "tsp", "item": "ground cumin" },
+        { "amount": 2, "unit": "cups", "item": "shredded Monterey Jack cheese", "note": "8 oz" },
+        { "amount": 1, "unit": "cup", "item": "shredded sharp cheddar cheese", "note": "4 oz" }
+      ]
+    },
+    {
+      "title": "Tortillas and topping",
+      "items": [
+        { "amount": 4, "item": "large flour tortillas", "note": "10 inch" },
+        { "amount": 1.5, "unit": "tbsp", "item": "unsalted butter", "note": "melted" },
+        { "amount": 1, "unit": "tsp", "item": "sesame seeds" },
+        { "amount": 0.25, "unit": "tsp", "item": "red pepper flakes or chili powder" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "amount": 0.5, "unit": "cup", "item": "red salsa" },
+        { "amount": 0.5, "unit": "cup", "item": "salsa verde" },
+        { "amount": 1, "item": "lime", "note": "cut into wedges" },
+        { "amount": 2, "unit": "tbsp", "item": "fresh cilantro leaves" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cook the vegetables",
+      "text": "Heat the olive oil in a large nonstick skillet over medium heat. Add the red pepper and cook for 2 minutes, until just soft. Add the spinach, green onions and cumin and stir for 1 minute, until the spinach wilts. Tip into a bowl, let cool for 2 minutes, then wipe the skillet clean."
+    },
+    {
+      "title": "Fill the tortillas",
+      "text": "Mix the two cheeses together. Lay the tortillas flat. On one half of each tortilla, sprinkle a small handful of cheese, a quarter of the vegetables, then another handful of cheese. Fold the empty half over and press gently."
+    },
+    {
+      "title": "Butter and season",
+      "text": "Brush the top of each folded quesadilla with melted butter and sprinkle with a little of the sesame seeds and red pepper flakes."
+    },
+    {
+      "title": "Cook until crisp",
+      "text": "Heat the skillet over medium heat. Place 2 quesadillas in the pan, buttered side down, and brush the tops with butter and sprinkle with the remaining seeds and flakes. Cook for 2 to 3 minutes, until golden and crisp underneath. Flip carefully with a wide spatula and cook 2 to 3 minutes more, until the second side is golden and the cheese is fully melted. Repeat with the other 2 quesadillas."
+    },
+    {
+      "title": "Rest and cut",
+      "text": "Let the quesadillas rest on a cutting board for 1 minute so the cheese sets a little, then cut each into 3 wedges."
+    },
+    {
+      "title": "Serve",
+      "text": "Arrange the wedges on a board with the red salsa, salsa verde, lime wedges and cilantro, and serve warm."
+    }
+  ],
+  "tips": [
+    "Keep the heat at medium. If the pan is too hot, the tortilla burns before the cheese in the middle melts.",
+    "Put cheese on both the bottom and the top of the filling. It acts as glue and holds the quesadilla together when you flip it.",
+    "To keep a batch warm for a party, set cooked quesadillas on a wire rack on a baking sheet in a 200°F (95°C) oven for up to 20 minutes.",
+    "Do not overfill. About 3/4 cup of cheese per quesadilla melts through without leaking out the sides."
+  ],
+  "substitutions": [
+    {
+      "swap": "Monterey Jack and cheddar",
+      "with": "Mozzarella, pepper Jack or a Mexican cheese blend."
+    },
+    {
+      "swap": "Spinach",
+      "with": "1/2 cup drained black beans, corn kernels or sauteed mushrooms."
+    },
+    {
+      "swap": "Make it with chicken",
+      "with": "Add 1 1/2 cups shredded cooked halal chicken to the filling. Cook until the center of the quesadilla is hot, 165°F (74°C)."
+    },
+    {
+      "swap": "Flour tortillas",
+      "with": "Whole wheat tortillas, or 8 corn tortillas made into 4 stacked quesadillas."
+    },
+    {
+      "swap": "Butter",
+      "with": "Olive oil or avocado oil, brushed on the same way."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Burnt tortilla, unmelted cheese",
+      "fix": "The pan was too hot. Cook over medium heat so the outside browns at the same pace the cheese melts."
+    },
+    {
+      "mistake": "Soggy quesadillas",
+      "fix": "The vegetables were wet or added raw. Saute them first so the extra moisture cooks off."
+    },
+    {
+      "mistake": "Filling falls out when flipping",
+      "fix": "Layer cheese below and above the vegetables, press the tortilla closed and use a wide spatula."
+    },
+    {
+      "mistake": "Tortilla cracks when folding",
+      "fix": "The tortillas were cold or dry. Warm them for 10 seconds in the microwave before filling."
+    }
+  ],
+  "serveWith": [
+    "Easy Homemade Guacamole",
+    "Ground Beef Tacos",
+    "Copycat Wendy's Taco Salad",
+    "Frozen Strawberry Lemonade"
+  ],
+  "storage": {
+    "fridge": "Store cooled quesadillas wrapped in foil or in an airtight container in the fridge for up to 3 days.",
+    "freezer": "Freeze cooled, uncut quesadillas wrapped in foil and placed in a freezer bag for up to 2 months.",
+    "reheat": "Reheat in a dry skillet over medium-low heat for 2 to 3 minutes per side, or in the air fryer at 350°F (175°C) for 4 to 5 minutes (8 to 10 minutes from frozen), until crisp and the center is hot, 165°F (74°C)."
+  },
+  "equipment": [
+    {
+      "name": "12 inch nonstick skillet",
+      "amazon": "12 inch nonstick frying pan",
+      "why": "Fits two quesadillas at once and browns them evenly without sticking."
+    },
+    {
+      "name": "Wide fish spatula",
+      "amazon": "slotted fish spatula",
+      "why": "Slides under the whole quesadilla so it flips in one piece."
+    },
+    {
+      "name": "Pastry brush",
+      "amazon": "silicone pastry brush",
+      "why": "Brushes a thin, even layer of butter on the tortillas."
+    },
+    {
+      "name": "Box grater",
+      "amazon": "stainless steel box grater",
+      "why": "Shreds block cheese, which melts smoother than pre-shredded."
+    }
+  ],
+  "nutrition": {
+    "calories": 400,
+    "protein": 17,
+    "carbs": 26,
+    "fat": 25,
+    "saturatedFat": 13,
+    "fiber": 2,
+    "sugar": 2,
+    "sodium": 700
+  },
+  "faqs": [
+    {
+      "q": "How do you keep quesadillas from getting soggy?",
+      "a": "Cook the vegetables first to remove extra moisture, do not overfill, and cook over medium heat in a lightly buttered pan so the tortilla crisps."
+    },
+    {
+      "q": "What is the best cheese for quesadillas?",
+      "a": "A good melting cheese like Monterey Jack, mixed with cheddar for flavor. Oaxaca cheese and mozzarella also melt well."
+    },
+    {
+      "q": "Can I make quesadillas in the oven for a crowd?",
+      "a": "Yes. Place filled, buttered quesadillas on 2 baking sheets and bake at 425°F (220°C) for 5 minutes, flip, and bake 4 to 6 minutes more, until golden and the cheese is melted."
+    },
+    {
+      "q": "Can I make quesadillas ahead for a party?",
+      "a": "You can fill and fold them up to 1 day ahead and keep them covered in the fridge. Cook them just before serving, or keep cooked ones warm on a rack in a 200°F oven for up to 20 minutes."
+    },
+    {
+      "q": "Can I add meat?",
+      "a": "Yes. Shredded cooked halal chicken or seasoned ground beef both work. Make sure meat fillings are fully cooked and the center reaches 165°F (74°C)."
+    }
+  ]
+}

@@ -52,7 +52,7 @@ export const collections: Collection[] = [
     ],
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "lemon-cream-crepes"] },
-      { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-feta-puff-pastry-pie", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-feta-puff-pastry-pie", "creamy-mushroom-soup", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "garlic-butter-lobster-tails", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread", "rosemary-focaccia", "kale-pomegranate-walnut-salad"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "lemon-posset", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate", "sparkling-cranberry-mocktail"] },
@@ -147,19 +147,19 @@ export const collections: Collection[] = [
   },
   {
     slug: "easy-pasta-recipes",
-    title: "14 Easy Pasta Recipes",
-    seoTitle: "14 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
+    title: "15 Easy Pasta Recipes",
+    seoTitle: "15 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
     description:
-      "14 easy pasta recipes for family dinners: beef lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, garlic butter shrimp spaghetti, shrimp primavera, spaghetti aglio e olio, pesto pasta, Greek pasta salad and pesto bow tie pasta salad.",
+      "15 easy pasta recipes for family dinners: beef lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, garlic butter shrimp spaghetti, creamy tomato shrimp pasta, shrimp primavera, spaghetti aglio e olio, pesto pasta, Greek pasta salad and pesto bow tie pasta salad.",
     intro: [
-      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 14 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
+      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 15 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
       "There is a group for every kind of night: baked pasta you can assemble ahead, rich beef sauces, creamy chicken pasta, quick shrimp dinners and four fresh and simple options. Every recipe uses beef, chicken, seafood or vegetables only, with no alcohol in any sauce.",
     ],
     groups: [
       { title: "Baked pasta for a crowd", recipes: ["classic-beef-lasagna", "classic-baked-ziti", "baked-mac-and-cheese"] },
       { title: "Beef and meat sauce", recipes: ["easy-spaghetti-bolognese", "slow-cooker-beef-stroganoff", "beef-udon-stir-fry"] },
       { title: "Creamy chicken pasta", recipes: ["copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
-      { title: "Quick shrimp pasta", recipes: ["garlic-butter-shrimp-spaghetti", "shrimp-pasta-primavera"] },
+      { title: "Quick shrimp pasta", recipes: ["garlic-butter-shrimp-spaghetti", "creamy-tomato-shrimp-pasta", "shrimp-pasta-primavera"] },
       { title: "Fresh, light and simple", recipes: ["spaghetti-aglio-e-olio", "basil-pesto-pasta", "greek-pasta-salad", "pesto-bow-tie-pasta-salad"] },
     ],
   },
@@ -218,17 +218,17 @@ export const collections: Collection[] = [
   },
   {
     slug: "new-years-eve-party-food",
-    title: "27 Easy New Year's Eve Party Food Ideas",
-    seoTitle: "27 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
+    title: "28 Easy New Year's Eve Party Food Ideas",
+    seoTitle: "28 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
     description:
-      "27 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, beef empanadas, air fryer falafel, vegetable spring rolls, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, spinach feta puff pastry pie, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, hot chocolate and a sparkling cranberry mocktail.",
+      "28 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, beef empanadas, air fryer falafel, vegetable spring rolls, cheese and pepper quesadillas, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, spinach feta puff pastry pie, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, hot chocolate and a sparkling cranberry mocktail.",
     intro: [
-      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 27 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
+      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 28 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
       "Pick a few from each group and you have a full party spread. The dips, deviled eggs, bruschetta topping and crispy chickpeas can be made in the afternoon, the spring rolls and empanadas can wait in the freezer, and the wings, satay and mozzarella sticks cook in minutes once guests arrive.",
     ],
     groups: [
       { title: "Dips for the table", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip", "classic-hummus", "easy-homemade-guacamole"] },
-      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "air-fryer-beef-empanadas", "air-fryer-falafel", "crispy-vegetable-spring-rolls", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "air-fryer-beef-empanadas", "air-fryer-falafel", "crispy-vegetable-spring-rolls", "cheese-and-pepper-quesadillas", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp"] },
       { title: "Make-ahead and a little fancy", recipes: ["baked-brie-honey-cashews", "classic-tomato-bruschetta", "classic-deviled-eggs", "garlic-parmesan-pull-apart-bread", "spinach-feta-puff-pastry-pie", "crispy-air-fryer-chickpeas"] },
       { title: "Sweets and drinks for midnight", recipes: ["chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "fudgy-brownies", "homemade-hot-chocolate", "sparkling-cranberry-mocktail"] },

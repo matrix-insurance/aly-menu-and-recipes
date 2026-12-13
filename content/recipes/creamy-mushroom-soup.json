@@ -1,0 +1,228 @@
+{
+  "slug": "creamy-mushroom-soup",
+  "title": "Creamy Mushroom Soup",
+  "seoTitle": "Creamy Mushroom Soup (Easy Homemade, No Canned Soup)",
+  "description": "A rich, earthy homemade mushroom soup made with browned cremini mushrooms, onion, garlic, thyme and a little cream. Ready in 55 minutes, vegetarian, and much better than the canned kind.",
+  "category": "soups-stews",
+  "extraCategories": ["vegetarian", "holiday"],
+  "cuisine": "American",
+  "course": "Soup",
+  "keywords": [
+    "creamy mushroom soup",
+    "homemade mushroom soup",
+    "cream of mushroom soup from scratch",
+    "easy mushroom soup",
+    "vegetarian mushroom soup",
+    "mushroom soup with fresh thyme"
+  ],
+  "datePublished": "2026-12-13",
+  "image": {
+    "src": "creamy-mushroom-soup/hero.webp",
+    "alt": "A bowl of creamy mushroom soup topped with browned mushroom slices and fresh herb leaves on a rustic wooden table, with whole mushrooms beside it",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 39927805",
+    "creditUrl": "https://www.pexels.com/photo/39927805/"
+  },
+  "prepTime": 15,
+  "cookTime": 40,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/3 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Homemade mushroom soup tastes nothing like the canned version. When you give the mushrooms time to brown properly, they turn deep and savory, almost meaty, and that flavor carries the whole pot.",
+    "I keep it simple: two pounds of cremini mushrooms, onion, garlic and fresh thyme, thickened with a spoon of flour and finished with a cup of cream. Part of the soup gets blended until smooth and the rest stays chunky, so every spoonful has a little bite.",
+    "It is a cozy starter for a Christmas dinner or a light lunch with Rosemary Focaccia on the side. A squeeze of lemon at the end brightens it and keeps all that cream from tasting heavy."
+  ],
+  "whyYoullLove": [
+    "Deep mushroom flavor from properly browned mushrooms",
+    "Half blended, half chunky, so it is creamy with real texture",
+    "Vegetarian with vegetable broth, no cooking alcohol",
+    "Makes 6 servings and reheats well"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Mushrooms",
+      "text": "Cremini (baby bella) mushrooms have more flavor than white button mushrooms. You can use all cremini or half and half. Wipe them clean with a damp towel instead of soaking them."
+    },
+    {
+      "title": "Vegetable broth",
+      "text": "Use a good low-sodium vegetable broth so you can control the salt. Halal chicken broth also works if you do not need the soup to be vegetarian."
+    },
+    {
+      "title": "Heavy cream",
+      "text": "One cup is enough to make the soup creamy without hiding the mushrooms. It goes in at the end over low heat so it does not split."
+    },
+    {
+      "title": "Fresh thyme",
+      "text": "Thyme and mushrooms are a classic pair. Strip the leaves from the stems. Dried thyme works too; use 1/2 teaspoon."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Soup",
+      "items": [
+        { "amount": 3, "unit": "tbsp", "item": "unsalted butter", "note": "divided" },
+        { "amount": 1, "unit": "tbsp", "item": "olive oil" },
+        { "amount": 2, "unit": "lb", "item": "cremini mushrooms", "note": "sliced" },
+        { "amount": 1, "unit": "tsp", "item": "kosher salt", "note": "divided, plus more to taste" },
+        { "amount": 1, "item": "medium yellow onion", "note": "diced" },
+        { "amount": 4, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1.5, "unit": "tsp", "item": "fresh thyme leaves" },
+        { "amount": 3, "unit": "tbsp", "item": "all-purpose flour" },
+        { "amount": 4, "unit": "cups", "item": "low-sodium vegetable broth" },
+        { "amount": 1, "unit": "cup", "item": "heavy cream" },
+        { "amount": 0.5, "unit": "tsp", "item": "black pepper" },
+        { "amount": 2, "unit": "tsp", "item": "fresh lemon juice" }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        { "item": "browned mushroom slices", "note": "set aside from the pot" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh parsley or thyme leaves" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Brown the mushrooms",
+      "text": "Heat 1 tablespoon of the butter and the olive oil in a large Dutch oven over medium-high heat. Add half the mushrooms and 1/4 teaspoon salt and cook without stirring for 3 minutes, then stir and cook 3 to 4 minutes more, until browned and the liquid has cooked off. Move them to a bowl and repeat with the remaining mushrooms and another 1/4 teaspoon salt. Set aside about 12 nice browned slices for the topping."
+    },
+    {
+      "title": "Soften the onion",
+      "text": "Lower the heat to medium. Melt the remaining 2 tablespoons butter in the pot, add the onion and cook for 5 minutes, stirring, until soft and golden. Add the garlic and thyme and cook for 1 minute, until fragrant."
+    },
+    {
+      "title": "Add the flour",
+      "text": "Return all the mushrooms (except the slices for the topping) to the pot. Sprinkle the flour over them and stir for 1 to 2 minutes, until no dry flour is visible."
+    },
+    {
+      "title": "Simmer",
+      "text": "Slowly pour in the broth while stirring, scraping up the browned bits from the bottom. Bring to a boil, then lower the heat and simmer uncovered for 15 minutes, stirring now and then, until slightly thickened."
+    },
+    {
+      "title": "Blend half",
+      "text": "Turn off the heat. Use an immersion blender to blend about half of the soup in the pot, leaving plenty of mushroom pieces. If you use a countertop blender, blend 3 cups of soup with the lid vent open and covered with a towel, then pour it back."
+    },
+    {
+      "title": "Finish with cream",
+      "text": "Set the pot over low heat and stir in the cream, the remaining 1/2 teaspoon salt and the pepper. Warm for 3 to 4 minutes without boiling. Stir in the lemon juice, then taste and add more salt if needed."
+    },
+    {
+      "title": "Serve",
+      "text": "Ladle into bowls and top with the reserved mushroom slices and fresh parsley or thyme leaves."
+    }
+  ],
+  "tips": [
+    "Brown the mushrooms in two batches. A crowded pot steams them gray instead of browning them, and the soup loses most of its flavor.",
+    "Do not salt the mushrooms heavily at the start. Salt draws out water; a small pinch is enough until the end.",
+    "Keep the soup below a boil once the cream is in, so it stays smooth.",
+    "The soup thickens as it sits. Thin it with a splash of broth when reheating."
+  ],
+  "substitutions": [
+    {
+      "swap": "Cremini mushrooms",
+      "with": "White button mushrooms, or a mix with up to 8 ounces of shiitake (stems removed) for a deeper flavor."
+    },
+    {
+      "swap": "Heavy cream",
+      "with": "Half-and-half for a lighter soup, or full-fat coconut milk for a dairy-free version (use olive oil in place of the butter)."
+    },
+    {
+      "swap": "All-purpose flour",
+      "with": "1 tablespoon cornstarch mixed with 2 tablespoons cold water, stirred in with the cream, for a gluten-free soup."
+    },
+    {
+      "swap": "Vegetable broth",
+      "with": "Halal chicken broth or homemade bone broth."
+    },
+    {
+      "swap": "Fresh thyme",
+      "with": "1/2 teaspoon dried thyme or 1 teaspoon chopped fresh rosemary."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pale, bland soup",
+      "fix": "The mushrooms were not browned. Cook them in batches over medium-high heat until the liquid is gone and the edges are golden."
+    },
+    {
+      "mistake": "Soup is too thin",
+      "fix": "Simmer it uncovered for 5 to 10 minutes more before adding the cream, or blend a little more of it."
+    },
+    {
+      "mistake": "Soup is gluey or too thick",
+      "fix": "It was over-blended or simmered too long. Stir in warm broth, 1/4 cup at a time, until it is the texture you like."
+    },
+    {
+      "mistake": "Cream curdled",
+      "fix": "The soup boiled after the cream went in. Keep the heat low and warm it gently."
+    }
+  ],
+  "serveWith": [
+    "Rosemary Focaccia",
+    "Soft Dinner Rolls",
+    "Kale Pomegranate Walnut Salad",
+    "Lemon Herb Roast Chicken"
+  ],
+  "storage": {
+    "fridge": "Cool the soup and store it in airtight containers in the fridge for up to 4 days.",
+    "freezer": "Freeze for up to 3 months. The cream can separate a little after thawing; whisk it well while reheating and it comes back together.",
+    "reheat": "Thaw overnight in the fridge. Reheat on the stove over medium-low heat, stirring and adding a splash of broth if thick, until it reaches 165°F (74°C)."
+  },
+  "equipment": [
+    {
+      "name": "Enameled cast iron Dutch oven",
+      "amazon": "enameled cast iron dutch oven 5.5 quart",
+      "why": "Wide enough to brown the mushrooms well and holds the full batch."
+    },
+    {
+      "name": "Immersion blender",
+      "amazon": "immersion hand blender stainless steel",
+      "why": "Blends half the soup right in the pot, with no hot transfers."
+    },
+    {
+      "name": "Chef's knife",
+      "amazon": "8 inch chef knife",
+      "why": "Slices 2 pounds of mushrooms quickly and evenly."
+    },
+    {
+      "name": "Soup ladle",
+      "amazon": "stainless steel soup ladle",
+      "why": "Serves the soup neatly into bowls."
+    }
+  ],
+  "nutrition": {
+    "calories": 270,
+    "protein": 6,
+    "carbs": 12,
+    "fat": 23,
+    "saturatedFat": 13,
+    "fiber": 2,
+    "sugar": 5,
+    "sodium": 650
+  },
+  "faqs": [
+    {
+      "q": "Do I have to blend mushroom soup?",
+      "a": "No, but blending about half gives the best texture: creamy, with plenty of mushroom pieces. Leave it all chunky if you prefer a brothy soup, or blend it all for a smooth cream of mushroom."
+    },
+    {
+      "q": "Can I make mushroom soup without cream?",
+      "a": "Yes. Use half-and-half, whole milk thickened with an extra tablespoon of flour, or full-fat coconut milk. Blend a little more of the soup to keep it creamy."
+    },
+    {
+      "q": "How do I make mushroom soup taste richer?",
+      "a": "Brown the mushrooms well in batches, scrape up the browned bits when the broth goes in, and finish with a little lemon juice and enough salt. Adding a few shiitake mushrooms also deepens the flavor."
+    },
+    {
+      "q": "Can I use this in place of canned cream of mushroom soup?",
+      "a": "Yes. For casseroles, blend it fully and simmer it a few minutes longer so it is thick. About 1 1/4 cups replaces one 10.5 ounce can."
+    },
+    {
+      "q": "Can I freeze creamy mushroom soup?",
+      "a": "Yes, for up to 3 months. The cream may separate slightly when thawed. Whisk it well while reheating to 165°F and it will come back together."
+    }
+  ]
+}
