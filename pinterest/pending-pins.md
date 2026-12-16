@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 111 recipes
+Total: 113 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -93,10 +93,12 @@ Total: 111 recipes
 - pan-seared-ribeye-steak-garlic-butter
 - pan-seared-salmon-dill-yogurt-sauce
 - pan-seared-salmon-lemon-green-beans
+- penne-arrabbiata
 - pesto-bow-tie-pasta-salad
 - red-velvet-crinkle-cookies
 - rosemary-focaccia
 - salmon-tacos-mango-salsa
+- salmon-wellington
 - sheet-pan-chicken-shawarma
 - sheet-pan-chicken-thighs-potatoes
 - shrimp-avocado-salad
@@ -190,6 +192,9 @@ Our version:
 - 2026-12-13: searched Pexels again for the three dishes left on the list (pexels.com search pages could not be opened this run, so searched Pexels through web search). Christmas crack: only toffee candy (14631349) and chocolate Santas. Cranberry brie bites: only puff pastry snacks, cheese platters and cranberry bread. Tuscan chicken pasta: only pesto pasta, plain chicken pasta (10165859, 10165873) and a creamy tomato shrimp pasta (29160624, no chicken, no spinach). All three stay on the list.
 - 2026-12-13: own picks added instead (smallest categories: pasta 8, appetizers-snacks 8, soups-stews 9, vegetarian 8, plus Christmas and New Year): creamy-tomato-shrimp-pasta (Pexels 29160624, casarecce with shrimp in creamy tomato sauce, cropped from portrait), creamy-mushroom-soup (Pexels 39927805, bowl of creamy mushroom soup with browned mushroom slices on a wooden table) and cheese-and-pepper-quesadillas (Pexels 4955210, quesadilla wedges with lime and red and green salsa).
 - 2026-12-13: easy-pasta-recipes updated from 14 to 15 (added creamy-tomato-shrimp-pasta) and new-years-eve-party-food from 27 to 28 (added cheese-and-pepper-quesadillas). Collage pins rebuilt with "15" and "28" (public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. creamy-mushroom-soup added to the christmas-recipes page (to start, no number). No new roundup: every roundup on the "Next roundups" list is done.
+- 2026-12-16: searched Pexels again for the three dishes left on the list (pexels.com search pages through web search). Christmas crack: the saltine search shows only plain, savory and sugar-dusted crackers. Cranberry brie bites: only cheese platters and cranberry bread. Tuscan chicken pasta: only creamy fettuccine in a takeout tray (12437582) and spaghetti with spinach and cherry tomatoes (1373915), no chicken in a sun-dried tomato cream sauce. All three stay on the list.
+- 2026-12-16: own picks added instead (smallest categories: seafood 9, pasta 9, vegetarian 8, plus Christmas): salmon-wellington (Pexels 20182343, slice of salmon in a sesame-topped crust with a spinach and cream cheese layer, cropped to remove a drink glass) and penne-arrabbiata (Pexels 5419330, penne in tomato sauce with Parmesan and thyme, cropped from portrait). Only 2 this run: no real photo found for a third pick (coconut shrimp, stuffed shells, Dutch baby and breakfast casserole searches had no matching dish or had wine glasses in the shot).
+- 2026-12-16: easy-pasta-recipes updated from 15 to 16 (added penne-arrabbiata to "Fresh, light and simple"). Collage pins rebuilt with "16" (public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg), still no CSV. salmon-wellington added to the christmas-recipes page (the main, no number). No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

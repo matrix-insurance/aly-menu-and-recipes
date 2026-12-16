@@ -1,0 +1,240 @@
+{
+  "slug": "salmon-wellington",
+  "title": "Salmon Wellington with Spinach and Cream Cheese",
+  "seoTitle": "Salmon Wellington with Spinach and Cream Cheese (Easy Holiday Main)",
+  "description": "A whole salmon fillet wrapped in puff pastry with a garlicky spinach and cream cheese layer, brushed with egg and sesame seeds and baked until golden. An easy, make-ahead Christmas or New Year main that serves 6.",
+  "category": "seafood",
+  "extraCategories": ["holiday"],
+  "cuisine": "European",
+  "course": "Main Course",
+  "keywords": [
+    "salmon wellington",
+    "salmon en croute",
+    "salmon in puff pastry",
+    "salmon wellington with spinach",
+    "christmas salmon recipe",
+    "holiday seafood main"
+  ],
+  "datePublished": "2026-12-16",
+  "image": {
+    "src": "salmon-wellington/hero.webp",
+    "alt": "A thick slice of salmon wrapped in a golden sesame-topped crust on a white plate, showing a layer of spinach and cream cheese over pink flaked salmon",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 20182343",
+    "creditUrl": "https://www.pexels.com/photo/20182343/"
+  },
+  "prepTime": 30,
+  "cookTime": 35,
+  "restTime": 10,
+  "servings": 6,
+  "servingLabel": "slices",
+  "difficulty": "Medium",
+  "intro": [
+    "Salmon Wellington looks like a lot of work when it comes to the table, but it is really just three layers: a salmon fillet, a creamy spinach filling and a sheet of puff pastry. Everything can be put together in the morning and baked when your guests sit down.",
+    "I make it for Christmas Eve when we want something festive that is not another roast. The spinach and cream cheese layer keeps the salmon moist, and the pastry soaks up all the buttery juices. A little lemon zest and dill in the filling keep it fresh.",
+    "Cut it at the table with a serrated knife. It goes well with Garlic Green Beans, Honey Roasted Carrots or a big Kale Pomegranate Walnut Salad."
+  ],
+  "whyYoullLove": [
+    "A showstopper main that needs only one sheet pan",
+    "Can be wrapped up to 8 hours ahead and baked straight from the fridge",
+    "Spinach and cream cheese keep the salmon juicy",
+    "Serves 6 from one 1 1/2 pound fillet"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Salmon fillet",
+      "text": "Ask for a center-cut, skinless fillet of even thickness, about 1 inch thick and 10 to 11 inches long. The tail end cooks faster than the thick part, so an even piece bakes evenly inside the pastry."
+    },
+    {
+      "title": "Puff pastry",
+      "text": "One 17.3 ounce box of frozen puff pastry has two sheets; you need both. Read the label and buy one made with butter or vegetable shortening only. Thaw it in the fridge overnight or on the counter for about 40 minutes."
+    },
+    {
+      "title": "Frozen spinach",
+      "text": "Frozen chopped spinach is easier than fresh here. Thaw it and squeeze out every drop of water in a clean towel, or the bottom pastry will turn soggy."
+    },
+    {
+      "title": "Cream cheese",
+      "text": "Full-fat block cream cheese holds its shape in the oven. Soften it on the counter for 30 minutes so it mixes smoothly with the spinach."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Spinach filling",
+      "items": [
+        { "amount": 10, "unit": "oz", "item": "frozen chopped spinach", "note": "thawed and squeezed very dry" },
+        { "amount": 1, "unit": "tbsp", "item": "unsalted butter" },
+        { "amount": 3, "item": "garlic cloves", "note": "minced" },
+        { "amount": 4, "unit": "oz", "item": "cream cheese", "note": "softened" },
+        { "amount": 0.25, "unit": "cup", "item": "grated Parmesan" },
+        { "amount": 1, "unit": "tbsp", "item": "chopped fresh dill" },
+        { "amount": 1, "unit": "tsp", "item": "lemon zest" },
+        { "amount": 0.25, "unit": "tsp", "item": "kosher salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" }
+      ]
+    },
+    {
+      "title": "Salmon and pastry",
+      "items": [
+        { "amount": 1.5, "unit": "lb", "item": "center-cut skinless salmon fillet", "note": "about 1 inch thick" },
+        { "amount": 0.5, "unit": "tsp", "item": "kosher salt" },
+        { "amount": 0.25, "unit": "tsp", "item": "black pepper" },
+        { "amount": 1, "item": "box frozen puff pastry", "note": "17.3 oz, 2 sheets, thawed in the fridge" },
+        { "amount": 1, "item": "large egg", "note": "beaten with 1 tbsp water" },
+        { "amount": 1, "unit": "tbsp", "item": "sesame seeds" },
+        { "item": "all-purpose flour", "note": "for rolling" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the filling",
+      "text": "Melt the butter in a skillet over medium heat. Add the garlic and cook for 30 seconds, then add the squeezed spinach and cook for 2 to 3 minutes, stirring, until any last moisture has cooked off. Scrape into a bowl and cool for 10 minutes. Stir in the cream cheese, Parmesan, dill, lemon zest, 1/4 teaspoon salt and 1/4 teaspoon pepper until smooth."
+    },
+    {
+      "title": "Season the salmon",
+      "text": "Pat the salmon very dry with paper towels. If one end is much thinner, tuck it under so the fillet is an even thickness. Season both sides with 1/2 teaspoon salt and 1/4 teaspoon pepper."
+    },
+    {
+      "title": "Roll the pastry",
+      "text": "Heat the oven to 400°F (200°C) and line a sheet pan with parchment. On a lightly floured counter, roll one pastry sheet into a rectangle about 3 inches longer and 2 inches wider than the salmon, about 12 x 8 inches. Lay it on the parchment."
+    },
+    {
+      "title": "Layer",
+      "text": "Place the salmon in the middle of the pastry. Spread the spinach filling evenly over the top and sides of the fillet in a thick layer."
+    },
+    {
+      "title": "Wrap and seal",
+      "text": "Roll the second pastry sheet to about 14 x 11 inches. Brush the border of the bottom sheet with egg wash and drape the second sheet over the salmon. Press the edges together firmly, trim the excess to a 1 inch border and crimp it with a fork. Cut 3 small slits on top for steam."
+    },
+    {
+      "title": "Decorate and chill",
+      "text": "Brush the whole parcel with egg wash. Lightly score a crisscross pattern on top with the back of a knife, without cutting through, and sprinkle with the sesame seeds. Chill for 15 minutes so the pastry firms up and puffs better."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake for 30 to 35 minutes, until the pastry is deep golden and an instant-read thermometer pushed through a steam slit into the thickest part of the salmon reads 135°F (57°C). If the top browns too fast, cover it loosely with foil for the last 10 minutes."
+    },
+    {
+      "title": "Rest and slice",
+      "text": "Rest for 10 minutes. The salmon keeps cooking and reaches the USDA safe temperature of 145°F (63°C) as it rests. Cut into 6 thick slices with a serrated knife."
+    }
+  ],
+  "tips": [
+    "Squeeze the spinach until no more water comes out. It is the main thing that keeps the bottom crust crisp.",
+    "Keep everything cold. Cold pastry puffs and flakes; warm pastry turns greasy.",
+    "Use a thermometer, not the clock. Thick fillets can take 5 minutes longer.",
+    "Bake on the lower-middle oven rack so the bottom crust browns as well as the top."
+  ],
+  "substitutions": [
+    {
+      "swap": "Frozen spinach",
+      "with": "1 pound fresh baby spinach, wilted in the skillet in batches, cooled and squeezed dry."
+    },
+    {
+      "swap": "Cream cheese",
+      "with": "Boursin-style garlic and herb cheese spread; leave out the garlic and dill."
+    },
+    {
+      "swap": "Fresh dill",
+      "with": "1 teaspoon dried dill, or 1 tablespoon chopped fresh parsley."
+    },
+    {
+      "swap": "Salmon",
+      "with": "A thick, skinless cod or halibut fillet of the same weight; bake to the same 135°F before resting."
+    },
+    {
+      "swap": "Sesame seeds",
+      "with": "Poppy seeds, or leave the top plain."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy bottom crust",
+      "fix": "The spinach was too wet or the parcel sat too long before baking. Squeeze the spinach well, bake on a lower rack and chill the parcel for only 15 minutes to 8 hours."
+    },
+    {
+      "mistake": "Pastry is brown but salmon is underdone",
+      "fix": "The fillet was too thick or went in very cold. Tent with foil and keep baking until it reads 135°F, then rest."
+    },
+    {
+      "mistake": "Dry salmon",
+      "fix": "It was baked to 145°F in the oven and then kept cooking. Pull it at 135°F and let the 10 minute rest finish it."
+    },
+    {
+      "mistake": "Pastry opened at the seams",
+      "fix": "The edges were not sealed. Brush the border with egg wash, press firmly and crimp with a fork."
+    }
+  ],
+  "serveWith": [
+    "Garlic Green Beans",
+    "Honey Roasted Carrots",
+    "Creamy Mashed Potatoes",
+    "Kale Pomegranate Walnut Salad"
+  ],
+  "storage": {
+    "fridge": "Wrap leftover slices tightly and refrigerate for up to 2 days. An unbaked, wrapped parcel can wait in the fridge for up to 8 hours.",
+    "freezer": "Not recommended after baking; the salmon dries out and the pastry turns soft.",
+    "reheat": "Reheat slices on a sheet pan at 325°F (165°C) for 12 to 15 minutes, until the center reaches 165°F (74°C). Skip the microwave, which makes the pastry soggy."
+  },
+  "equipment": [
+    {
+      "name": "Rimmed sheet pan",
+      "amazon": "half sheet baking pan aluminum",
+      "why": "Holds the whole parcel with room for any butter that runs off."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer digital",
+      "why": "The only reliable way to know the salmon is done inside the pastry."
+    },
+    {
+      "name": "Rolling pin",
+      "amazon": "wooden rolling pin",
+      "why": "Rolls the puff pastry to the right size without stretching it."
+    },
+    {
+      "name": "Pastry brush",
+      "amazon": "silicone pastry brush",
+      "why": "Spreads a thin, even egg wash for a shiny golden top."
+    },
+    {
+      "name": "Serrated bread knife",
+      "amazon": "serrated bread knife",
+      "why": "Cuts through the crisp pastry without squashing the salmon."
+    }
+  ],
+  "nutrition": {
+    "calories": 540,
+    "protein": 28,
+    "carbs": 20,
+    "fat": 38,
+    "saturatedFat": 14,
+    "fiber": 2,
+    "sugar": 1,
+    "sodium": 520
+  },
+  "faqs": [
+    {
+      "q": "Can I make salmon Wellington ahead of time?",
+      "a": "Yes. Assemble it, brush it with egg wash and keep it covered in the fridge for up to 8 hours. Add the sesame seeds and bake straight from the fridge; it may need 3 to 5 minutes more."
+    },
+    {
+      "q": "What temperature should salmon Wellington be?",
+      "a": "Take it out of the oven when the thickest part of the salmon reads 135°F (57°C). It climbs to the USDA safe temperature of 145°F (63°C) during the 10 minute rest."
+    },
+    {
+      "q": "Is store-bought puff pastry halal?",
+      "a": "Many brands are made with butter or vegetable shortening, but not all. Always read the ingredient list and pick one where the only fats are butter or vegetable oils."
+    },
+    {
+      "q": "Do I need to sear the salmon first?",
+      "a": "No. Beef Wellington is seared for color, but salmon cooks through in the oven in the same time the pastry needs. Searing it first usually overcooks the fish."
+    },
+    {
+      "q": "How do I keep the bottom of the pastry from getting soggy?",
+      "a": "Squeeze the spinach very dry, pat the salmon dry, chill the parcel before baking and bake it on the lower-middle rack of a hot oven."
+    }
+  ]
+}

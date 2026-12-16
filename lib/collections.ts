@@ -53,7 +53,7 @@ export const collections: Collection[] = [
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "lemon-cream-crepes"] },
       { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-feta-puff-pastry-pie", "creamy-mushroom-soup", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
-      { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "garlic-butter-lobster-tails", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
+      { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "salmon-wellington", "garlic-butter-lobster-tails", "lemon-herb-roast-chicken", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread", "rosemary-focaccia", "kale-pomegranate-walnut-salad"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "lemon-posset", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate", "sparkling-cranberry-mocktail"] },
     ],
@@ -147,20 +147,20 @@ export const collections: Collection[] = [
   },
   {
     slug: "easy-pasta-recipes",
-    title: "15 Easy Pasta Recipes",
-    seoTitle: "15 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
+    title: "16 Easy Pasta Recipes",
+    seoTitle: "16 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
     description:
-      "15 easy pasta recipes for family dinners: beef lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, garlic butter shrimp spaghetti, creamy tomato shrimp pasta, shrimp primavera, spaghetti aglio e olio, pesto pasta, Greek pasta salad and pesto bow tie pasta salad.",
+      "16 easy pasta recipes for family dinners: beef lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, garlic butter shrimp spaghetti, creamy tomato shrimp pasta, shrimp primavera, spaghetti aglio e olio, penne arrabbiata, pesto pasta, Greek pasta salad and pesto bow tie pasta salad.",
     intro: [
-      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 15 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
-      "There is a group for every kind of night: baked pasta you can assemble ahead, rich beef sauces, creamy chicken pasta, quick shrimp dinners and four fresh and simple options. Every recipe uses beef, chicken, seafood or vegetables only, with no alcohol in any sauce.",
+      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 16 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
+      "There is a group for every kind of night: baked pasta you can assemble ahead, rich beef sauces, creamy chicken pasta, quick shrimp dinners and five fresh and simple options. Every recipe uses beef, chicken, seafood or vegetables only, with no alcohol in any sauce.",
     ],
     groups: [
       { title: "Baked pasta for a crowd", recipes: ["classic-beef-lasagna", "classic-baked-ziti", "baked-mac-and-cheese"] },
       { title: "Beef and meat sauce", recipes: ["easy-spaghetti-bolognese", "slow-cooker-beef-stroganoff", "beef-udon-stir-fry"] },
       { title: "Creamy chicken pasta", recipes: ["copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
       { title: "Quick shrimp pasta", recipes: ["garlic-butter-shrimp-spaghetti", "creamy-tomato-shrimp-pasta", "shrimp-pasta-primavera"] },
-      { title: "Fresh, light and simple", recipes: ["spaghetti-aglio-e-olio", "basil-pesto-pasta", "greek-pasta-salad", "pesto-bow-tie-pasta-salad"] },
+      { title: "Fresh, light and simple", recipes: ["spaghetti-aglio-e-olio", "penne-arrabbiata", "basil-pesto-pasta", "greek-pasta-salad", "pesto-bow-tie-pasta-salad"] },
     ],
   },
   {

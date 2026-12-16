@@ -1,0 +1,220 @@
+{
+  "slug": "penne-arrabbiata",
+  "title": "Penne Arrabbiata",
+  "seoTitle": "Penne Arrabbiata (Spicy Tomato Pasta in 30 Minutes)",
+  "description": "Penne in a spicy garlic and tomato sauce made with canned whole tomatoes, olive oil and red pepper flakes, finished with Parmesan and fresh herbs. A 30 minute vegetarian pasta dinner with pantry ingredients.",
+  "category": "pasta",
+  "extraCategories": ["vegetarian"],
+  "cuisine": "Italian",
+  "course": "Main Course",
+  "keywords": [
+    "penne arrabbiata",
+    "arrabbiata sauce",
+    "spicy tomato pasta",
+    "penne all'arrabbiata",
+    "vegetarian pasta dinner",
+    "easy weeknight pasta"
+  ],
+  "datePublished": "2026-12-16",
+  "image": {
+    "src": "penne-arrabbiata/hero.webp",
+    "alt": "Close-up of penne in a chunky red tomato sauce topped with shaved and grated Parmesan, cracked black pepper and fresh thyme leaves in a gray bowl",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5419330",
+    "creditUrl": "https://www.pexels.com/photo/5419330/"
+  },
+  "prepTime": 5,
+  "cookTime": 25,
+  "servings": 4,
+  "difficulty": "Easy",
+  "intro": [
+    "Arrabbiata means angry in Italian, and the name comes from the red pepper flakes that give this simple tomato sauce its heat. It is one of the pasta dinners I make most often, because everything comes from the pantry and it is on the table in 30 minutes.",
+    "The sauce is just olive oil, a lot of garlic, chili flakes and a can of whole tomatoes crushed by hand. Cooking the garlic and chili gently in the oil first is what gives it flavor, so do not rush that part. A splash of the starchy pasta water at the end makes the sauce cling to every piece of penne.",
+    "Make it as spicy as you like. Serve it with Rosemary Focaccia or Garlic Parmesan Pull-Apart Bread and a green salad, or next to Lemon Garlic Butter Shrimp if you want some protein on the side."
+  ],
+  "whyYoullLove": [
+    "Ready in 30 minutes with pantry staples",
+    "Vegetarian, with no cream and no cooking alcohol",
+    "Heat level is easy to adjust",
+    "The sauce can be made 4 days ahead"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Whole canned tomatoes",
+      "text": "Whole peeled tomatoes, often San Marzano style, are usually sweeter and less watery than diced. Crush them with your hands or a potato masher right in the pan."
+    },
+    {
+      "title": "Red pepper flakes",
+      "text": "1 teaspoon gives a noticeable but friendly heat. Use 1/2 teaspoon for kids and up to 2 teaspoons if you love it spicy."
+    },
+    {
+      "title": "Penne rigate",
+      "text": "The ridged kind holds sauce better than smooth penne. Rigatoni and spaghetti also work."
+    },
+    {
+      "title": "Parmesan",
+      "text": "Traditional arrabbiata is often served without cheese, but a little Parmesan rounds out the heat. Choose one made with microbial or vegetable rennet if you need a vegetarian cheese."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Pasta and sauce",
+      "items": [
+        { "amount": 1, "unit": "lb", "item": "penne rigate" },
+        { "amount": 1, "unit": "tbsp", "item": "kosher salt", "note": "for the pasta water" },
+        { "amount": 0.25, "unit": "cup", "item": "extra-virgin olive oil" },
+        { "amount": 6, "item": "garlic cloves", "note": "thinly sliced" },
+        { "amount": 1, "unit": "tsp", "item": "red pepper flakes", "note": "or to taste" },
+        { "amount": 1, "item": "can whole peeled tomatoes", "note": "28 oz" },
+        { "amount": 0.5, "unit": "tsp", "item": "kosher salt", "note": "for the sauce, plus more to taste" },
+        { "amount": 0.5, "unit": "tsp", "item": "sugar", "note": "only if the tomatoes taste sharp" }
+      ]
+    },
+    {
+      "title": "To finish",
+      "items": [
+        { "amount": 0.5, "unit": "cup", "item": "grated Parmesan", "note": "plus a few shavings to serve" },
+        { "amount": 2, "unit": "tbsp", "item": "chopped fresh parsley or basil", "note": "or 1 tsp fresh thyme leaves" },
+        { "item": "black pepper", "note": "to serve" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Boil the water",
+      "text": "Bring a large pot with 4 quarts of water and 1 tablespoon kosher salt to a boil over high heat."
+    },
+    {
+      "title": "Infuse the oil",
+      "text": "Meanwhile, put the olive oil, sliced garlic and red pepper flakes in a large, deep skillet. Set it over medium-low heat and cook for 3 to 4 minutes, stirring, until the garlic is pale golden and fragrant. Do not let it turn brown."
+    },
+    {
+      "title": "Simmer the sauce",
+      "text": "Pour in the tomatoes with their juice, crush them in the pan with a potato masher or wooden spoon, and add 1/2 teaspoon salt. Bring to a simmer and cook uncovered over medium heat for 15 to 18 minutes, stirring now and then, until thickened and the oil starts to shine on top. Taste and add the sugar if it tastes sharp."
+    },
+    {
+      "title": "Cook the pasta",
+      "text": "While the sauce simmers, cook the penne for 1 minute less than the package says, usually 10 to 11 minutes, until just al dente. Scoop out 1 cup of the pasta water, then drain."
+    },
+    {
+      "title": "Toss together",
+      "text": "Add the penne to the sauce with 1/4 cup of the pasta water. Toss over medium heat for 1 to 2 minutes, until the sauce coats the pasta. Add more pasta water, a splash at a time, if it looks dry."
+    },
+    {
+      "title": "Finish and serve",
+      "text": "Turn off the heat, stir in half the Parmesan and taste for salt. Serve topped with the rest of the Parmesan, a few shavings, the fresh herbs and black pepper."
+    }
+  ],
+  "tips": [
+    "Start the garlic in cold oil. It heats up slowly and flavors the oil without burning.",
+    "Undercook the pasta by 1 minute; it finishes cooking in the sauce.",
+    "Save more pasta water than you think you need. It is the easiest way to loosen the sauce.",
+    "Taste the sauce after 10 minutes and add more chili flakes then if you want it hotter."
+  ],
+  "substitutions": [
+    {
+      "swap": "Whole peeled tomatoes",
+      "with": "One 28 ounce can of crushed tomatoes; simmer 10 to 12 minutes."
+    },
+    {
+      "swap": "Red pepper flakes",
+      "with": "1 or 2 fresh red chilies, thinly sliced, or 1 teaspoon Calabrian chili paste stirred in with the tomatoes."
+    },
+    {
+      "swap": "Penne",
+      "with": "Rigatoni, spaghetti, or gluten-free penne cooked to the package time."
+    },
+    {
+      "swap": "Parmesan",
+      "with": "Pecorino Romano, or leave the cheese out for a dairy-free dinner."
+    },
+    {
+      "swap": "Vegetarian",
+      "with": "Stir in 12 ounces cooked shrimp or sliced halal chicken breast at the end for a heartier meal."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Bitter sauce",
+      "fix": "The garlic browned. Keep the heat medium-low and pull the pan off the heat if it colors too quickly."
+    },
+    {
+      "mistake": "Watery sauce that slides off the pasta",
+      "fix": "The sauce was not simmered long enough or the pasta was not tossed in the pan. Simmer until thick, then toss with a little pasta water."
+    },
+    {
+      "mistake": "Mushy pasta",
+      "fix": "It was cooked fully before going into the sauce. Drain it 1 minute early."
+    },
+    {
+      "mistake": "Too spicy",
+      "fix": "Stir in more Parmesan or a spoon of ricotta to calm the heat, and use less chili next time."
+    }
+  ],
+  "serveWith": [
+    "Rosemary Focaccia",
+    "Garlic Parmesan Pull-Apart Bread",
+    "Copycat Olive Garden Salad",
+    "Lemon Garlic Butter Shrimp"
+  ],
+  "storage": {
+    "fridge": "Store leftovers in an airtight container for up to 4 days. The sauce on its own keeps for 4 days too.",
+    "freezer": "Freeze the sauce without pasta for up to 3 months. Cooked pasta turns soft when frozen.",
+    "reheat": "Warm in a skillet over medium heat with a splash of water until it reaches 165°F (74°C), or microwave covered, stirring halfway."
+  },
+  "equipment": [
+    {
+      "name": "Large deep skillet",
+      "amazon": "12 inch deep stainless steel skillet with lid",
+      "why": "Big enough to simmer the sauce and toss a full pound of pasta."
+    },
+    {
+      "name": "Large pasta pot",
+      "amazon": "8 quart stock pot with strainer lid",
+      "why": "Gives the penne room to cook evenly without sticking."
+    },
+    {
+      "name": "Potato masher",
+      "amazon": "stainless steel potato masher",
+      "why": "Crushes whole tomatoes right in the pan."
+    },
+    {
+      "name": "Microplane grater",
+      "amazon": "microplane zester grater",
+      "why": "Grates Parmesan into fine, fluffy shreds that melt into the sauce."
+    }
+  ],
+  "nutrition": {
+    "calories": 620,
+    "protein": 21,
+    "carbs": 92,
+    "fat": 19,
+    "saturatedFat": 4,
+    "fiber": 6,
+    "sugar": 9,
+    "sodium": 720
+  },
+  "faqs": [
+    {
+      "q": "What is arrabbiata sauce?",
+      "a": "It is a Roman tomato sauce made with garlic, olive oil and dried red chili. The name means angry, a nod to its heat."
+    },
+    {
+      "q": "Is penne arrabbiata vegetarian?",
+      "a": "Yes. The sauce is only tomatoes, olive oil, garlic and chili. For a strictly vegetarian dish, use a Parmesan made with microbial or vegetable rennet, or leave the cheese out."
+    },
+    {
+      "q": "How spicy is arrabbiata?",
+      "a": "With 1 teaspoon of red pepper flakes it has a medium heat. Use 1/2 teaspoon for mild or 2 teaspoons for hot."
+    },
+    {
+      "q": "What is the difference between arrabbiata and marinara?",
+      "a": "Both are quick tomato sauces. Arrabbiata gets a clear chili heat from red pepper flakes, while marinara is mild and usually flavored with basil or oregano."
+    },
+    {
+      "q": "Can I make arrabbiata sauce ahead?",
+      "a": "Yes. Make the sauce up to 4 days ahead and refrigerate it, or freeze it for 3 months. Reheat it while the pasta cooks and toss them together with a little pasta water."
+    }
+  ]
+}
