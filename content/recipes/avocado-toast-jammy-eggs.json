@@ -1,0 +1,223 @@
+{
+  "slug": "avocado-toast-jammy-eggs",
+  "title": "Avocado Toast with Jammy Eggs",
+  "seoTitle": "Avocado Toast with Jammy Eggs and Toasted Pine Nuts (15 Minutes)",
+  "description": "Crisp whole grain toast topped with sliced avocado, soft jammy eggs, toasted pine nuts, lemon, flaky salt and black pepper. A filling 15 minute breakfast with simple pantry ingredients.",
+  "category": "breakfast",
+  "extraCategories": ["vegetarian"],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": [
+    "avocado toast with egg",
+    "avocado toast jammy egg",
+    "soft boiled egg avocado toast",
+    "avocado toast pine nuts",
+    "easy vegetarian breakfast",
+    "high protein breakfast toast"
+  ],
+  "datePublished": "2026-12-17",
+  "image": {
+    "src": "avocado-toast-jammy-eggs/hero.webp",
+    "alt": "Two slices of dark whole grain toast topped with sliced avocado, halved soft boiled eggs with jammy orange yolks, toasted pine nuts and cracked black pepper on a white plate",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 566566",
+    "creditUrl": "https://www.pexels.com/photo/566566/"
+  },
+  "prepTime": 5,
+  "cookTime": 10,
+  "servings": 2,
+  "servingLabel": "servings (2 toasts each)",
+  "difficulty": "Easy",
+  "intro": [
+    "This is the breakfast I make when I want something quick that still keeps me full until lunch. Thick slices of whole grain toast, a whole avocado sliced over the top, and eggs boiled for exactly 7 minutes so the whites are set and the yolks are soft and jammy.",
+    "The little extras are what make it taste special: a squeeze of lemon on the avocado, a spoon of pine nuts toasted in a dry pan, flaky salt and plenty of black pepper. It takes 15 minutes from start to finish, and most of that is waiting for the water to boil.",
+    "It works for a slow weekend morning, a holiday brunch next to Mushroom Cheese Frittata, or a light lunch with a bowl of Creamy Tomato Basil Soup."
+  ],
+  "whyYoullLove": [
+    "Ready in 15 minutes",
+    "About 27 grams of protein per serving",
+    "Vegetarian, with no special ingredients",
+    "Easy to double for a brunch crowd"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Avocados",
+      "text": "Pick avocados that give a little when you press near the stem. Very soft ones turn mushy and brown quickly once sliced."
+    },
+    {
+      "title": "Eggs",
+      "text": "Large eggs straight from the fridge go into boiling water for 7 minutes for a jammy yolk. If they are older than a week, they also peel more easily."
+    },
+    {
+      "title": "Bread",
+      "text": "A sturdy whole grain, rye or sourdough loaf cut about 3/4 inch thick holds the toppings without going soft."
+    },
+    {
+      "title": "Pine nuts",
+      "text": "Toasting brings out their buttery flavor. Watch them closely, they go from golden to burnt in under a minute."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Eggs and toast",
+      "items": [
+        { "amount": 4, "item": "large eggs", "note": "cold from the fridge" },
+        { "amount": 4, "item": "slices whole grain, rye or sourdough bread", "note": "about 3/4 inch thick" },
+        { "amount": 1, "unit": "tbsp", "item": "extra-virgin olive oil", "note": "for brushing the bread" }
+      ]
+    },
+    {
+      "title": "Toppings",
+      "items": [
+        { "amount": 2, "item": "ripe avocados" },
+        { "amount": 2, "unit": "tsp", "item": "fresh lemon juice" },
+        { "amount": 2, "unit": "tbsp", "item": "pine nuts" },
+        { "amount": 0.25, "unit": "tsp", "item": "flaky sea salt", "note": "or kosher salt" },
+        { "item": "freshly cracked black pepper", "note": "to taste" },
+        { "amount": 0.25, "unit": "tsp", "item": "red pepper flakes", "note": "optional" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Boil the water",
+      "text": "Bring a medium saucepan of water, deep enough to cover the eggs by 1 inch, to a full boil over high heat. Fill a bowl with ice and cold water."
+    },
+    {
+      "title": "Cook the eggs",
+      "text": "Lower the cold eggs into the boiling water with a slotted spoon. Lower the heat to a steady gentle boil and set a timer for 7 minutes for jammy yolks, or 9 to 10 minutes for fully firm yolks."
+    },
+    {
+      "title": "Toast the pine nuts",
+      "text": "While the eggs cook, put the pine nuts in a small dry skillet over medium-low heat. Shake the pan often for 2 to 3 minutes, until they are light golden and smell nutty. Tip them onto a plate right away."
+    },
+    {
+      "title": "Chill and peel",
+      "text": "When the timer goes off, move the eggs straight into the ice water and leave them for 3 minutes. Tap each egg all over on the counter and peel under a thin stream of water."
+    },
+    {
+      "title": "Toast the bread",
+      "text": "Brush the bread lightly with olive oil and toast in a toaster, or in a skillet over medium heat for 2 minutes per side, until crisp and golden."
+    },
+    {
+      "title": "Slice the avocado",
+      "text": "Halve the avocados, remove the pits and slice the flesh in the skin. Scoop the slices out with a spoon and sprinkle them with the lemon juice."
+    },
+    {
+      "title": "Build and serve",
+      "text": "Lay half an avocado over each slice of toast and press lightly. Halve the eggs lengthwise and put two halves on each toast. Scatter over the pine nuts, flaky salt, black pepper and red pepper flakes if using. Serve right away."
+    }
+  ],
+  "tips": [
+    "Put the eggs into water that is already boiling. Starting them in cold water makes the timing much less predictable.",
+    "Cut the eggs with a thin, sharp knife wiped clean between eggs for neat jammy halves.",
+    "Slice the avocado instead of mashing it if you want the toast to look like the photo. Mash it with the lemon and salt if you prefer a smooth spread.",
+    "Toast the pine nuts in a bigger batch and keep them in a jar for up to 2 weeks."
+  ],
+  "substitutions": [
+    {
+      "swap": "Pine nuts",
+      "with": "Toasted pumpkin seeds, sunflower seeds or chopped walnuts."
+    },
+    {
+      "swap": "Jammy eggs",
+      "with": "Fried or poached eggs cooked until the whites are set, or crumbled feta for an egg-free toast."
+    },
+    {
+      "swap": "Whole grain bread",
+      "with": "Gluten-free bread, toasted bagels or English muffins."
+    },
+    {
+      "swap": "Lemon juice",
+      "with": "Lime juice."
+    },
+    {
+      "swap": "Red pepper flakes",
+      "with": "A drizzle of chili crisp or a pinch of everything bagel seasoning."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Chalky, gray-ringed yolks",
+      "fix": "The eggs were boiled too long or not chilled. Stick to 7 minutes for jammy yolks and move them into ice water right away."
+    },
+    {
+      "mistake": "Eggs that will not peel",
+      "fix": "Very fresh eggs stick to their shells. Use eggs that are about a week old and peel them under running water after the ice bath."
+    },
+    {
+      "mistake": "Soggy toast",
+      "fix": "The bread was too thin or the toast sat too long. Use thick slices, toast them well and add the toppings just before eating."
+    },
+    {
+      "mistake": "Burnt pine nuts",
+      "fix": "The heat was too high or the pan was left alone. Keep it on medium-low and shake the pan the whole time."
+    }
+  ],
+  "serveWith": [
+    "Mixed Berry Smoothie",
+    "Banana Oat Smoothie",
+    "Copycat Starbucks Iced Matcha Latte",
+    "A bowl of fresh fruit"
+  ],
+  "storage": {
+    "fridge": "Avocado toast is best eaten right away. Unpeeled boiled eggs keep in the fridge for up to 7 days, and peeled eggs for up to 5 days in a covered container.",
+    "freezer": "Not recommended. Boiled egg whites turn rubbery and avocado turns brown and watery after freezing.",
+    "reheat": "Serve the eggs cold or at room temperature. To warm them, cover peeled eggs with hot tap water for 2 minutes, then toast fresh bread and build the toast again."
+  },
+  "equipment": [
+    {
+      "name": "Medium saucepan",
+      "amazon": "2 quart stainless steel saucepan with lid",
+      "why": "Holds 4 eggs in a single layer covered by water."
+    },
+    {
+      "name": "Slotted spoon",
+      "amazon": "stainless steel slotted spoon",
+      "why": "Lowers the eggs gently into boiling water so they do not crack."
+    },
+    {
+      "name": "Kitchen timer",
+      "amazon": "digital kitchen timer magnetic",
+      "why": "One minute changes a jammy yolk into a firm one, so an exact timer helps."
+    },
+    {
+      "name": "Small skillet",
+      "amazon": "8 inch nonstick skillet",
+      "why": "Toasts pine nuts evenly in a single layer."
+    }
+  ],
+  "nutrition": {
+    "calories": 720,
+    "protein": 27,
+    "carbs": 53,
+    "fat": 45,
+    "saturatedFat": 8,
+    "fiber": 16,
+    "sugar": 5,
+    "sodium": 600
+  },
+  "faqs": [
+    {
+      "q": "How long do I boil eggs for jammy yolks?",
+      "a": "Lower large eggs straight from the fridge into boiling water and cook them for 7 minutes, then chill them in ice water for 3 minutes. Cook 6 minutes for a runnier yolk or 9 to 10 minutes for a fully firm one."
+    },
+    {
+      "q": "Are jammy eggs safe to eat?",
+      "a": "The USDA recommends cooking eggs until both the white and the yolk are firm. Jammy yolks are not fully set, so for young children, pregnant women, older adults and anyone with a weak immune system, use pasteurized eggs or boil them for 9 to 10 minutes until the yolks are firm."
+    },
+    {
+      "q": "How do I keep avocado toast from turning brown?",
+      "a": "Slice the avocado just before serving and toss it with lemon juice. The acid slows browning for about 30 minutes."
+    },
+    {
+      "q": "Is avocado toast with egg healthy?",
+      "a": "It gives you protein from the eggs, healthy fats and fiber from the avocado and whole grains from the bread. One serving of this recipe has about 720 calories, so it is a full meal rather than a light snack."
+    },
+    {
+      "q": "Can I make the eggs ahead?",
+      "a": "Yes. Boil, chill and refrigerate them unpeeled for up to 7 days. Peel and slice them when you make the toast."
+    }
+  ]
+}

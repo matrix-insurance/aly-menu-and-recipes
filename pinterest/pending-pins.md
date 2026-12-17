@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 113 recipes
+Total: 115 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -22,6 +22,7 @@ Total: 113 recipes
 - air-fryer-jalapeno-poppers
 - air-fryer-mozzarella-sticks
 - apple-cinnamon-oatmeal
+- avocado-toast-jammy-eggs
 - baked-brie-honey-cashews
 - baked-meatballs-tomato-pepper-sauce
 - banana-oat-smoothie
@@ -89,6 +90,7 @@ Total: 113 recipes
 - mango-lassi
 - mixed-berry-smoothie
 - mushroom-cheese-frittata
+- palak-paneer
 - pan-seared-cod-lemon-cream-sauce
 - pan-seared-ribeye-steak-garlic-butter
 - pan-seared-salmon-dill-yogurt-sauce
@@ -195,6 +197,9 @@ Our version:
 - 2026-12-16: searched Pexels again for the three dishes left on the list (pexels.com search pages through web search). Christmas crack: the saltine search shows only plain, savory and sugar-dusted crackers. Cranberry brie bites: only cheese platters and cranberry bread. Tuscan chicken pasta: only creamy fettuccine in a takeout tray (12437582) and spaghetti with spinach and cherry tomatoes (1373915), no chicken in a sun-dried tomato cream sauce. All three stay on the list.
 - 2026-12-16: own picks added instead (smallest categories: seafood 9, pasta 9, vegetarian 8, plus Christmas): salmon-wellington (Pexels 20182343, slice of salmon in a sesame-topped crust with a spinach and cream cheese layer, cropped to remove a drink glass) and penne-arrabbiata (Pexels 5419330, penne in tomato sauce with Parmesan and thyme, cropped from portrait). Only 2 this run: no real photo found for a third pick (coconut shrimp, stuffed shells, Dutch baby and breakfast casserole searches had no matching dish or had wine glasses in the shot).
 - 2026-12-16: easy-pasta-recipes updated from 15 to 16 (added penne-arrabbiata to "Fresh, light and simple"). Collage pins rebuilt with "16" (public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg), still no CSV. salmon-wellington added to the christmas-recipes page (the main, no number). No new roundup: every roundup on the "Next roundups" list is done.
+- 2026-12-17: searched Pexels again for the three dishes left on the list (through web search). Christmas crack, cranberry brie bites and tuscan chicken pasta: no Pexels photo of any of them came up, only recipe blogs. All three stay on the list.
+- 2026-12-17: own picks added instead (smallest categories: vegetarian 8, breakfast 9): avocado-toast-jammy-eggs (Pexels 566566, whole grain toast with avocado, jammy eggs and pine nuts) and palak-paneer (Pexels 31249589, palak paneer with a cream swirl in a steel bowl). Only 2 this run: the only caprese skewers photo (22820141) had cured meat on the same board, so it was skipped.
+- 2026-12-17: christmas-breakfast-recipes updated from 15 to 16 (added avocado-toast-jammy-eggs to "Eggs and savory brunch"). Collage pins rebuilt with "16" (public/pins/collection-christmas-breakfast-recipes-1.jpg to -4.jpg), still no CSV. No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

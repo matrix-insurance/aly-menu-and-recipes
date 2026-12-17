@@ -1,0 +1,237 @@
+{
+  "slug": "palak-paneer",
+  "title": "Palak Paneer",
+  "seoTitle": "Palak Paneer (Creamy Spinach Curry with Paneer in 40 Minutes)",
+  "description": "Soft cubes of golden paneer in a smooth, bright green spinach sauce with onion, garlic, ginger, tomato and warm spices, finished with a swirl of cream. A 40 minute vegetarian curry for rice or naan.",
+  "category": "vegetarian",
+  "cuisine": "Indian",
+  "course": "Main Course",
+  "keywords": [
+    "palak paneer",
+    "spinach paneer curry",
+    "saag paneer",
+    "vegetarian indian curry",
+    "restaurant style palak paneer",
+    "easy paneer recipe"
+  ],
+  "datePublished": "2026-12-17",
+  "image": {
+    "src": "palak-paneer/hero.webp",
+    "alt": "Bowl of green palak paneer with a swirl of cream and chopped cilantro on a wooden table, with paneer cubes, garlic cloves and fresh spinach leaves around it",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 31249589",
+    "creditUrl": "https://www.pexels.com/photo/31249589/"
+  },
+  "prepTime": 15,
+  "cookTime": 25,
+  "servings": 4,
+  "servingLabel": "servings (about 1 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Palak paneer is spinach cooked down with onion, garlic, ginger and spices, blended until silky and simmered with cubes of paneer, the fresh, mild cheese that holds its shape when heated. It is the dish I order most at Indian restaurants in Houston, and this home version is just as creamy.",
+    "The trick for a bright green sauce is to blanch the spinach for only 1 minute, cool it in ice water and blend it at the end instead of cooking it for a long time. Browning the paneer in a little ghee first gives it a golden outside and a soft middle.",
+    "Serve it with basmati rice or warm naan, and add Chana Masala and a glass of Mango Lassi if you are cooking for a crowd."
+  ],
+  "whyYoullLove": [
+    "Restaurant style flavor in 40 minutes",
+    "Vegetarian and gluten-free",
+    "Bright green sauce that does not taste bitter",
+    "Easy to make ahead for a weeknight or a dinner party"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Spinach",
+      "text": "Fresh baby spinach is the easiest because it needs no chopping. A 16 ounce box looks like a lot but cooks down to about 2 cups."
+    },
+    {
+      "title": "Paneer",
+      "text": "Paneer is made by curdling milk with lemon juice or vinegar, so it needs no rennet. Look for it in the refrigerated cheese section or at an Indian grocery store."
+    },
+    {
+      "title": "Kasuri methi",
+      "text": "Dried fenugreek leaves add the savory, slightly sweet flavor you taste in restaurant curries. Crush them between your palms before adding. Leave them out if you cannot find them."
+    },
+    {
+      "title": "Ghee",
+      "text": "Ghee browns the paneer without burning. Neutral oil works too."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Spinach puree",
+      "items": [
+        { "amount": 16, "unit": "oz", "item": "fresh baby spinach", "note": "or 2 large bunches, thick stems removed" },
+        { "amount": 1, "item": "green chili", "note": "such as serrano, stem removed" },
+        { "amount": 0.25, "unit": "cup", "item": "cold water", "note": "for blending" }
+      ]
+    },
+    {
+      "title": "Curry",
+      "items": [
+        { "amount": 14, "unit": "oz", "item": "paneer", "note": "cut into 3/4 inch cubes" },
+        { "amount": 2, "unit": "tbsp", "item": "ghee or neutral oil", "note": "divided" },
+        { "amount": 1, "unit": "tsp", "item": "cumin seeds" },
+        { "amount": 1, "item": "medium yellow onion", "note": "finely chopped" },
+        { "amount": 4, "item": "garlic cloves", "note": "minced" },
+        { "amount": 1, "unit": "tbsp", "item": "fresh ginger", "note": "grated" },
+        { "amount": 1, "item": "medium tomato", "note": "chopped" },
+        { "amount": 1, "unit": "tsp", "item": "ground coriander" },
+        { "amount": 0.5, "unit": "tsp", "item": "ground turmeric" },
+        { "amount": 0.5, "unit": "tsp", "item": "Kashmiri chili powder", "note": "or paprika" },
+        { "amount": 1, "unit": "tsp", "item": "kosher salt", "note": "plus more to taste" },
+        { "amount": 0.5, "unit": "cup", "item": "water" },
+        { "amount": 1, "unit": "tsp", "item": "garam masala" },
+        { "amount": 1, "unit": "tsp", "item": "kasuri methi", "note": "dried fenugreek leaves, optional" },
+        { "amount": 0.25, "unit": "cup", "item": "heavy cream", "note": "plus a little to swirl on top" },
+        { "amount": 1, "unit": "tsp", "item": "fresh lemon juice" },
+        { "amount": 2, "unit": "tbsp", "item": "chopped cilantro", "note": "to serve" }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Blanch the spinach",
+      "text": "Bring a large pot of water to a boil and fill a large bowl with ice water. Push the spinach into the boiling water and cook for 1 minute, just until wilted and bright green. Drain and move it straight into the ice water for 1 minute, then drain again and squeeze out some of the water."
+    },
+    {
+      "title": "Blend",
+      "text": "Put the spinach, green chili and 1/4 cup cold water in a blender and blend for about 1 minute, until smooth. Set aside."
+    },
+    {
+      "title": "Brown the paneer",
+      "text": "Heat 1 tablespoon of the ghee in a large skillet over medium heat. Add the paneer in one layer and cook for 4 to 5 minutes, turning a few times, until golden on most sides. Move it to a bowl of warm water so it stays soft."
+    },
+    {
+      "title": "Cook the onion",
+      "text": "Add the remaining 1 tablespoon ghee and the cumin seeds to the same skillet. When they sizzle, after about 30 seconds, add the onion and cook for 6 to 7 minutes, stirring, until soft and light golden."
+    },
+    {
+      "title": "Add the aromatics and spices",
+      "text": "Stir in the garlic and ginger and cook for 1 minute. Add the tomato, coriander, turmeric, chili powder and salt, and cook for 3 to 4 minutes, until the tomato breaks down and the oil starts to separate at the edges."
+    },
+    {
+      "title": "Simmer the sauce",
+      "text": "Pour in the spinach puree and 1/2 cup water. Bring to a gentle simmer over medium-low heat and cook for 3 minutes, stirring. Do not cook it longer or the color turns dull."
+    },
+    {
+      "title": "Add the paneer and finish",
+      "text": "Drain the paneer and add it to the sauce with the garam masala and crushed kasuri methi. Simmer for 2 minutes, until the paneer is heated through. Turn off the heat, stir in the cream and lemon juice, and taste for salt."
+    },
+    {
+      "title": "Serve",
+      "text": "Spoon into bowls, swirl a little cream over the top and scatter with cilantro. Serve hot with basmati rice or naan."
+    }
+  ],
+  "tips": [
+    "Cool the spinach in ice water right after blanching. It keeps the sauce green instead of olive brown.",
+    "Soaking the browned paneer in warm water keeps it soft. Store-bought paneer can be firm and squeaky otherwise.",
+    "Add the cream off the heat so it does not split.",
+    "For a smoother sauce, blend the cooked onion and tomato mixture with the spinach."
+  ],
+  "substitutions": [
+    {
+      "swap": "Fresh spinach",
+      "with": "10 ounces frozen chopped spinach, thawed and squeezed dry. Skip the blanching and blend it as is."
+    },
+    {
+      "swap": "Paneer",
+      "with": "Extra firm tofu, pressed and browned the same way, or halloumi. Halloumi is saltier, so cut the salt in half."
+    },
+    {
+      "swap": "Heavy cream",
+      "with": "2 tablespoons cashew paste, full fat coconut milk or 3 tablespoons plain whole milk yogurt stirred in off the heat."
+    },
+    {
+      "swap": "Ghee",
+      "with": "Neutral oil such as avocado or canola, or unsalted butter mixed with a little oil."
+    },
+    {
+      "swap": "Green chili",
+      "with": "A pinch of cayenne for mild heat, or leave it out for a kid-friendly curry."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Dull, brownish-green sauce",
+      "fix": "The spinach was boiled too long or simmered too long in the sauce. Blanch for only 1 minute, cool it in ice water and simmer the puree for just 3 minutes."
+    },
+    {
+      "mistake": "Bitter taste",
+      "fix": "Overcooked spinach or burnt garlic. Keep the heat at medium and add a little more cream or a pinch of sugar to balance it."
+    },
+    {
+      "mistake": "Hard, rubbery paneer",
+      "fix": "It was fried too long or sat dry. Brown it just until golden, soak it in warm water and only simmer it in the sauce for 2 minutes."
+    },
+    {
+      "mistake": "Grainy sauce",
+      "fix": "The blender did not run long enough. Blend the spinach for a full minute, until completely smooth."
+    }
+  ],
+  "serveWith": [
+    "Basmati rice or jeera rice",
+    "Warm naan or roti",
+    "Chana Masala",
+    "Mango Lassi"
+  ],
+  "storage": {
+    "fridge": "Store in an airtight container for up to 3 days. The color darkens a little but the flavor stays good.",
+    "freezer": "Freeze the spinach sauce without the paneer and cream for up to 3 months. Add freshly browned paneer and the cream when reheating.",
+    "reheat": "Warm in a skillet over medium-low heat with a splash of water, stirring, until it reaches 165°F (74°C). In the microwave, cover and heat in 1 minute bursts, stirring between each."
+  },
+  "equipment": [
+    {
+      "name": "Blender",
+      "amazon": "high speed countertop blender",
+      "why": "Turns the spinach into a completely smooth, silky sauce."
+    },
+    {
+      "name": "Large deep skillet",
+      "amazon": "12 inch deep stainless steel skillet with lid",
+      "why": "Browns the paneer and simmers the curry in the same pan."
+    },
+    {
+      "name": "Stock pot",
+      "amazon": "8 quart stock pot with strainer lid",
+      "why": "Holds a full pound of spinach for quick blanching."
+    },
+    {
+      "name": "Spice grinder",
+      "amazon": "electric spice grinder",
+      "why": "Makes fresh garam masala from whole spices if you want to grind your own."
+    }
+  ],
+  "nutrition": {
+    "calories": 470,
+    "protein": 21,
+    "carbs": 14,
+    "fat": 37,
+    "saturatedFat": 22,
+    "fiber": 4,
+    "sugar": 5,
+    "sodium": 690
+  },
+  "faqs": [
+    {
+      "q": "What is the difference between palak paneer and saag paneer?",
+      "a": "Palak means spinach, so palak paneer is made only with spinach. Saag is a broader word for leafy greens, and saag paneer can include mustard greens, fenugreek or other greens along with spinach."
+    },
+    {
+      "q": "Is paneer vegetarian?",
+      "a": "Yes. Paneer is made by curdling hot milk with lemon juice or vinegar, then pressing the curds. It does not use rennet, so it is a good cheese for vegetarians."
+    },
+    {
+      "q": "How do I keep palak paneer green?",
+      "a": "Blanch the spinach for just 1 minute, cool it in ice water right away and simmer the puree in the sauce for no more than 3 minutes."
+    },
+    {
+      "q": "Can I make palak paneer without cream?",
+      "a": "Yes. Use cashew paste, coconut milk or a few spoons of whole milk yogurt stirred in off the heat. Without any of them, the sauce is lighter but still good."
+    },
+    {
+      "q": "Can I make palak paneer ahead?",
+      "a": "Make the spinach sauce up to 2 days ahead and refrigerate it. Brown the paneer and finish the curry with the cream just before serving for the best color."
+    }
+  ]
+}

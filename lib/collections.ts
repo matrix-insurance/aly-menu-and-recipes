@@ -108,18 +108,18 @@ export const collections: Collection[] = [
   },
   {
     slug: "christmas-breakfast-recipes",
-    title: "15 Easy Christmas Breakfast Recipes",
-    seoTitle: "15 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
+    title: "16 Easy Christmas Breakfast Recipes",
+    seoTitle: "16 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
     description:
-      "15 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, crispy waffles, lemon cream crepes, smoked salmon eggs Benedict, a mushroom and cheese frittata, shakshuka, oatmeal, smoothies and hot chocolate.",
+      "16 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, crispy waffles, lemon cream crepes, smoked salmon eggs Benedict, a mushroom and cheese frittata, shakshuka, avocado toast with jammy eggs, oatmeal, smoothies and hot chocolate.",
     intro: [
-      "Christmas morning should be about opening presents, not standing at the stove. These 15 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
+      "Christmas morning should be about opening presents, not standing at the stove. These 16 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
       "Pick one sweet dish and one savory dish, add a warm drink, and breakfast is done. Most of the baked recipes can be made or prepped a day ahead.",
     ],
     groups: [
       { title: "Make-ahead bakes and sweet rolls", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "blueberry-muffins", "easy-banana-bread"] },
       { title: "Pancakes, waffles and crepes", recipes: ["fluffy-buttermilk-pancakes", "easy-homemade-waffles", "lemon-cream-crepes"] },
-      { title: "Eggs and savory brunch", recipes: ["eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "easy-shakshuka", "smoked-salmon-bagel"] },
+      { title: "Eggs and savory brunch", recipes: ["eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "easy-shakshuka", "avocado-toast-jammy-eggs", "smoked-salmon-bagel"] },
       { title: "Lighter options and warm drinks", recipes: ["apple-cinnamon-oatmeal", "mixed-berry-smoothie", "homemade-hot-chocolate"] },
     ],
     plan: [
