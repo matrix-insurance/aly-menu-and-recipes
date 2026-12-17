@@ -949,6 +949,7 @@ export const menus: ChainMenu[] = [
       { q: "What are the Starbucks cup sizes?", a: "Short is 8 oz, Tall 12 oz, Grande 16 oz, Venti 20 oz hot or 24 oz cold, and Trenta 30 oz for some cold drinks." },
       { q: "What is a low calorie drink at Starbucks?", a: "Brewed coffee, Americano, cold brew and unsweetened iced tea are close to zero calories. Refreshers are about 90 calories for a Grande." },
       { q: "What is a healthy breakfast at Starbucks?", a: "The Spinach, Feta and Egg White Wrap (about 290 calories), Egg White and Roasted Red Pepper Egg Bites (about 170 calories) or the oatmeal (about 160 calories)." },
+      { q: "What is on the Starbucks holiday menu in 2026?", a: "The holiday menu arrived on November 5, 2026. Returning drinks are the Peppermint Mocha, Caramel Brulée Latte, Sugar Cookie Latte and Gingerbread Chai, and the new ones include the Tiramisu Velvet Latte (hot or iced), Tiramisu Velvet Cold Brew and the Apple Pomegranate Refresher. Holiday bakery items include the Cranberry Bliss Bar and the Sugar Plum Cheese Danish. Seasonal items are available while they last and prices vary by store." },
     ],
   },
   {
