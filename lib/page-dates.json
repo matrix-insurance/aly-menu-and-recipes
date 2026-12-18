@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -21,7 +21,7 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
-  "modified": "2026-12-13"
+  "modified": "2026-12-18"
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
@@ -77,51 +77,51 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/ground-beef-dinners/": {
   "published": "2026-12-03",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/new-years-eve-party-food/": {
   "published": "2026-12-04",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -137,11 +137,11 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
-  "modified": "2026-11-15"
+  "modified": "2026-12-18"
  },
  "/menu/chick-fil-a/": {
   "published": "2026-11-08",
@@ -161,7 +161,7 @@
  },
  "/menu/mcdonalds/": {
   "published": "2026-11-08",
-  "modified": "2026-12-09"
+  "modified": "2026-12-18"
  },
  "/menu/olive-garden/": {
   "published": "2026-11-08",
@@ -185,7 +185,7 @@
  },
  "/menu/taco-bell/": {
   "published": "2026-11-08",
-  "modified": "2026-12-12"
+  "modified": "2026-12-18"
  },
  "/menu/wendys/": {
   "published": "2026-11-08",
@@ -399,6 +399,10 @@
   "published": "2026-11-22",
   "modified": "2026-11-22"
  },
+ "/recipe/coconut-red-lentil-curry/": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18"
+ },
  "/recipe/copycat-brown-sugar-shaken-espresso/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -506,6 +510,10 @@
  "/recipe/crispy-garlic-roast-potatoes/": {
   "published": "2026-11-13",
   "modified": "2026-11-13"
+ },
+ "/recipe/crispy-onion-rings/": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18"
  },
  "/recipe/crispy-shrimp-cocktail-cups/": {
   "published": "2026-11-28",
@@ -863,6 +871,10 @@
   "published": "2026-12-09",
   "modified": "2026-12-09"
  },
+ "/recipe/vegetable-samosas/": {
+  "published": "2026-12-18",
+  "modified": "2026-12-18"
+ },
  "/recipe/watermelon-agua-fresca/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -877,7 +889,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-12-17"
+  "modified": "2026-12-18"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",

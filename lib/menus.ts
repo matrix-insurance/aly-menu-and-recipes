@@ -340,6 +340,8 @@ export const menus: ChainMenu[] = [
       { section: "Burritos", name: "Chili Cheese Burrito", price: 2.99, cal: 380 },
       { section: "Burritos", name: "Cheesy Double Beef Burrito", price: 2.99, cal: 560 },
       { section: "Burritos", name: "Beefy 5-Layer Burrito", price: 4.19, cal: 490 },
+      { section: "Burritos", name: "Quesarito", price: 4.99, note: "beef burrito wrapped in a cheese quesadilla, limited time" },
+      { section: "Burritos", name: "Ghost Pepper Quesarito", price: 4.99, note: "with Ghost Pepper Sauce, limited time" },
       { section: "Burritos", name: "Burrito Supreme", price: 5.69, cal: 390 },
       { section: "Burritos", name: "Cantina Chicken Burrito", price: 6.29, cal: 620 },
       { section: "Burritos", name: "Grilled Cheese Burrito", price: 6.19, cal: 690 },
@@ -369,9 +371,10 @@ export const menus: ChainMenu[] = [
 
       { section: "Nachos and sides", name: "Black Beans and Rice", price: 1.99, cal: 170, veg: true },
       { section: "Nachos and sides", name: "Cheesy Fiesta Potatoes", price: 2.79, cal: 240, veg: true },
-      { section: "Nachos and sides", name: "Nacho Fries", price: 2.89, cal: 350, veg: true },
+      { section: "Nachos and sides", name: "Nacho Fries", price: 2.69, cal: 350, veg: true },
       { section: "Nachos and sides", name: "Chips and Nacho Cheese Sauce", price: 2.99, cal: 220, veg: true },
-      { section: "Nachos and sides", name: "Large Nacho Fries", price: 3.89, cal: 500, veg: true },
+      { section: "Nachos and sides", name: "Large Nacho Fries", price: 3.69, cal: 500, veg: true },
+      { section: "Nachos and sides", name: "Supreme Nacho Fries", price: 4.99, note: "new in December 2026" },
       { section: "Nachos and sides", name: "Nachos BellGrande", price: 6.99, cal: 730 },
 
       { section: "Sweets", name: "Cinnamon Twists", price: 1.69, cal: 170, veg: true },
@@ -400,7 +403,7 @@ export const menus: ChainMenu[] = [
       { name: "Taco Party Pack, 12 tacos", price: 23.99 },
       { name: "Supreme Taco Party Pack, 12 tacos", price: 26.49 },
     ],
-    comboNote: "Combos and Luxe Boxes include a drink. Luxe Boxes are a limited time offer at participating restaurants, and prices and combo items vary by restaurant. Holiday gift card deal: Taco Bell is taking 20% off when you spend $50 or more on eGift Cards at TacoBell.com this holiday season. eGift Cards can be used only in the Taco Bell app or on the website, not in the restaurant.",
+    comboNote: "Combos and Luxe Boxes include a drink. Luxe Boxes are a limited time offer at participating restaurants, and prices and combo items vary by restaurant. Holiday gift card deal: Taco Bell is taking 20% off when you spend $50 or more on eGift Cards at TacoBell.com this holiday season. eGift Cards can be used only in the Taco Bell app or on the website, not in the restaurant. Nacho Fries joined the permanent menu on December 10, 2026. On Tuesday, December 22, the first 20,000 Rewards members to claim the Tuesday Drop in the app get one regular Nacho Fries for $1 plus tax.",
     budget: [
       {
         title: "Under $5",
@@ -415,11 +418,11 @@ export const menus: ChainMenu[] = [
         spend: "A full meal",
         picks: [
           { items: ["Crunchwrap Supreme Combo"], why: "$9.49. That is less than a Crunchwrap Supreme and a small drink bought separately ($9.88)." },
-          { items: ["Black Bean Crunchwrap Supreme", "Nacho Fries"], why: "$8.88 for a vegetarian meal of about 870 calories." },
+          { items: ["Black Bean Crunchwrap Supreme", "Nacho Fries"], why: "$8.68 for a vegetarian meal of about 870 calories." },
         ],
       },
       {
-        title: "About $32",
+        title: "About $31",
         spend: "Feed a family of four",
         picks: [
           { items: ["Taco Party Pack, 12 tacos", "Large Nacho Fries", "Large Nacho Fries"], why: "12 tacos to share plus two large Nacho Fries, three tacos and half an order of fries for each person." },
@@ -532,7 +535,7 @@ export const menus: ChainMenu[] = [
       { name: "10 Piece McNuggets Meal", price: 10.49 },
       { name: "Quarter Pounder with Cheese Meal", price: 11.19 },
     ],
-    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant. In the app, Rewards members can also get free medium fries once a week with a $1 or more purchase through December 31, 2026, and $5 off a McDelivery order of $20 or more this holiday season. From December 1, 2026, participating restaurants also sell the limited-time Home Alone Meal, while supplies last: your choice of entree, such as a Big Mac, with medium Little Nero's Pizza McShaker Fries, Lovely Cheese Pizza Dipping Sauce and a pair of collectible socks. Prices vary by restaurant.",
+    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant. In the app, Rewards members can also get free medium fries once a week with a $1 or more purchase through March 31, 2027 (not valid on McDelivery). On a first Uber Eats order of $20 or more from McDonald's, the promo code mcds2026 takes $5 off through December 31, 2026, once per customer. From December 1, 2026, participating restaurants also sell the limited-time Home Alone Meal, while supplies last: your choice of entree, such as a Big Mac, with medium Little Nero's Pizza McShaker Fries, Lovely Cheese Pizza Dipping Sauce and a pair of collectible socks. Prices vary by restaurant.",
     budget: [
       {
         title: "Around $5",
@@ -1760,7 +1763,7 @@ export const menus: ChainMenu[] = [
       { name: "Double Whopper Meal", price: 14.99 },
       { name: "Triple Whopper Meal", price: 18.49 },
     ],
-    comboNote: "Meals come with a medium side and a medium drink. Value deals rotate and vary by restaurant; Royal Perks members get extra offers in the app.",
+    comboNote: "Meals come with a medium side and a medium drink. Value deals rotate and vary by restaurant; Royal Perks members get extra offers in the app. For the holidays, participating restaurants also have the limited-time Peanuts Inspired King Jr. Meal while supplies last: a Hamburger, Cheeseburger or 4 piece nuggets with applesauce or fries, milk or apple juice and a Peanuts holiday toy, in a Snoopy Doghouse Box.",
     budget: [
       {
         title: "About $5",
