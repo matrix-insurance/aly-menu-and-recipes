@@ -130,18 +130,18 @@ export const collections: Collection[] = [
   },
   {
     slug: "christmas-appetizers",
-    title: "20 Easy Christmas Appetizers",
-    seoTitle: "20 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
+    title: "21 Easy Christmas Appetizers",
+    seoTitle: "21 Easy Christmas Appetizers (Party Dips, Finger Foods and Make-Ahead Bites)",
     description:
-      "20 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, baked brie with honey cashews, hummus, guacamole, crispy shrimp cocktail cups, lemon garlic butter shrimp, air fryer wings, chicken satay, vegetable spring rolls, empanadas, poppers, mozzarella sticks, stuffed mushrooms, garlic Parmesan pull-apart bread, spinach feta puff pastry pie, deviled eggs, tomato bruschetta and burrata caprese.",
+      "21 easy Christmas appetizers for holiday parties: spinach artichoke dip, queso, baked brie with honey cashews, hummus, guacamole, crispy shrimp cocktail cups, lemon garlic butter shrimp, air fryer wings, chicken satay, vegetable spring rolls, potato and pea samosas, empanadas, poppers, mozzarella sticks, stuffed mushrooms, garlic Parmesan pull-apart bread, spinach feta puff pastry pie, deviled eggs, tomato bruschetta and burrata caprese.",
     intro: [
-      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 20 easy Christmas appetizers cover all of it, from creamy hot dips and a baked brie piled with honey cashews to chicken satay, crispy spring rolls, garlic butter shrimp and a no-cook burrata caprese.",
-      "Pick one or two from each group and you have a full appetizer table for Christmas Eve or New Year's Eve. Many of the dips and cold bites can be made ahead, and the spring rolls can be frozen uncooked, so you only need to bake, fry or air fry a couple of things when guests arrive.",
+      "A good holiday party needs a few warm bites, a dip or two and something fresh. These 21 easy Christmas appetizers cover all of it, from creamy hot dips and a baked brie piled with honey cashews to chicken satay, crispy spring rolls, samosas, garlic butter shrimp and a no-cook burrata caprese.",
+      "Pick one or two from each group and you have a full appetizer table for Christmas Eve or New Year's Eve. Many of the dips and cold bites can be made ahead, and the spring rolls and samosas can be frozen uncooked, so you only need to bake, fry or air fry a couple of things when guests arrive.",
     ],
     groups: [
       { title: "Warm dips and baked brie", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip", "baked-brie-honey-cashews"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "crispy-air-fryer-shrimp", "lemon-garlic-butter-shrimp"] },
-      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "chicken-satay-peanut-sauce", "crispy-vegetable-spring-rolls", "air-fryer-beef-empanadas", "air-fryer-jalapeno-poppers", "air-fryer-mozzarella-sticks", "cheesy-garlic-stuffed-mushrooms", "garlic-parmesan-pull-apart-bread", "spinach-feta-puff-pastry-pie"] },
+      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "chicken-satay-peanut-sauce", "crispy-vegetable-spring-rolls", "vegetable-samosas", "air-fryer-beef-empanadas", "air-fryer-jalapeno-poppers", "air-fryer-mozzarella-sticks", "cheesy-garlic-stuffed-mushrooms", "garlic-parmesan-pull-apart-bread", "spinach-feta-puff-pastry-pie"] },
       { title: "Cold, fresh and make-ahead", recipes: ["classic-tomato-bruschetta", "burrata-caprese-salad", "classic-deviled-eggs", "classic-hummus", "easy-homemade-guacamole"] },
     ],
   },
@@ -218,17 +218,17 @@ export const collections: Collection[] = [
   },
   {
     slug: "new-years-eve-party-food",
-    title: "28 Easy New Year's Eve Party Food Ideas",
-    seoTitle: "28 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
+    title: "30 Easy New Year's Eve Party Food Ideas",
+    seoTitle: "30 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
     description:
-      "28 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, beef empanadas, air fryer falafel, vegetable spring rolls, cheese and pepper quesadillas, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, spinach feta puff pastry pie, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, hot chocolate and a sparkling cranberry mocktail.",
+      "30 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, beef empanadas, air fryer falafel, vegetable spring rolls, potato and pea samosas, crispy onion rings, cheese and pepper quesadillas, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, spinach feta puff pastry pie, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, hot chocolate and a sparkling cranberry mocktail.",
     intro: [
-      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 28 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
-      "Pick a few from each group and you have a full party spread. The dips, deviled eggs, bruschetta topping and crispy chickpeas can be made in the afternoon, the spring rolls and empanadas can wait in the freezer, and the wings, satay and mozzarella sticks cook in minutes once guests arrive.",
+      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 30 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
+      "Pick a few from each group and you have a full party spread. The dips, deviled eggs, bruschetta topping and crispy chickpeas can be made in the afternoon, the spring rolls, samosas and empanadas can wait in the freezer, and the wings, satay and mozzarella sticks cook in minutes once guests arrive.",
     ],
     groups: [
       { title: "Dips for the table", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip", "classic-hummus", "easy-homemade-guacamole"] },
-      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "air-fryer-beef-empanadas", "air-fryer-falafel", "crispy-vegetable-spring-rolls", "cheese-and-pepper-quesadillas", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "air-fryer-beef-empanadas", "air-fryer-falafel", "crispy-vegetable-spring-rolls", "vegetable-samosas", "crispy-onion-rings", "cheese-and-pepper-quesadillas", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp"] },
       { title: "Make-ahead and a little fancy", recipes: ["baked-brie-honey-cashews", "classic-tomato-bruschetta", "classic-deviled-eggs", "garlic-parmesan-pull-apart-bread", "spinach-feta-puff-pastry-pie", "crispy-air-fryer-chickpeas"] },
       { title: "Sweets and drinks for midnight", recipes: ["chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "fudgy-brownies", "homemade-hot-chocolate", "sparkling-cranberry-mocktail"] },

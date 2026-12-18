@@ -1,0 +1,327 @@
+{
+  "slug": "coconut-red-lentil-curry",
+  "title": "Coconut Red Lentil Curry",
+  "seoTitle": "Coconut Red Lentil Curry With Crispy Chickpeas (Easy Vegan Dinner)",
+  "description": "Red lentils simmered with coconut milk, tomatoes, ginger and curry spices until thick and creamy, then topped with crispy roasted chickpeas, pistachios and cilantro. A 50 minute vegan dinner with 16 grams of protein per serving.",
+  "category": "vegetarian",
+  "extraCategories": [],
+  "cuisine": "Indian",
+  "course": "Main Course",
+  "keywords": [
+    "coconut red lentil curry",
+    "red lentil curry",
+    "vegan lentil curry",
+    "lentil curry with coconut milk",
+    "easy lentil dinner",
+    "crispy chickpea topping"
+  ],
+  "datePublished": "2026-12-18",
+  "image": {
+    "src": "coconut-red-lentil-curry/hero.webp",
+    "alt": "Overhead view of a patterned bowl with red lentil curry on one side and white rice on the other, with a line of cilantro, roasted chickpeas, pistachios and sesame seeds between them",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6544376",
+    "creditUrl": "https://www.pexels.com/photo/6544376/"
+  },
+  "prepTime": 15,
+  "cookTime": 35,
+  "servings": 6,
+  "servingLabel": "servings (about 1 cup of curry each, rice not included)",
+  "difficulty": "Easy",
+  "intro": [
+    "Red lentils are one of the most useful things to keep in the pantry. They need no soaking, they cook in about 20 minutes, and they break down into a thick, creamy sauce without any help from a blender. Add coconut milk, tomatoes and a few spices and you have dinner.",
+    "What makes this bowl special is the topping. While the lentils simmer, a can of chickpeas roasts in the oven until crisp, then goes over the curry with pistachios, sesame seeds and cilantro. You get something crunchy in every soft, creamy spoonful.",
+    "Serve it over basmati rice. It keeps well for lunches, and if you like this one, try Easy Chana Masala or Palak Paneer next."
+  ],
+  "whyYoullLove": [
+    "No soaking, and the curry cooks in one pot",
+    "Creamy and filling with no dairy",
+    "Crunchy chickpea and pistachio topping",
+    "Made mostly from pantry staples",
+    "Freezes well for busy weeks"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Red lentils",
+      "text": "Use split red lentils, which cook fast and turn creamy. Brown or green lentils hold their shape and need much longer, so they are not a direct swap."
+    },
+    {
+      "title": "Coconut milk",
+      "text": "Full fat canned coconut milk gives the richest sauce. Shake the can well before opening."
+    },
+    {
+      "title": "Curry powder",
+      "text": "A mild yellow curry powder keeps this family friendly. Blends vary in heat and salt, so taste at the end."
+    },
+    {
+      "title": "Chickpeas",
+      "text": "Dry them very well. Water on the skins is what stops them from getting crisp."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Lentil curry",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "coconut oil or neutral oil"
+        },
+        {
+          "amount": 1,
+          "item": "medium yellow onion",
+          "note": "finely chopped"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh ginger",
+          "note": "grated"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tbsp",
+          "item": "mild curry powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground turmeric"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "cayenne pepper",
+          "note": "optional"
+        },
+        {
+          "amount": 1.25,
+          "unit": "cup",
+          "item": "split red lentils",
+          "note": "rinsed"
+        },
+        {
+          "amount": 3,
+          "unit": "cup",
+          "item": "low-sodium vegetable broth"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "crushed tomatoes",
+          "note": "14 to 15 oz"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "full fat coconut milk",
+          "note": "13.5 oz"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "kosher salt",
+          "note": "plus more to taste"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lime juice"
+        }
+      ]
+    },
+    {
+      "title": "Crispy chickpea topping",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "chickpeas",
+          "note": "15 oz, drained, rinsed and dried well"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "shelled pistachios"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "toasted sesame seeds"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "fresh cilantro leaves"
+        },
+        {
+          "item": "cooked basmati rice",
+          "note": "for serving"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Roast the chickpeas",
+      "text": "Heat the oven to 400°F (200°C). Toss the dried chickpeas with the olive oil, paprika and 1/4 teaspoon salt on a sheet pan. Roast for 25 to 30 minutes, shaking the pan halfway, until golden and crisp. Add the pistachios for the last 3 minutes to toast them."
+    },
+    {
+      "title": "Soften the onion",
+      "text": "While the chickpeas roast, heat the coconut oil in a large pot over medium heat. Add the onion and cook for 5 to 6 minutes, until soft and light golden."
+    },
+    {
+      "title": "Bloom the spices",
+      "text": "Add the garlic and ginger and stir for 1 minute. Add the curry powder, cumin, turmeric and cayenne and stir for 30 to 60 seconds, until they smell toasted."
+    },
+    {
+      "title": "Simmer the lentils",
+      "text": "Stir in the lentils, broth and crushed tomatoes. Bring to a boil, lower the heat and simmer, partly covered, for 15 to 18 minutes. Stir often, since lentils like to stick to the bottom."
+    },
+    {
+      "title": "Add the coconut milk",
+      "text": "Stir in the coconut milk and 1 teaspoon salt. Simmer uncovered for 5 minutes, until the lentils are completely soft and the curry is thick."
+    },
+    {
+      "title": "Finish",
+      "text": "Take the pot off the heat, stir in the lime juice and taste for salt. If it is too thick, loosen it with a splash of water."
+    },
+    {
+      "title": "Serve",
+      "text": "Spoon the curry and rice side by side into bowls. Top with the crispy chickpeas, pistachios, sesame seeds and cilantro."
+    }
+  ],
+  "tips": [
+    "Rinse the lentils until the water runs mostly clear. It cuts down on foam.",
+    "Stir every few minutes and scrape the bottom of the pot, especially near the end.",
+    "Add the chickpeas right before eating so they stay crunchy.",
+    "For a smoother curry, blend half of it with an immersion blender before adding the coconut milk."
+  ],
+  "substitutions": [
+    {
+      "swap": "Coconut milk",
+      "with": "Light coconut milk for a thinner, lower fat curry, or 1 cup heavy cream if you do not need it dairy-free."
+    },
+    {
+      "swap": "Crushed tomatoes",
+      "with": "The same amount of diced tomatoes, crushed with a spoon."
+    },
+    {
+      "swap": "Pistachios",
+      "with": "Cashews or almonds. For a nut-free bowl, use toasted pumpkin seeds."
+    },
+    {
+      "swap": "Fresh lime juice",
+      "with": "Lemon juice."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Burned bottom",
+      "fix": "The heat was too high or the pot was left alone. Keep it at a gentle simmer and stir often."
+    },
+    {
+      "mistake": "Flat flavor",
+      "fix": "It needs salt or acid. Add a pinch more salt and the lime juice at the end, then taste again."
+    },
+    {
+      "mistake": "Soft chickpeas",
+      "fix": "They went into the oven damp or crowded. Dry them well in a towel and spread them in one layer."
+    },
+    {
+      "mistake": "Curry too thick the next day",
+      "fix": "Lentils keep soaking up liquid. Stir in a few tablespoons of water or broth when you reheat it."
+    }
+  ],
+  "serveWith": [
+    "Basmati rice or warm naan",
+    "Easy Chana Masala",
+    "Palak Paneer",
+    "Mango Lassi"
+  ],
+  "storage": {
+    "fridge": "Store the curry in an airtight container for up to 4 days. Keep the chickpeas separate, in a loosely covered bowl at room temperature, and eat them within 2 days.",
+    "freezer": "Freeze the curry without the toppings for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Warm in a pot over medium-low heat with a splash of water, stirring often, until it reaches 165°F (74°C). In the microwave, heat in 1 minute bursts and stir between each."
+  },
+  "equipment": [
+    {
+      "name": "Large pot or Dutch oven",
+      "amazon": "enameled cast iron dutch oven 5 quart",
+      "why": "Heavy bottom helps keep the lentils from sticking."
+    },
+    {
+      "name": "Rimmed sheet pan",
+      "amazon": "rimmed baking sheet half sheet pan",
+      "why": "Gives the chickpeas room to crisp in one layer."
+    },
+    {
+      "name": "Fine mesh strainer",
+      "amazon": "fine mesh strainer large",
+      "why": "Red lentils are small and slip through a regular colander."
+    },
+    {
+      "name": "Immersion blender",
+      "amazon": "immersion blender stick",
+      "why": "Optional, for a smoother curry right in the pot."
+    }
+  ],
+  "nutrition": {
+    "calories": 440,
+    "protein": 16,
+    "carbs": 44,
+    "fat": 22,
+    "saturatedFat": 11,
+    "fiber": 9,
+    "sugar": 6,
+    "sodium": 560
+  },
+  "faqs": [
+    {
+      "q": "Do red lentils need to be soaked?",
+      "a": "No. Split red lentils cook in about 20 minutes without soaking. Just rinse them first."
+    },
+    {
+      "q": "Can I use green or brown lentils?",
+      "a": "Yes, but the result is different. They take 30 to 40 minutes, need extra broth and stay whole instead of turning creamy."
+    },
+    {
+      "q": "Is this lentil curry vegan and gluten-free?",
+      "a": "Yes, as written. Check that your vegetable broth and curry powder are labeled gluten-free if you need that."
+    },
+    {
+      "q": "Is it spicy?",
+      "a": "It is mild. Leave out the cayenne for kids, or add a chopped green chili with the garlic for more heat."
+    },
+    {
+      "q": "Can I skip the chickpea topping?",
+      "a": "Yes. The curry is complete without it. Toasted nuts or pumpkin seeds are a quick way to keep some crunch."
+    }
+  ]
+}

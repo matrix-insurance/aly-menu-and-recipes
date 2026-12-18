@@ -1,0 +1,294 @@
+{
+  "slug": "crispy-onion-rings",
+  "title": "Crispy Onion Rings",
+  "seoTitle": "Crispy Homemade Onion Rings With Honey Mustard Dip (Panko Crust)",
+  "description": "Thick onion rings in a seasoned buttermilk batter and a crunchy panko crust, fried golden in about 3 minutes a batch and served with a quick honey mustard dip. Includes an air fryer option.",
+  "category": "appetizers-snacks",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Appetizer",
+  "keywords": [
+    "crispy onion rings",
+    "homemade onion rings",
+    "panko onion rings",
+    "buttermilk onion rings",
+    "air fryer onion rings",
+    "honey mustard dip",
+    "party finger food"
+  ],
+  "datePublished": "2026-12-18",
+  "image": {
+    "src": "crispy-onion-rings/hero.webp",
+    "alt": "Golden panko onion rings on brown printed paper on a white plate, with a small metal cup of yellow honey mustard dip beside them",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 34528321",
+    "creditUrl": "https://www.pexels.com/photo/34528321/"
+  },
+  "prepTime": 25,
+  "cookTime": 15,
+  "servings": 6,
+  "servingLabel": "servings (4 to 5 rings each, with dip)",
+  "difficulty": "Easy",
+  "intro": [
+    "Homemade onion rings should crunch when you bite in, and the onion should stay inside the crust instead of sliding out in one long string. The fix for both is simple: cut the onion thick, dust it with flour first and finish it with panko.",
+    "The rings go through seasoned flour, then a thick buttermilk batter, then panko. The flour dries the onion so the batter sticks, and the panko fries up craggy and crisp. Each batch takes only about 3 minutes in 360°F oil.",
+    "The dip is mayonnaise, yellow mustard and honey stirred together in one minute. Serve the rings next to Air Fryer Burgers, or put them out with other finger foods on game day or New Year's Eve."
+  ],
+  "whyYoullLove": [
+    "Crunchy panko crust that stays on the onion",
+    "About 40 minutes with pantry ingredients",
+    "One-minute honey mustard dip",
+    "Fry them or make them in the air fryer"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Onions",
+      "text": "Large sweet onions such as Vidalia or Texas sweet give mild, wide rings. Yellow onions work and taste a little sharper."
+    },
+    {
+      "title": "Panko",
+      "text": "Panko makes a lighter, crunchier crust than regular breadcrumbs. Check the label if you need it to be dairy-free or egg-free."
+    },
+    {
+      "title": "Cornstarch",
+      "text": "A little cornstarch in the flour keeps the coating crisp."
+    },
+    {
+      "title": "Yellow mustard",
+      "text": "Plain yellow mustard gives the dip its bright color. Use a brand with a short ingredient list: vinegar, mustard seed, salt and turmeric."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Onion rings",
+      "items": [
+        {
+          "amount": 2,
+          "item": "large sweet onions",
+          "note": "about 1 1/4 lb total"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "cornstarch"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "baking powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "kosher salt",
+          "note": "plus a pinch to finish"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "cold buttermilk"
+        },
+        {
+          "amount": 1,
+          "item": "large egg"
+        },
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "panko breadcrumbs"
+        },
+        {
+          "amount": 4,
+          "unit": "cup",
+          "item": "neutral oil",
+          "note": "for frying, about 2 inches deep"
+        }
+      ]
+    },
+    {
+      "title": "Honey mustard dip",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "mayonnaise"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "yellow mustard"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "honey"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "fresh lemon juice"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the dip",
+      "text": "Stir the mayonnaise, mustard, honey and lemon juice in a small bowl until smooth. Refrigerate until serving."
+    },
+    {
+      "title": "Cut the onions",
+      "text": "Peel the onions and slice them crosswise into rounds 1/2 inch thick. Separate them into rings and save the small centers for another recipe. Pat the rings dry with paper towels."
+    },
+    {
+      "title": "Set up the coating",
+      "text": "Whisk the flour, cornstarch, baking powder, garlic powder, paprika, salt and pepper in a wide bowl. Scoop 1/2 cup of it onto a plate. Whisk the buttermilk and egg into the flour left in the bowl to make a thick, smooth batter. Put the panko in a third shallow dish."
+    },
+    {
+      "title": "Coat the rings",
+      "text": "Toss the rings in the flour on the plate and shake off the extra. Dip each one in the batter, let the excess drip off for a few seconds, then press it into the panko on both sides. Set the rings on a wire rack."
+    },
+    {
+      "title": "Heat the oil",
+      "text": "Heat the oil in a heavy pot to 360°F (182°C). Set a clean rack over a sheet pan and heat the oven to 200°F to keep finished rings warm."
+    },
+    {
+      "title": "Fry",
+      "text": "Fry 4 or 5 rings at a time for 2 to 3 minutes, turning once, until deep golden. Lift them onto the rack and sprinkle with a pinch of salt right away. Let the oil come back to 360°F between batches."
+    },
+    {
+      "title": "Serve",
+      "text": "Serve hot with the honey mustard dip."
+    }
+  ],
+  "tips": [
+    "Use one hand for the dry coatings and the other for the batter so your fingers do not get breaded.",
+    "Put only half of the panko in the dish at a time. Once it gets wet and clumpy it stops sticking.",
+    "Soak the cut rings in ice water for 15 minutes if your onions are sharp, then dry them very well.",
+    "To air fry, spray the coated rings well with oil and cook at 380°F for 10 to 12 minutes in one layer, flipping halfway."
+  ],
+  "substitutions": [
+    {
+      "swap": "Buttermilk",
+      "with": "1 cup milk mixed with 1 tablespoon lemon juice, left for 5 minutes."
+    },
+    {
+      "swap": "Panko",
+      "with": "Crushed cornflakes or regular dry breadcrumbs."
+    },
+    {
+      "swap": "All-purpose flour and panko",
+      "with": "A 1 to 1 gluten-free flour blend and gluten-free panko."
+    },
+    {
+      "swap": "Mayonnaise in the dip",
+      "with": "Plain Greek yogurt for a lighter, tangier dip."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Coating falls off",
+      "fix": "The onion was wet or skipped the flour. Pat the rings dry and dust them with flour before the batter."
+    },
+    {
+      "mistake": "Greasy rings",
+      "fix": "The oil dropped too low. Check it with a thermometer and fry only 4 or 5 rings at a time."
+    },
+    {
+      "mistake": "Onion pulls out in one bite",
+      "fix": "The slices were cooked too short or cut too thick. Keep them at 1/2 inch and fry for the full 2 to 3 minutes."
+    },
+    {
+      "mistake": "Soggy bottoms",
+      "fix": "Paper towels trap steam. Drain the rings on a wire rack."
+    }
+  ],
+  "serveWith": [
+    "Air Fryer Burgers",
+    "Easy Black Bean Burgers",
+    "Crispy Buttermilk Chicken Tenders",
+    "Frozen Strawberry Lemonade"
+  ],
+  "storage": {
+    "fridge": "Store cooled onion rings in an airtight container for up to 3 days. Keep the dip covered in the fridge for up to 1 week.",
+    "freezer": "Freeze fried, cooled rings in a single layer, then bag for up to 2 months. Reheat from frozen at 400°F for 10 to 12 minutes.",
+    "reheat": "Reheat in a 400°F oven for 6 to 8 minutes or an air fryer at 375°F for 3 to 4 minutes, until hot and crisp. Skip the microwave."
+  },
+  "equipment": [
+    {
+      "name": "Deep-fry thermometer",
+      "amazon": "deep fry thermometer clip",
+      "why": "Keeps the oil at 360°F so the rings are crisp and not greasy."
+    },
+    {
+      "name": "Wire rack and sheet pan",
+      "amazon": "baking sheet with wire rack set",
+      "why": "Holds the coated rings and drains the fried ones."
+    },
+    {
+      "name": "Dutch oven",
+      "amazon": "enameled cast iron dutch oven 5 quart",
+      "why": "Deep, heavy pot for safer, steadier frying."
+    },
+    {
+      "name": "Air fryer",
+      "amazon": "air fryer 6 quart",
+      "why": "For rings made with much less oil."
+    }
+  ],
+  "nutrition": {
+    "calories": 460,
+    "protein": 7,
+    "carbs": 50,
+    "fat": 26,
+    "saturatedFat": 4,
+    "fiber": 3,
+    "sugar": 14,
+    "sodium": 620
+  },
+  "faqs": [
+    {
+      "q": "What is the best onion for onion rings?",
+      "a": "Large sweet onions such as Vidalia. They are mild and give wide, even rings. Yellow onions are a good second choice."
+    },
+    {
+      "q": "Can I make onion rings in the air fryer?",
+      "a": "Yes. Spray the coated rings generously with oil and air fry at 380°F for 10 to 12 minutes, flipping halfway. They are crunchy, just a little less golden than fried."
+    },
+    {
+      "q": "How do I keep onion rings crisp for a party?",
+      "a": "Keep them on a wire rack in a 200°F oven for up to 30 minutes. Do not stack or cover them."
+    },
+    {
+      "q": "Can I prepare onion rings ahead?",
+      "a": "Coat them up to 2 hours ahead and refrigerate them uncovered on a rack. You can also freeze fried rings and reheat them at 400°F."
+    },
+    {
+      "q": "What temperature should the oil be?",
+      "a": "360°F (182°C). Below about 340°F the crust soaks up oil, and above 375°F the panko browns before the onion softens."
+    }
+  ]
+}

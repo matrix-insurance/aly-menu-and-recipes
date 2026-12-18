@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 115 recipes
+Total: 118 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -47,6 +47,7 @@ Total: 115 recipes
 - classic-hummus
 - classic-tomato-bruschetta
 - coconut-jam-thumbprint-cookies
+- coconut-red-lentil-curry
 - copycat-burger-king-whopper
 - copycat-chipotle-chicken-burrito
 - copycat-five-guys-cajun-fries
@@ -65,6 +66,7 @@ Total: 115 recipes
 - crispy-air-fryer-shrimp
 - crispy-buttermilk-chicken-tenders
 - crispy-garlic-roast-potatoes
+- crispy-onion-rings
 - crispy-shrimp-cocktail-cups
 - crispy-vegetable-spring-rolls
 - easy-chicken-pot-pie
@@ -123,6 +125,7 @@ Total: 115 recipes
 - thai-steak-salad
 - tuna-green-bean-salad
 - turkish-stuffed-eggplant
+- vegetable-samosas
 - watermelon-agua-fresca
 - white-chocolate-cranberry-pistachio-bark
 - whole-roasted-sea-bream
@@ -200,6 +203,9 @@ Our version:
 - 2026-12-17: searched Pexels again for the three dishes left on the list (through web search). Christmas crack, cranberry brie bites and tuscan chicken pasta: no Pexels photo of any of them came up, only recipe blogs. All three stay on the list.
 - 2026-12-17: own picks added instead (smallest categories: vegetarian 8, breakfast 9): avocado-toast-jammy-eggs (Pexels 566566, whole grain toast with avocado, jammy eggs and pine nuts) and palak-paneer (Pexels 31249589, palak paneer with a cream swirl in a steel bowl). Only 2 this run: the only caprese skewers photo (22820141) had cured meat on the same board, so it was skipped.
 - 2026-12-17: christmas-breakfast-recipes updated from 15 to 16 (added avocado-toast-jammy-eggs to "Eggs and savory brunch"). Collage pins rebuilt with "16" (public/pins/collection-christmas-breakfast-recipes-1.jpg to -4.jpg), still no CSV. No new roundup: every roundup on the "Next roundups" list is done.
+- 2026-12-18: searched Pexels again for the three dishes left on the list (through web search). Christmas crack: only toffee candy (14631349), Christmas crackers and candy canes. Cranberry brie bites: only plain puff pastry snacks and cranberry bread. Tuscan chicken pasta: only pesto pasta and plain pasta dishes. All three stay on the list.
+- 2026-12-18: own picks added instead (smallest categories: appetizers-snacks 9, vegetarian 9, plus New Year): vegetable-samosas (Pexels 8625953, samosas with potato and pea filling), crispy-onion-rings (Pexels 34528321, panko onion rings with a yellow mustard dip) and coconut-red-lentil-curry (Pexels 6544376, lentil curry and rice with chickpeas and pistachios).
+- 2026-12-18: christmas-appetizers updated from 20 to 21 (added vegetable-samosas) and new-years-eve-party-food from 28 to 30 (added vegetable-samosas and crispy-onion-rings). Collage pins rebuilt with "21" and "30" (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).
