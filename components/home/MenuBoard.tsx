@@ -45,18 +45,20 @@ export function MenuBoard({ items }: { items: Restaurant[] }) {
               </Link>
             );
           })}
-          <div className="mnext">
-            <h3 className="mnext__h">Menus on the way</h3>
-            <ul>
-              {next.map((r) => (
-                <li key={r.slug} className="leader">
-                  <span className="leader__name">{r.name}</span>
-                  <span className="leader__dots" />
-                  <span className="leader__value">{r.cuisine}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
+          {next.length > 0 && (
+            <div className="mnext">
+              <h3 className="mnext__h">Menus on the way</h3>
+              <ul>
+                {next.map((r) => (
+                  <li key={r.slug} className="leader">
+                    <span className="leader__name">{r.name}</span>
+                    <span className="leader__dots" />
+                    <span className="leader__value">{r.cuisine}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
       </div>
     </section>
