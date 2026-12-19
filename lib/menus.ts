@@ -253,10 +253,11 @@ export const menus: ChainMenu[] = [
       { name: "Dave's Single Combo", price: 9.29 },
       { name: "3 pc Chicken Tenders Combo", price: 9.49 },
       { name: "Spicy Chicken Sandwich Combo", price: 9.69 },
+      { name: "$9.99 Dave's Double Combo", price: 9.99, note: "Dave's Double, small fries and a small drink, limited time" },
       { name: "Dave's Double Combo", price: 11.09 },
       { name: "Holiday Box", price: 11.99, note: "starting price; Dave's Double or 10 pc Nuggets, small fries, a small drink and 1 of 4 retro knit hats, through January 11, 2027 or while supplies last" },
     ],
-    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal and the Holiday Box come with small fries and a small drink and are limited time offers. Biggie deals and their choices vary by restaurant. For the holidays, Wendy's also has the limited-time Peppermint Frosty Swirl and Peppermint Brownie Frosty Fusion. The $3 Frosty Key Tag is on sale through January 31, 2027 and gets you a free Jr. Classic Frosty with any in-restaurant purchase, once per visit, through December 31, 2027.",
+    comboNote: "Combos come with medium fries and a medium drink. The $7.99 Dave's Single Combo Meal, the $9.99 Dave's Double Combo (new on December 17, 2026) and the Holiday Box come with small fries and a small drink and are limited time offers; prices and participation vary. Biggie deals and their choices vary by restaurant. For the holidays, Wendy's also has the limited-time Peppermint Frosty Swirl and Peppermint Brownie Frosty Fusion. The $3 Frosty Key Tag is on sale through January 31, 2027 and gets you a free Jr. Classic Frosty with any in-restaurant purchase, once per visit, through December 31, 2027.",
     budget: [
       {
         title: "Around $6",
@@ -535,7 +536,7 @@ export const menus: ChainMenu[] = [
       { name: "10 Piece McNuggets Meal", price: 10.49 },
       { name: "Quarter Pounder with Cheese Meal", price: 11.19 },
     ],
-    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant. In the app, Rewards members can also get free medium fries once a week with a $1 or more purchase through March 31, 2027 (not valid on McDelivery). On a first Uber Eats order of $20 or more from McDonald's, the promo code mcds2026 takes $5 off through December 31, 2026, once per customer. From December 1, 2026, participating restaurants also sell the limited-time Home Alone Meal, while supplies last: your choice of entree, such as a Big Mac, with medium Little Nero's Pizza McShaker Fries, Lovely Cheese Pizza Dipping Sauce and a pair of collectible socks. Prices vary by restaurant.",
+    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant. In the app, Rewards members can also get free medium fries once a week with a $1 or more purchase through March 31, 2027 (not valid on McDelivery). On a first Uber Eats order of $20 or more from McDonald's, the promo code mcds2026 takes $5 off through December 31, 2026, once per customer. From December 1, 2026, participating restaurants also sell the limited-time Home Alone Meal, while supplies last: your choice of entree, such as a Big Mac, with medium Little Nero's Pizza McShaker Fries, Lovely Cheese Pizza Dipping Sauce and a pair of collectible socks. Limited-time holiday drinks at participating restaurants include the Cookie Butter Latte, Cookie Butter Frappe and Frosted Cranberry Splash with Sprite. Prices vary by restaurant.",
     budget: [
       {
         title: "Around $5",
@@ -679,6 +680,7 @@ export const menus: ChainMenu[] = [
     makeAtHome: [
       { recipe: "copycat-panda-express-orange-chicken", for: "Orange Chicken at home" },
       { recipe: "copycat-panda-express-fried-rice", for: "Fried Rice" },
+      { recipe: "shrimp-fried-rice", for: "Fried Rice with shrimp" },
       { recipe: "garlic-butter-shrimp-spaghetti", for: "A garlicky shrimp dinner" },
       { recipe: "beef-udon-stir-fry", for: "Beef and noodles like Broccoli Beef with Chow Mein" },
     ],
@@ -952,7 +954,7 @@ export const menus: ChainMenu[] = [
       { q: "What are the Starbucks cup sizes?", a: "Short is 8 oz, Tall 12 oz, Grande 16 oz, Venti 20 oz hot or 24 oz cold, and Trenta 30 oz for some cold drinks." },
       { q: "What is a low calorie drink at Starbucks?", a: "Brewed coffee, Americano, cold brew and unsweetened iced tea are close to zero calories. Refreshers are about 90 calories for a Grande." },
       { q: "What is a healthy breakfast at Starbucks?", a: "The Spinach, Feta and Egg White Wrap (about 290 calories), Egg White and Roasted Red Pepper Egg Bites (about 170 calories) or the oatmeal (about 160 calories)." },
-      { q: "What is on the Starbucks holiday menu in 2026?", a: "The holiday menu arrived on November 5, 2026. Returning drinks are the Peppermint Mocha, Caramel Brulée Latte, Sugar Cookie Latte and Gingerbread Chai, and the new ones include the Tiramisu Velvet Latte (hot or iced), Tiramisu Velvet Cold Brew and the Apple Pomegranate Refresher. Holiday bakery items include the Cranberry Bliss Bar and the Sugar Plum Cheese Danish. Seasonal items are available while they last and prices vary by store." },
+      { q: "What is on the Starbucks holiday menu in 2026?", a: "The holiday menu arrived on November 5, 2026. Returning drinks are the Peppermint Mocha, Caramel Brulée Latte, Sugar Cookie Latte and Gingerbread Chai, and the new ones include the Tiramisu Velvet Latte (hot or iced), Tiramisu Velvet Cold Brew and the Apple Pomegranate Refresher. The Merry Berry Frappuccino, with white chocolate mocha sauce, strawberry puree and raspberry syrup, joined on December 17 in grande size only at participating stores. Holiday bakery items include the Cranberry Bliss Bar and the Sugar Plum Cheese Danish. Seasonal items are available while they last and prices vary by store." },
     ],
   },
   {

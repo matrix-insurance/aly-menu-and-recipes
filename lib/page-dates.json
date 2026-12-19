@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -21,7 +21,7 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
@@ -29,7 +29,7 @@
  },
  "/category/beef/": {
   "published": "2026-11-06",
-  "modified": "2026-12-11"
+  "modified": "2026-12-19"
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
@@ -65,7 +65,7 @@
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-12-16"
+  "modified": "2026-12-19"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -73,7 +73,7 @@
  },
  "/category/soups-stews/": {
   "published": "2026-11-06",
-  "modified": "2026-12-13"
+  "modified": "2026-12-19"
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
@@ -81,47 +81,47 @@
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/collection/ground-beef-dinners/": {
   "published": "2026-12-03",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/collection/new-years-eve-party-food/": {
   "published": "2026-12-04",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -137,7 +137,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -161,7 +161,7 @@
  },
  "/menu/mcdonalds/": {
   "published": "2026-11-08",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/menu/olive-garden/": {
   "published": "2026-11-08",
@@ -169,7 +169,7 @@
  },
  "/menu/panda-express/": {
   "published": "2026-11-08",
-  "modified": "2026-12-09"
+  "modified": "2026-12-19"
  },
  "/menu/popeyes/": {
   "published": "2026-11-12",
@@ -181,7 +181,7 @@
  },
  "/menu/starbucks/": {
   "published": "2026-11-08",
-  "modified": "2026-12-17"
+  "modified": "2026-12-19"
  },
  "/menu/taco-bell/": {
   "published": "2026-11-08",
@@ -189,7 +189,7 @@
  },
  "/menu/wendys/": {
   "published": "2026-11-08",
-  "modified": "2026-12-13"
+  "modified": "2026-12-19"
  },
  "/menu/whataburger/": {
   "published": "2026-11-12",
@@ -571,6 +571,10 @@
   "published": "2026-11-06",
   "modified": "2026-11-06"
  },
+ "/recipe/french-onion-soup/": {
+  "published": "2026-12-19",
+  "modified": "2026-12-19"
+ },
  "/recipe/frozen-strawberry-lemonade/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -679,6 +683,10 @@
   "published": "2026-11-06",
   "modified": "2026-11-06"
  },
+ "/recipe/mini-cheeseburger-sliders/": {
+  "published": "2026-12-19",
+  "modified": "2026-12-19"
+ },
  "/recipe/mixed-berry-smoothie/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -762,6 +770,10 @@
  "/recipe/shrimp-corn-chowder/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
+ },
+ "/recipe/shrimp-fried-rice/": {
+  "published": "2026-12-19",
+  "modified": "2026-12-19"
  },
  "/recipe/shrimp-pasta-primavera/": {
   "published": "2026-11-08",
@@ -889,7 +901,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-12-18"
+  "modified": "2026-12-19"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
