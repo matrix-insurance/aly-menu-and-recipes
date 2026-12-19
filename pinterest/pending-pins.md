@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 118 recipes
+Total: 121 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -75,6 +75,7 @@ Total: 118 recipes
 - easy-shakshuka
 - easy-spaghetti-bolognese
 - eggs-benedict-smoked-salmon
+- french-onion-soup
 - frozen-strawberry-lemonade
 - garlic-butter-lobster-tails
 - garlic-green-beans
@@ -90,6 +91,7 @@ Total: 118 recipes
 - lemon-herb-roast-chicken
 - lemon-posset
 - mango-lassi
+- mini-cheeseburger-sliders
 - mixed-berry-smoothie
 - mushroom-cheese-frittata
 - palak-paneer
@@ -107,6 +109,7 @@ Total: 118 recipes
 - sheet-pan-chicken-thighs-potatoes
 - shrimp-avocado-salad
 - shrimp-corn-chowder
+- shrimp-fried-rice
 - shrimp-pasta-primavera
 - shrimp-tacos-pineapple-salsa
 - slow-cooker-beef-stroganoff
@@ -206,6 +209,9 @@ Our version:
 - 2026-12-18: searched Pexels again for the three dishes left on the list (through web search). Christmas crack: only toffee candy (14631349), Christmas crackers and candy canes. Cranberry brie bites: only plain puff pastry snacks and cranberry bread. Tuscan chicken pasta: only pesto pasta and plain pasta dishes. All three stay on the list.
 - 2026-12-18: own picks added instead (smallest categories: appetizers-snacks 9, vegetarian 9, plus New Year): vegetable-samosas (Pexels 8625953, samosas with potato and pea filling), crispy-onion-rings (Pexels 34528321, panko onion rings with a yellow mustard dip) and coconut-red-lentil-curry (Pexels 6544376, lentil curry and rice with chickpeas and pistachios).
 - 2026-12-18: christmas-appetizers updated from 20 to 21 (added vegetable-samosas) and new-years-eve-party-food from 28 to 30 (added vegetable-samosas and crispy-onion-rings). Collage pins rebuilt with "21" and "30" (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. No new roundup: every roundup on the "Next roundups" list is done.
+- 2026-12-19: searched Pexels again for the three dishes left on the list (through web search). Christmas crack: only Christmas crackers, plain saltines and nut chocolate (15940401, no saltine toffee). Cranberry brie bites: only bakery puff pastry displays and cranberry bread. Tuscan chicken pasta: only the plain pasta photos already rejected. All three stay on the list.
+- 2026-12-19: own picks added instead (Christmas and New Year, small categories): french-onion-soup (Pexels 34583386, onion soup with cheesy toast, cropped from portrait, written with no alcohol), mini-cheeseburger-sliders (Pexels 35836913, sesame bun sliders with picks, cropped from portrait) and shrimp-fried-rice (Pexels 37173662, mound of shrimp and egg fried rice).
+- 2026-12-19: christmas-appetizers updated from 21 to 22, new-years-eve-party-food from 30 to 31 and ground-beef-dinners from 13 to 14 (added mini-cheeseburger-sliders to all three). Collage pins rebuilt with "22", "31" and "14" (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg, public/pins/collection-ground-beef-dinners-1.jpg to -4.jpg), still no CSV. french-onion-soup added to the christmas-recipes page (to start, no number). healthy-dinner-ideas kept at 20 (pins scheduled); shrimp-fried-rice (460 cal, 32 g protein) also fits later. No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).
