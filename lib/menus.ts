@@ -404,7 +404,7 @@ export const menus: ChainMenu[] = [
       { name: "Taco Party Pack, 12 tacos", price: 23.99 },
       { name: "Supreme Taco Party Pack, 12 tacos", price: 26.49 },
     ],
-    comboNote: "Combos and Luxe Boxes include a drink. Luxe Boxes are a limited time offer at participating restaurants, and prices and combo items vary by restaurant. Holiday gift card deal: Taco Bell is taking 20% off when you spend $50 or more on eGift Cards at TacoBell.com this holiday season. eGift Cards can be used only in the Taco Bell app or on the website, not in the restaurant. Nacho Fries joined the permanent menu on December 10, 2026. On Tuesday, December 22, the first 20,000 Rewards members to claim the Tuesday Drop in the app get one regular Nacho Fries for $1 plus tax.",
+    comboNote: "Combos and Luxe Boxes include a drink. Luxe Boxes are a limited time offer at participating restaurants, and prices and combo items vary by restaurant. Holiday gift card deal: Taco Bell is taking 20% off when you spend $50 or more on eGift Cards at TacoBell.com this holiday season. eGift Cards can be used only in the Taco Bell app or on the website, not in the restaurant. Nacho Fries joined the permanent menu on December 10, 2026. On Tuesday, December 22, the first 20,000 Rewards members to claim the Tuesday Drop in the app get one regular Nacho Fries for $1 plus tax. The Quesarito also comes with two app offers at participating restaurants, while supplies last: from December 22 to January 6, new Taco Bell Rewards members can choose a free Quesarito as their Welcome Reward (use it before January 6, 2027), and until January 6, members who tap Start on the Venmo x Quesarito Challenge and pay for a qualifying app order with Venmo unlock a free Quesarito for a later app order of $5 or more.",
     budget: [
       {
         title: "Under $5",
@@ -536,7 +536,7 @@ export const menus: ChainMenu[] = [
       { name: "10 Piece McNuggets Meal", price: 10.49 },
       { name: "Quarter Pounder with Cheese Meal", price: 11.19 },
     ],
-    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant. In the app, Rewards members can also get free medium fries once a week with a $1 or more purchase through March 31, 2027 (not valid on McDelivery). On a first Uber Eats order of $20 or more from McDonald's, the promo code mcds2026 takes $5 off through December 31, 2026, once per customer. From December 1, 2026, participating restaurants also sell the limited-time Home Alone Meal, while supplies last: your choice of entree, such as a Big Mac, with medium Little Nero's Pizza McShaker Fries, Lovely Cheese Pizza Dipping Sauce and a pair of collectible socks. Limited-time holiday drinks at participating restaurants include the Cookie Butter Latte, Cookie Butter Frappe and Frosted Cranberry Splash with Sprite. Prices vary by restaurant.",
+    comboNote: "Extra Value Meals come with medium fries and a medium drink. Deals and prices vary by restaurant. In the app, Rewards members can also get free medium fries once a week with a $1 or more purchase through March 31, 2027 (not valid on McDelivery). First-time app users who join Rewards can get free large fries with a $1 or more purchase, once, through the last day of the month. On a first Uber Eats order of $20 or more from McDonald's, the promo code mcds2026 takes $5 off through December 31, 2026, once per customer. From December 1, 2026, participating restaurants also sell the limited-time Home Alone Meal, while supplies last: your choice of entree, such as a Big Mac, with medium Little Nero's Pizza McShaker Fries, Lovely Cheese Pizza Dipping Sauce and a pair of collectible socks. Limited-time holiday drinks at participating restaurants include the Cookie Butter Latte, Cookie Butter Frappe and Frosted Cranberry Splash with Sprite. Prices vary by restaurant.",
     budget: [
       {
         title: "Around $5",
@@ -820,6 +820,7 @@ export const menus: ChainMenu[] = [
       { recipe: "classic-baked-ziti", for: "A baked ziti for the family" },
       { recipe: "classic-beef-lasagna", for: "A homemade beef lasagna" },
       { recipe: "easy-spaghetti-bolognese", for: "Spaghetti with a rich beef bolognese" },
+      { recipe: "easy-tiramisu", for: "A coffee dessert to finish an Italian dinner" },
     ],
     hours: [
       "Most restaurants open at 11 AM and close around 10 PM, a little later on Fridays and Saturdays.",
@@ -1571,6 +1572,7 @@ export const menus: ChainMenu[] = [
       { recipe: "creamy-mashed-potatoes", for: "Mashed Potatoes" },
       { recipe: "baked-mac-and-cheese", for: "Mac and Cheese" },
       { recipe: "easy-chicken-pot-pie", for: "A homemade chicken pot pie" },
+      { recipe: "air-fryer-potato-wedges", for: "Seasoned potato wedges" },
       { recipe: "air-fryer-chicken-wings", for: "Wings" },
     ],
     hours: [
