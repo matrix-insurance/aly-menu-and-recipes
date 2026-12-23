@@ -1,0 +1,406 @@
+{
+  "slug": "chicken-biryani",
+  "title": "Easy Chicken Biryani",
+  "seoTitle": "Easy Chicken Biryani (Home-Style Dum Biryani With Raita)",
+  "description": "Home-style chicken biryani made in one Dutch oven: yogurt-marinated chicken cooked with spices and crispy onions, layered with fluffy basmati rice and saffron, then steamed until every grain is separate. Served with a quick cucumber raita.",
+  "category": "chicken",
+  "extraCategories": [
+    "holiday"
+  ],
+  "cuisine": "Indian",
+  "course": "Main Course",
+  "keywords": [
+    "chicken biryani",
+    "easy chicken biryani",
+    "dum biryani",
+    "chicken biryani recipe",
+    "biryani with raita",
+    "basmati rice and chicken",
+    "halal chicken dinner"
+  ],
+  "datePublished": "2026-12-23",
+  "image": {
+    "src": "chicken-biryani/hero.webp",
+    "alt": "Overhead view of chicken biryani in a teal bowl with a drumstick showing, next to a bowl of raita, sliced onions with lime and a small jar of green chutney",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 12737817",
+    "creditUrl": "https://www.pexels.com/photo/12737817/"
+  },
+  "prepTime": 30,
+  "cookTime": 75,
+  "restTime": 60,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/2 cups each, with raita)",
+  "difficulty": "Medium",
+  "intro": [
+    "Biryani is the dish I make when the whole family is coming over. It looks like a lot of work, but it is really three simple jobs: fry onions, cook a spiced chicken curry, and boil rice until it is almost done. Then you layer everything in one pot and let the steam finish it.",
+    "This is a home-style version made in a Dutch oven on the stove. The chicken marinates in yogurt for an hour, the rice gets a few whole spices in the water, and a little saffron milk on top gives you those yellow and white grains you see in the photo.",
+    "Serve it with a cool cucumber raita and some sliced onions with lime. It is a great dinner for a holiday weekend because it feeds six people from one pot."
+  ],
+  "whyYoullLove": [
+    "Long, separate grains of basmati rice, never mushy",
+    "Tender chicken that stays juicy because it steams inside the rice",
+    "Everything happens in one Dutch oven",
+    "Feeds 6 and tastes even better the next day"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Bone-in chicken",
+      "text": "Skinless bone-in thighs and drumsticks stay moist during the long steam. Boneless thighs work too, but cut the curry cooking time to 12 minutes."
+    },
+    {
+      "title": "Aged basmati rice",
+      "text": "Aged basmati is less sticky and the grains get very long. Rinse it until the water runs almost clear, then soak it for 30 minutes so it cooks evenly."
+    },
+    {
+      "title": "Crispy fried onions",
+      "text": "They give biryani its deep, sweet flavor. Fry your own as below, or use a 4 oz container of store-bought fried onions to save 20 minutes."
+    },
+    {
+      "title": "Saffron",
+      "text": "A small pinch is enough for color and aroma. If you do not have it, use 1/4 teaspoon turmeric in the warm milk for color."
+    },
+    {
+      "title": "Biryani masala",
+      "text": "A store-bought biryani masala blend is the easy route. If you only have garam masala, use 2 teaspoons garam masala plus 1/2 teaspoon ground cumin."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Fried onions",
+      "items": [
+        {
+          "amount": 2,
+          "item": "large yellow onions",
+          "note": "halved and very thinly sliced"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "neutral oil",
+          "note": "such as canola or sunflower"
+        }
+      ]
+    },
+    {
+      "title": "Chicken",
+      "items": [
+        {
+          "amount": 2.5,
+          "unit": "lb",
+          "item": "bone-in skinless chicken thighs and drumsticks",
+          "note": "about 8 pieces"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "plain whole milk yogurt"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "ginger garlic paste",
+          "note": "or 1 tbsp each grated ginger and garlic"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "biryani masala"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "Kashmiri chili powder",
+          "note": "or 1 tsp paprika plus 1/2 tsp cayenne"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground turmeric"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "lemon juice"
+        },
+        {
+          "amount": 2,
+          "item": "medium tomatoes",
+          "note": "chopped"
+        },
+        {
+          "amount": 2,
+          "item": "green chiles",
+          "note": "such as serrano, slit lengthwise"
+        },
+        {
+          "amount": 1,
+          "item": "cinnamon stick",
+          "note": "2 inch"
+        },
+        {
+          "amount": 4,
+          "item": "green cardamom pods",
+          "note": "lightly crushed"
+        },
+        {
+          "amount": 4,
+          "item": "whole cloves"
+        }
+      ]
+    },
+    {
+      "title": "Rice",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "aged basmati rice",
+          "note": "about 14 oz"
+        },
+        {
+          "amount": 12,
+          "unit": "cup",
+          "item": "water",
+          "note": "for boiling"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "kosher salt",
+          "note": "for the boiling water"
+        },
+        {
+          "amount": 2,
+          "item": "bay leaves"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "cumin seeds"
+        }
+      ]
+    },
+    {
+      "title": "Layering",
+      "items": [
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "saffron threads",
+          "note": "a generous pinch"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "warm milk"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "fresh mint leaves",
+          "note": "loosely packed"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "fresh cilantro",
+          "note": "chopped"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "ghee or melted butter"
+        }
+      ]
+    },
+    {
+      "title": "Cucumber raita",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "plain yogurt"
+        },
+        {
+          "amount": 0.5,
+          "item": "English cucumber",
+          "note": "grated and squeezed dry"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh mint",
+          "note": "chopped"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground cumin",
+          "note": "toasted if you have time"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "kosher salt"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Fry the onions",
+      "text": "Heat the oil in a 5 to 6 quart Dutch oven over medium heat. Add the sliced onions and fry for 18 to 22 minutes, stirring often, until deep golden brown. Lift them out with a slotted spoon onto a paper towel. Pour the oil into a heatproof cup and keep it."
+    },
+    {
+      "title": "Marinate the chicken",
+      "text": "In a large bowl, mix the yogurt, ginger garlic paste, biryani masala, chili powder, turmeric, salt, lemon juice and half of the fried onions. Add the chicken, turn to coat, cover and refrigerate for 1 hour (or up to overnight)."
+    },
+    {
+      "title": "Soak the rice",
+      "text": "While the chicken marinates, rinse the rice in a bowl of cold water 4 or 5 times until the water is almost clear. Cover with fresh water and soak for 30 minutes, then drain."
+    },
+    {
+      "title": "Cook the chicken",
+      "text": "Put 3 tablespoons of the saved onion oil back in the Dutch oven over medium heat. Add the cinnamon, cardamom and cloves and stir for 30 seconds. Add the tomatoes and green chiles and cook for 4 minutes until soft. Add the chicken with all of its marinade, stir, cover and cook on medium-low for 20 to 25 minutes, turning the pieces once, until the chicken is almost cooked through and the sauce is thick, not watery. If it is thin, cook uncovered for a few minutes more."
+    },
+    {
+      "title": "Parboil the rice",
+      "text": "While the chicken cooks, bring the 12 cups of water to a rolling boil with the 2 tablespoons salt, bay leaves and cumin seeds. Add the drained rice and boil for 5 to 6 minutes, until a grain breaks easily but still has a firm white center. Drain right away."
+    },
+    {
+      "title": "Layer",
+      "text": "Soak the saffron in the warm milk. Spread the hot rice evenly over the chicken in the Dutch oven. Scatter the mint, cilantro and the rest of the fried onions on top, then drizzle with the saffron milk and the ghee in a few spots. Do not stir."
+    },
+    {
+      "title": "Steam (dum)",
+      "text": "Cover the pot with a sheet of foil, then press the lid on tightly. Cook on medium for 3 minutes until you hear steam, then turn the heat to low and cook for 20 minutes. The chicken is done when the thickest piece reads 165°F (74°C) on an instant-read thermometer."
+    },
+    {
+      "title": "Make the raita and rest",
+      "text": "Turn off the heat and let the biryani rest, covered, for 10 minutes. Meanwhile stir together the yogurt, cucumber, mint, cumin and salt."
+    },
+    {
+      "title": "Serve",
+      "text": "Use a large spoon to scoop down to the bottom so everyone gets rice and chicken. Fluff the rice gently and serve with the raita."
+    }
+  ],
+  "tips": [
+    "Boil the rice in plenty of well-salted water, like pasta. This is where most of the seasoning in the rice comes from.",
+    "Stop boiling the rice while the center is still white and firm. It finishes cooking in the steam.",
+    "The chicken curry should be thick before you add the rice. Too much liquid makes the bottom layer of rice soggy.",
+    "If your stove runs hot, set the Dutch oven on a flat cast iron griddle for the steaming step so the bottom does not scorch.",
+    "You can also steam it in the oven: cover tightly and bake at 325°F for 25 to 30 minutes."
+  ],
+  "substitutions": [
+    {
+      "swap": "Bone-in chicken",
+      "with": "2 lb boneless skinless thighs cut into large pieces. Cook the curry for 12 to 15 minutes before layering."
+    },
+    {
+      "swap": "Fresh fried onions",
+      "with": "1 cup store-bought crispy fried onions, plus 3 tablespoons oil for cooking the chicken."
+    },
+    {
+      "swap": "Biryani masala",
+      "with": "2 tsp garam masala plus 1/2 tsp ground cumin and 1/2 tsp ground coriander."
+    },
+    {
+      "swap": "Ghee",
+      "with": "Unsalted butter, melted."
+    },
+    {
+      "swap": "Whole milk yogurt",
+      "with": "Plain Greek yogurt thinned with 2 tablespoons water."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Mushy, broken rice",
+      "fix": "The rice was boiled too long or stirred after layering. Boil only 5 to 6 minutes and fluff gently at the end."
+    },
+    {
+      "mistake": "Burnt bottom",
+      "fix": "The heat was too high during the steam. Keep it on low, or move the pot to a 325°F oven."
+    },
+    {
+      "mistake": "Bland rice",
+      "fix": "The boiling water needs 2 tablespoons of salt. It sounds like a lot, but most of it drains away."
+    },
+    {
+      "mistake": "Pale onions with no crunch",
+      "fix": "They were taken off the heat too early. Keep frying until deep golden; they crisp up more as they cool."
+    }
+  ],
+  "serveWith": [
+    "Cucumber raita (in the recipe)",
+    "Sliced red onion and lime wedges",
+    "Mango Lassi",
+    "Crispy Vegetable Samosas"
+  ],
+  "storage": {
+    "fridge": "Cool within 2 hours, then store in an airtight container for up to 3 days. Keep the raita separate for up to 2 days.",
+    "freezer": "Freeze in portions for up to 2 months. Thaw overnight in the fridge.",
+    "reheat": "Sprinkle with 1 to 2 tablespoons water, cover and microwave for 2 to 3 minutes per portion, or warm in a covered pan on low for 8 to 10 minutes, until the chicken reaches 165°F."
+  },
+  "equipment": [
+    {
+      "name": "Dutch oven",
+      "amazon": "6 quart enameled cast iron dutch oven",
+      "why": "A heavy pot with a tight lid holds the steam and does not scorch the bottom."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "The easy way to check the chicken has reached 165°F inside the rice."
+    },
+    {
+      "name": "Large colander",
+      "amazon": "stainless steel colander 5 quart",
+      "why": "Drains the parboiled rice fast so it stops cooking."
+    },
+    {
+      "name": "Mandoline slicer",
+      "amazon": "mandoline slicer with hand guard",
+      "why": "Slices the onions thin and even so they fry to the same color."
+    }
+  ],
+  "nutrition": {
+    "calories": 640,
+    "protein": 39,
+    "carbs": 64,
+    "fat": 25,
+    "saturatedFat": 7,
+    "fiber": 3,
+    "sugar": 7,
+    "sodium": 860
+  },
+  "faqs": [
+    {
+      "q": "What does dum mean in biryani?",
+      "a": "Dum means slow steaming in a sealed pot. The rice and chicken cook together in their own steam over low heat, which keeps the chicken moist and lets the rice soak up the flavor."
+    },
+    {
+      "q": "How do I know the chicken is cooked?",
+      "a": "Push an instant-read thermometer into the thickest piece without touching the bone. It should read 165°F (74°C)."
+    },
+    {
+      "q": "Can I make chicken biryani ahead of time?",
+      "a": "Yes. Make it up to a day ahead, refrigerate it, and reheat covered with a splash of water. You can also marinate the chicken the night before."
+    },
+    {
+      "q": "Why is my biryani rice sticky?",
+      "a": "The rice was not rinsed and soaked, it boiled too long, or it was stirred after layering. Rinse until the water is nearly clear and boil for only 5 to 6 minutes."
+    },
+    {
+      "q": "Is this biryani very spicy?",
+      "a": "It is medium. For a mild biryani, leave out the green chiles and use paprika instead of Kashmiri chili powder."
+    }
+  ]
+}

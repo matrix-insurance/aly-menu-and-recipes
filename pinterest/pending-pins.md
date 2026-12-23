@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 124 recipes
+Total: 127 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -37,6 +37,7 @@ Total: 124 recipes
 - chana-masala
 - cheese-and-pepper-quesadillas
 - cheesy-garlic-stuffed-mushrooms
+- chicken-biryani
 - chicken-fajitas
 - chicken-satay-peanut-sauce
 - chicken-tikka-masala
@@ -81,6 +82,7 @@ Total: 124 recipes
 - frozen-strawberry-lemonade
 - garlic-butter-lobster-tails
 - garlic-green-beans
+- garlic-naan
 - garlic-parmesan-pull-apart-bread
 - greek-pasta-salad
 - grilled-chicken-salad-honey-mustard
@@ -127,6 +129,7 @@ Total: 124 recipes
 - spinach-feta-puff-pastry-pie
 - spinach-quinoa-salad
 - spinach-stuffed-chicken-breast
+- stuffed-cheesy-garlic-bread
 - thai-basil-beef
 - thai-steak-salad
 - tuna-green-bean-salad
@@ -218,6 +221,9 @@ Our version:
 - 2026-12-20: searched Pexels again for the three dishes left on the list (through web search). Christmas crack: only Christmas crackers, saltines and nut chocolate. Cranberry brie bites: only bakery puff pastry and cranberry bread. Tuscan chicken pasta: only the plain and pesto pasta photos already rejected. All three stay on the list.
 - 2026-12-20: own picks added instead (Christmas and New Year, small categories air-fryer and drinks): homemade-eggnog (Pexels 29849802, eggnog with cinnamon and star anise, cropped from portrait, no alcohol, cooked to 160F), easy-tiramisu (Pexels 34063078, no alcohol, no raw eggs, no gelatin) and air-fryer-potato-wedges (Pexels 4394048, wedges with a white herb dip).
 - 2026-12-20: new-years-eve-party-food updated from 31 to 34 (added all three). Collage pins rebuilt with "34" (public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. easy-tiramisu and homemade-eggnog also added to the christmas-recipes page (no number). christmas-cookies-and-desserts kept at 15 (pins scheduled); the tiramisu could join it later with new pins. No new roundup: every roundup on the "Next roundups" list is done.
+- 2026-12-23: searched Pexels again for the three dishes left on the list (through web search). Christmas crack: only plain crackers, Ritz and graham crackers, no saltine toffee. Cranberry brie bites: only brie wedges, cheese plates and cranberry bread. Tuscan chicken pasta: only the pesto, plain creamy and spinach tomato pasta photos already rejected (4730661, 2703468, 1373915, 12437582). All three stay on the list.
+- 2026-12-23: own picks added instead (smallest categories chicken 10 and baking-bread 10, plus New Year): chicken-biryani (Pexels 12737817, biryani in a teal bowl with raita, onions and lime, and green chutney), garlic-naan (Pexels 10337726, two halves of garlic naan with cilantro on a white plate, cropped from 4:3) and stuffed-cheesy-garlic-bread (Pexels 40262829, scored cheese-stuffed garlic bread loaf on a wooden board).
+- 2026-12-23: christmas-appetizers updated from 22 to 23 and new-years-eve-party-food from 34 to 35 (added stuffed-cheesy-garlic-bread to both), chicken-dinner-ideas from 18 to 19 (added chicken-biryani; group "Chicken curries" renamed "Chicken curries and biryani"). Collage pins rebuilt with "23", "35" and "19" (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. chicken-biryani also added to the christmas-recipes page (the main, no number). No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).
