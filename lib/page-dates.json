@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/about/": {
   "published": "2026-11-28",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/category/air-fryer/": {
   "published": "2026-11-28",
@@ -21,11 +21,11 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/category/baking-bread/": {
   "published": "2026-11-28",
-  "modified": "2026-12-12"
+  "modified": "2026-12-23"
  },
  "/category/beef/": {
   "published": "2026-11-28",
@@ -37,7 +37,7 @@
  },
  "/category/chicken/": {
   "published": "2026-11-28",
-  "modified": "2026-12-12"
+  "modified": "2026-12-23"
  },
  "/category/copycat-recipes/": {
   "published": "2026-11-28",
@@ -53,7 +53,7 @@
  },
  "/category/holiday/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/category/pasta/": {
   "published": "2026-11-28",
@@ -77,51 +77,51 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/ground-beef-dinners/": {
   "published": "2026-12-03",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/new-years-eve-party-food/": {
   "published": "2026-12-04",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/contact/": {
   "published": "2026-11-28",
@@ -137,7 +137,7 @@
  },
  "/menu/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/menu/burger-king/": {
   "published": "2026-11-28",
@@ -185,7 +185,7 @@
  },
  "/menu/taco-bell/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/menu/wendys/": {
   "published": "2026-11-28",
@@ -330,6 +330,10 @@
  "/recipe/chewy-chocolate-chip-cookies/": {
   "published": "2026-11-28",
   "modified": "2026-11-28"
+ },
+ "/recipe/chicken-biryani/": {
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
  },
  "/recipe/chicken-caesar-salad/": {
   "published": "2026-11-28",
@@ -611,6 +615,10 @@
   "published": "2026-11-28",
   "modified": "2026-12-11"
  },
+ "/recipe/garlic-naan/": {
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+ },
  "/recipe/garlic-parmesan-pull-apart-bread/": {
   "published": "2026-12-03",
   "modified": "2026-12-03"
@@ -879,6 +887,10 @@
   "published": "2026-11-28",
   "modified": "2026-11-28"
  },
+ "/recipe/stuffed-cheesy-garlic-bread/": {
+  "published": "2026-12-23",
+  "modified": "2026-12-23"
+ },
  "/recipe/thai-basil-beef/": {
   "published": "2026-12-03",
   "modified": "2026-12-03"
@@ -913,7 +925,7 @@
  },
  "/recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-20"
+  "modified": "2026-12-23"
  },
  "/terms-of-use/": {
   "published": "2026-11-28",
