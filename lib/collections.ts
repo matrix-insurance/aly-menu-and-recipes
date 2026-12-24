@@ -53,7 +53,7 @@ export const collections: Collection[] = [
     groups: [
       { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "lemon-cream-crepes"] },
       { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-feta-puff-pastry-pie", "creamy-mushroom-soup", "french-onion-soup", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
-      { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "salmon-wellington", "garlic-butter-lobster-tails", "lemon-herb-roast-chicken", "chicken-biryani", "spinach-stuffed-chicken-breast", "classic-beef-lasagna"] },
+      { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "salmon-wellington", "shredded-beef-puff-pastry-pies", "garlic-butter-lobster-tails", "lemon-herb-roast-chicken", "chicken-biryani", "spinach-stuffed-chicken-breast", "classic-beef-lasagna", "eggplant-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread", "rosemary-focaccia", "kale-pomegranate-walnut-salad"] },
       { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "lemon-posset", "easy-tiramisu", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate", "homemade-eggnog", "sparkling-cranberry-mocktail"] },
     ],
@@ -147,18 +147,18 @@ export const collections: Collection[] = [
   },
   {
     slug: "easy-pasta-recipes",
-    title: "16 Easy Pasta Recipes",
-    seoTitle: "16 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
+    title: "18 Easy Pasta Recipes",
+    seoTitle: "18 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
     description:
-      "16 easy pasta recipes for family dinners: beef lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, garlic butter shrimp spaghetti, creamy tomato shrimp pasta, shrimp primavera, spaghetti aglio e olio, penne arrabbiata, pesto pasta, Greek pasta salad and pesto bow tie pasta salad.",
+      "18 easy pasta recipes for family dinners: beef lasagna, eggplant lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, one-pot creamy garlic chicken pasta, garlic butter shrimp spaghetti, creamy tomato shrimp pasta, shrimp primavera, spaghetti aglio e olio, penne arrabbiata, pesto pasta, Greek pasta salad and pesto bow tie pasta salad.",
     intro: [
-      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 16 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
+      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 18 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
       "There is a group for every kind of night: baked pasta you can assemble ahead, rich beef sauces, creamy chicken pasta, quick shrimp dinners and five fresh and simple options. Every recipe uses beef, chicken, seafood or vegetables only, with no alcohol in any sauce.",
     ],
     groups: [
-      { title: "Baked pasta for a crowd", recipes: ["classic-beef-lasagna", "classic-baked-ziti", "baked-mac-and-cheese"] },
+      { title: "Baked pasta for a crowd", recipes: ["classic-beef-lasagna", "eggplant-lasagna", "classic-baked-ziti", "baked-mac-and-cheese"] },
       { title: "Beef and meat sauce", recipes: ["easy-spaghetti-bolognese", "slow-cooker-beef-stroganoff", "beef-udon-stir-fry"] },
-      { title: "Creamy chicken pasta", recipes: ["copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
+      { title: "Creamy chicken pasta", recipes: ["one-pot-creamy-garlic-chicken-pasta", "copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
       { title: "Quick shrimp pasta", recipes: ["garlic-butter-shrimp-spaghetti", "creamy-tomato-shrimp-pasta", "shrimp-pasta-primavera"] },
       { title: "Fresh, light and simple", recipes: ["spaghetti-aglio-e-olio", "penne-arrabbiata", "basil-pesto-pasta", "greek-pasta-salad", "pesto-bow-tie-pasta-salad"] },
     ],
@@ -183,18 +183,18 @@ export const collections: Collection[] = [
   },
   {
     slug: "chicken-dinner-ideas",
-    title: "19 Easy Chicken Dinner Ideas",
-    seoTitle: "19 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
+    title: "20 Easy Chicken Dinner Ideas",
+    seoTitle: "20 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
     description:
-      "19 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, chicken biryani, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad and chicken noodle soup.",
+      "20 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, chicken biryani, one-pot creamy garlic chicken pasta, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad and chicken noodle soup.",
     intro: [
-      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 19 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
+      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 20 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
       "There is a group for every kind of night: baked and roasted chicken, chicken curries and biryani, chicken pasta, takeout favorites made at home, and lighter salads and soup. Whichever you pick, raw chicken is done when it reaches the USDA safe internal temperature of 165°F in the thickest part.",
     ],
     groups: [
       { title: "Baked and roasted chicken", recipes: ["lemon-herb-roast-chicken", "garlic-butter-baked-chicken-thighs", "sheet-pan-chicken-thighs-potatoes", "spinach-stuffed-chicken-breast", "easy-chicken-pot-pie"] },
       { title: "Chicken curries and biryani", recipes: ["chicken-tikka-masala", "slow-cooker-butter-chicken", "slow-cooker-chicken-curry", "chicken-biryani"] },
-      { title: "Chicken pasta", recipes: ["copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
+      { title: "Chicken pasta", recipes: ["one-pot-creamy-garlic-chicken-pasta", "copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
       { title: "Takeout favorites at home", recipes: ["chicken-fajitas", "copycat-chipotle-chicken-burrito", "copycat-panda-express-orange-chicken", "sheet-pan-chicken-shawarma", "crispy-buttermilk-chicken-tenders"] },
       { title: "Salads and soup", recipes: ["chicken-caesar-salad", "grilled-chicken-salad-honey-mustard", "homemade-chicken-noodle-soup"] },
     ],

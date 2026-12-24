@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 127 recipes
+Total: 130 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -77,6 +77,7 @@ Total: 127 recipes
 - easy-shakshuka
 - easy-spaghetti-bolognese
 - easy-tiramisu
+- eggplant-lasagna
 - eggs-benedict-smoked-salmon
 - french-onion-soup
 - frozen-strawberry-lemonade
@@ -99,6 +100,7 @@ Total: 127 recipes
 - mini-cheeseburger-sliders
 - mixed-berry-smoothie
 - mushroom-cheese-frittata
+- one-pot-creamy-garlic-chicken-pasta
 - palak-paneer
 - pan-seared-cod-lemon-cream-sauce
 - pan-seared-ribeye-steak-garlic-butter
@@ -112,6 +114,7 @@ Total: 127 recipes
 - salmon-wellington
 - sheet-pan-chicken-shawarma
 - sheet-pan-chicken-thighs-potatoes
+- shredded-beef-puff-pastry-pies
 - shrimp-avocado-salad
 - shrimp-corn-chowder
 - shrimp-fried-rice
@@ -224,6 +227,9 @@ Our version:
 - 2026-12-23: searched Pexels again for the three dishes left on the list (through web search). Christmas crack: only plain crackers, Ritz and graham crackers, no saltine toffee. Cranberry brie bites: only brie wedges, cheese plates and cranberry bread. Tuscan chicken pasta: only the pesto, plain creamy and spinach tomato pasta photos already rejected (4730661, 2703468, 1373915, 12437582). All three stay on the list.
 - 2026-12-23: own picks added instead (smallest categories chicken 10 and baking-bread 10, plus New Year): chicken-biryani (Pexels 12737817, biryani in a teal bowl with raita, onions and lime, and green chutney), garlic-naan (Pexels 10337726, two halves of garlic naan with cilantro on a white plate, cropped from 4:3) and stuffed-cheesy-garlic-bread (Pexels 40262829, scored cheese-stuffed garlic bread loaf on a wooden board).
 - 2026-12-23: christmas-appetizers updated from 22 to 23 and new-years-eve-party-food from 34 to 35 (added stuffed-cheesy-garlic-bread to both), chicken-dinner-ideas from 18 to 19 (added chicken-biryani; group "Chicken curries" renamed "Chicken curries and biryani"). Collage pins rebuilt with "23", "35" and "19" (public/pins/collection-christmas-appetizers-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. chicken-biryani also added to the christmas-recipes page (the main, no number). No new roundup: every roundup on the "Next roundups" list is done.
+- 2026-12-24: searched Pexels again for the three dishes left on the list (through web search limited to pexels.com). Christmas crack: only toffee candy (14631349) and caramel cookies. Cranberry brie bites: only cranberry bread, scones and a cheese-shaped dessert (16134595). Tuscan chicken pasta: only penne in red sauce (14930652, 14930655) and a creamy fettuccine with what looks like ham (13294544, rejected). All three stay on the list.
+- 2026-12-24: own picks added instead (smallest categories pasta 10, beef 10 and vegetarian 10, plus Christmas and New Year mains): one-pot-creamy-garlic-chicken-pasta (Pexels 9760214, creamy fettuccine with sliced seared chicken and parsley in a white bowl), shredded-beef-puff-pastry-pies (Pexels 20095444, lattice puff pastry beef pie with gravy and chives, one half cut open; wine-free gravy) and eggplant-lasagna (Pexels 37679127, square of eggplant lasagna with a basil leaf on a blue plate, cropped from portrait to remove a person in the background). Beef wellington 11267448 was skipped because a beer glass and drinks menu are in the shot.
+- 2026-12-24: easy-pasta-recipes updated from 16 to 18 (added eggplant-lasagna to "Baked pasta for a crowd" and one-pot-creamy-garlic-chicken-pasta to "Creamy chicken pasta") and chicken-dinner-ideas from 19 to 20 (added one-pot-creamy-garlic-chicken-pasta to "Chicken pasta"). Collage pins rebuilt with "18" and "20" (public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. shredded-beef-puff-pastry-pies and eggplant-lasagna also added to the christmas-recipes page (the main, no number). No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

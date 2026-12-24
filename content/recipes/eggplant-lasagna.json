@@ -1,0 +1,324 @@
+{
+  "slug": "eggplant-lasagna",
+  "title": "Eggplant Lasagna",
+  "seoTitle": "Eggplant Lasagna (Vegetarian Lasagna With Roasted Eggplant)",
+  "description": "A hearty vegetarian lasagna with layers of roasted eggplant, lasagna noodles, quick garlic tomato sauce, creamy ricotta and plenty of melted mozzarella, baked until the top is browned and bubbling.",
+  "category": "vegetarian",
+  "extraCategories": [
+    "pasta"
+  ],
+  "cuisine": "Italian",
+  "course": "Main Course",
+  "keywords": [
+    "eggplant lasagna",
+    "vegetarian lasagna",
+    "roasted eggplant lasagna",
+    "eggplant and ricotta lasagna",
+    "meatless lasagna",
+    "vegetarian christmas main",
+    "eggplant parmesan lasagna"
+  ],
+  "datePublished": "2026-12-24",
+  "image": {
+    "src": "eggplant-lasagna/hero.webp",
+    "alt": "Square of eggplant lasagna on a blue speckled plate, with a browned tomato top, a fresh basil leaf and layers of eggplant and melted cheese spilling out at the sides",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 37679127",
+    "creditUrl": "https://www.pexels.com/photo/37679127/"
+  },
+  "prepTime": 30,
+  "cookTime": 85,
+  "restTime": 15,
+  "servings": 8,
+  "servingLabel": "squares (about 3 x 4 inches each)",
+  "difficulty": "Medium",
+  "intro": [
+    "When I have vegetarian guests for a holiday dinner, this is the main dish I bake. It has everything people love about lasagna, the saucy noodles and stretchy cheese, plus layers of roasted eggplant that make it rich and filling without any meat.",
+    "The trick is roasting the eggplant first. It takes 20 minutes in a hot oven and gets rid of the extra water, so the lasagna holds its layers when you cut it and does not end up watery.",
+    "I make a quick garlic tomato sauce while the eggplant roasts, but a good jar of marinara works too. Bake it, let it rest for 15 minutes, and you get clean squares like the one in the photo."
+  ],
+  "whyYoullLove": [
+    "Hearty and filling with no meat",
+    "Roasting the eggplant keeps the layers firm, not watery",
+    "Can be assembled a day ahead",
+    "Feeds 8 from one 9 x 13 inch dish"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Eggplant",
+      "text": "Pick 2 large, firm eggplants with shiny skin, about 2 1/2 lb total. Slice them lengthwise into 1/4 inch planks so they layer like noodles."
+    },
+    {
+      "title": "Lasagna noodles",
+      "text": "Regular noodles boiled until just tender hold up best. Oven-ready noodles work too; see the substitutions."
+    },
+    {
+      "title": "Ricotta",
+      "text": "Whole milk ricotta is creamier and less grainy than part-skim. If it looks wet, drain it in a fine sieve for 15 minutes."
+    },
+    {
+      "title": "Jarred marinara",
+      "text": "If you use jarred sauce instead of making it, you need about 4 cups. Read the label and pick one with no alcohol in the ingredients."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Roasted eggplant",
+      "items": [
+        {
+          "amount": 2,
+          "item": "large eggplants",
+          "note": "about 2 1/2 lb, sliced lengthwise 1/4 inch thick"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "kosher salt"
+        }
+      ]
+    },
+    {
+      "title": "Quick tomato sauce",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 5,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "crushed tomatoes",
+          "note": "28 oz"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "tomato sauce",
+          "note": "8 oz"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "sugar"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "red pepper flakes",
+          "note": "optional"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "fresh basil",
+          "note": "torn, plus leaves for serving"
+        }
+      ]
+    },
+    {
+      "title": "Ricotta filling and layers",
+      "items": [
+        {
+          "amount": 9,
+          "item": "lasagna noodles",
+          "note": "about 8 oz"
+        },
+        {
+          "amount": 15,
+          "unit": "oz",
+          "item": "whole milk ricotta"
+        },
+        {
+          "amount": 1,
+          "item": "large egg"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "finely grated Parmesan",
+          "note": "divided"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh parsley",
+          "note": "chopped"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 3,
+          "unit": "cup",
+          "item": "shredded low-moisture mozzarella",
+          "note": "12 oz, divided"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Roast the eggplant",
+      "text": "Heat the oven to 425°F and line 2 large baking sheets with parchment. Lay the eggplant slices in a single layer, brush both sides with the olive oil and sprinkle with the salt. Roast for 18 to 22 minutes, flipping halfway, until soft and golden in spots. Lower the oven to 375°F."
+    },
+    {
+      "title": "Make the sauce",
+      "text": "While the eggplant roasts, warm the olive oil in a saucepan over medium heat. Add the garlic and stir for 45 seconds. Add the crushed tomatoes, tomato sauce, oregano, sugar, salt and red pepper flakes. Simmer uncovered for 15 minutes, stirring now and then, then stir in the basil."
+    },
+    {
+      "title": "Boil the noodles",
+      "text": "Cook the noodles in a large pot of salted boiling water for 2 minutes less than the package says, so they are still a little firm. Drain and lay them flat on an oiled sheet so they do not stick."
+    },
+    {
+      "title": "Mix the ricotta",
+      "text": "In a bowl, stir together the ricotta, egg, 1/2 cup of the Parmesan, the parsley and pepper."
+    },
+    {
+      "title": "Layer",
+      "text": "Spread 1 cup sauce in a 9 x 13 inch baking dish. Add 3 noodles, then half the ricotta mixture, half the eggplant, 1 cup sauce and 1 cup mozzarella. Repeat with 3 noodles, the rest of the ricotta, the rest of the eggplant, 1 cup sauce and 1 cup mozzarella. Finish with the last 3 noodles, the remaining sauce, the remaining 1 cup mozzarella and 1/4 cup Parmesan."
+    },
+    {
+      "title": "Bake",
+      "text": "Cover the dish with foil, tented so it does not touch the cheese. Bake at 375°F for 30 minutes. Remove the foil and bake for 15 to 20 minutes more, until the edges bubble and the top is browned. Because the filling has egg, check that the center reads 165°F (74°C) on an instant-read thermometer."
+    },
+    {
+      "title": "Rest and serve",
+      "text": "Let the lasagna rest for 15 minutes so the layers set. Cut into 8 squares and top each with a basil leaf."
+    }
+  ],
+  "tips": [
+    "Do not skip roasting the eggplant. Raw eggplant releases water in the oven and makes the lasagna soupy.",
+    "Slice the eggplant evenly so every piece roasts in the same time.",
+    "For a darker top like in the photo, broil for the last 2 minutes and watch it closely.",
+    "Resting is what gives you clean squares. Cut it too soon and the layers slide apart."
+  ],
+  "substitutions": [
+    {
+      "swap": "Regular lasagna noodles",
+      "with": "9 oven-ready noodles, used straight from the box. Add 1/2 cup water to the sauce so they have liquid to soften in."
+    },
+    {
+      "swap": "Ricotta",
+      "with": "Cottage cheese, blended smooth."
+    },
+    {
+      "swap": "Homemade sauce",
+      "with": "4 cups jarred marinara with no alcohol on the ingredient list."
+    },
+    {
+      "swap": "Lasagna noodles (low carb)",
+      "with": "Leave out the noodles and use 3 eggplants, layering them in three layers. Bake time stays the same."
+    },
+    {
+      "swap": "Mozzarella",
+      "with": "Half mozzarella and half provolone for a stronger flavor."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Watery lasagna",
+      "fix": "The eggplant was not roasted or the ricotta was wet. Roast the eggplant and drain wet ricotta first."
+    },
+    {
+      "mistake": "Mushy noodles",
+      "fix": "They were fully cooked before baking. Boil them 2 minutes less than the package time."
+    },
+    {
+      "mistake": "Cheese stuck to the foil",
+      "fix": "The foil touched the top. Tent it, or spray the underside with oil."
+    },
+    {
+      "mistake": "Layers slide apart when cut",
+      "fix": "It was cut straight from the oven. Rest it for at least 15 minutes."
+    }
+  ],
+  "serveWith": [
+    "Kale Pomegranate Walnut Salad",
+    "Garlic Naan or Rosemary Focaccia",
+    "Garlic Green Beans",
+    "Classic Tomato Bruschetta"
+  ],
+  "storage": {
+    "fridge": "Cool within 2 hours, cover and refrigerate for up to 4 days.",
+    "freezer": "Freeze individual squares, wrapped well, or the whole unbaked lasagna for up to 3 months. Thaw overnight in the fridge before baking or reheating.",
+    "reheat": "Warm squares covered in a 350°F oven for 20 to 25 minutes, or microwave a single square for 2 to 3 minutes, until the center reaches 165°F."
+  },
+  "equipment": [
+    {
+      "name": "9 x 13 inch baking dish",
+      "amazon": "9x13 ceramic baking dish",
+      "why": "Deep enough for three full layers without bubbling over."
+    },
+    {
+      "name": "Half sheet pans",
+      "amazon": "half sheet baking pan set",
+      "why": "Two pans roast all the eggplant at once in a single layer."
+    },
+    {
+      "name": "Chef's knife",
+      "amazon": "8 inch chef knife",
+      "why": "Slices the eggplant into even 1/4 inch planks."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks that the center has reached 165°F."
+    }
+  ],
+  "nutrition": {
+    "calories": 530,
+    "protein": 27,
+    "carbs": 38,
+    "fat": 30,
+    "saturatedFat": 13,
+    "fiber": 6,
+    "sugar": 10,
+    "sodium": 780
+  },
+  "faqs": [
+    {
+      "q": "Do I need to salt the eggplant before roasting?",
+      "a": "No. Roasting at 425°F drives out the extra water, so you can skip the long salting and draining step."
+    },
+    {
+      "q": "Can I make eggplant lasagna ahead of time?",
+      "a": "Yes. Assemble it, cover and refrigerate for up to 24 hours. Add 10 to 15 minutes to the covered baking time because it starts cold."
+    },
+    {
+      "q": "Should I peel the eggplant?",
+      "a": "You do not have to. The skin softens when roasted. Peel it if your eggplants are large and the skin feels thick."
+    },
+    {
+      "q": "Is this lasagna vegetarian?",
+      "a": "Yes, it has no meat. Some Parmesan is made with animal rennet, so pick a vegetarian Parmesan-style cheese if that matters to you."
+    },
+    {
+      "q": "How do I know it is done?",
+      "a": "The edges bubble, the top is browned and the center reads 165°F (74°C) on an instant-read thermometer."
+    }
+  ]
+}

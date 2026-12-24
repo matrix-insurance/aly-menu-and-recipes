@@ -1,0 +1,333 @@
+{
+  "slug": "shredded-beef-puff-pastry-pies",
+  "title": "Shredded Beef Puff Pastry Pies with Gravy",
+  "seoTitle": "Shredded Beef Puff Pastry Pies with Gravy (Make-Ahead Holiday Main)",
+  "description": "Beef chuck braised low and slow until it falls apart, shredded into a rich gravy, then wrapped in buttery puff pastry with a scored lattice top and baked golden. Served with the extra gravy and chives. No alcohol, all flavor.",
+  "category": "beef",
+  "extraCategories": [
+    "holiday"
+  ],
+  "cuisine": "British",
+  "course": "Main Course",
+  "keywords": [
+    "shredded beef puff pastry pies",
+    "beef puff pastry pie",
+    "braised beef pie",
+    "individual beef pies",
+    "beef hand pies with gravy",
+    "christmas beef main",
+    "halal beef pie"
+  ],
+  "datePublished": "2026-12-24",
+  "image": {
+    "src": "shredded-beef-puff-pastry-pies/hero.webp",
+    "alt": "Golden puff pastry beef pie with a scored lattice top on a white plate, with a second half cut open to show shredded braised beef, a pool of brown gravy and chopped chives",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 20095444",
+    "creditUrl": "https://www.pexels.com/photo/20095444/"
+  },
+  "prepTime": 40,
+  "cookTime": 215,
+  "restTime": 40,
+  "servings": 6,
+  "servingLabel": "pies (1 pie with gravy each)",
+  "difficulty": "Medium",
+  "intro": [
+    "These pies are what I make when I want a special dinner that I can mostly finish the day before. The beef braises in the oven for about three hours with onion, carrot, garlic and broth until it shreds with a fork. The braising liquid becomes the gravy.",
+    "On the day, all you do is wrap the cold filling in store-bought puff pastry, score a pattern on top and bake. They come out tall and shiny, and when you cut one open the beef is juicy and soft, like in the photo.",
+    "I make the gravy with broth, a little soy sauce and tomato paste, so it is rich and dark without any alcohol. They are a lovely Christmas or New Year main for six."
+  ],
+  "whyYoullLove": [
+    "The filling can be made up to 2 days ahead",
+    "Fall-apart beef in flaky, golden pastry",
+    "A rich brown gravy with no alcohol",
+    "Each person gets their own pie"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Beef chuck",
+      "text": "Chuck roast has enough fat and connective tissue to turn tender and juicy after a long braise. Lean cuts like sirloin get dry and stringy."
+    },
+    {
+      "title": "Puff pastry",
+      "text": "Use a 17.3 oz box with 2 sheets, thawed in the fridge overnight. Check the label and pick an all-butter or vegetable-oil pastry."
+    },
+    {
+      "title": "Soy sauce and tomato paste",
+      "text": "Together they give the gravy a deep, savory flavor and a dark color."
+    },
+    {
+      "title": "Cold filling",
+      "text": "The filling must be cold before it goes on the pastry. Warm filling melts the butter in the dough and the pies will not puff."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Braised beef",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "lb",
+          "item": "boneless beef chuck roast",
+          "note": "cut into 3 inch chunks"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "neutral oil"
+        },
+        {
+          "amount": 1,
+          "item": "large yellow onion",
+          "note": "chopped"
+        },
+        {
+          "amount": 1,
+          "item": "large carrot",
+          "note": "peeled and chopped"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "smashed"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "soy sauce"
+        },
+        {
+          "amount": 3,
+          "unit": "cup",
+          "item": "low-sodium beef broth"
+        },
+        {
+          "amount": 4,
+          "item": "sprigs fresh thyme",
+          "note": "or 1 tsp dried"
+        },
+        {
+          "amount": 1,
+          "item": "bay leaf"
+        }
+      ]
+    },
+    {
+      "title": "Gravy",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "strained braising liquid",
+          "note": "add beef broth to make 2 cups if needed"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh parsley",
+          "note": "chopped"
+        }
+      ]
+    },
+    {
+      "title": "Pies",
+      "items": [
+        {
+          "amount": 1,
+          "item": "box puff pastry (2 sheets)",
+          "note": "17.3 oz, thawed in the fridge"
+        },
+        {
+          "amount": 1,
+          "item": "large egg",
+          "note": "beaten with 1 tbsp water"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh chives",
+          "note": "finely chopped, for serving"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Brown the beef",
+      "text": "Heat the oven to 325°F. Pat the beef dry and season with the salt and pepper. Heat the oil in a 5 to 6 quart Dutch oven over medium-high heat and brown the beef in 2 batches, 3 to 4 minutes per side, until well browned. Move it to a plate."
+    },
+    {
+      "title": "Build the braise",
+      "text": "Lower the heat to medium. Add the onion and carrot and cook for 5 minutes, scraping up the browned bits. Add the garlic and tomato paste and stir for 1 minute. Stir in the soy sauce and broth, add the thyme and bay leaf, and return the beef with its juices. The liquid should come about two thirds up the meat."
+    },
+    {
+      "title": "Braise until tender",
+      "text": "Bring to a simmer, cover and move the pot to the oven. Braise for 2 1/2 to 3 hours, until the beef falls apart when you press it with a fork. The beef is well past the USDA safe minimum of 145°F at this point; braising is about tenderness."
+    },
+    {
+      "title": "Shred and make the gravy",
+      "text": "Lift the beef onto a board and shred it with 2 forks, removing any large pieces of fat. Strain the braising liquid and skim off the fat; you need 2 cups. In a saucepan, melt the butter over medium heat, whisk in the flour and cook for 1 minute. Slowly whisk in the 2 cups liquid and simmer for 3 to 4 minutes until thick enough to coat a spoon. Taste for salt."
+    },
+    {
+      "title": "Make and chill the filling",
+      "text": "Mix the shredded beef with 3/4 cup of the gravy and the parsley. Spread it on a plate and refrigerate for at least 30 minutes, until cold. Refrigerate the rest of the gravy for serving."
+    },
+    {
+      "title": "Cut the pastry",
+      "text": "Heat the oven to 400°F and line a large baking sheet with parchment. On a lightly floured counter, roll each pastry sheet into a 10 x 15 inch rectangle and cut it into 6 squares of 5 inches, so you have 12 squares."
+    },
+    {
+      "title": "Fill and shape",
+      "text": "Place 6 squares on the baking sheet. Mound about 2/3 cup cold filling in the center of each, leaving a 3/4 inch border. Brush the border with egg wash, lay a second square on top and press the pastry down around the filling. Seal the edges with a fork and trim them round with a knife if you like."
+    },
+    {
+      "title": "Score and chill",
+      "text": "Brush the tops with egg wash. With the back of a small knife, lightly score curved lines across the top in two directions to make a lattice pattern, without cutting through. Cut a small steam hole in the top of each. Chill the pies for 10 minutes."
+    },
+    {
+      "title": "Bake",
+      "text": "Bake for 25 to 28 minutes, until the pastry is puffed and deep golden and the filling is steaming hot, 165°F (74°C) in the center on an instant-read thermometer. Let them rest for 5 minutes."
+    },
+    {
+      "title": "Serve",
+      "text": "Rewarm the gravy until it simmers. Spoon some onto each plate, set a pie next to it and sprinkle with chives."
+    }
+  ],
+  "tips": [
+    "Make the filling 1 or 2 days ahead. It shreds best warm and is easiest to wrap cold.",
+    "Keep the pastry cold. If it gets soft and sticky while you work, slide it onto a tray and chill it for 10 minutes.",
+    "Do not overfill. A thin border that is not sealed well lets the gravy leak out and burn on the tray.",
+    "Bake on the middle rack. If the tops brown before the bottoms are crisp, lay a sheet of foil loosely over them for the last 5 minutes."
+  ],
+  "substitutions": [
+    {
+      "swap": "Beef chuck",
+      "with": "Boneless beef short ribs, braised the same way."
+    },
+    {
+      "swap": "Soy sauce",
+      "with": "Coconut aminos, or 1/2 tsp extra salt."
+    },
+    {
+      "swap": "Fresh thyme",
+      "with": "1 tsp dried thyme or 1 tsp dried rosemary."
+    },
+    {
+      "swap": "Individual pies",
+      "with": "One large pie: put all the filling in a 9 inch deep pie dish, cover with 1 sheet of pastry and bake at 400°F for 30 to 35 minutes."
+    },
+    {
+      "swap": "Egg wash",
+      "with": "Milk or cream brushed on top. The pastry will be less shiny."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Tough, chewy beef",
+      "fix": "It was not braised long enough. If it does not shred easily, cover it and keep braising in 20 minute steps."
+    },
+    {
+      "mistake": "Flat pastry that did not puff",
+      "fix": "The filling was warm or the pastry got soft. Chill the filling until cold and chill the shaped pies before baking."
+    },
+    {
+      "mistake": "Soggy bottoms",
+      "fix": "Too much gravy in the filling. Mix in only 3/4 cup and serve the rest on the side."
+    },
+    {
+      "mistake": "Filling leaking out",
+      "fix": "The edges were not sealed. Brush with egg wash and crimp firmly with a fork."
+    }
+  ],
+  "serveWith": [
+    "Creamy Mashed Potatoes",
+    "Honey Roasted Carrots",
+    "Garlic Green Beans",
+    "Air Fryer Brussels Sprouts"
+  ],
+  "storage": {
+    "fridge": "Store the cooled filling and gravy in airtight containers for up to 3 days. Baked pies keep in the fridge for up to 3 days.",
+    "freezer": "Freeze the filling for up to 3 months. You can also freeze shaped, unbaked pies on a tray, then bag them for up to 1 month and bake from frozen at 400°F for 35 to 40 minutes, until the center reaches 165°F.",
+    "reheat": "Warm baked pies on a baking sheet at 350°F for 15 to 18 minutes, until the center reaches 165°F. The microwave makes the pastry soft."
+  },
+  "equipment": [
+    {
+      "name": "Dutch oven",
+      "amazon": "6 quart enameled cast iron dutch oven",
+      "why": "Goes from the stove to the oven and holds a steady, gentle heat for the long braise."
+    },
+    {
+      "name": "Rolling pin",
+      "amazon": "french rolling pin wood",
+      "why": "Rolls the puff pastry sheets to the right size without pressing out the layers."
+    },
+    {
+      "name": "Pastry brush",
+      "amazon": "silicone pastry brush",
+      "why": "Spreads a thin, even egg wash for a shiny golden top."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks that the center of each pie is hot, 165°F, before serving."
+    }
+  ],
+  "nutrition": {
+    "calories": 860,
+    "protein": 35,
+    "carbs": 46,
+    "fat": 58,
+    "saturatedFat": 24,
+    "fiber": 2,
+    "sugar": 4,
+    "sodium": 900
+  },
+  "faqs": [
+    {
+      "q": "Can I make these pies ahead?",
+      "a": "Yes. Braise and shred the beef and make the gravy up to 2 days ahead. Shape the pies on the day, or freeze them unbaked for up to 1 month."
+    },
+    {
+      "q": "What is the safe temperature for the beef?",
+      "a": "The USDA safe minimum for whole cuts of beef is 145°F with a 3 minute rest. A braise goes far past that, so the beef is safe long before it is tender. When you bake the pies, check that the filling reaches 165°F in the center, since it was cooked and cooled first."
+    },
+    {
+      "q": "Can I make the beef in a slow cooker?",
+      "a": "Yes. Brown the beef, then put everything from the braise step into a slow cooker and cook on LOW for 8 hours or HIGH for 5 hours, until it shreds."
+    },
+    {
+      "q": "Is store-bought puff pastry okay?",
+      "a": "Yes, it is what I use. Thaw it in the fridge overnight so it unfolds without cracking, and check the label for an all-butter or vegetable-oil pastry."
+    },
+    {
+      "q": "Is there any alcohol in these pies?",
+      "a": "No. The gravy gets its depth from browned beef, tomato paste, soy sauce and beef broth."
+    }
+  ]
+}
