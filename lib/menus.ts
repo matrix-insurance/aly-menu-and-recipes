@@ -118,7 +118,7 @@ export const menus: ChainMenu[] = [
       { name: "Spicy Deluxe Meal", price: 10.65 },
       { name: "Grilled Chicken Sandwich Meal", price: 10.69 },
     ],
-    comboNote: "Meals come with medium Waffle Potato Fries and a medium drink. For the holidays, Chick-fil-A has brought back the Peppermint Chip Milkshake and Chicken Tortilla Soup, along with seasonal peppermint coffees (Peppermint Chip Frosted Coffee, Peppermint Iced Coffee and Peppermint Hot Coffee) and the new limited-time Peppermint Cream Cold Brew. Prices vary by restaurant.",
+    comboNote: "Meals come with medium Waffle Potato Fries and a medium drink. For the holidays, Chick-fil-A has brought back the Peppermint Chip Milkshake and Chicken Tortilla Soup, along with seasonal peppermint coffees (Peppermint Chip Frosted Coffee, Peppermint Iced Coffee and Peppermint Hot Coffee) and the new limited-time Peppermint Cream Cold Brew. The peppermint treats and drinks are available at participating restaurants through January 2, 2027, while supplies last. Prices vary by restaurant.",
     budget: [
       {
         title: "Around $6",
