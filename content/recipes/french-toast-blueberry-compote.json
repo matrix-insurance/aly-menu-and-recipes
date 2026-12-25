@@ -1,0 +1,331 @@
+{
+  "slug": "french-toast-blueberry-compote",
+  "title": "French Toast With Blueberry Compote",
+  "seoTitle": "French Toast With Blueberry Compote (Thick Brioche, Crisp Edges)",
+  "description": "Thick slices of brioche soaked in a vanilla cinnamon custard, cooked in butter until golden and crisp at the edges, then topped with a warm lemony blueberry compote and a dusting of powdered sugar.",
+  "category": "breakfast",
+  "extraCategories": [
+    "holiday",
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": [
+    "french toast",
+    "blueberry french toast",
+    "brioche french toast",
+    "french toast with blueberry compote",
+    "christmas breakfast",
+    "new year brunch",
+    "easy brunch recipe",
+    "blueberry compote"
+  ],
+  "datePublished": "2026-12-25",
+  "image": {
+    "src": "french-toast-blueberry-compote/hero.webp",
+    "alt": "Overhead view of golden brioche French toast dusted with powdered sugar, topped with glossy blueberry compote and a lemon wedge, on a green plate with fresh blueberries and a small cup of lemon curd with a mint leaf",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 30900617",
+    "creditUrl": "https://www.pexels.com/photo/30900617/"
+  },
+  "prepTime": 10,
+  "cookTime": 20,
+  "servings": 4,
+  "servingLabel": "servings (2 slices each)",
+  "difficulty": "Easy",
+  "intro": [
+    "This is the French toast I make on slow holiday mornings, when everyone is home and nobody is in a hurry. Thick brioche soaks up a vanilla and cinnamon custard, then cooks in butter until the outside is golden and a little crisp while the middle stays soft like bread pudding.",
+    "The blueberry compote is what makes it feel special. Frozen blueberries, a spoon of sugar and a squeeze of lemon simmer for about 10 minutes into a glossy, jammy sauce. I make it first and keep it warm while the toast cooks.",
+    "Serve it with a lemon wedge and powdered sugar like in the photo, or add a spoon of lemon curd or thick yogurt on the side if you like a little tang."
+  ],
+  "whyYoullLove": [
+    "Crisp golden edges with a soft custardy center",
+    "The compote works with fresh or frozen blueberries",
+    "Ready in about 30 minutes with pantry ingredients",
+    "Feels like a brunch cafe plate at home"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Brioche",
+      "text": "Thick slices, about 3/4 inch, hold the custard without falling apart. Day-old bread is best because it is a little dry and soaks more evenly. Challah or thick Texas toast also work."
+    },
+    {
+      "title": "Custard",
+      "text": "Whole milk plus a splash of heavy cream gives a rich custard that still cooks through. Use 1 egg for every 2 slices of bread so the toast sets in the middle."
+    },
+    {
+      "title": "Blueberries",
+      "text": "Frozen wild or regular blueberries are perfect for the compote and cost less than fresh in winter. No need to thaw them first."
+    },
+    {
+      "title": "Butter for the pan",
+      "text": "Butter gives the best flavor and color. Add a teaspoon of neutral oil with it so it does not burn over a few batches."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Blueberry compote",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "blueberries",
+          "note": "fresh or frozen, about 10 oz"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "lemon juice"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "lemon zest"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "water"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "cornstarch",
+          "note": "mixed with 1 tbsp cold water"
+        }
+      ]
+    },
+    {
+      "title": "French toast",
+      "items": [
+        {
+          "amount": 4,
+          "item": "large eggs"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "whole milk"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "vanilla extract",
+          "note": "or alcohol-free vanilla"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 8,
+          "item": "brioche slices",
+          "note": "3/4 inch thick, about 1 small loaf"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "unsalted butter",
+          "note": "for cooking, divided"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "neutral oil",
+          "note": "for cooking, divided"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "powdered sugar",
+          "note": "for dusting"
+        },
+        {
+          "amount": 1,
+          "item": "lemon",
+          "note": "cut into wedges"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "maple syrup",
+          "note": "optional"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "chopped pistachios",
+          "note": "optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the compote",
+      "text": "Put the blueberries, sugar, lemon juice, lemon zest and water in a small saucepan over medium heat. Bring to a simmer and cook for 6 to 8 minutes, stirring now and then, until about half the berries burst. Stir in the cornstarch mixture and simmer for 1 minute more until glossy and thick. Turn the heat to the lowest setting to keep it warm."
+    },
+    {
+      "title": "Heat the oven for holding",
+      "text": "Heat the oven to 200°F and set a wire rack on a baking sheet. This keeps the first batches warm and crisp while you cook the rest."
+    },
+    {
+      "title": "Mix the custard",
+      "text": "In a wide, shallow dish, whisk the eggs until no streaks of white remain. Whisk in the milk, cream, sugar, vanilla, cinnamon and salt."
+    },
+    {
+      "title": "Soak the bread",
+      "text": "Lay 2 slices of brioche in the custard and soak for 15 to 20 seconds per side, until soaked through but not falling apart. Lift them out and let the extra custard drip back into the dish."
+    },
+    {
+      "title": "Cook",
+      "text": "Heat a large nonstick skillet or griddle over medium heat. Add 1 tbsp butter and 1 tsp oil. When the butter foams, add the soaked slices and cook for 2 1/2 to 3 minutes per side, until deep golden brown and the center feels springy when pressed. Since the custard has eggs, cook until the center reaches 160°F (71°C) on an instant-read thermometer."
+    },
+    {
+      "title": "Repeat",
+      "text": "Move the cooked toast to the rack in the oven. Wipe out any dark bits from the pan, add more butter and oil, and repeat with the remaining slices."
+    },
+    {
+      "title": "Serve",
+      "text": "Stack 2 slices on each plate, spoon the warm compote over the top and dust with powdered sugar. Add a lemon wedge, a drizzle of maple syrup and a few pistachios if you like."
+    }
+  ],
+  "tips": [
+    "Medium heat is the sweet spot. Too hot and the outside burns before the custard in the middle sets.",
+    "Do not oversoak fresh brioche. If your bread is very soft, dry the slices in a 300°F oven for 8 minutes first.",
+    "Whisk the eggs well before adding the milk so you do not get bits of cooked egg white on the toast.",
+    "The compote thickens more as it cools, so take it off the heat while it still looks a little loose."
+  ],
+  "substitutions": [
+    {
+      "swap": "Brioche",
+      "with": "Challah, thick-cut white bread or Texas toast. Sourdough works too for a less sweet version."
+    },
+    {
+      "swap": "Heavy cream",
+      "with": "More whole milk. The toast will be a little less rich."
+    },
+    {
+      "swap": "Blueberries",
+      "with": "Mixed berries or chopped strawberries, cooked the same way."
+    },
+    {
+      "swap": "Cornstarch",
+      "with": "Leave it out and simmer the compote 3 to 4 minutes longer to thicken."
+    },
+    {
+      "swap": "Dairy milk and butter",
+      "with": "Oat milk and a plant-based butter."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy center",
+      "fix": "The bread soaked too long or the heat was too high, so the outside browned before the middle cooked. Soak briefly and cook on medium."
+    },
+    {
+      "mistake": "Dry, bready toast",
+      "fix": "The slices were too thick or too dry and did not soak long enough. Give each side the full 15 to 20 seconds."
+    },
+    {
+      "mistake": "Burnt butter",
+      "fix": "Add a little oil with the butter and wipe the pan between batches."
+    },
+    {
+      "mistake": "Runny compote",
+      "fix": "It needed the cornstarch or another minute of simmering. It also sets more as it cools."
+    }
+  ],
+  "serveWith": [
+    "Mixed Berry Smoothie",
+    "Mushroom Cheese Frittata",
+    "Fresh fruit salad",
+    "Homemade Hot Chocolate"
+  ],
+  "storage": {
+    "fridge": "Keep cooled French toast in an airtight container for up to 3 days. Store the compote separately in a jar for up to 1 week.",
+    "freezer": "Freeze cooked slices in a single layer on a sheet, then move to a freezer bag for up to 2 months. The compote freezes for up to 3 months.",
+    "reheat": "Reheat slices in a toaster or a 350°F oven for 8 to 10 minutes until hot and crisp. Warm the compote in a small pan or the microwave."
+  },
+  "equipment": [
+    {
+      "name": "Nonstick griddle or large skillet",
+      "amazon": "nonstick griddle pan",
+      "why": "Cooks 2 to 4 slices at a time with even browning."
+    },
+    {
+      "name": "Small saucepan",
+      "amazon": "small stainless steel saucepan",
+      "why": "Right size for a batch of blueberry compote."
+    },
+    {
+      "name": "Wire cooling rack and sheet pan",
+      "amazon": "wire cooling rack with sheet pan",
+      "why": "Keeps finished toast warm and crisp in the oven."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks that the custard center has reached 160°F."
+    }
+  ],
+  "nutrition": {
+    "calories": 520,
+    "protein": 15,
+    "carbs": 68,
+    "fat": 21,
+    "saturatedFat": 11,
+    "fiber": 3,
+    "sugar": 33,
+    "sodium": 450
+  },
+  "faqs": [
+    {
+      "q": "What is the best bread for French toast?",
+      "a": "Thick brioche or challah, about 3/4 inch thick and a day old. It soaks up the custard and stays soft inside without falling apart."
+    },
+    {
+      "q": "Can I use frozen blueberries for the compote?",
+      "a": "Yes. Use them straight from the freezer and add 1 to 2 minutes to the simmering time."
+    },
+    {
+      "q": "How do I know French toast is cooked in the middle?",
+      "a": "The center feels springy, not wet, when pressed, and it reads 160°F (71°C) on an instant-read thermometer."
+    },
+    {
+      "q": "Can I make it ahead for a crowd?",
+      "a": "Cook all the slices, cool them on a rack and refrigerate. Reheat on a sheet pan in a 350°F oven for 10 minutes. For a fully make-ahead version, try our overnight French toast casserole."
+    },
+    {
+      "q": "Why is my French toast soggy?",
+      "a": "Usually the bread was too fresh and thin, it soaked too long, or the pan was too hot. Use thick, day-old bread and medium heat."
+    }
+  ]
+}

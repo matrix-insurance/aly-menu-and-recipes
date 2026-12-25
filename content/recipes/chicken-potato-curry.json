@@ -1,0 +1,304 @@
+{
+  "slug": "chicken-potato-curry",
+  "title": "Aloo Chicken Curry With Peas",
+  "seoTitle": "Aloo Chicken Curry (Chicken and Potato Curry With Peas)",
+  "description": "A homestyle Pakistani chicken and potato curry with green peas, simmered in a thin, warmly spiced tomato and onion gravy with cumin seeds and black pepper. One pot, about an hour, perfect with rice or roti.",
+  "category": "chicken",
+  "extraCategories": [
+    "soups-stews"
+  ],
+  "cuisine": "Pakistani",
+  "course": "Main Course",
+  "keywords": [
+    "aloo chicken",
+    "chicken potato curry",
+    "chicken and potato curry",
+    "aloo matar chicken",
+    "chicken salan",
+    "pakistani chicken curry",
+    "chicken curry with peas",
+    "one pot chicken curry"
+  ],
+  "datePublished": "2026-12-25",
+  "image": {
+    "src": "chicken-potato-curry/hero.webp",
+    "alt": "Close-up of chicken and potato curry with green peas in a thin golden-orange gravy speckled with cumin seeds and black pepper, served in a white bowl with a flower pattern",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 35358037",
+    "creditUrl": "https://www.pexels.com/photo/35358037/"
+  },
+  "prepTime": 15,
+  "cookTime": 45,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/2 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Aloo chicken is everyday home food in Pakistan, the kind of curry that shows up on the table on a regular weeknight with a pot of rice or a stack of roti. It is not a rich restaurant curry. The gravy is thin and brothy, full of cumin, black pepper and garlic, and the potatoes soak it all up.",
+    "I add a cup of green peas near the end because I like the color and the little bit of sweetness, the way you see in the photo. Bone-in chicken gives the most flavor, but boneless thighs work fine and cook a bit faster.",
+    "The one step not to rush is browning the onions and cooking the tomato masala until the oil separates. That is where the flavor comes from, so give it the full time."
+  ],
+  "whyYoullLove": [
+    "One pot and simple pantry spices",
+    "Potatoes and peas stretch the chicken to feed 6",
+    "Tastes even better the next day",
+    "Mild enough for kids, easy to make spicier"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken",
+      "text": "Bone-in, skinless thighs and drumsticks cut into curry pieces give the best flavor. Boneless thighs cut into 2 inch pieces also work. Use halal chicken."
+    },
+    {
+      "title": "Potatoes",
+      "text": "Yukon Gold potatoes hold their shape and turn creamy. Cut them into large wedges or 2 inch chunks so they do not fall apart."
+    },
+    {
+      "title": "Spices",
+      "text": "Whole cumin seeds sizzled in the oil and freshly ground black pepper give the flavor in the photo. Kashmiri chili powder adds color without too much heat."
+    },
+    {
+      "title": "Peas",
+      "text": "Frozen peas are fine. Add them in the last 5 minutes so they stay bright green."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Curry base",
+      "items": [
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "neutral oil"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "cumin seeds"
+        },
+        {
+          "amount": 2,
+          "item": "medium onions",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "ginger garlic paste",
+          "note": "or 1 tsp each minced ginger and garlic"
+        },
+        {
+          "amount": 2,
+          "item": "medium tomatoes",
+          "note": "chopped"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "kosher salt",
+          "note": "plus more to taste"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "Kashmiri chili powder",
+          "note": "or 1/2 tsp regular chili powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground turmeric"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "ground coriander"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground cumin"
+        }
+      ]
+    },
+    {
+      "title": "Chicken and vegetables",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "lb",
+          "item": "bone-in skinless chicken pieces",
+          "note": "thighs and drumsticks, or 1 1/2 lb boneless thighs"
+        },
+        {
+          "amount": 3,
+          "item": "Yukon Gold potatoes",
+          "note": "about 1 1/4 lb, peeled and cut into wedges"
+        },
+        {
+          "amount": 3,
+          "unit": "cup",
+          "item": "hot water"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "frozen green peas"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "garam masala"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "freshly ground black pepper"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh cilantro",
+          "note": "chopped, for serving"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Brown the onions",
+      "text": "Heat the oil in a heavy 5 to 6 quart pot over medium-high heat. Add the cumin seeds and let them sizzle for 20 seconds. Add the onions and cook, stirring often, for 10 to 12 minutes, until deep golden brown."
+    },
+    {
+      "title": "Cook the masala",
+      "text": "Add the ginger garlic paste and stir for 1 minute. Add the tomatoes, salt, chili powder, turmeric, coriander and ground cumin. Cook for 6 to 8 minutes, mashing the tomatoes with the spoon, until they break down and the oil starts to separate at the edges. Add a splash of water if it sticks."
+    },
+    {
+      "title": "Sear the chicken",
+      "text": "Add the chicken and stir to coat it in the masala. Cook for 6 to 8 minutes, turning the pieces, until the outside is no longer pink."
+    },
+    {
+      "title": "Simmer with potatoes",
+      "text": "Add the potatoes and the hot water and stir. Bring to a boil, then lower the heat to medium-low, cover and simmer for 20 to 25 minutes, until the potatoes are tender when pierced with a knife."
+    },
+    {
+      "title": "Add the peas",
+      "text": "Stir in the peas, garam masala and black pepper. Simmer uncovered for 5 minutes. Check the thickest piece of chicken near the bone with an instant-read thermometer: it should read at least 165°F (74°C). Thighs are most tender at 175°F to 185°F."
+    },
+    {
+      "title": "Finish",
+      "text": "Taste and add more salt if needed. The gravy should be thin and brothy; add 1/2 cup water if it is too thick or simmer a few minutes more if it is too thin. Sprinkle with cilantro and serve with rice or roti."
+    }
+  ],
+  "tips": [
+    "Brown the onions all the way. Pale onions make a flat, sweet curry.",
+    "Cook the tomato masala until you see oil at the edges before adding the chicken. That is the sign the raw spice taste is gone.",
+    "Use hot water, not cold, so the curry comes back to a boil quickly and the chicken stays tender.",
+    "For more heat, add 2 slit green chilies with the peas."
+  ],
+  "substitutions": [
+    {
+      "swap": "Bone-in chicken",
+      "with": "1 1/2 lb boneless thighs in 2 inch pieces. Cut the simmering time to 15 to 18 minutes."
+    },
+    {
+      "swap": "Yukon Gold potatoes",
+      "with": "Red potatoes, left unpeeled."
+    },
+    {
+      "swap": "Fresh tomatoes",
+      "with": "1 cup canned crushed tomatoes."
+    },
+    {
+      "swap": "Ginger garlic paste",
+      "with": "1 tsp each freshly grated ginger and minced garlic."
+    },
+    {
+      "swap": "Green peas",
+      "with": "Leave them out for plain aloo chicken, or use cut green beans."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Bitter or raw spice taste",
+      "fix": "The masala was not cooked long enough. Cook it until the oil separates before adding the chicken."
+    },
+    {
+      "mistake": "Potatoes falling apart",
+      "fix": "They were cut too small or a starchy russet was used. Use Yukon Gold and cut large pieces."
+    },
+    {
+      "mistake": "Watery, bland gravy",
+      "fix": "Too much water was added at once. Simmer uncovered for 5 to 10 minutes and add salt to taste."
+    },
+    {
+      "mistake": "Tough chicken breast pieces",
+      "fix": "Breast dries out with this long simmer. Use thighs and drumsticks."
+    }
+  ],
+  "serveWith": [
+    "Plain basmati rice",
+    "Garlic Naan",
+    "Cucumber raita",
+    "Mango Lassi"
+  ],
+  "storage": {
+    "fridge": "Cool within 2 hours and refrigerate in a covered container for up to 3 days.",
+    "freezer": "Freeze for up to 3 months. The potatoes get a little softer after freezing. Thaw overnight in the fridge.",
+    "reheat": "Reheat in a covered pot over medium-low heat with a splash of water, or in the microwave, until it reaches 165°F (74°C)."
+  },
+  "equipment": [
+    {
+      "name": "Heavy 5 to 6 quart pot or Dutch oven",
+      "amazon": "enameled cast iron dutch oven 6 quart",
+      "why": "Browns the onions evenly and holds a full batch of curry."
+    },
+    {
+      "name": "Wooden spoon",
+      "amazon": "wooden cooking spoon set",
+      "why": "Mashes the tomatoes and scrapes the bottom of the pot."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks the chicken near the bone has reached 165°F."
+    },
+    {
+      "name": "Chef's knife",
+      "amazon": "8 inch chef knife",
+      "why": "Slices the onions thinly and cuts even potato wedges."
+    }
+  ],
+  "nutrition": {
+    "calories": 410,
+    "protein": 30,
+    "carbs": 26,
+    "fat": 21,
+    "saturatedFat": 4,
+    "fiber": 5,
+    "sugar": 6,
+    "sodium": 620
+  },
+  "faqs": [
+    {
+      "q": "What is aloo chicken?",
+      "a": "Aloo means potato in Urdu and Hindi. Aloo chicken is a homestyle Pakistani and North Indian curry of chicken and potatoes in a thin, spiced onion and tomato gravy."
+    },
+    {
+      "q": "Can I use chicken breast?",
+      "a": "You can, but cut it into large chunks and add it after the potatoes have simmered for 10 minutes so it does not dry out. Cook it to 165°F (74°C)."
+    },
+    {
+      "q": "Can I make it in an Instant Pot?",
+      "a": "Yes. Do the first three steps on Saute, add the potatoes and only 2 cups water, then cook on high pressure for 8 minutes with a 10 minute natural release. Stir in the peas and garam masala on Saute."
+    },
+    {
+      "q": "How do I make the gravy thicker?",
+      "a": "Mash 2 or 3 pieces of potato into the gravy and simmer uncovered for 5 minutes."
+    },
+    {
+      "q": "What should I serve with aloo chicken?",
+      "a": "Plain basmati rice, roti or naan, and a simple cucumber raita or salad."
+    }
+  ]
+}

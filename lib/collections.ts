@@ -51,11 +51,11 @@ export const collections: Collection[] = [
       "Christmas Day 2026 falls on a Friday. Use the plan below to bake cookies early in the week, prep breakfast on Christmas Eve and keep the day itself relaxed.",
     ],
     groups: [
-      { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "lemon-cream-crepes"] },
+      { title: "Christmas morning", recipes: ["overnight-french-toast-casserole", "french-toast-blueberry-compote", "homemade-cinnamon-rolls", "cranberry-orange-scones", "easy-homemade-waffles", "eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "lemon-cream-crepes"] },
       { title: "To start", recipes: ["baked-brie-honey-cashews", "crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp", "classic-tomato-bruschetta", "burrata-caprese-salad", "spinach-feta-puff-pastry-pie", "creamy-mushroom-soup", "french-onion-soup", "spinach-artichoke-dip", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "The main", recipes: ["garlic-herb-roast-beef", "pan-seared-ribeye-steak-garlic-butter", "easy-roast-turkey", "salmon-wellington", "shredded-beef-puff-pastry-pies", "garlic-butter-lobster-tails", "lemon-herb-roast-chicken", "chicken-biryani", "spinach-stuffed-chicken-breast", "classic-beef-lasagna", "eggplant-lasagna"] },
       { title: "Sides", recipes: ["creamy-mashed-potatoes", "honey-roasted-carrots", "air-fryer-brussels-sprouts", "classic-green-bean-casserole", "garlic-green-beans", "soft-dinner-rolls", "garlic-parmesan-pull-apart-bread", "rosemary-focaccia", "kale-pomegranate-walnut-salad"] },
-      { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "lemon-posset", "easy-tiramisu", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate", "homemade-eggnog", "sparkling-cranberry-mocktail"] },
+      { title: "Cookies, desserts and drinks", recipes: ["christmas-sugar-cookies", "soft-gingerbread-cookies", "red-velvet-crinkle-cookies", "coconut-jam-thumbprint-cookies", "chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "lemon-posset", "easy-tiramisu", "instant-pot-rice-pudding", "classic-apple-pie", "classic-pecan-pie", "homemade-hot-chocolate", "homemade-eggnog", "sparkling-cranberry-mocktail"] },
     ],
     plan: [
       { when: "1 to 2 weeks before", tasks: ["Order your roast or a halal turkey.", "Make the sugar cookie, gingerbread and red velvet crinkle doughs and freeze them.", "Bake the dinner rolls and freeze them."] },
@@ -108,17 +108,17 @@ export const collections: Collection[] = [
   },
   {
     slug: "christmas-breakfast-recipes",
-    title: "16 Easy Christmas Breakfast Recipes",
-    seoTitle: "16 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
+    title: "17 Easy Christmas Breakfast Recipes",
+    seoTitle: "17 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
     description:
-      "16 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, crispy waffles, lemon cream crepes, smoked salmon eggs Benedict, a mushroom and cheese frittata, shakshuka, avocado toast with jammy eggs, oatmeal, smoothies and hot chocolate.",
+      "17 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, crispy waffles, lemon cream crepes, brioche French toast with blueberry compote, smoked salmon eggs Benedict, a mushroom and cheese frittata, shakshuka, avocado toast with jammy eggs, oatmeal, smoothies and hot chocolate.",
     intro: [
-      "Christmas morning should be about opening presents, not standing at the stove. These 16 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
+      "Christmas morning should be about opening presents, not standing at the stove. These 17 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
       "Pick one sweet dish and one savory dish, add a warm drink, and breakfast is done. Most of the baked recipes can be made or prepped a day ahead.",
     ],
     groups: [
       { title: "Make-ahead bakes and sweet rolls", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "blueberry-muffins", "easy-banana-bread"] },
-      { title: "Pancakes, waffles and crepes", recipes: ["fluffy-buttermilk-pancakes", "easy-homemade-waffles", "lemon-cream-crepes"] },
+      { title: "Pancakes, waffles, crepes and French toast", recipes: ["fluffy-buttermilk-pancakes", "easy-homemade-waffles", "lemon-cream-crepes", "french-toast-blueberry-compote"] },
       { title: "Eggs and savory brunch", recipes: ["eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "easy-shakshuka", "avocado-toast-jammy-eggs", "smoked-salmon-bagel"] },
       { title: "Lighter options and warm drinks", recipes: ["apple-cinnamon-oatmeal", "mixed-berry-smoothie", "homemade-hot-chocolate"] },
     ],
@@ -183,17 +183,17 @@ export const collections: Collection[] = [
   },
   {
     slug: "chicken-dinner-ideas",
-    title: "20 Easy Chicken Dinner Ideas",
-    seoTitle: "20 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
+    title: "21 Easy Chicken Dinner Ideas",
+    seoTitle: "21 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
     description:
-      "20 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, chicken biryani, one-pot creamy garlic chicken pasta, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad and chicken noodle soup.",
+      "21 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, aloo chicken curry with peas, chicken biryani, one-pot creamy garlic chicken pasta, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad and chicken noodle soup.",
     intro: [
-      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 20 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
+      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 21 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
       "There is a group for every kind of night: baked and roasted chicken, chicken curries and biryani, chicken pasta, takeout favorites made at home, and lighter salads and soup. Whichever you pick, raw chicken is done when it reaches the USDA safe internal temperature of 165°F in the thickest part.",
     ],
     groups: [
       { title: "Baked and roasted chicken", recipes: ["lemon-herb-roast-chicken", "garlic-butter-baked-chicken-thighs", "sheet-pan-chicken-thighs-potatoes", "spinach-stuffed-chicken-breast", "easy-chicken-pot-pie"] },
-      { title: "Chicken curries and biryani", recipes: ["chicken-tikka-masala", "slow-cooker-butter-chicken", "slow-cooker-chicken-curry", "chicken-biryani"] },
+      { title: "Chicken curries and biryani", recipes: ["chicken-tikka-masala", "slow-cooker-butter-chicken", "slow-cooker-chicken-curry", "chicken-potato-curry", "chicken-biryani"] },
       { title: "Chicken pasta", recipes: ["one-pot-creamy-garlic-chicken-pasta", "copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
       { title: "Takeout favorites at home", recipes: ["chicken-fajitas", "copycat-chipotle-chicken-burrito", "copycat-panda-express-orange-chicken", "sheet-pan-chicken-shawarma", "crispy-buttermilk-chicken-tenders"] },
       { title: "Salads and soup", recipes: ["chicken-caesar-salad", "grilled-chicken-salad-honey-mustard", "homemade-chicken-noodle-soup"] },
