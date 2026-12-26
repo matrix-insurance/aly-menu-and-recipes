@@ -1078,7 +1078,6 @@ export const menus: ChainMenu[] = [
       { q: "What toppings are free at Chipotle?", a: "Rice, beans, all the salsas, fajita veggies, cheese, sour cream and lettuce are included. You can also ask for extra rice, beans and salsa at no charge." },
       { q: "How many calories are in a Chipotle chicken bowl?", a: "About 660 calories with white rice, black beans, fresh tomato salsa, cheese and lettuce. The same fillings in a burrito are about 980 calories because the tortilla adds 320." },
       { q: "What is the cheapest thing at Chipotle?", a: "A tortilla on the side at $0.65 or chips at $2.35. The cheapest entrees are the chicken, sofritas and veggie bowls or burritos at about $9.79." },
-      { q: "Does Chipotle have a holiday gift card deal in 2026?", a: "Yes. From December 22 to 25, 2026, buy $50 or more in e-gift cards at chipotle.com/giftcards and get a one-time bonus code worth up to $10, for the first 15,000 purchases while supplies last. The code expires January 8, 2027 and works in participating U.S. restaurants, on chipotle.com and in the Chipotle app, not on third-party delivery apps. In-restaurant and physical gift card purchases do not count." },
     ],
   },
   {
