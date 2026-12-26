@@ -1,0 +1,353 @@
+{
+  "slug": "birria-tacos",
+  "title": "Beef Birria Tacos With Consommé",
+  "seoTitle": "Beef Birria Tacos With Consommé (Easy Halal Quesabirria, No Alcohol)",
+  "description": "Crispy beef birria tacos made with chuck roast braised in a mild dried chile and tomato broth, then folded into tortillas dipped in the red fat, filled with cheese and pan-fried until golden. Served with the warm consommé for dipping. No alcohol.",
+  "category": "beef",
+  "extraCategories": [
+    "appetizers-snacks"
+  ],
+  "cuisine": "Mexican",
+  "course": "Main Course",
+  "keywords": [
+    "birria tacos",
+    "beef birria",
+    "quesabirria",
+    "birria tacos with consomme",
+    "halal birria tacos",
+    "birria without alcohol",
+    "crispy beef tacos",
+    "new years eve tacos"
+  ],
+  "datePublished": "2026-12-26",
+  "image": {
+    "src": "birria-tacos/hero.webp",
+    "alt": "Golden, crispy red-stained birria tacos on a white plate next to a small bowl of red consommé with chopped onion and cilantro, with sliced radishes and lime wedges on the side",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 31632714",
+    "creditUrl": "https://www.pexels.com/photo/31632714/"
+  },
+  "prepTime": 30,
+  "cookTime": 210,
+  "servings": 8,
+  "servingLabel": "servings (2 tacos and 1/2 cup consommé each)",
+  "difficulty": "Medium",
+  "intro": [
+    "Birria tacos are all over Houston, from taco trucks to sit-down spots, and the line is always long for a reason. The beef is braised for hours in a red chile broth until it falls apart, the tortillas get dipped in the fat that rises to the top, and then they are fried crisp with melted cheese inside. You dip each bite into a cup of the hot broth, called consommé.",
+    "Traditional birria from Jalisco is often made with goat. Mine uses halal beef chuck and no alcohol at all. A splash of apple cider vinegar gives the broth its tang, and a mix of guajillo and ancho chiles gives deep color without much heat.",
+    "It is a weekend project, but most of the time is hands-off while the pot sits in the oven. Make the beef a day ahead and you can fry a big batch of tacos for a New Year's Eve crowd in about 30 minutes."
+  ],
+  "whyYoullLove": [
+    "Crispy, cheesy tacos with a cup of rich broth for dipping",
+    "Made with halal beef and no alcohol",
+    "Mild enough for kids, easy to make spicier",
+    "The beef can be made 1 to 2 days ahead"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Beef",
+      "text": "Boneless halal chuck roast is the best choice: it has enough fat and collagen to turn tender and juicy after a long braise. Add 1 lb of bone-in short ribs or beef shank if you want an even richer broth."
+    },
+    {
+      "title": "Dried chiles",
+      "text": "Guajillo chiles give the red color and a mild, fruity flavor. Ancho chiles add a raisin-like sweetness. Chiles de árbol bring the heat, so use 0 to 3 depending on your family. Find them in the Mexican aisle or at any Latin market."
+    },
+    {
+      "title": "Cheese",
+      "text": "Oaxaca cheese melts into long strings like in taqueria quesabirria. Low-moisture mozzarella or Monterey Jack works too. Check that the cheese is made with microbial rennet if that matters to you."
+    },
+    {
+      "title": "Tortillas",
+      "text": "Corn tortillas are traditional and get the crispiest. Use fresh ones that bend without cracking, and warm them for a few seconds if they are stiff."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Chile sauce",
+      "items": [
+        {
+          "amount": 6,
+          "item": "dried guajillo chiles",
+          "note": "stems and seeds removed"
+        },
+        {
+          "amount": 3,
+          "item": "dried ancho chiles",
+          "note": "stems and seeds removed"
+        },
+        {
+          "amount": 1,
+          "amountMax": 3,
+          "item": "dried chiles de árbol",
+          "note": "optional, for heat"
+        },
+        {
+          "amount": 2,
+          "item": "Roma tomatoes",
+          "note": "halved"
+        },
+        {
+          "amount": 0.5,
+          "item": "white onion",
+          "note": "cut into chunks"
+        },
+        {
+          "amount": 6,
+          "item": "garlic cloves",
+          "note": "peeled"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "apple cider vinegar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "dried Mexican oregano"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "ground cloves"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "low-sodium beef broth",
+          "note": "for blending"
+        }
+      ]
+    },
+    {
+      "title": "Beef and broth",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "lb",
+          "item": "boneless halal beef chuck roast",
+          "note": "cut into 3 inch chunks"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "kosher salt",
+          "note": "plus more to taste"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "neutral oil"
+        },
+        {
+          "amount": 3,
+          "unit": "cup",
+          "item": "low-sodium beef broth",
+          "note": "for the braise"
+        },
+        {
+          "amount": 2,
+          "item": "bay leaves"
+        }
+      ]
+    },
+    {
+      "title": "For the tacos",
+      "items": [
+        {
+          "amount": 16,
+          "item": "corn tortillas",
+          "note": "6 inch"
+        },
+        {
+          "amount": 12,
+          "unit": "oz",
+          "item": "Oaxaca cheese or low-moisture mozzarella",
+          "note": "shredded, about 3 cups"
+        },
+        {
+          "amount": 0.5,
+          "item": "white onion",
+          "note": "finely chopped, for serving"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "fresh cilantro",
+          "note": "chopped, for serving"
+        },
+        {
+          "amount": 6,
+          "item": "radishes",
+          "note": "sliced, for serving"
+        },
+        {
+          "amount": 2,
+          "item": "limes",
+          "note": "cut into wedges"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven and toast the chiles",
+      "text": "Heat the oven to 325°F (163°C). Set a dry skillet over medium heat and toast the guajillo, ancho and árbol chiles for 20 to 30 seconds per side, just until they smell toasty and turn a little darker. Do not let them blacken or the sauce will taste bitter."
+    },
+    {
+      "title": "Soften the chiles and vegetables",
+      "text": "Put the toasted chiles, tomatoes, onion chunks and garlic in a saucepan, cover with water and bring to a boil. Turn off the heat and let them soak for 15 minutes, until the chiles are soft."
+    },
+    {
+      "title": "Blend the sauce",
+      "text": "Lift the chiles, tomatoes, onion and garlic into a blender with a slotted spoon and throw out the soaking water. Add the vinegar, cumin, oregano, cinnamon, cloves and 1 cup broth. Blend on high for 1 to 2 minutes until very smooth. Pour it through a fine mesh strainer, pressing with a spoon, so the broth stays silky."
+    },
+    {
+      "title": "Brown the beef",
+      "text": "Pat the beef dry and season it with the salt and pepper. Heat the oil in a 6 to 7 quart Dutch oven over medium-high heat. Brown the beef in 2 batches, 3 to 4 minutes per side, until deeply browned. Move it to a plate as it browns."
+    },
+    {
+      "title": "Braise",
+      "text": "Pour the chile sauce into the pot and let it sizzle for 2 minutes, scraping up the browned bits. Add the 3 cups broth, bay leaves and the beef with any juices. Bring to a simmer, cover and move the pot to the oven. Braise for 3 to 3 1/2 hours, until the beef shreds easily with a fork. It will be well past the USDA minimum of 145°F (63°C), at about 200°F (93°C), which is what makes chuck tender."
+    },
+    {
+      "title": "Shred the beef and skim the fat",
+      "text": "Lift the beef onto a cutting board and shred it with 2 forks. Remove the bay leaves. Skim the red fat from the top of the broth into a small bowl and set it aside for frying. Taste the broth (this is your consommé) and add salt if needed. Toss the shredded beef with 1/2 cup of the consommé so it stays juicy."
+    },
+    {
+      "title": "Fry the tacos",
+      "text": "Heat a large nonstick skillet or griddle over medium heat. Dip a tortilla into the reserved red fat (or the top of the consommé) to coat both sides and lay it in the pan. Sprinkle with about 3 tbsp cheese, add 1/4 cup beef on one half, and fold it over. Cook for 2 to 3 minutes per side, pressing gently, until crisp and the cheese is melted. Repeat, keeping finished tacos warm on a rack in a 200°F oven."
+    },
+    {
+      "title": "Serve",
+      "text": "Reheat the consommé until steaming. Ladle it into small cups and top with chopped onion and cilantro. Serve the tacos with the consommé for dipping, radishes and lime wedges."
+    }
+  ],
+  "tips": [
+    "Strain the chile sauce. Skipping this leaves bits of chile skin in the broth and the consommé feels gritty.",
+    "Make the beef the day before and refrigerate it in the broth. The fat hardens on top overnight, which makes it easy to lift off and use for frying.",
+    "Keep the pan at medium. Too hot and the tortillas burn before the cheese melts.",
+    "Fry tacos 3 or 4 at a time on a large griddle when you are feeding a crowd."
+  ],
+  "substitutions": [
+    {
+      "swap": "Beef chuck",
+      "with": "Halal goat or lamb shoulder, cut into chunks. Braise for the same time, until it falls off the bone."
+    },
+    {
+      "swap": "Oven braise",
+      "with": "Slow cooker on low for 8 hours, or Instant Pot on high pressure for 60 minutes with a 15 minute natural release (cut the braising broth to 2 cups)."
+    },
+    {
+      "swap": "Guajillo chiles",
+      "with": "Use all ancho chiles (6 total). The color is darker and a little sweeter."
+    },
+    {
+      "swap": "Oaxaca cheese",
+      "with": "Low-moisture mozzarella or Monterey Jack. Leave the cheese out for plain birria tacos."
+    },
+    {
+      "swap": "Corn tortillas",
+      "with": "Small flour tortillas. They are softer and less crisp but still very good."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Bitter broth",
+      "fix": "The chiles were toasted too long or burned. Toast them only until fragrant, 20 to 30 seconds per side."
+    },
+    {
+      "mistake": "Tough, chewy beef",
+      "fix": "It needs more time. Chuck gets tough before it gets tender, so keep braising and check every 20 minutes."
+    },
+    {
+      "mistake": "Soggy tacos that tear",
+      "fix": "The tortilla sat in the fat too long or the pan was not hot enough. Dip quickly and fry until each side is crisp before flipping."
+    },
+    {
+      "mistake": "Greasy consommé",
+      "fix": "Skim more fat from the top before serving, or chill the broth and lift off the hardened fat."
+    }
+  ],
+  "serveWith": [
+    "Easy Homemade Guacamole",
+    "Mexican rice",
+    "Cheese and Pepper Quesadillas",
+    "Watermelon Agua Fresca"
+  ],
+  "storage": {
+    "fridge": "Cool within 2 hours. Refrigerate the shredded beef in its consommé in a covered container for up to 4 days. Fried tacos are best eaten right away.",
+    "freezer": "Freeze the beef and consommé together for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Reheat the beef and consommé in a covered pot over medium heat until steaming and 165°F (74°C), then fry fresh tacos. Leftover fried tacos crisp up again in an air fryer at 375°F for 3 to 4 minutes."
+  },
+  "equipment": [
+    {
+      "name": "Dutch oven (6 to 7 quart)",
+      "amazon": "enameled cast iron dutch oven 7 quart",
+      "why": "Browns the beef and braises it low and slow in the oven."
+    },
+    {
+      "name": "High-speed blender",
+      "amazon": "high speed blender",
+      "why": "Turns the soaked chiles into a smooth sauce."
+    },
+    {
+      "name": "Fine mesh strainer",
+      "amazon": "fine mesh strainer stainless steel",
+      "why": "Removes chile skins so the consommé is silky."
+    },
+    {
+      "name": "Large griddle or nonstick skillet",
+      "amazon": "nonstick griddle pan large",
+      "why": "Fries several tacos at once so they stay hot."
+    }
+  ],
+  "nutrition": {
+    "calories": 560,
+    "protein": 44,
+    "carbs": 28,
+    "fat": 30,
+    "saturatedFat": 13,
+    "fiber": 5,
+    "sugar": 3,
+    "sodium": 880
+  },
+  "faqs": [
+    {
+      "q": "Is birria spicy?",
+      "a": "This version is mild. Guajillo and ancho chiles add color and flavor, not much heat. Add 1 to 3 chiles de árbol if you like it spicy."
+    },
+    {
+      "q": "What is the difference between birria tacos and quesabirria?",
+      "a": "Quesabirria tacos have melted cheese inside along with the beef. These tacos are quesabirria style. Leave out the cheese for plain birria tacos."
+    },
+    {
+      "q": "Is this birria alcohol-free?",
+      "a": "This recipe uses no alcohol at all. Apple cider vinegar gives the broth its tang."
+    },
+    {
+      "q": "Can I make birria ahead for a party?",
+      "a": "Yes. Braise the beef 1 or 2 days ahead and refrigerate it in the consommé. On the day, lift off the fat, reheat the beef and broth, and fry the tacos just before serving."
+    },
+    {
+      "q": "What cut of beef is best for birria?",
+      "a": "Chuck roast. It has enough fat and connective tissue to turn tender after 3 hours. Short ribs or shank added to the pot make the broth even richer."
+    }
+  ]
+}

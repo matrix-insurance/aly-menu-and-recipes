@@ -183,20 +183,20 @@ export const collections: Collection[] = [
   },
   {
     slug: "chicken-dinner-ideas",
-    title: "21 Easy Chicken Dinner Ideas",
-    seoTitle: "21 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
+    title: "22 Easy Chicken Dinner Ideas",
+    seoTitle: "22 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
     description:
-      "21 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, aloo chicken curry with peas, chicken biryani, one-pot creamy garlic chicken pasta, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad and chicken noodle soup.",
+      "22 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, aloo chicken curry with peas, chicken biryani, one-pot creamy garlic chicken pasta, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad, chicken noodle soup and chicken pozole blanco.",
     intro: [
-      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 21 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
-      "There is a group for every kind of night: baked and roasted chicken, chicken curries and biryani, chicken pasta, takeout favorites made at home, and lighter salads and soup. Whichever you pick, raw chicken is done when it reaches the USDA safe internal temperature of 165°F in the thickest part.",
+      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 22 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
+      "There is a group for every kind of night: baked and roasted chicken, chicken curries and biryani, chicken pasta, takeout favorites made at home, and lighter salads and soups. Whichever you pick, raw chicken is done when it reaches the USDA safe internal temperature of 165°F in the thickest part.",
     ],
     groups: [
       { title: "Baked and roasted chicken", recipes: ["lemon-herb-roast-chicken", "garlic-butter-baked-chicken-thighs", "sheet-pan-chicken-thighs-potatoes", "spinach-stuffed-chicken-breast", "easy-chicken-pot-pie"] },
       { title: "Chicken curries and biryani", recipes: ["chicken-tikka-masala", "slow-cooker-butter-chicken", "slow-cooker-chicken-curry", "chicken-potato-curry", "chicken-biryani"] },
       { title: "Chicken pasta", recipes: ["one-pot-creamy-garlic-chicken-pasta", "copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
       { title: "Takeout favorites at home", recipes: ["chicken-fajitas", "copycat-chipotle-chicken-burrito", "copycat-panda-express-orange-chicken", "sheet-pan-chicken-shawarma", "crispy-buttermilk-chicken-tenders"] },
-      { title: "Salads and soup", recipes: ["chicken-caesar-salad", "grilled-chicken-salad-honey-mustard", "homemade-chicken-noodle-soup"] },
+      { title: "Salads and soups", recipes: ["chicken-caesar-salad", "grilled-chicken-salad-honey-mustard", "homemade-chicken-noodle-soup", "chicken-pozole-blanco"] },
     ],
   },
   {
@@ -218,17 +218,17 @@ export const collections: Collection[] = [
   },
   {
     slug: "new-years-eve-party-food",
-    title: "35 Easy New Year's Eve Party Food Ideas",
-    seoTitle: "35 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
+    title: "36 Easy New Year's Eve Party Food Ideas",
+    seoTitle: "36 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
     description:
-      "35 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, mini cheeseburger sliders, beef empanadas, air fryer falafel, vegetable spring rolls, potato and pea samosas, crispy onion rings, air fryer potato wedges, cheese and pepper quesadillas, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, stuffed cheesy garlic bread, spinach feta puff pastry pie, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, alcohol-free tiramisu, hot chocolate, homemade eggnog with no alcohol and a sparkling cranberry mocktail.",
+      "36 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, crispy chicken tenders, chicken satay, mini cheeseburger sliders, crispy beef birria tacos with consommé, beef empanadas, air fryer falafel, vegetable spring rolls, potato and pea samosas, crispy onion rings, air fryer potato wedges, cheese and pepper quesadillas, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, stuffed cheesy garlic bread, spinach feta puff pastry pie, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, alcohol-free tiramisu, hot chocolate, homemade eggnog with no alcohol and a sparkling cranberry mocktail.",
     intro: [
-      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 35 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
+      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 36 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
       "Pick a few from each group and you have a full party spread. The dips, deviled eggs, bruschetta topping and crispy chickpeas can be made in the afternoon, the spring rolls, samosas and empanadas can wait in the freezer, and the wings, satay and mozzarella sticks cook in minutes once guests arrive.",
     ],
     groups: [
       { title: "Dips for the table", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip", "classic-hummus", "easy-homemade-guacamole"] },
-      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "mini-cheeseburger-sliders", "air-fryer-beef-empanadas", "air-fryer-falafel", "crispy-vegetable-spring-rolls", "vegetable-samosas", "crispy-onion-rings", "air-fryer-potato-wedges", "cheese-and-pepper-quesadillas", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "mini-cheeseburger-sliders", "birria-tacos", "air-fryer-beef-empanadas", "air-fryer-falafel", "crispy-vegetable-spring-rolls", "vegetable-samosas", "crispy-onion-rings", "air-fryer-potato-wedges", "cheese-and-pepper-quesadillas", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp"] },
       { title: "Make-ahead and a little fancy", recipes: ["baked-brie-honey-cashews", "classic-tomato-bruschetta", "classic-deviled-eggs", "garlic-parmesan-pull-apart-bread", "stuffed-cheesy-garlic-bread", "spinach-feta-puff-pastry-pie", "crispy-air-fryer-chickpeas"] },
       { title: "Sweets and drinks for midnight", recipes: ["chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "fudgy-brownies", "easy-tiramisu", "homemade-hot-chocolate", "homemade-eggnog", "sparkling-cranberry-mocktail"] },

@@ -1,0 +1,304 @@
+{
+  "slug": "chicken-pozole-blanco",
+  "title": "Chicken Pozole Blanco",
+  "seoTitle": "Chicken Pozole Blanco (Easy White Pozole With Hominy)",
+  "description": "A light, brothy Mexican white pozole made with chicken thighs, hominy, garlic and onion, simmered in under an hour and topped with cilantro, chile flakes, onion and lime. A cozy one-pot soup for New Year's Eve or any cold night.",
+  "category": "soups-stews",
+  "extraCategories": [
+    "chicken",
+    "holiday"
+  ],
+  "cuisine": "Mexican",
+  "course": "Soup",
+  "keywords": [
+    "chicken pozole",
+    "pozole blanco",
+    "white pozole",
+    "chicken pozole blanco",
+    "pozole de pollo",
+    "hominy soup",
+    "new years eve soup",
+    "mexican chicken soup"
+  ],
+  "datePublished": "2026-12-26",
+  "image": {
+    "src": "chicken-pozole-blanco/hero.webp",
+    "alt": "Overhead view of a white bowl of pozole blanco with hominy and shredded chicken in a clear broth, topped with chopped cilantro and red chile flakes, surrounded by green peppers, a white onion, lime halves and a toasted tortilla",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 11715219",
+    "creditUrl": "https://www.pexels.com/photo/11715219/"
+  },
+  "prepTime": 15,
+  "cookTime": 45,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/2 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "In Mexico, a big pot of pozole is a classic for Christmas Eve and New Year's Eve, and in Houston you see it on a lot of family tables the same week. My version is made with halal chicken thighs: it is light, comforting and ready in under an hour.",
+    "Pozole blanco is the simplest style. There is no red chile sauce in the pot. The broth is clear and garlicky, and all the color and crunch come from the toppings each person adds at the table: shredded cabbage or lettuce, radishes, onion, cilantro, dried oregano, chile flakes and plenty of lime.",
+    "Canned hominy makes it a weeknight soup. Hominy is dried corn that has been soaked so the kernels puff up and turn chewy and tender, and it is what makes pozole taste like pozole."
+  ],
+  "whyYoullLove": [
+    "One pot, under an hour, with canned hominy",
+    "Light, clear broth that is not heavy or creamy",
+    "Everyone builds their own bowl with toppings",
+    "Easy to make ahead and reheat for a crowd"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken",
+      "text": "Bone-in, skinless halal chicken thighs make the richest broth and stay juicy. Boneless thighs also work and cook in about 20 minutes."
+    },
+    {
+      "title": "Hominy",
+      "text": "Look for canned white hominy in the Mexican or canned vegetable aisle. Rinse it well to remove the starchy canning liquid so the broth stays clear."
+    },
+    {
+      "title": "Broth",
+      "text": "Use low-sodium chicken broth so you can control the salt. Homemade bone broth makes it even better."
+    },
+    {
+      "title": "Toppings",
+      "text": "The toppings are not optional extras; they finish the soup. Set out at least lime, onion, cilantro and something crunchy like radishes or cabbage."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Soup",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "item": "large white onion",
+          "note": "half chopped, half left in one piece"
+        },
+        {
+          "amount": 6,
+          "item": "garlic cloves",
+          "note": "4 minced, 2 left whole"
+        },
+        {
+          "amount": 1,
+          "item": "poblano pepper",
+          "note": "seeded and diced (optional)"
+        },
+        {
+          "amount": 2,
+          "unit": "lb",
+          "item": "bone-in skinless chicken thighs",
+          "note": "about 6 thighs"
+        },
+        {
+          "amount": 8,
+          "unit": "cup",
+          "item": "low-sodium chicken broth"
+        },
+        {
+          "amount": 2,
+          "item": "bay leaves"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "dried Mexican oregano",
+          "note": "plus more for serving"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "kosher salt",
+          "note": "plus more to taste"
+        },
+        {
+          "amount": 2,
+          "item": "cans white hominy",
+          "note": "25 oz each, drained and rinsed"
+        }
+      ]
+    },
+    {
+      "title": "Toppings",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "shredded green cabbage or iceberg lettuce"
+        },
+        {
+          "amount": 6,
+          "item": "radishes",
+          "note": "thinly sliced"
+        },
+        {
+          "amount": 0.5,
+          "item": "white onion",
+          "note": "finely chopped"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "fresh cilantro",
+          "note": "chopped"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "red chile flakes or chile piquín"
+        },
+        {
+          "amount": 3,
+          "item": "limes",
+          "note": "cut into wedges"
+        },
+        {
+          "amount": 6,
+          "item": "tostadas",
+          "note": "for serving"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soften the aromatics",
+      "text": "Heat the olive oil in a 6 quart pot over medium heat. Add the chopped onion, the minced garlic and the poblano and cook for 5 minutes, stirring, until soft but not browned."
+    },
+    {
+      "title": "Simmer the chicken",
+      "text": "Add the chicken thighs, broth, the half onion in one piece, the 2 whole garlic cloves, bay leaves, oregano, cumin and salt. Bring to a boil over high heat, skim off any foam, then lower the heat to medium-low. Cover partly and simmer for 30 minutes, until the chicken is very tender and reads at least 165°F (74°C) near the bone."
+    },
+    {
+      "title": "Shred the chicken",
+      "text": "Lift the chicken onto a board and let it cool for 5 minutes. Pull the meat from the bones in bite-size shreds and throw away the bones. Remove the onion half, whole garlic cloves and bay leaves from the pot."
+    },
+    {
+      "title": "Add the hominy",
+      "text": "Add the rinsed hominy to the broth and simmer for 10 minutes so it soaks up the flavor and softens a little more. Return the shredded chicken and heat for 2 minutes."
+    },
+    {
+      "title": "Season and serve",
+      "text": "Taste and add more salt if needed. Ladle into deep bowls and set out the toppings so everyone can add cabbage, radishes, onion, cilantro, chile flakes, a pinch of oregano rubbed between your fingers and a big squeeze of lime. Serve with tostadas on the side."
+    }
+  ],
+  "tips": [
+    "Rinse the hominy until the water runs clear. The canning liquid makes the broth cloudy and starchy.",
+    "Simmer gently, not at a hard boil, for a clearer broth and more tender chicken.",
+    "Rub the dried oregano between your palms over the bowl to wake up its flavor.",
+    "For a red pozole look, stir 2 tbsp of the chile sauce from our birria tacos into the finished broth."
+  ],
+  "substitutions": [
+    {
+      "swap": "Bone-in chicken thighs",
+      "with": "2 lb boneless thighs. Simmer for 20 minutes, until they reach 165°F (74°C)."
+    },
+    {
+      "swap": "Canned hominy",
+      "with": "1 lb dried hominy, soaked overnight and simmered for 2 to 3 hours until the kernels open, before adding the chicken."
+    },
+    {
+      "swap": "Poblano pepper",
+      "with": "1 green bell pepper, or 1 jalapeño for more heat."
+    },
+    {
+      "swap": "Cabbage",
+      "with": "Shredded iceberg or romaine lettuce."
+    },
+    {
+      "swap": "Mexican oregano",
+      "with": "Regular dried oregano, using 2 tsp."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Cloudy, starchy broth",
+      "fix": "The hominy was not rinsed. Drain it in a colander and rinse well under cold water."
+    },
+    {
+      "mistake": "Bland soup",
+      "fix": "Pozole blanco needs salt and lime to come alive. Add salt a little at a time and serve with plenty of lime wedges."
+    },
+    {
+      "mistake": "Dry, stringy chicken",
+      "fix": "Chicken breast was used or the soup boiled hard. Use thighs and keep it at a gentle simmer."
+    },
+    {
+      "mistake": "Soggy toppings",
+      "fix": "Add the cabbage, radishes and cilantro to each bowl right before eating, not to the pot."
+    }
+  ],
+  "serveWith": [
+    "Tostadas or warm corn tortillas",
+    "Beef Birria Tacos With Consommé",
+    "Easy Homemade Guacamole",
+    "Cheese and Pepper Quesadillas"
+  ],
+  "storage": {
+    "fridge": "Cool within 2 hours. Refrigerate the soup in a covered container for up to 4 days. Keep the toppings separate.",
+    "freezer": "Freeze the soup without toppings for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Reheat in a pot over medium heat until it comes to a simmer and reaches 165°F (74°C). Add a splash of broth if it has thickened."
+  },
+  "equipment": [
+    {
+      "name": "Large soup pot (6 quart)",
+      "amazon": "6 quart stainless steel soup pot with lid",
+      "why": "Holds the chicken, broth and hominy for 6 servings."
+    },
+    {
+      "name": "Colander",
+      "amazon": "stainless steel colander",
+      "why": "Drains and rinses the canned hominy."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks the chicken has reached 165°F."
+    },
+    {
+      "name": "Soup ladle",
+      "amazon": "stainless steel soup ladle",
+      "why": "Serves the broth, chicken and hominy together."
+    }
+  ],
+  "nutrition": {
+    "calories": 330,
+    "protein": 30,
+    "carbs": 27,
+    "fat": 11,
+    "saturatedFat": 2,
+    "fiber": 6,
+    "sugar": 4,
+    "sodium": 980
+  },
+  "faqs": [
+    {
+      "q": "What is pozole blanco?",
+      "a": "Pozole blanco, or white pozole, is a Mexican hominy soup with a clear broth and no red or green chile sauce in the pot. The flavor and color come from the toppings added at the table."
+    },
+    {
+      "q": "What is hominy?",
+      "a": "Hominy is dried corn that has been soaked in an alkaline solution so the kernels puff up, lose their skins and turn tender and chewy. It is sold canned or dried."
+    },
+    {
+      "q": "Is chicken pozole halal?",
+      "a": "This recipe is. It uses halal chicken, chicken broth and no alcohol. Check the label on the broth and buy chicken from a halal butcher or store."
+    },
+    {
+      "q": "Can I make chicken pozole in a slow cooker?",
+      "a": "Yes. Put everything except the hominy in the slow cooker and cook on low for 6 hours or high for 3 hours. Shred the chicken, add the rinsed hominy and cook 30 minutes more."
+    },
+    {
+      "q": "Why do people eat pozole on New Year's Eve?",
+      "a": "Pozole is a celebration dish in Mexico. A big pot feeds a crowd, it can be made ahead, and it is warming on a cold night, so many families serve it on Christmas Eve and New Year's Eve."
+    }
+  ]
+}

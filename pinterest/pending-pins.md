@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 133 recipes
+Total: 136 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -32,6 +32,7 @@ Total: 133 recipes
 - beef-and-broccoli
 - beef-kofta-kebabs
 - beef-udon-stir-fry
+- birria-tacos
 - blueberry-muffins
 - burrata-caprese-salad
 - chana-masala
@@ -40,6 +41,7 @@ Total: 133 recipes
 - chicken-biryani
 - chicken-fajitas
 - chicken-potato-curry
+- chicken-pozole-blanco
 - chicken-satay-peanut-sauce
 - chicken-tikka-masala
 - chocolate-cashew-fudge
@@ -122,6 +124,7 @@ Total: 133 recipes
 - shrimp-corn-chowder
 - shrimp-fried-rice
 - shrimp-pasta-primavera
+- shrimp-risotto
 - shrimp-tacos-pineapple-salsa
 - slow-cooker-beef-stroganoff
 - slow-cooker-chicken-curry
@@ -236,6 +239,9 @@ Our version:
 - 2026-12-25: searched Pexels again for the three dishes left on the list (through web search limited to pexels.com). Christmas crack: only toffee candy (14631349), Christmas crackers and plain crackers. Cranberry brie bites: only puff pastry displays and cranberry bread. Tuscan chicken pasta: only the spinach tomato pasta (1373915), pesto pasta and plain tomato pasta already rejected. All three stay on the list.
 - 2026-12-25: own picks added instead (smallest categories breakfast 10, slow-cooker-instant-pot 10 and chicken 11, plus Christmas and New Year brunch): french-toast-blueberry-compote (Pexels 30900617, brioche French toast with blueberry compote, lemon wedge and a cup of lemon curd), instant-pot-rice-pudding (Pexels 33088382, rice pudding with cherry sauce on a turquoise plate, no eggs, no gelatin) and chicken-potato-curry (Pexels 35358037, aloo chicken curry with peas in a flowered bowl, cropped from 16:9).
 - 2026-12-25: christmas-breakfast-recipes updated from 16 to 17 (added french-toast-blueberry-compote; group renamed "Pancakes, waffles, crepes and French toast") and chicken-dinner-ideas from 20 to 21 (added chicken-potato-curry to "Chicken curries and biryani"). Collage pins rebuilt with "17" and "21" (public/pins/collection-christmas-breakfast-recipes-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. french-toast-blueberry-compote (Christmas morning) and instant-pot-rice-pudding (desserts) also added to the christmas-recipes page (no number). christmas-cookies-and-desserts kept at 15 (pins scheduled); the rice pudding could join it later with new pins. No new roundup: every roundup on the "Next roundups" list is done.
+- 2026-12-26: searched Pexels again for the three dishes left on the list (through web search limited to pexels.com). Christmas crack: only toffee candy (14631349), Christmas crackers and plain crackers. Cranberry brie bites: only puff pastry displays (19498991, 6215300) and cranberry bread (7693939). Tuscan chicken pasta: only the pesto, plain creamy and spinach tomato pasta photos already rejected (4730661, 12866988, 1373915). All three stay on the list.
+- 2026-12-26: own picks added instead (New Year's Eve, smallest categories beef 11, soups-stews 11 and seafood 11): birria-tacos (Pexels 31632714, crispy red birria tacos with a cup of consommé, radishes and lime, cropped from portrait; no alcohol), chicken-pozole-blanco (Pexels 11715219, white pozole with hominy, shredded chicken, cilantro and chile flakes in a white bowl) and shrimp-risotto (Pexels 13806700, seared shrimp on parmesan risotto in a turquoise bowl, cropped from 4:3; no alcohol). Breakfast burrito photos were skipped: the egg and potato ones (5848084, 5848076, 29333173) all show a sausage patty or unknown meat.
+- 2026-12-26: new-years-eve-party-food updated from 35 to 36 (added birria-tacos to "Hot finger foods") and chicken-dinner-ideas from 21 to 22 (added chicken-pozole-blanco; group "Salads and soup" renamed "Salads and soups"). Collage pins rebuilt with "36" and "22" (public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

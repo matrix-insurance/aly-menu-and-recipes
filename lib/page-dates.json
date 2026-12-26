@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -21,7 +21,7 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
-  "modified": "2026-12-23"
+  "modified": "2026-12-26"
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
@@ -29,7 +29,7 @@
  },
  "/category/beef/": {
   "published": "2026-11-06",
-  "modified": "2026-12-24"
+  "modified": "2026-12-26"
  },
  "/category/breakfast/": {
   "published": "2026-11-06",
@@ -37,7 +37,7 @@
  },
  "/category/chicken/": {
   "published": "2026-11-05",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/category/copycat-recipes/": {
   "published": "2026-11-06",
@@ -53,7 +53,7 @@
  },
  "/category/holiday/": {
   "published": "2026-11-06",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/category/pasta/": {
   "published": "2026-11-06",
@@ -65,7 +65,7 @@
  },
  "/category/seafood/": {
   "published": "2026-11-06",
-  "modified": "2026-12-19"
+  "modified": "2026-12-26"
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
@@ -73,7 +73,7 @@
  },
  "/category/soups-stews/": {
   "published": "2026-11-06",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
@@ -81,47 +81,47 @@
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/collection/ground-beef-dinners/": {
   "published": "2026-12-03",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/collection/new-years-eve-party-food/": {
   "published": "2026-12-04",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -137,7 +137,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -149,7 +149,7 @@
  },
  "/menu/chipotle/": {
   "published": "2026-11-10",
-  "modified": "2026-12-16"
+  "modified": "2026-12-26"
  },
  "/menu/five-guys/": {
   "published": "2026-11-15",
@@ -287,6 +287,10 @@
   "published": "2026-11-18",
   "modified": "2026-12-11"
  },
+ "/recipe/birria-tacos/": {
+  "published": "2026-12-26",
+  "modified": "2026-12-26"
+ },
  "/recipe/black-bean-burgers/": {
   "published": "2026-11-06",
   "modified": "2026-11-06"
@@ -346,6 +350,10 @@
  "/recipe/chicken-potato-curry/": {
   "published": "2026-12-25",
   "modified": "2026-12-25"
+ },
+ "/recipe/chicken-pozole-blanco/": {
+  "published": "2026-12-26",
+  "modified": "2026-12-26"
  },
  "/recipe/chicken-satay-peanut-sauce/": {
   "published": "2026-12-04",
@@ -823,6 +831,10 @@
   "published": "2026-11-08",
   "modified": "2026-11-08"
  },
+ "/recipe/shrimp-risotto/": {
+  "published": "2026-12-26",
+  "modified": "2026-12-26"
+ },
  "/recipe/shrimp-tacos-pineapple-salsa/": {
   "published": "2026-11-18",
   "modified": "2026-11-18"
@@ -949,7 +961,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-12-25"
+  "modified": "2026-12-26"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
