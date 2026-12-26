@@ -111,3 +111,23 @@
 - 2026-12-13 02:16 UTC: ufm-en-2 image post: scheduled 2026-12-14T15:00:00 America/New_York on ['facebook'] 
 - 2026-12-13 02:17 UTC: mi-en-2 reel: scheduled 2026-12-15T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-15T20:00:00.000Z)  chains: Chick-fil-A, KFC, Zaxby's, Chipotle
 - 2026-12-13 02:17 UTC: mi-en-2 image post: scheduled 2026-12-15T18:00:00 America/New_York on ['facebook'] 
+
+## Run 2026-12-26 16:40 UTC
+- 2026-12-26 16:33 UTC: ufm-en-1 reel: scheduled 2026-12-27T12:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-27T17:00:00.000Z)  chains: Golden Corral, Chipotle, Church’s Texas Chicken, Dunkin’ Donuts
+- 2026-12-26 16:33 UTC: ufm-en-1 image post: scheduled 2026-12-27T15:00:00 America/New_York on ['facebook'] 
+- 2026-12-26 16:34 UTC: mi-en-1 reel: scheduled 2026-12-28T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-28T20:00:00.000Z)  chains: Morton's, P.F. Chang's, Cracker Barrel, Chipotle
+- 2026-12-26 16:34 UTC: mi-en-1 image post: scheduled 2026-12-28T18:00:00 America/New_York on ['facebook'] 
+- 2026-12-26 16:35 UTC: mi-es-1 reel: scheduled 2026-12-29T20:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-30T01:00:00.000Z)  chains: Chipotle, Pizza Hut, Sonic, Jack in the Box
+- 2026-12-26 16:35 UTC: mi-es-1 image post: scheduled 2026-12-29T23:00:00 America/New_York on ['facebook'] 
+- 2026-12-26 16:36 UTC: mi-de-1 reel: scheduled 2026-12-30T18:00:00 Europe/Berlin on ['youtube', 'facebook'] (utc 2026-12-30T17:00:00.000Z)  chains: Call a Pizza, McDonald's, Jim Block, Cafe Del Sol
+- 2026-12-26 16:36 UTC: mi-de-1 image post: scheduled 2026-12-30T21:00:00 Europe/Berlin on ['facebook'] 
+- 2026-12-26 16:36 UTC: mi-pl-1 reel: scheduled 2026-12-31T18:30:00 Europe/Warsaw on ['youtube', 'facebook'] (utc 2026-12-31T17:30:00.000Z)  chains: KFC, Sphinx, Manekin, Pierogarnia Stary Młyn
+- 2026-12-26 16:36 UTC: mi-pl-1 image post: scheduled 2026-12-31T21:30:00 Europe/Warsaw on ['facebook'] 
+- 2026-12-26 16:37 UTC: mi-fi-1 reel: scheduled 2027-01-01T18:00:00 Europe/Helsinki on ['youtube', 'facebook'] (utc 2027-01-01T16:00:00.000Z)  chains: Trattoria, Fransmanni, McDonald's, Espresso House
+- 2026-12-26 16:37 UTC: mi-fi-1 image post: scheduled 2027-01-01T21:00:00 Europe/Helsinki on ['facebook'] 
+- 2026-12-26 16:38 UTC: mi-au-1 reel: scheduled 2027-01-02T18:00:00 Australia/Sydney on ['youtube', 'facebook'] (utc 2027-01-02T07:00:00.000Z)  chains: The Pancake Parlour, Starbucks, Krispy Kreme, Nando's
+- 2026-12-26 16:38 UTC: mi-au-1 image post: scheduled 2027-01-02T21:00:00 Australia/Sydney on ['facebook'] 
+- 2026-12-26 16:39 UTC: ufm-en-2 reel: scheduled 2026-12-27T12:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-27T17:00:00.000Z)  chains: Krispy Kreme, MISSION BBQ, Morton’s Steakhouse, Subway
+- 2026-12-26 16:39 UTC: ufm-en-2 image post: scheduled 2026-12-27T15:00:00 America/New_York on ['facebook'] 
+- 2026-12-26 16:39 UTC: mi-en-2 reel: scheduled 2026-12-28T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-28T20:00:00.000Z)  chains: Culver's, Church's Texas Chicken, 7 Brew, Krispy Kreme
+- 2026-12-26 16:40 UTC: mi-en-2 image post: scheduled 2026-12-28T18:00:00 America/New_York on ['facebook'] 
