@@ -1,0 +1,310 @@
+{
+  "slug": "smashed-chickpea-salad",
+  "title": "Smashed Chickpea Salad With Lemon and Herbs",
+  "seoTitle": "Smashed Chickpea Salad (Easy 15 Minute Lemon Herb Recipe)",
+  "description": "Creamy smashed chickpea salad made with Greek yogurt, lemon, Dijon, celery, red onion, spinach and lots of fresh herbs. No cooking, ready in 15 minutes, and great on toast, in a pita or in lettuce cups.",
+  "category": "salads",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Salad",
+  "keywords": [
+    "smashed chickpea salad",
+    "chickpea salad",
+    "chickpea salad sandwich",
+    "mashed chickpea salad",
+    "vegetarian lunch",
+    "healthy chickpea salad",
+    "no cook lunch",
+    "high protein vegetarian salad"
+  ],
+  "datePublished": "2026-12-27",
+  "image": {
+    "src": "smashed-chickpea-salad/hero.webp",
+    "alt": "Creamy smashed chickpea salad with green herbs, topped with tomato wedges and parsley, in a speckled gray bowl on a wooden board with sliced cucumber, tomatoes and a spoon",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 6750382",
+    "creditUrl": "https://www.pexels.com/photo/6750382/"
+  },
+  "prepTime": 15,
+  "cookTime": 0,
+  "servings": 4,
+  "servingLabel": "servings (about 3/4 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "After all the holiday cooking, the first thing I want in the new year is a lunch I can throw together in a few minutes that still keeps me full. This smashed chickpea salad is that lunch. Two cans of chickpeas, lightly mashed with a fork, then stirred with Greek yogurt, lemon, a little Dijon and a big handful of herbs.",
+    "It is creamy like a classic deli salad but fresh and bright, with crunch from celery and red onion and a little green from chopped spinach. I leave some chickpeas whole so it has texture instead of turning into hummus.",
+    "There is no cooking at all. I make a batch on Sunday and eat it all week: piled on toasted bread with sliced tomato, tucked into a pita, or scooped up with cucumber slices when I want something lighter."
+  ],
+  "whyYoullLove": [
+    "No cooking and ready in 15 minutes",
+    "About 13 g of protein per serving from chickpeas and yogurt",
+    "Keeps well in the fridge for easy lunches all week",
+    "Works on toast, in a pita, in lettuce cups or with crackers"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chickpeas",
+      "text": "Two 15 ounce cans, drained and rinsed. Pat them dry with a towel so the salad does not turn watery. If you cook dried chickpeas, use about 3 cups cooked."
+    },
+    {
+      "title": "Greek yogurt",
+      "text": "Plain whole milk or 2% Greek yogurt makes it creamy and tangy. Check the label to be sure it is made without gelatin. Mayonnaise works too, or use half of each."
+    },
+    {
+      "title": "Herbs and greens",
+      "text": "I use parsley, dill and green onion, plus a handful of finely chopped baby spinach. Use whatever fresh soft herbs you have; cilantro and mint are also good."
+    },
+    {
+      "title": "Lemon and Dijon",
+      "text": "Fresh lemon juice and zest keep the salad bright. Dijon mustard adds a little bite and helps the dressing come together."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Salad",
+      "items": [
+        {
+          "amount": 2,
+          "item": "cans chickpeas (15 oz each)",
+          "note": "drained, rinsed and patted dry"
+        },
+        {
+          "amount": 2,
+          "item": "celery ribs",
+          "note": "finely diced (about 2/3 cup)"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "red onion",
+          "note": "finely diced"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "baby spinach",
+          "note": "finely chopped"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "fresh parsley",
+          "note": "chopped, plus sprigs for topping"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh dill",
+          "note": "chopped"
+        },
+        {
+          "amount": 2,
+          "item": "green onions",
+          "note": "thinly sliced"
+        }
+      ]
+    },
+    {
+      "title": "Lemon yogurt dressing",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "plain Greek yogurt"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh lemon juice",
+          "note": "plus 1 tsp lemon zest"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "extra virgin olive oil"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "Dijon mustard"
+        },
+        {
+          "amount": 1,
+          "item": "small garlic clove",
+          "note": "finely grated"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "kosher salt",
+          "note": "plus more to taste"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        {
+          "amount": 2,
+          "item": "ripe tomatoes",
+          "note": "sliced or cut into wedges"
+        },
+        {
+          "amount": 1,
+          "item": "small cucumber",
+          "note": "sliced"
+        },
+        {
+          "amount": 8,
+          "item": "slices whole grain bread, pitas or lettuce leaves",
+          "note": "optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the dressing",
+      "text": "In a small bowl, whisk the Greek yogurt, lemon juice, lemon zest, olive oil, Dijon, garlic, salt and pepper until smooth."
+    },
+    {
+      "title": "Smash the chickpeas",
+      "text": "Put the dried chickpeas in a large bowl. Mash with a potato masher or the back of a fork for about 1 minute, until most are broken up but about a quarter are still whole or halved."
+    },
+    {
+      "title": "Add the vegetables and herbs",
+      "text": "Add the celery, red onion, spinach, parsley, dill and green onions to the chickpeas."
+    },
+    {
+      "title": "Mix",
+      "text": "Pour the dressing over the top and fold everything together with a spatula until evenly coated. Taste and add more salt, pepper or a squeeze of lemon if needed."
+    },
+    {
+      "title": "Chill or serve",
+      "text": "Serve right away, or cover and chill for 30 minutes so the flavors come together. Spoon into bowls topped with tomato wedges and parsley, with cucumber slices on the side, or pile onto toast, into pitas or lettuce cups."
+    }
+  ],
+  "tips": [
+    "Dry the chickpeas well after rinsing. Wet chickpeas make a loose, watery salad.",
+    "Do not mash them all the way. Leaving some whole gives a much better texture.",
+    "Dice the celery and onion small so you get a little of each in every bite.",
+    "If you are packing it for lunch, keep the bread or pita separate and assemble just before eating so it does not get soggy."
+  ],
+  "substitutions": [
+    {
+      "swap": "Greek yogurt",
+      "with": "Mayonnaise, or half mayonnaise and half yogurt. For dairy-free, use vegan mayo or 3 tbsp tahini thinned with 2 tbsp water."
+    },
+    {
+      "swap": "Chickpeas",
+      "with": "Cannellini or great northern beans, mashed the same way."
+    },
+    {
+      "swap": "Celery",
+      "with": "Diced cucumber (seeded) or diced red bell pepper."
+    },
+    {
+      "swap": "Dill",
+      "with": "Fresh cilantro or mint, or 1 tsp dried dill."
+    },
+    {
+      "swap": "Baby spinach",
+      "with": "Chopped arugula or kale, or leave it out."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Salad tastes flat",
+      "fix": "It needs more salt and acid. Add another pinch of salt and a squeeze of lemon, then taste again."
+    },
+    {
+      "mistake": "Turned into a paste",
+      "fix": "The chickpeas were mashed too long or blended. Fold in a handful of whole chickpeas to bring back some texture, and mash by hand next time."
+    },
+    {
+      "mistake": "Watery salad the next day",
+      "fix": "The chickpeas were not dried or juicy tomatoes were stirred in. Keep tomatoes on the side and pat the chickpeas dry."
+    },
+    {
+      "mistake": "Raw onion is too strong",
+      "fix": "Soak the diced red onion in cold water for 10 minutes and drain before adding."
+    }
+  ],
+  "serveWith": [
+    "Creamy Tomato Basil Soup",
+    "Creamy Broccoli Soup",
+    "Classic Hummus with warm pita",
+    "Golden Milk Turmeric Latte"
+  ],
+  "storage": {
+    "fridge": "Refrigerate in a covered container for up to 4 days. Stir before serving and add a squeeze of lemon to freshen it up.",
+    "freezer": "Not recommended. The yogurt separates and the vegetables go soft after thawing.",
+    "reheat": "No reheating needed. Serve cold or at room temperature, and do not leave it out for more than 2 hours."
+  },
+  "equipment": [
+    {
+      "name": "Potato masher",
+      "amazon": "stainless steel potato masher",
+      "why": "Smashes the chickpeas quickly and leaves some texture."
+    },
+    {
+      "name": "Large mixing bowl",
+      "amazon": "stainless steel mixing bowls set",
+      "why": "Gives room to fold the salad without spilling."
+    },
+    {
+      "name": "Citrus juicer",
+      "amazon": "handheld lemon squeezer",
+      "why": "Gets all the juice out of the lemon without seeds."
+    },
+    {
+      "name": "Glass meal prep containers",
+      "amazon": "glass meal prep containers with lids",
+      "why": "Keeps lunch portions fresh in the fridge all week."
+    }
+  ],
+  "nutrition": {
+    "calories": 260,
+    "protein": 13,
+    "carbs": 33,
+    "fat": 9,
+    "saturatedFat": 2,
+    "fiber": 9,
+    "sugar": 6,
+    "sodium": 610
+  },
+  "faqs": [
+    {
+      "q": "What do you eat smashed chickpea salad with?",
+      "a": "It is great on toasted whole grain bread with sliced tomato, stuffed into pita, wrapped in lettuce leaves, or served with crackers and cucumber slices. It also goes well next to a bowl of soup."
+    },
+    {
+      "q": "Can I make chickpea salad ahead of time?",
+      "a": "Yes. It keeps in the fridge for up to 4 days and tastes even better after a few hours. Keep bread and tomatoes separate until serving."
+    },
+    {
+      "q": "Can I make it without yogurt or mayo?",
+      "a": "Yes. Use 3 tablespoons of tahini thinned with 2 tablespoons of water, or mash half an avocado into the chickpeas. Eat the avocado version within a day."
+    },
+    {
+      "q": "Do I need to cook canned chickpeas?",
+      "a": "No. Canned chickpeas are already cooked. Just drain, rinse and pat them dry."
+    },
+    {
+      "q": "Is smashed chickpea salad vegetarian?",
+      "a": "Yes. It is vegetarian as written. Use vegan mayo or tahini instead of yogurt to make it vegan."
+    },
+    {
+      "q": "How do I mash chickpeas without a masher?",
+      "a": "Use the back of a fork or a sturdy glass. A food processor works too, but pulse only 3 or 4 times so it does not turn into hummus."
+    }
+  ]
+}

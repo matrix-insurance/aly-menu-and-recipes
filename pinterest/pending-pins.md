@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 136 recipes
+Total: 138 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -89,6 +89,7 @@ Total: 136 recipes
 - garlic-green-beans
 - garlic-naan
 - garlic-parmesan-pull-apart-bread
+- golden-milk-turmeric-latte
 - greek-pasta-salad
 - grilled-chicken-salad-honey-mustard
 - homemade-eggnog
@@ -131,6 +132,7 @@ Total: 136 recipes
 - slow-cooker-garlic-parmesan-chicken-pasta
 - slow-cooker-italian-meatball-soup
 - slow-cooker-vegetable-beef-soup
+- smashed-chickpea-salad
 - smoked-salmon-bagel
 - soft-chewy-sugar-cookies
 - spaghetti-aglio-e-olio
@@ -242,6 +244,9 @@ Our version:
 - 2026-12-26: searched Pexels again for the three dishes left on the list (through web search limited to pexels.com). Christmas crack: only toffee candy (14631349), Christmas crackers and plain crackers. Cranberry brie bites: only puff pastry displays (19498991, 6215300) and cranberry bread (7693939). Tuscan chicken pasta: only the pesto, plain creamy and spinach tomato pasta photos already rejected (4730661, 12866988, 1373915). All three stay on the list.
 - 2026-12-26: own picks added instead (New Year's Eve, smallest categories beef 11, soups-stews 11 and seafood 11): birria-tacos (Pexels 31632714, crispy red birria tacos with a cup of consommé, radishes and lime, cropped from portrait; no alcohol), chicken-pozole-blanco (Pexels 11715219, white pozole with hominy, shredded chicken, cilantro and chile flakes in a white bowl) and shrimp-risotto (Pexels 13806700, seared shrimp on parmesan risotto in a turquoise bowl, cropped from 4:3; no alcohol). Breakfast burrito photos were skipped: the egg and potato ones (5848084, 5848076, 29333173) all show a sausage patty or unknown meat.
 - 2026-12-26: new-years-eve-party-food updated from 35 to 36 (added birria-tacos to "Hot finger foods") and chicken-dinner-ideas from 21 to 22 (added chicken-pozole-blanco; group "Salads and soup" renamed "Salads and soups"). Collage pins rebuilt with "36" and "22" (public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. No new roundup: every roundup on the "Next roundups" list is done.
+- 2026-12-27: searched Pexels again for the three dishes left on the list (through web search limited to pexels.com). Christmas crack: only plain, round and graham crackers and toffee candy, no saltine toffee. Cranberry brie bites: only puff pastry displays (19498991, 6215300, 19499041) and cranberry bread (7693939). Tuscan chicken pasta: only the spinach tomato pasta (1373915), pesto pasta and plain creamy pasta already rejected, plus a chicken mushroom linguine (2697229, no sun-dried tomatoes or spinach). All three stay on the list.
+- 2026-12-27: own picks added instead (smallest categories salads 11 and drinks-smoothies 11, light January food after the holidays): smashed-chickpea-salad (Pexels 6750382, creamy smashed chickpea salad with herbs and tomato wedges in a gray bowl on a wooden board) and golden-milk-turmeric-latte (Pexels 2633406, turmeric latte in a white cup with star anise and cinnamon, cropped from square; a small printed web address on the paper under the saucer was removed). Only 2 this run: no usable real photo of cooked black-eyed peas or collard greens for New Year's Day.
+- 2026-12-27: no roundup changed. Neither new recipe fits an existing roundup, and every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).
