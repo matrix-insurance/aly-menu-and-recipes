@@ -645,7 +645,7 @@ export const menus: ChainMenu[] = [
       { name: "Panda Bundle Plate", price: 12.9, note: "Plate with a drink; bundle extras vary by restaurant" },
       { name: "Family Meal", price: 45.0, note: "3 large entrees and 2 large sides, feeds 4 to 5" },
     ],
-    comboNote: "Premium entrees such as Honey Walnut Shrimp and Black Pepper Angus Steak cost about $1.50 extra in any format. Prices vary by restaurant. Holiday gift card bonus: buy $50 or more in Panda Express gift cards online at PandaExpress.com from December 7 to December 26, 2026 and get a $10 bonus card by email, while supplies last. The bonus card can be used once from January 1 to January 31, 2027.",
+    comboNote: "Premium entrees such as Honey Walnut Shrimp and Black Pepper Angus Steak cost about $1.50 extra in any format. Prices vary by restaurant.",
     budget: [
       {
         title: "Around $9",
