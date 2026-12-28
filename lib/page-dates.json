@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-12-27"
+  "modified": "2026-12-28"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,11 +13,11 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-12-27"
+  "modified": "2026-12-28"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
-  "modified": "2026-12-20"
+  "modified": "2026-12-28"
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
@@ -37,7 +37,7 @@
  },
  "/category/chicken/": {
   "published": "2026-11-05",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/category/copycat-recipes/": {
   "published": "2026-11-06",
@@ -61,7 +61,7 @@
  },
  "/category/salads/": {
   "published": "2026-11-06",
-  "modified": "2026-12-27"
+  "modified": "2026-12-28"
  },
  "/category/seafood/": {
   "published": "2026-11-06",
@@ -69,7 +69,7 @@
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
-  "modified": "2026-12-25"
+  "modified": "2026-12-28"
  },
  "/category/soups-stews/": {
   "published": "2026-11-06",
@@ -77,51 +77,51 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-12-27"
+  "modified": "2026-12-28"
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/collection/ground-beef-dinners/": {
   "published": "2026-12-03",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/collection/new-years-eve-party-food/": {
   "published": "2026-12-04",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-12-26"
+  "modified": "2026-12-28"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -226,6 +226,10 @@
  "/recipe/air-fryer-fish-tacos/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
+ },
+ "/recipe/air-fryer-honey-garlic-chicken-drumsticks/": {
+  "published": "2026-12-28",
+  "modified": "2026-12-28"
  },
  "/recipe/air-fryer-jalapeno-poppers/": {
   "published": "2026-11-08",
@@ -859,6 +863,10 @@
   "published": "2026-12-10",
   "modified": "2026-12-10"
  },
+ "/recipe/slow-cooker-chipotle-chicken-tacos/": {
+  "published": "2026-12-28",
+  "modified": "2026-12-28"
+ },
  "/recipe/slow-cooker-garlic-parmesan-chicken-pasta/": {
   "published": "2026-11-08",
   "modified": "2026-11-08"
@@ -882,6 +890,10 @@
  "/recipe/smashed-chickpea-salad/": {
   "published": "2026-12-27",
   "modified": "2026-12-27"
+ },
+ "/recipe/smashed-cucumber-tomato-salad/": {
+  "published": "2026-12-28",
+  "modified": "2026-12-28"
  },
  "/recipe/smoked-salmon-bagel/": {
   "published": "2026-11-08",
@@ -969,7 +981,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-12-27"
+  "modified": "2026-12-28"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",

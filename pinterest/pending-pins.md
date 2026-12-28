@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 138 recipes
+Total: 141 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -19,6 +19,7 @@ Total: 138 recipes
 - air-fryer-churros
 - air-fryer-falafel
 - air-fryer-fish-tacos
+- air-fryer-honey-garlic-chicken-drumsticks
 - air-fryer-jalapeno-poppers
 - air-fryer-mozzarella-sticks
 - air-fryer-potato-wedges
@@ -129,10 +130,12 @@ Total: 138 recipes
 - shrimp-tacos-pineapple-salsa
 - slow-cooker-beef-stroganoff
 - slow-cooker-chicken-curry
+- slow-cooker-chipotle-chicken-tacos
 - slow-cooker-garlic-parmesan-chicken-pasta
 - slow-cooker-italian-meatball-soup
 - slow-cooker-vegetable-beef-soup
 - smashed-chickpea-salad
+- smashed-cucumber-tomato-salad
 - smoked-salmon-bagel
 - soft-chewy-sugar-cookies
 - spaghetti-aglio-e-olio
@@ -247,6 +250,9 @@ Our version:
 - 2026-12-27: searched Pexels again for the three dishes left on the list (through web search limited to pexels.com). Christmas crack: only plain, round and graham crackers and toffee candy, no saltine toffee. Cranberry brie bites: only puff pastry displays (19498991, 6215300, 19499041) and cranberry bread (7693939). Tuscan chicken pasta: only the spinach tomato pasta (1373915), pesto pasta and plain creamy pasta already rejected, plus a chicken mushroom linguine (2697229, no sun-dried tomatoes or spinach). All three stay on the list.
 - 2026-12-27: own picks added instead (smallest categories salads 11 and drinks-smoothies 11, light January food after the holidays): smashed-chickpea-salad (Pexels 6750382, creamy smashed chickpea salad with herbs and tomato wedges in a gray bowl on a wooden board) and golden-milk-turmeric-latte (Pexels 2633406, turmeric latte in a white cup with star anise and cinnamon, cropped from square; a small printed web address on the paper under the saucer was removed). Only 2 this run: no usable real photo of cooked black-eyed peas or collard greens for New Year's Day.
 - 2026-12-27: no roundup changed. Neither new recipe fits an existing roundup, and every roundup on the "Next roundups" list is done.
+- 2026-12-28: searched Pexels again for the three dishes left on the list (through web search limited to pexels.com). Christmas crack: only toffee candy (14631349), Christmas crackers and Christmas chocolate. Cranberry brie bites: only puff pastry displays (19499041, 6215300, 19498991) and berry scones. Tuscan chicken pasta: only the pesto, chicken mushroom and spinach tomato pasta photos already rejected (4730661, 2697229, 1373915, 12437582). All three stay on the list.
+- 2026-12-28: own picks added instead (smallest categories slow-cooker-instant-pot 12, air-fryer 13 and salads 14): air-fryer-honey-garlic-chicken-drumsticks (Pexels 10165685, glossy drumsticks with rosemary and flaky salt on a white plate, cropped from 7:5), slow-cooker-chipotle-chicken-tacos (Pexels 4958645, shredded chicken taco with cabbage slaw, creamy sauce, cilantro and pomegranate seeds) and smashed-cucumber-tomato-salad (Pexels 15059716, smashed cucumbers and tomato wedges in a garlic chili dressing in a teal bowl). Sweet potato fries 33755324 was skipped because the paper liner shows a restaurant name.
+- 2026-12-28: chicken-dinner-ideas updated from 22 to 24 (added air-fryer-honey-garlic-chicken-drumsticks to the group renamed "Baked, roasted and air fried chicken" and slow-cooker-chipotle-chicken-tacos to "Takeout favorites at home") and new-years-eve-party-food from 36 to 37 (added the drumsticks to "Hot finger foods"). Collage pins rebuilt with "24" and "37" (public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

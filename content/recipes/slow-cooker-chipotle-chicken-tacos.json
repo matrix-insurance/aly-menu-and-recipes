@@ -1,0 +1,351 @@
+{
+  "slug": "slow-cooker-chipotle-chicken-tacos",
+  "title": "Slow Cooker Chipotle Chicken Tacos With Lime Slaw",
+  "seoTitle": "Slow Cooker Chipotle Chicken Tacos (Easy Shredded Chicken With Lime Slaw)",
+  "description": "Tender shredded chipotle chicken made in the slow cooker with chipotle peppers in adobo, tomato, garlic and cumin, piled into warm tortillas with a crunchy lime cabbage slaw, chipotle crema, cilantro and pomegranate.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": [
+    "chicken"
+  ],
+  "cuisine": "Mexican-inspired",
+  "course": "Main Course",
+  "keywords": [
+    "slow cooker chicken tacos",
+    "chipotle chicken tacos",
+    "shredded chicken tacos",
+    "crockpot chicken tacos",
+    "chipotle chicken",
+    "taco night",
+    "easy chicken dinner",
+    "chicken tacos with slaw"
+  ],
+  "datePublished": "2026-12-28",
+  "image": {
+    "src": "slow-cooker-chipotle-chicken-tacos/hero.webp",
+    "alt": "Shredded chipotle chicken taco topped with cabbage slaw, creamy chipotle sauce, cilantro and pomegranate seeds on a speckled black and white plate, with lime wedges behind",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 4958645",
+    "creditUrl": "https://www.pexels.com/photo/4958645/"
+  },
+  "prepTime": 20,
+  "cookTime": 240,
+  "servings": 6,
+  "servingLabel": "servings (2 tacos each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Taco night is a standing thing at my house, and this is the version I make when I know the afternoon is going to be busy. The chicken goes into the slow cooker with a can of chipotle peppers in adobo, tomatoes, garlic and spices, and four hours later it shreds with two forks.",
+    "The chicken comes out smoky and a little spicy, so I balance it with a quick lime cabbage slaw for crunch and a cool chipotle crema made with sour cream. A few pomegranate seeds on top are not traditional, but they add a sweet, juicy pop that works really well with the heat.",
+    "It also makes a big batch. Leftover chicken goes into burrito bowls, quesadillas and salads for the rest of the week."
+  ],
+  "whyYoullLove": [
+    "About 20 minutes of hands-on work, then the slow cooker does the rest",
+    "Smoky, juicy shredded chicken that is easy to make ahead",
+    "Crunchy lime slaw and creamy chipotle sauce balance the heat",
+    "Leftovers work in bowls, quesadillas and salads"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken",
+      "text": "I use a mix of boneless skinless thighs and breasts. Thighs stay juicier over a long cook; breasts shred into neat strands. All thighs or all breasts work too."
+    },
+    {
+      "title": "Chipotle peppers in adobo",
+      "text": "Sold in small cans in the Mexican aisle. They are smoked jalapeños in a tangy red sauce. Use 2 peppers for medium heat and 3 or 4 if you like it hot. Freeze the leftover peppers in a small bag."
+    },
+    {
+      "title": "Tortillas",
+      "text": "Small corn or flour tortillas both work. Warm them in a dry skillet so they bend without cracking."
+    },
+    {
+      "title": "Sour cream",
+      "text": "Full fat sour cream makes the smoothest crema. Plain Greek yogurt works too. Check the label to be sure it is made without gelatin."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Chipotle chicken",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "lb",
+          "item": "boneless skinless chicken thighs"
+        },
+        {
+          "amount": 1,
+          "unit": "lb",
+          "item": "boneless skinless chicken breasts"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "diced tomatoes (14.5 oz)",
+          "note": "with their juice"
+        },
+        {
+          "amount": 2,
+          "amountMax": 3,
+          "item": "chipotle peppers in adobo",
+          "note": "chopped, plus 2 tbsp of the adobo sauce"
+        },
+        {
+          "amount": 1,
+          "item": "small yellow onion",
+          "note": "diced"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "honey"
+        },
+        {
+          "amount": 2,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh lime juice"
+        }
+      ]
+    },
+    {
+      "title": "Lime slaw",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "cups",
+          "item": "green cabbage",
+          "note": "thinly shredded"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "fresh cilantro",
+          "note": "chopped"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "fresh lime juice"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "kosher salt"
+        }
+      ]
+    },
+    {
+      "title": "Chipotle crema",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "sour cream"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "mayonnaise"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "adobo sauce",
+          "note": "from the can"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lime juice"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        {
+          "amount": 12,
+          "item": "small corn or flour tortillas",
+          "note": "6 inch"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "pomegranate seeds",
+          "note": "optional"
+        },
+        {
+          "item": "cilantro sprigs and lime wedges"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Fill the slow cooker",
+      "text": "Put the onion and garlic in the bottom of a 6 quart slow cooker. Add the chicken thighs and breasts in an even layer and sprinkle with the cumin, oregano and salt."
+    },
+    {
+      "title": "Add the sauce",
+      "text": "Stir the diced tomatoes, chopped chipotle peppers, 2 tbsp adobo sauce and honey together in a bowl and pour over the chicken. There is no need to add water."
+    },
+    {
+      "title": "Slow cook",
+      "text": "Cover and cook on LOW for 4 to 5 hours or on HIGH for 2 1/2 to 3 hours, until the chicken is tender and reads at least 165°F in the thickest piece on an instant read thermometer. That is the USDA safe minimum for chicken."
+    },
+    {
+      "title": "Make the slaw and crema",
+      "text": "While the chicken cooks, toss the cabbage, cilantro, lime juice, olive oil and salt in a bowl and refrigerate. In a small bowl, stir the sour cream, mayonnaise, adobo sauce and lime juice until smooth. Refrigerate until serving."
+    },
+    {
+      "title": "Shred the chicken",
+      "text": "Move the chicken to a cutting board and shred it with two forks. Skim any fat from the top of the sauce, then return the chicken to the slow cooker, add the 2 tbsp lime juice and stir. Let it soak up the sauce on WARM for 10 minutes. Taste and add salt if needed."
+    },
+    {
+      "title": "Warm the tortillas",
+      "text": "Heat a dry skillet over medium-high heat. Warm each tortilla for 20 to 30 seconds per side until soft and lightly spotted, and keep them wrapped in a clean towel."
+    },
+    {
+      "title": "Build the tacos",
+      "text": "Spoon chicken onto each tortilla with a slotted spoon, top with slaw, drizzle with chipotle crema and finish with cilantro and pomegranate seeds. Serve with lime wedges."
+    }
+  ],
+  "tips": [
+    "Use a slotted spoon to fill the tacos so the tortillas do not get soggy.",
+    "Start with 2 chipotle peppers. You can always stir more adobo sauce into the shredded chicken at the end.",
+    "Do not lift the lid while it cooks. Each peek adds about 15 to 20 minutes to the cooking time.",
+    "Make the slaw up to 4 hours ahead. It stays crunchy in the fridge."
+  ],
+  "substitutions": [
+    {
+      "swap": "Chicken thighs and breasts",
+      "with": "All thighs, or 2 1/2 lb of breasts. Breasts may be done 30 minutes sooner on LOW, so check at 3 1/2 hours."
+    },
+    {
+      "swap": "Sour cream",
+      "with": "Plain Greek yogurt, or mashed avocado with lime for a dairy-free sauce."
+    },
+    {
+      "swap": "Cabbage",
+      "with": "A bag of coleslaw mix or shredded romaine."
+    },
+    {
+      "swap": "Pomegranate seeds",
+      "with": "Diced mango, pineapple or pickled red onion."
+    },
+    {
+      "swap": "Chipotle peppers",
+      "with": "1 tsp chipotle chili powder plus 1 tsp smoked paprika if you cannot find the canned peppers."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Chicken is dry and stringy",
+      "fix": "It cooked too long, especially breasts on HIGH. Stir it back into the sauce with a splash of chicken broth and use more thighs next time."
+    },
+    {
+      "mistake": "Tacos are too spicy",
+      "fix": "Stir in more crema and a squeeze of lime, and use fewer chipotles next time. Most of the heat is in the seeds."
+    },
+    {
+      "mistake": "Watery filling",
+      "fix": "Lift the lid and cook on HIGH for 20 minutes after shredding so some liquid evaporates, and serve with a slotted spoon."
+    },
+    {
+      "mistake": "Tortillas crack",
+      "fix": "They were cold. Warm them in a dry skillet or wrapped in a damp paper towel in the microwave for 30 seconds."
+    }
+  ],
+  "serveWith": [
+    "Easy Homemade Guacamole",
+    "Copycat Chipotle Chicken Burrito",
+    "Watermelon Agua Fresca",
+    "Smashed Cucumber Tomato Salad"
+  ],
+  "storage": {
+    "fridge": "Refrigerate the shredded chicken in its sauce for up to 4 days. Keep the slaw and crema in separate containers; the slaw is best within 1 day and the crema keeps 4 days.",
+    "freezer": "Freeze the chicken with some of its sauce for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Warm in a covered skillet over medium heat with a splash of water, or in the microwave, stirring every minute, until it reaches 165°F."
+  },
+  "equipment": [
+    {
+      "name": "6 quart programmable slow cooker",
+      "amazon": "6 quart programmable slow cooker",
+      "why": "Holds the full batch and switches to warm when it is done."
+    },
+    {
+      "name": "Instant read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Confirms the chicken has reached 165°F."
+    },
+    {
+      "name": "Meat shredding claws",
+      "amazon": "meat shredder claws",
+      "why": "Shred 2 1/2 lb of chicken in a couple of minutes."
+    },
+    {
+      "name": "Tortilla warmer",
+      "amazon": "tortilla warmer",
+      "why": "Keeps a stack of tortillas soft and warm at the table."
+    }
+  ],
+  "nutrition": {
+    "calories": 440,
+    "protein": 40,
+    "carbs": 34,
+    "fat": 16,
+    "saturatedFat": 5,
+    "fiber": 5,
+    "sugar": 7,
+    "sodium": 820
+  },
+  "faqs": [
+    {
+      "q": "Can I put raw chicken in the slow cooker?",
+      "a": "Yes. Raw chicken is safe in the slow cooker as long as it is fully thawed and cooks until it reaches at least 165°F. Do not use frozen chicken, because it stays in the unsafe temperature range too long."
+    },
+    {
+      "q": "How long does chicken take on LOW and HIGH?",
+      "a": "Boneless chicken takes about 4 to 5 hours on LOW or 2 1/2 to 3 hours on HIGH. Slow cookers vary, so check with a thermometer."
+    },
+    {
+      "q": "Are chipotle peppers in adobo very spicy?",
+      "a": "They have a medium, smoky heat. Two peppers make the chicken pleasantly spicy for most adults. For kids, use 1 pepper and just the sauce."
+    },
+    {
+      "q": "Can I make this in an Instant Pot?",
+      "a": "Yes. Add 1/2 cup water with the tomatoes, cook on high pressure for 10 minutes for boneless chicken, then let the pressure release naturally for 10 minutes. Shred and stir as written."
+    },
+    {
+      "q": "What else can I make with the chicken?",
+      "a": "Use it in burrito bowls with rice and beans, quesadillas, nachos, enchiladas or on top of a green salad with the lime slaw."
+    },
+    {
+      "q": "Can I make it ahead for a party?",
+      "a": "Yes. Cook and shred the chicken a day ahead, refrigerate it, then reheat it in the slow cooker on LOW for about 1 1/2 hours and hold it on WARM while people build their tacos."
+    }
+  ]
+}
