@@ -1,0 +1,310 @@
+{
+  "slug": "turkish-red-lentil-soup",
+  "title": "Turkish Red Lentil Soup With Paprika Butter",
+  "seoTitle": "Turkish Red Lentil Soup (Mercimek Çorbası) With Paprika Butter and Lemon",
+  "description": "Silky blended red lentil soup with onion, carrot, cumin and a touch of tomato paste, finished with a spoonful of sizzling paprika butter, a squeeze of lemon and crunchy croutons. Vegetarian, budget friendly and ready in about 40 minutes.",
+  "category": "soups-stews",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "Turkish",
+  "course": "Soup",
+  "keywords": [
+    "turkish red lentil soup",
+    "mercimek corbasi",
+    "red lentil soup",
+    "blended lentil soup",
+    "vegetarian lentil soup",
+    "lentil soup with lemon",
+    "easy winter soup",
+    "budget soup recipe"
+  ],
+  "datePublished": "2026-12-29",
+  "image": {
+    "src": "turkish-red-lentil-soup/hero.webp",
+    "alt": "Overhead view of smooth golden red lentil soup drizzled with red paprika butter in an orange and green bowl, with lemon wedges, a small bowl of croutons, a spoon and scattered red lentils on a gray table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 40135526",
+    "creditUrl": "https://www.pexels.com/photo/40135526/"
+  },
+  "prepTime": 10,
+  "cookTime": 30,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/3 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "After weeks of holiday food, this is the soup I crave. Red lentils cook down in half an hour with onion, carrot and a little potato, and once you blend them the soup turns smooth and creamy without a drop of cream.",
+    "The best part is the finish. Butter warmed with paprika and a pinch of chili turns bright red, and a spoonful on top of each bowl makes it look and taste special. A squeeze of lemon at the table wakes everything up, and a few crunchy croutons make it feel like a full meal.",
+    "It is cheap, it keeps well, and it is one of the easiest soups on the site. I make a big pot on Sunday and eat it for lunch all week in January."
+  ],
+  "whyYoullLove": [
+    "Silky and creamy with no cream at all",
+    "Pantry ingredients, about 40 minutes start to finish",
+    "Vegetarian, high in fiber and filling",
+    "Freezes well, so it is perfect for meal prep"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Red lentils",
+      "text": "Use split red lentils, which look orange in the bag. They fall apart as they cook, which is exactly what you want for a smooth soup. Brown or green lentils hold their shape and will not give the same texture."
+    },
+    {
+      "title": "Potato",
+      "text": "One small Yukon Gold makes the soup extra velvety after blending. You can leave it out and add 1/4 cup more lentils."
+    },
+    {
+      "title": "Paprika and Aleppo pepper",
+      "text": "Sweet paprika gives the butter its red color. Aleppo pepper or red pepper flakes add a gentle warmth. Use only paprika if you are cooking for kids."
+    },
+    {
+      "title": "Dried mint",
+      "text": "A pinch of dried mint is traditional in Turkish lentil soup and gives a fresh note. If you do not have it, the soup is still delicious without."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Soup",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "item": "medium yellow onion",
+          "note": "chopped"
+        },
+        {
+          "amount": 1,
+          "item": "medium carrot",
+          "note": "peeled and chopped"
+        },
+        {
+          "amount": 1,
+          "item": "small Yukon Gold potato",
+          "note": "about 5 oz, peeled and diced"
+        },
+        {
+          "amount": 3,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "sweet paprika"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cup",
+          "item": "split red lentils",
+          "note": "rinsed until the water runs clear"
+        },
+        {
+          "amount": 7,
+          "unit": "cup",
+          "item": "low-sodium vegetable broth",
+          "note": "or water, plus more to thin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "kosher salt",
+          "note": "plus more to taste"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "dried mint",
+          "note": "optional"
+        }
+      ]
+    },
+    {
+      "title": "Paprika butter and serving",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "sweet paprika"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "Aleppo pepper",
+          "note": "or 1/4 tsp red pepper flakes"
+        },
+        {
+          "amount": 1,
+          "item": "lemon",
+          "note": "cut into wedges"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "toasted bread croutons",
+          "note": "optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soften the vegetables",
+      "text": "Heat the olive oil in a large pot or Dutch oven over medium heat. Add the onion, carrot and potato and cook for 6 to 8 minutes, stirring now and then, until the onion is soft and translucent."
+    },
+    {
+      "title": "Toast the paste and spices",
+      "text": "Add the garlic, tomato paste, cumin and paprika. Stir for 1 to 2 minutes, until the tomato paste turns a shade darker and coats the vegetables."
+    },
+    {
+      "title": "Simmer the lentils",
+      "text": "Add the rinsed lentils, broth, salt and pepper. Bring to a boil over high heat, skim off any foam, then lower the heat, partly cover and simmer for 20 to 25 minutes, stirring a few times, until the lentils have fallen apart and the potato is very soft."
+    },
+    {
+      "title": "Blend until smooth",
+      "text": "Turn off the heat and stir in the dried mint. Blend with an immersion blender for 1 to 2 minutes, until silky. If you use a countertop blender, let the soup cool for 5 minutes, fill the jar no more than halfway, remove the center cap and cover the hole with a folded towel. Thin with a little hot broth or water if it is thicker than you like, then taste and add salt."
+    },
+    {
+      "title": "Make the paprika butter",
+      "text": "Melt the butter in a small skillet over medium-low heat. When it foams, turn off the heat and stir in the paprika and Aleppo pepper. Let it sizzle for 15 to 20 seconds, until bright red. Do not let the paprika burn or it will taste bitter."
+    },
+    {
+      "title": "Serve",
+      "text": "Ladle the hot soup into bowls, spoon a little paprika butter over each one and serve with lemon wedges for squeezing and croutons on the side."
+    }
+  ],
+  "tips": [
+    "Rinse the lentils well. It removes dust and extra starch that make foam when the soup boils.",
+    "Squeeze the lemon in at the table, not in the pot. The fresh juice tastes brighter and keeps leftovers from turning sour.",
+    "The soup thickens a lot as it cools. Keep a cup of hot broth or water nearby to loosen it when reheating.",
+    "Make quick croutons by tossing 2 cups bread cubes with 1 tablespoon olive oil and a pinch of paprika and baking at 400°F (200°C) for 8 to 10 minutes."
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soup is grainy instead of silky",
+      "fix": "The lentils were not cooked long enough. Simmer until they fall apart completely, then blend for a full minute or two."
+    },
+    {
+      "mistake": "Bitter paprika butter",
+      "fix": "The paprika burned. Take the pan off the heat before you add the spices and let them sizzle only for a few seconds."
+    },
+    {
+      "mistake": "Soup tastes flat",
+      "fix": "It needs salt and acid. Add salt a pinch at a time and serve with plenty of lemon."
+    },
+    {
+      "mistake": "Blender lid blew off",
+      "fix": "Hot soup expands in a closed blender. Cool it a little, fill the jar halfway and vent the lid with a towel over it."
+    }
+  ],
+  "substitutions": [
+    {
+      "swap": "Vegetable broth",
+      "with": "Chicken broth or water. With water, add an extra 1/2 teaspoon salt."
+    },
+    {
+      "swap": "Butter",
+      "with": "Olive oil for a dairy-free, vegan soup."
+    },
+    {
+      "swap": "Potato",
+      "with": "1/4 cup more red lentils or a small piece of butternut squash."
+    },
+    {
+      "swap": "Aleppo pepper",
+      "with": "Red pepper flakes, a pinch of cayenne, or more sweet paprika for no heat."
+    },
+    {
+      "swap": "Croutons",
+      "with": "Warm pita or Garlic Naan for dipping."
+    }
+  ],
+  "serveWith": [
+    "Garlic Naan or warm pita",
+    "Classic Greek Salad or Smashed Cucumber Tomato Salad",
+    "Classic Hummus with vegetables",
+    "Beef Kofta Kebabs for a bigger meal"
+  ],
+  "storage": {
+    "fridge": "Cool within 2 hours and keep in airtight containers for up to 5 days. Store the paprika butter and croutons separately.",
+    "freezer": "Freeze in portions for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Warm in a pot over medium-low heat for 5 to 8 minutes, stirring and adding a splash of water or broth, until steaming and 165°F (74°C). Make fresh paprika butter or rewarm the saved butter for a few seconds."
+  },
+  "equipment": [
+    {
+      "name": "Dutch oven",
+      "amazon": "enameled cast iron dutch oven 5.5 quart",
+      "why": "Holds the whole batch and heats evenly, so the lentils do not stick and scorch."
+    },
+    {
+      "name": "Immersion blender",
+      "amazon": "immersion hand blender",
+      "why": "Blends the soup smooth right in the pot, with no hot pouring."
+    },
+    {
+      "name": "Fine mesh strainer",
+      "amazon": "fine mesh strainer",
+      "why": "Makes rinsing small red lentils quick and easy."
+    },
+    {
+      "name": "Soup ladle",
+      "amazon": "stainless steel soup ladle",
+      "why": "Serves neat bowls without drips."
+    }
+  ],
+  "nutrition": {
+    "calories": 290,
+    "protein": 13,
+    "carbs": 36,
+    "fat": 9,
+    "saturatedFat": 3,
+    "fiber": 6,
+    "sugar": 4,
+    "sodium": 490
+  },
+  "faqs": [
+    {
+      "q": "What is mercimek çorbası?",
+      "a": "It is the Turkish name for red lentil soup. It is one of the most common everyday soups in Turkey, usually blended smooth and served with lemon and a drizzle of red pepper butter."
+    },
+    {
+      "q": "Do I need to soak red lentils?",
+      "a": "No. Split red lentils cook in 20 to 25 minutes without soaking. Just rinse them well."
+    },
+    {
+      "q": "Can I make it in an Instant Pot?",
+      "a": "Yes. Use the saute setting for steps 1 and 2, add the lentils and only 6 cups broth, then pressure cook on high for 10 minutes with a 10 minute natural release before blending."
+    },
+    {
+      "q": "Is this soup vegan?",
+      "a": "The soup itself is vegan when you use vegetable broth. Make the topping with olive oil instead of butter and it is fully vegan."
+    },
+    {
+      "q": "Why did my soup turn yellow instead of red?",
+      "a": "Red lentils turn golden yellow as they cook. That is normal. The tomato paste and paprika butter add the warm orange and red color."
+    }
+  ]
+}

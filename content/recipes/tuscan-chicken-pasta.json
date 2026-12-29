@@ -1,0 +1,319 @@
+{
+  "slug": "tuscan-chicken-pasta",
+  "title": "Creamy Tuscan Chicken Pasta",
+  "seoTitle": "Creamy Tuscan Chicken Pasta With Sun-Dried Tomatoes and Spinach (35 Minutes)",
+  "description": "Linguine tossed in a creamy sun-dried tomato and Parmesan sauce with bite-size seared chicken and wilted spinach. One skillet for the sauce, and dinner is on the table in about 35 minutes.",
+  "category": "pasta",
+  "extraCategories": [
+    "chicken"
+  ],
+  "cuisine": "Italian-American",
+  "course": "Main Course",
+  "keywords": [
+    "tuscan chicken pasta",
+    "creamy tuscan chicken pasta",
+    "sun dried tomato chicken pasta",
+    "chicken spinach pasta",
+    "creamy chicken linguine",
+    "tuscan pasta with spinach",
+    "halal chicken pasta",
+    "easy weeknight pasta"
+  ],
+  "datePublished": "2026-12-29",
+  "image": {
+    "src": "tuscan-chicken-pasta/hero.webp",
+    "alt": "Linguine in a creamy orange tomato sauce with spinach leaves, pieces of chicken and grated Parmesan in a white oval dish on a wooden table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 3209101",
+    "creditUrl": "https://www.pexels.com/photo/3209101/"
+  },
+  "prepTime": 10,
+  "cookTime": 25,
+  "servings": 4,
+  "servingLabel": "servings (about 2 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "This is the pasta I make when I want something that feels like a restaurant dinner but only have half an hour. Small pieces of chicken get a quick golden sear, then the same skillet turns into a creamy sauce with garlic, sun-dried tomatoes, Parmesan and a big handful of spinach.",
+    "The sun-dried tomatoes do most of the work. They melt into the cream and turn it that warm orange color you see in the photo, sweet and a little tangy. I use a spoonful of the oil from the jar to sear the chicken, so nothing goes to waste.",
+    "I keep the sauce simple and halal. A little chicken broth lifts the browned bits from the pan, and a squeeze of lemon at the end keeps all that cream and cheese from tasting heavy."
+  ],
+  "whyYoullLove": [
+    "Creamy, cheesy and full of flavor without being heavy",
+    "Ready in about 35 minutes with one skillet and one pasta pot",
+    "Bite-size chicken pieces cook fast and stay juicy",
+    "Broth and a squeeze of lemon keep the sauce bright, not heavy"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken",
+      "text": "I cut boneless skinless breasts into 1 inch pieces so they sear in about 6 minutes and every forkful gets some. Boneless thighs work just as well and are harder to overcook."
+    },
+    {
+      "title": "Sun-dried tomatoes in oil",
+      "text": "Buy the kind packed in oil, not the dry ones in a bag. They are soft enough to slice, and the oil is full of flavor for searing the chicken. Check the label, as some jars have added flavorings."
+    },
+    {
+      "title": "Linguine",
+      "text": "Long flat noodles hold the creamy sauce well, like in the photo. Fettuccine, spaghetti or penne all work too."
+    },
+    {
+      "title": "Heavy cream and Parmesan",
+      "text": "Heavy cream will not curdle when it simmers with the tomatoes. Grate the Parmesan from a wedge; pre-shredded cheese has an anti-caking coating that can make the sauce grainy."
+    },
+    {
+      "title": "Baby spinach",
+      "text": "Three big handfuls look like a lot, but they wilt down to almost nothing in 1 minute."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Chicken",
+      "items": [
+        {
+          "amount": 1.25,
+          "unit": "lb",
+          "item": "boneless skinless chicken breasts",
+          "note": "cut into 1 inch pieces"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "Italian seasoning"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "oil from the sun-dried tomato jar",
+          "note": "or olive oil"
+        }
+      ]
+    },
+    {
+      "title": "Pasta and sauce",
+      "items": [
+        {
+          "amount": 12,
+          "unit": "oz",
+          "item": "dry linguine"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "unsalted butter"
+        },
+        {
+          "amount": 5,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "sun-dried tomatoes in oil",
+          "note": "drained and thinly sliced"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "low-sodium chicken broth"
+        },
+        {
+          "amount": 1.25,
+          "unit": "cup",
+          "item": "heavy cream"
+        },
+        {
+          "amount": 0.75,
+          "unit": "cup",
+          "item": "finely grated Parmesan",
+          "note": "plus more for serving"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "red pepper flakes",
+          "note": "optional"
+        },
+        {
+          "amount": 3,
+          "unit": "cup",
+          "item": "baby spinach",
+          "note": "lightly packed"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lemon juice"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "reserved pasta water",
+          "note": "as needed"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Boil the pasta water",
+      "text": "Bring a large pot of water to a boil and salt it well, about 1 tablespoon kosher salt for 4 quarts. Cook the linguine 1 minute less than the package says, usually 8 to 9 minutes. Scoop out 1 cup of the pasta water, then drain."
+    },
+    {
+      "title": "Season the chicken",
+      "text": "While the water heats, pat the chicken pieces dry. Toss them with the Italian seasoning, garlic powder, smoked paprika, salt and pepper."
+    },
+    {
+      "title": "Sear the chicken",
+      "text": "Heat the sun-dried tomato oil in a 12 inch skillet over medium-high heat until it shimmers. Add the chicken in a single layer and cook for 3 minutes without moving it, then turn and cook 3 to 4 minutes more, until golden and an instant-read thermometer reads 165°F (74°C) in the thickest piece. Move the chicken to a plate."
+    },
+    {
+      "title": "Cook the garlic and tomatoes",
+      "text": "Lower the heat to medium. Add the butter, garlic and sun-dried tomatoes to the same skillet and stir for 1 minute, until the garlic smells fragrant but has not browned."
+    },
+    {
+      "title": "Make the cream sauce",
+      "text": "Pour in the broth and scrape up the browned bits from the bottom of the pan. Simmer for 1 minute, then stir in the cream and red pepper flakes. Simmer gently for 3 to 4 minutes, until the sauce thickens enough to coat a spoon. Turn the heat to low and stir in the Parmesan until smooth."
+    },
+    {
+      "title": "Wilt the spinach",
+      "text": "Add the spinach a handful at a time and stir for about 1 minute, until it just wilts. Stir in the lemon juice."
+    },
+    {
+      "title": "Toss and serve",
+      "text": "Add the drained linguine and the chicken with any juices from the plate. Toss with tongs for 1 to 2 minutes over low heat, adding pasta water a splash at a time until the sauce is glossy and clings to the noodles. Taste for salt and serve right away with more Parmesan."
+    }
+  ],
+  "tips": [
+    "Cook the pasta 1 minute short. It finishes in the sauce and soaks up flavor without going soft.",
+    "Do not crowd the chicken. If your skillet is smaller than 12 inches, sear it in two batches so it browns instead of steaming.",
+    "Keep the sauce at a gentle simmer once the Parmesan goes in. A hard boil can make the cheese stringy.",
+    "Save more pasta water than you think you need. The sauce keeps thickening as it sits, and a splash brings it right back."
+  ],
+  "mistakes": [
+    {
+      "mistake": "Grainy or clumpy sauce",
+      "fix": "Pre-shredded cheese or a sauce that was too hot. Use freshly grated Parmesan and add it over low heat."
+    },
+    {
+      "mistake": "Pale, rubbery chicken",
+      "fix": "The pan was not hot enough or too crowded. Heat the oil until it shimmers and leave space between the pieces."
+    },
+    {
+      "mistake": "Dry chicken",
+      "fix": "It cooked past 165°F. Small pieces cook fast, so start checking with a thermometer after 6 minutes."
+    },
+    {
+      "mistake": "Sauce too thick by the time you eat",
+      "fix": "Pasta keeps absorbing liquid. Toss in warm pasta water until the sauce looks loose and glossy."
+    }
+  ],
+  "substitutions": [
+    {
+      "swap": "Chicken breasts",
+      "with": "Boneless skinless thighs in 1 inch pieces, cooked to 165°F (74°C), or 1 lb peeled large shrimp, cooked 1 to 2 minutes per side until pink and 145°F (63°C)."
+    },
+    {
+      "swap": "Heavy cream",
+      "with": "Half-and-half thickened with 1 teaspoon cornstarch, or 4 oz cream cheese melted into 3/4 cup milk."
+    },
+    {
+      "swap": "Chicken broth",
+      "with": "Vegetable broth or more pasta water."
+    },
+    {
+      "swap": "Baby spinach",
+      "with": "Chopped kale with the stems removed. Give it 2 to 3 minutes to soften."
+    },
+    {
+      "swap": "Parmesan",
+      "with": "Grana Padano or Pecorino Romano. Pecorino is saltier, so taste before adding more salt."
+    }
+  ],
+  "serveWith": [
+    "Garlic Parmesan Pull-Apart Bread or Rosemary Focaccia",
+    "Burrata Caprese Salad",
+    "Garlic Green Beans",
+    "Roasted Parmesan Cauliflower"
+  ],
+  "storage": {
+    "fridge": "Cool within 2 hours and keep in an airtight container for up to 3 days.",
+    "freezer": "Not recommended. The cream sauce can separate and the spinach turns watery after thawing.",
+    "reheat": "Add 2 to 3 tablespoons milk or broth per serving and warm in a covered skillet over low heat for 5 to 7 minutes, stirring often, or microwave in 1 minute bursts, until it reaches 165°F (74°C)."
+  },
+  "equipment": [
+    {
+      "name": "12 inch skillet",
+      "amazon": "12 inch stainless steel skillet",
+      "why": "Big enough to sear all the chicken in one layer and then toss the pasta with the sauce."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Small chicken pieces cook fast. A quick check shows when they hit 165°F so they stay juicy."
+    },
+    {
+      "name": "Rotary cheese grater",
+      "amazon": "rotary cheese grater",
+      "why": "Grates Parmesan fine so it melts smoothly into the cream."
+    },
+    {
+      "name": "Pasta tongs",
+      "amazon": "stainless steel kitchen tongs",
+      "why": "Make it easy to toss long noodles in the sauce without breaking them."
+    }
+  ],
+  "nutrition": {
+    "calories": 880,
+    "protein": 51,
+    "carbs": 70,
+    "fat": 44,
+    "saturatedFat": 24,
+    "fiber": 4,
+    "sugar": 6,
+    "sodium": 820
+  },
+  "faqs": [
+    {
+      "q": "What makes this pasta Tuscan?",
+      "a": "In American kitchens, Tuscan usually means a creamy sauce with garlic, sun-dried tomatoes, spinach and Parmesan. It is an Italian-American dish inspired by the flavors of Tuscany, not a traditional recipe from Italy."
+    },
+    {
+      "q": "Why do you add lemon juice?",
+      "a": "A tablespoon of fresh lemon juice cuts through the cream and Parmesan and makes the sun-dried tomatoes taste brighter. Add it after the spinach, off the boil, so the sauce stays smooth."
+    },
+    {
+      "q": "How do I know the chicken is cooked?",
+      "a": "Check the thickest piece with an instant-read thermometer. It should read 165°F (74°C), and the inside should no longer be pink."
+    },
+    {
+      "q": "Can I use dry sun-dried tomatoes from a bag?",
+      "a": "Yes. Soak them in hot water for 10 minutes until soft, then drain, slice and use olive oil to sear the chicken."
+    },
+    {
+      "q": "Can I make it ahead for guests?",
+      "a": "Make the sauce with the chicken up to 1 day ahead and keep it in the fridge. Warm it gently with a splash of broth, then boil the pasta fresh and toss everything together right before serving."
+    }
+  ]
+}

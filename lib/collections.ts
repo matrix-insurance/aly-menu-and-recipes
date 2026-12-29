@@ -147,18 +147,18 @@ export const collections: Collection[] = [
   },
   {
     slug: "easy-pasta-recipes",
-    title: "18 Easy Pasta Recipes",
-    seoTitle: "18 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
+    title: "19 Easy Pasta Recipes",
+    seoTitle: "19 Easy Pasta Recipes for Family Dinners (Baked, Creamy and Quick)",
     description:
-      "18 easy pasta recipes for family dinners: beef lasagna, eggplant lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, one-pot creamy garlic chicken pasta, garlic butter shrimp spaghetti, creamy tomato shrimp pasta, shrimp primavera, spaghetti aglio e olio, penne arrabbiata, pesto pasta, Greek pasta salad and pesto bow tie pasta salad.",
+      "19 easy pasta recipes for family dinners: beef lasagna, eggplant lasagna, baked ziti, mac and cheese, spaghetti bolognese, beef stroganoff, beef udon, chicken Alfredo, garlic Parmesan chicken pasta, one-pot creamy garlic chicken pasta, creamy Tuscan chicken pasta, garlic butter shrimp spaghetti, creamy tomato shrimp pasta, shrimp primavera, spaghetti aglio e olio, penne arrabbiata, pesto pasta, Greek pasta salad and pesto bow tie pasta salad.",
     intro: [
-      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 18 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
+      "Pasta is the dinner most of us fall back on when the week gets busy, so it helps to have more than one good recipe ready. These 19 easy pasta recipes go from big baked dishes for a crowd to 20-minute weeknight bowls.",
       "There is a group for every kind of night: baked pasta you can assemble ahead, rich beef sauces, creamy chicken pasta, quick shrimp dinners and five fresh and simple options. Every recipe uses beef, chicken, seafood or vegetables only, with no alcohol in any sauce.",
     ],
     groups: [
       { title: "Baked pasta for a crowd", recipes: ["classic-beef-lasagna", "eggplant-lasagna", "classic-baked-ziti", "baked-mac-and-cheese"] },
       { title: "Beef and meat sauce", recipes: ["easy-spaghetti-bolognese", "slow-cooker-beef-stroganoff", "beef-udon-stir-fry"] },
-      { title: "Creamy chicken pasta", recipes: ["one-pot-creamy-garlic-chicken-pasta", "copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
+      { title: "Creamy chicken pasta", recipes: ["one-pot-creamy-garlic-chicken-pasta", "tuscan-chicken-pasta", "copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
       { title: "Quick shrimp pasta", recipes: ["garlic-butter-shrimp-spaghetti", "creamy-tomato-shrimp-pasta", "shrimp-pasta-primavera"] },
       { title: "Fresh, light and simple", recipes: ["spaghetti-aglio-e-olio", "penne-arrabbiata", "basil-pesto-pasta", "greek-pasta-salad", "pesto-bow-tie-pasta-salad"] },
     ],
@@ -183,18 +183,18 @@ export const collections: Collection[] = [
   },
   {
     slug: "chicken-dinner-ideas",
-    title: "24 Easy Chicken Dinner Ideas",
-    seoTitle: "24 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
+    title: "25 Easy Chicken Dinner Ideas",
+    seoTitle: "25 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
     description:
-      "24 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, air fryer honey garlic drumsticks, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, aloo chicken curry with peas, chicken biryani, one-pot creamy garlic chicken pasta, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, slow cooker chipotle chicken tacos, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad, chicken noodle soup and chicken pozole blanco.",
+      "25 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, air fryer honey garlic drumsticks, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, aloo chicken curry with peas, chicken biryani, one-pot creamy garlic chicken pasta, creamy Tuscan chicken pasta, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, slow cooker chipotle chicken tacos, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad, chicken noodle soup and chicken pozole blanco.",
     intro: [
-      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 24 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
+      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 25 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
       "There is a group for every kind of night: baked, roasted and air fried chicken, chicken curries and biryani, chicken pasta, takeout favorites made at home, and lighter salads and soups. Whichever you pick, raw chicken is done when it reaches the USDA safe internal temperature of 165°F in the thickest part.",
     ],
     groups: [
       { title: "Baked, roasted and air fried chicken", recipes: ["lemon-herb-roast-chicken", "garlic-butter-baked-chicken-thighs", "air-fryer-honey-garlic-chicken-drumsticks", "sheet-pan-chicken-thighs-potatoes", "spinach-stuffed-chicken-breast", "easy-chicken-pot-pie"] },
       { title: "Chicken curries and biryani", recipes: ["chicken-tikka-masala", "slow-cooker-butter-chicken", "slow-cooker-chicken-curry", "chicken-potato-curry", "chicken-biryani"] },
-      { title: "Chicken pasta", recipes: ["one-pot-creamy-garlic-chicken-pasta", "copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
+      { title: "Chicken pasta", recipes: ["one-pot-creamy-garlic-chicken-pasta", "tuscan-chicken-pasta", "copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
       { title: "Takeout favorites at home", recipes: ["chicken-fajitas", "slow-cooker-chipotle-chicken-tacos", "copycat-chipotle-chicken-burrito", "copycat-panda-express-orange-chicken", "sheet-pan-chicken-shawarma", "crispy-buttermilk-chicken-tenders"] },
       { title: "Salads and soups", recipes: ["chicken-caesar-salad", "grilled-chicken-salad-honey-mustard", "homemade-chicken-noodle-soup", "chicken-pozole-blanco"] },
     ],
