@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -37,7 +37,7 @@
  },
  "/category/chicken/": {
   "published": "2026-11-05",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/category/copycat-recipes/": {
   "published": "2026-11-06",
@@ -57,7 +57,7 @@
  },
  "/category/pasta/": {
   "published": "2026-11-06",
-  "modified": "2026-12-24"
+  "modified": "2026-12-29"
  },
  "/category/salads/": {
   "published": "2026-11-06",
@@ -73,55 +73,55 @@
  },
  "/category/soups-stews/": {
   "published": "2026-11-06",
-  "modified": "2026-12-26"
+  "modified": "2026-12-29"
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/ground-beef-dinners/": {
   "published": "2026-12-03",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/new-years-eve-party-food/": {
   "published": "2026-12-04",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -137,7 +137,7 @@
  },
  "/menu/": {
   "published": "2026-11-08",
-  "modified": "2026-12-27"
+  "modified": "2026-12-29"
  },
  "/menu/burger-king/": {
   "published": "2026-11-15",
@@ -185,7 +185,7 @@
  },
  "/menu/taco-bell/": {
   "published": "2026-11-08",
-  "modified": "2026-12-23"
+  "modified": "2026-12-29"
  },
  "/menu/wendys/": {
   "published": "2026-11-08",
@@ -959,9 +959,17 @@
   "published": "2026-11-08",
   "modified": "2026-12-11"
  },
+ "/recipe/turkish-red-lentil-soup/": {
+  "published": "2026-12-29",
+  "modified": "2026-12-29"
+ },
  "/recipe/turkish-stuffed-eggplant/": {
   "published": "2026-12-09",
   "modified": "2026-12-09"
+ },
+ "/recipe/tuscan-chicken-pasta/": {
+  "published": "2026-12-29",
+  "modified": "2026-12-29"
  },
  "/recipe/vegetable-samosas/": {
   "published": "2026-12-18",
@@ -981,7 +989,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-12-28"
+  "modified": "2026-12-29"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
