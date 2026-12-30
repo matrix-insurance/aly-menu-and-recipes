@@ -108,19 +108,19 @@ export const collections: Collection[] = [
   },
   {
     slug: "christmas-breakfast-recipes",
-    title: "17 Easy Christmas Breakfast Recipes",
-    seoTitle: "17 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
+    title: "18 Easy Christmas Breakfast Recipes",
+    seoTitle: "18 Easy Christmas Breakfast Recipes (Make-Ahead Holiday Brunch Ideas)",
     description:
-      "17 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, crispy waffles, lemon cream crepes, brioche French toast with blueberry compote, smoked salmon eggs Benedict, a mushroom and cheese frittata, shakshuka, avocado toast with jammy eggs, oatmeal, smoothies and hot chocolate.",
+      "18 easy Christmas breakfast recipes: overnight French toast casserole, cinnamon rolls, scones, muffins, pancakes, crispy waffles, lemon cream crepes, brioche French toast with blueberry compote, smoked salmon eggs Benedict, a mushroom and cheese frittata, shakshuka, avocado toast with jammy eggs, Greek yogurt granola parfaits, oatmeal, smoothies and hot chocolate.",
     intro: [
-      "Christmas morning should be about opening presents, not standing at the stove. These 17 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
+      "Christmas morning should be about opening presents, not standing at the stove. These 18 Christmas breakfast recipes range from bakes you assemble the night before to a special smoked salmon eggs Benedict for a slower brunch.",
       "Pick one sweet dish and one savory dish, add a warm drink, and breakfast is done. Most of the baked recipes can be made or prepped a day ahead.",
     ],
     groups: [
       { title: "Make-ahead bakes and sweet rolls", recipes: ["overnight-french-toast-casserole", "homemade-cinnamon-rolls", "cranberry-orange-scones", "blueberry-muffins", "easy-banana-bread"] },
       { title: "Pancakes, waffles, crepes and French toast", recipes: ["fluffy-buttermilk-pancakes", "easy-homemade-waffles", "lemon-cream-crepes", "french-toast-blueberry-compote"] },
       { title: "Eggs and savory brunch", recipes: ["eggs-benedict-smoked-salmon", "mushroom-cheese-frittata", "easy-shakshuka", "avocado-toast-jammy-eggs", "smoked-salmon-bagel"] },
-      { title: "Lighter options and warm drinks", recipes: ["apple-cinnamon-oatmeal", "mixed-berry-smoothie", "homemade-hot-chocolate"] },
+      { title: "Lighter options and warm drinks", recipes: ["greek-yogurt-granola-parfaits", "apple-cinnamon-oatmeal", "mixed-berry-smoothie", "homemade-hot-chocolate"] },
     ],
     plan: [
       { when: "Up to 1 month before", tasks: ["Bake the blueberry muffins and banana bread and freeze them."] },
@@ -218,17 +218,17 @@ export const collections: Collection[] = [
   },
   {
     slug: "new-years-eve-party-food",
-    title: "37 Easy New Year's Eve Party Food Ideas",
-    seoTitle: "37 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
+    title: "38 Easy New Year's Eve Party Food Ideas",
+    seoTitle: "38 Easy New Year's Eve Party Food Ideas (Appetizers, Finger Foods and Midnight Sweets)",
     description:
-      "37 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, honey garlic chicken drumsticks, crispy chicken tenders, chicken satay, mini cheeseburger sliders, crispy beef birria tacos with consommé, beef empanadas, air fryer falafel, vegetable spring rolls, potato and pea samosas, crispy onion rings, air fryer potato wedges, cheese and pepper quesadillas, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, stuffed cheesy garlic bread, spinach feta puff pastry pie, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, alcohol-free tiramisu, hot chocolate, homemade eggnog with no alcohol and a sparkling cranberry mocktail.",
+      "38 easy New Year's Eve party food ideas: spinach artichoke dip, queso, hummus, guacamole, air fryer wings, honey garlic chicken drumsticks, crispy chicken tenders, chicken satay, mini cheeseburger sliders, crispy beef birria tacos with consommé, homemade margherita pizza, beef empanadas, air fryer falafel, vegetable spring rolls, potato and pea samosas, crispy onion rings, air fryer potato wedges, cheese and pepper quesadillas, mozzarella sticks, jalapeno poppers, stuffed mushrooms, shrimp cocktail cups, garlic butter shrimp, baked brie with honey cashews, tomato bruschetta, deviled eggs, pull-apart bread, stuffed cheesy garlic bread, spinach feta puff pastry pie, crispy air fryer chickpeas, fudge, chocolate truffles, white chocolate cranberry pistachio bark, brownies, alcohol-free tiramisu, hot chocolate, homemade eggnog with no alcohol and a sparkling cranberry mocktail.",
     intro: [
-      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 37 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
+      "New Year's Eve at our house is a long, relaxed night of snacking, not a sit-down dinner. These 38 easy New Year's Eve party food ideas are everything I like to have on the table: a couple of dips, hot finger foods, shrimp bites, one fancy centerpiece, something sweet and a bubbly alcohol-free drink for midnight.",
       "Pick a few from each group and you have a full party spread. The dips, deviled eggs, bruschetta topping and crispy chickpeas can be made in the afternoon, the spring rolls, samosas and empanadas can wait in the freezer, and the wings, satay and mozzarella sticks cook in minutes once guests arrive.",
     ],
     groups: [
       { title: "Dips for the table", recipes: ["spinach-artichoke-dip", "slow-cooker-queso-dip", "classic-hummus", "easy-homemade-guacamole"] },
-      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "air-fryer-honey-garlic-chicken-drumsticks", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "mini-cheeseburger-sliders", "birria-tacos", "air-fryer-beef-empanadas", "air-fryer-falafel", "crispy-vegetable-spring-rolls", "vegetable-samosas", "crispy-onion-rings", "air-fryer-potato-wedges", "cheese-and-pepper-quesadillas", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
+      { title: "Hot finger foods", recipes: ["air-fryer-chicken-wings", "air-fryer-honey-garlic-chicken-drumsticks", "crispy-buttermilk-chicken-tenders", "chicken-satay-peanut-sauce", "mini-cheeseburger-sliders", "birria-tacos", "homemade-margherita-pizza", "air-fryer-beef-empanadas", "air-fryer-falafel", "crispy-vegetable-spring-rolls", "vegetable-samosas", "crispy-onion-rings", "air-fryer-potato-wedges", "cheese-and-pepper-quesadillas", "air-fryer-mozzarella-sticks", "air-fryer-jalapeno-poppers", "cheesy-garlic-stuffed-mushrooms"] },
       { title: "Shrimp bites", recipes: ["crispy-shrimp-cocktail-cups", "lemon-garlic-butter-shrimp"] },
       { title: "Make-ahead and a little fancy", recipes: ["baked-brie-honey-cashews", "classic-tomato-bruschetta", "classic-deviled-eggs", "garlic-parmesan-pull-apart-bread", "stuffed-cheesy-garlic-bread", "spinach-feta-puff-pastry-pie", "crispy-air-fryer-chickpeas"] },
       { title: "Sweets and drinks for midnight", recipes: ["chocolate-cashew-fudge", "easy-chocolate-truffles", "white-chocolate-cranberry-pistachio-bark", "fudgy-brownies", "easy-tiramisu", "homemade-hot-chocolate", "homemade-eggnog", "sparkling-cranberry-mocktail"] },

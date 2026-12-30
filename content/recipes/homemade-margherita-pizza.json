@@ -1,0 +1,317 @@
+{
+  "slug": "homemade-margherita-pizza",
+  "title": "Homemade Margherita Pizza",
+  "seoTitle": "Homemade Margherita Pizza (Easy Dough, Simple Tomato Sauce, Fresh Mozzarella)",
+  "description": "Classic margherita pizza at home: a chewy, blistered crust from an easy same-day dough, a no-cook tomato sauce, fresh mozzarella and basil. Baked on a hot pizza stone or steel at 550°F in 7 to 9 minutes. Makes two 12 inch pizzas.",
+  "category": "vegetarian",
+  "extraCategories": [
+    "baking-bread"
+  ],
+  "cuisine": "Italian",
+  "course": "Main Course",
+  "keywords": [
+    "margherita pizza",
+    "homemade margherita pizza",
+    "homemade pizza dough",
+    "fresh mozzarella pizza",
+    "tomato basil pizza",
+    "pizza stone recipe",
+    "vegetarian pizza",
+    "pizza night recipe"
+  ],
+  "datePublished": "2026-12-30",
+  "image": {
+    "src": "homemade-margherita-pizza/hero.webp",
+    "alt": "Close side view of a margherita pizza with a puffy charred crust, bright red tomato sauce, melted fresh mozzarella and glossy basil leaves on a wooden board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 23017571",
+    "creditUrl": "https://www.pexels.com/photo/23017571/"
+  },
+  "prepTime": 25,
+  "cookTime": 18,
+  "restTime": 120,
+  "servings": 4,
+  "servingLabel": "servings (two 12 inch pizzas)",
+  "difficulty": "Medium",
+  "intro": [
+    "Margherita is the pizza I come back to every time. It is only dough, tomatoes, mozzarella and basil, so each one has to be good, and when they are, you do not miss a single extra topping.",
+    "The dough here is a simple same-day dough. You mix it after lunch, let it rise for about 2 hours and have pizza for dinner. The sauce is even easier: crushed canned tomatoes, salt, a little olive oil and garlic, with no cooking at all. It bakes into a bright, fresh layer that tastes nothing like jarred pizza sauce.",
+    "The real secret is heat. A pizza stone or steel heated in your hottest oven for a full hour gives you a crisp bottom and a puffy, spotted crust in under 10 minutes. It makes a fun pizza night for a family or a relaxed New Year's Eve with friends, and every pizza disappears in minutes."
+  ],
+  "whyYoullLove": [
+    "Only a few simple ingredients, and each one shines",
+    "Same-day dough with no stand mixer needed",
+    "No-cook sauce that takes 2 minutes",
+    "Vegetarian and easy to double for a party"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Flour",
+      "text": "Bread flour gives a chewy crust with good structure. All-purpose flour works too; the dough will be a little softer and less chewy. Italian 00 flour is lovely, but it is made for ovens far hotter than a home oven, so it can bake up pale at 550°F."
+    },
+    {
+      "title": "Tomatoes",
+      "text": "Use a good can of whole peeled tomatoes and crush them by hand or with a few pulses in a blender. They taste sweeter and fresher than most pre-made pizza sauces."
+    },
+    {
+      "title": "Fresh mozzarella",
+      "text": "Fresh mozzarella is wet, so tear it, then let it drain on paper towels for 20 to 30 minutes so your pizza does not turn soupy. If you follow a halal diet, look for mozzarella labeled with microbial or vegetable rennet."
+    },
+    {
+      "title": "Basil",
+      "text": "Add some leaves before baking for flavor and a few fresh ones after baking for color. Fresh basil is a must here; dried basil does not give the same taste."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Pizza dough",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "cup",
+          "item": "bread flour",
+          "note": "375 g, spooned and leveled, plus more for shaping"
+        },
+        {
+          "amount": 2.25,
+          "unit": "tsp",
+          "item": "instant yeast",
+          "note": "one 1/4 oz packet"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "fine sea salt"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "granulated sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "warm water",
+          "note": "240 ml, about 105°F (40°C)"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil",
+          "note": "plus 1 tsp for the bowl"
+        }
+      ]
+    },
+    {
+      "title": "No-cook tomato sauce",
+      "items": [
+        {
+          "amount": 1,
+          "item": "can whole peeled tomatoes",
+          "note": "14.5 oz, drained of extra juice"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "item": "garlic clove",
+          "note": "finely grated"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "fine sea salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "dried oregano",
+          "note": "optional"
+        }
+      ]
+    },
+    {
+      "title": "Toppings",
+      "items": [
+        {
+          "amount": 8,
+          "unit": "oz",
+          "item": "fresh mozzarella",
+          "note": "torn into 1 inch pieces and drained"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "finely grated Parmesan",
+          "note": "optional, choose one made with microbial rennet"
+        },
+        {
+          "amount": 16,
+          "item": "fresh basil leaves",
+          "note": "divided"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "extra virgin olive oil",
+          "note": "for drizzling"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "semolina or cornmeal",
+          "note": "for the pizza peel"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Mix the dough",
+      "text": "In a large bowl, whisk the flour, yeast, salt and sugar. Add the warm water and 2 tablespoons olive oil and stir with a wooden spoon until a shaggy dough forms. Turn it onto a lightly floured counter and knead for 8 to 10 minutes, until smooth and springy. It should feel slightly tacky but not stick to your hands."
+    },
+    {
+      "title": "Let it rise",
+      "text": "Rub a clean bowl with 1 teaspoon olive oil, add the dough and turn it to coat. Cover and let it rise in a warm spot for 1 1/2 to 2 hours, until doubled. Divide into 2 equal balls, about 11 oz each, tuck the edges under to make them tight, cover and rest for 20 minutes."
+    },
+    {
+      "title": "Heat the oven",
+      "text": "While the dough rises, set a pizza stone or steel on the top third rack of the oven and heat the oven to 550°F (290°C), or as hot as it goes, for a full 45 to 60 minutes. Tear and drain the mozzarella on paper towels."
+    },
+    {
+      "title": "Make the sauce",
+      "text": "Crush the drained tomatoes by hand in a bowl or pulse them 3 or 4 times in a blender. Stir in the olive oil, garlic, salt and oregano. Do not cook it."
+    },
+    {
+      "title": "Shape the first pizza",
+      "text": "Dust a pizza peel or an upside-down baking sheet with semolina. On a floured counter, press one dough ball into a flat disc with your fingertips, leaving a 1 inch rim untouched. Stretch it over your knuckles into a 12 inch round and lay it on the peel. Do not use a rolling pin, which presses out the air that makes the crust puffy."
+    },
+    {
+      "title": "Top it",
+      "text": "Spread a thin layer of sauce, about 1/3 cup, over the dough, leaving the rim bare. Scatter half the mozzarella and half the Parmesan over the top and add 4 basil leaves. Give the peel a small shake to make sure the pizza slides freely."
+    },
+    {
+      "title": "Bake",
+      "text": "Slide the pizza onto the hot stone and bake for 7 to 9 minutes, until the crust is puffed and spotted dark brown and the cheese is melted and bubbling. For more color on top, switch to broil for the last 1 to 2 minutes and watch closely."
+    },
+    {
+      "title": "Finish and repeat",
+      "text": "Move the pizza to a cutting board, drizzle with a little extra virgin olive oil and add fresh basil leaves. Let it rest 2 minutes before slicing. Let the stone heat for 5 minutes, then shape, top and bake the second pizza."
+    }
+  ],
+  "tips": [
+    "Heat the stone for the full time. A stone that is only 20 minutes in the oven will give a pale, soft bottom.",
+    "Less sauce is more. A thin layer bakes into a bright tomato flavor; too much makes the center soggy.",
+    "If the dough keeps shrinking back as you stretch it, cover it and let it rest 10 minutes. The gluten relaxes and it will stretch easily.",
+    "For a slow-rise dough with deeper flavor, refrigerate the dough balls in oiled containers for 24 to 72 hours. Let them sit at room temperature for 1 hour before shaping."
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soggy middle",
+      "fix": "The mozzarella was not drained or there was too much sauce. Drain the cheese well and spread the sauce thin."
+    },
+    {
+      "mistake": "Pizza sticks to the peel",
+      "fix": "Use plenty of semolina, top the pizza quickly and shake the peel before it goes into the oven. Wet spots on the dough glue it to the peel."
+    },
+    {
+      "mistake": "Pale, tough crust",
+      "fix": "The oven or stone was not hot enough, or the dough was rolled flat. Heat the stone for a full hour and stretch the dough by hand."
+    },
+    {
+      "mistake": "Basil turned black",
+      "fix": "Leaves on top of the cheese burn in a hot oven. Tuck the baked leaves into the sauce or under the cheese, and add the rest after baking."
+    }
+  ],
+  "substitutions": [
+    {
+      "swap": "Bread flour",
+      "with": "All-purpose flour, using the same amount. The crust will be softer."
+    },
+    {
+      "swap": "Pizza stone or steel",
+      "with": "An upside-down heavy baking sheet heated in the oven the same way. The bottom will not be as crisp, so bake 1 to 2 minutes longer."
+    },
+    {
+      "swap": "Fresh mozzarella",
+      "with": "Low-moisture whole milk mozzarella, shredded, for a classic New York style pizza that browns more."
+    },
+    {
+      "swap": "Canned whole tomatoes",
+      "with": "1 1/2 cups canned crushed tomatoes or tomato passata."
+    },
+    {
+      "swap": "Instant yeast",
+      "with": "The same amount of active dry yeast. Stir it into the warm water with the sugar and let it foam for 5 minutes before mixing."
+    }
+  ],
+  "serveWith": [
+    "Classic Greek Salad or Burrata Caprese Salad",
+    "Stuffed Cheesy Garlic Bread",
+    "Air Fryer Mozzarella Sticks for a pizza party",
+    "Frozen Strawberry Lemonade"
+  ],
+  "storage": {
+    "fridge": "Wrap cooled slices or keep them in an airtight container for up to 3 days. Unbaked dough balls keep in oiled, covered containers in the fridge for up to 3 days.",
+    "freezer": "Freeze dough balls in oiled freezer bags for up to 3 months and thaw overnight in the fridge. Baked slices freeze for up to 2 months.",
+    "reheat": "Reheat slices in a covered skillet over medium heat for 4 to 5 minutes, or in a 400°F (200°C) oven or air fryer for 4 to 6 minutes, until the cheese melts and the slice is hot all the way through."
+  },
+  "equipment": [
+    {
+      "name": "Pizza steel or stone",
+      "amazon": "pizza steel for oven",
+      "why": "Stores a lot of heat and gives the crust a crisp, browned bottom in a home oven."
+    },
+    {
+      "name": "Pizza peel",
+      "amazon": "aluminum pizza peel 12 inch",
+      "why": "Slides the topped pizza onto the hot stone and back out safely."
+    },
+    {
+      "name": "Pizza cutter",
+      "amazon": "pizza cutter wheel",
+      "why": "Cuts clean slices without dragging the toppings."
+    },
+    {
+      "name": "Kitchen scale",
+      "amazon": "digital kitchen scale grams",
+      "why": "Weighs the flour and divides the dough into even balls."
+    }
+  ],
+  "nutrition": {
+    "calories": 610,
+    "protein": 24,
+    "carbs": 79,
+    "fat": 22,
+    "saturatedFat": 8,
+    "fiber": 4,
+    "sugar": 6,
+    "sodium": 1150
+  },
+  "faqs": [
+    {
+      "q": "Can I make margherita pizza without a pizza stone?",
+      "a": "Yes. Heat a heavy baking sheet upside down in the oven at 550°F for 30 minutes and bake on it the same way. The bottom will be a little softer, so give it 1 to 2 extra minutes."
+    },
+    {
+      "q": "Why is my homemade pizza soggy in the middle?",
+      "a": "Usually too much sauce or wet mozzarella. Spread about 1/3 cup of sauce per pizza and drain fresh mozzarella on paper towels before using it."
+    },
+    {
+      "q": "Can I make the dough ahead?",
+      "a": "Yes. After the first rise, divide it into balls and refrigerate them in oiled containers for up to 3 days. The flavor actually gets better. Bring them to room temperature for 1 hour before shaping."
+    },
+    {
+      "q": "Is margherita pizza vegetarian?",
+      "a": "Yes. It has no meat at all. If you follow a vegetarian or halal diet, choose mozzarella and Parmesan made with microbial or vegetable rennet."
+    },
+    {
+      "q": "What temperature should I bake pizza at?",
+      "a": "As hot as your oven goes, usually 500°F to 550°F (260°C to 290°C), on a stone or steel heated for 45 to 60 minutes. That high heat cooks the pizza in 7 to 9 minutes."
+    }
+  ]
+}

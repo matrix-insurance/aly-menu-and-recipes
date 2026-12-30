@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 141 recipes
+Total: 143 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -92,8 +92,10 @@ Total: 141 recipes
 - garlic-parmesan-pull-apart-bread
 - golden-milk-turmeric-latte
 - greek-pasta-salad
+- greek-yogurt-granola-parfaits
 - grilled-chicken-salad-honey-mustard
 - homemade-eggnog
+- homemade-margherita-pizza
 - honey-roasted-carrots
 - instant-pot-chicken-bone-broth
 - instant-pot-lentil-soup
@@ -258,6 +260,9 @@ Our version:
 - 2026-12-29: searched Pexels again for the dishes left on the list. Tuscan chicken pasta: found Pexels 3209101 (linguine in a creamy orange tomato sauce with spinach and chicken pieces in a white oval dish), added as tuscan-chicken-pasta. Christmas crack: still only plain crackers and saltines (34489907, 36134940). Cranberry brie bites: still only brie wedges and the baked brie we already use. Those two stay on the list.
 - 2026-12-29: own pick added (light January soup, soups-stews 17): turkish-red-lentil-soup (Pexels 40135526, smooth golden lentil soup with red paprika butter, lemon wedges and croutons, cropped from 5:4). Only 2 this run. Skipped Pexels 10338451 (chicken drumstick soup) because the pale pieces could not be identified for sure.
 - 2026-12-29: easy-pasta-recipes updated from 18 to 19 and chicken-dinner-ideas from 24 to 25 (added tuscan-chicken-pasta to "Creamy chicken pasta" and "Chicken pasta"). Collage pins rebuilt with "19" and "25" (public/pins/collection-easy-pasta-recipes-1.jpg to -4.jpg, public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. healthy-dinner-ideas kept at 20 (pins scheduled); turkish-red-lentil-soup (290 cal) is not a high protein dinner, so it was not added. No new roundup: every roundup on the "Next roundups" list is done.
+- 2026-12-30: searched Pexels again for the two dishes left on the list (through web search limited to pexels.com). Christmas crack: only plain, graham and round crackers (38483954), no saltine toffee. Cranberry brie bites: only puff pastry displays (6215300, 19499041) and cranberry bread (7693939). Both stay on the list.
+- 2026-12-30: own picks added instead (smallest categories vegetarian 11 and breakfast 11, light January breakfast and New Year's Eve pizza night): homemade-margherita-pizza (Pexels 23017571, close side view of a margherita pizza with charred crust, mozzarella and basil) and greek-yogurt-granola-parfaits (Pexels 11182255, glass cups of yogurt, granola and fresh fruit, colors lifted slightly). Only 2 this run. Skipped: overnight oats 7752366 (dry oats in a jar, not the dish), tofu stir fry 40327621 (the fried cubes could not be identified for sure), creamy mushroom tagliatelle 34380282 (pale strips could be chicken or mushroom).
+- 2026-12-30: christmas-breakfast-recipes updated from 17 to 18 (added greek-yogurt-granola-parfaits to "Lighter options and warm drinks") and new-years-eve-party-food from 37 to 38 (added homemade-margherita-pizza to "Hot finger foods"). Collage pins rebuilt with "18" and "38" (public/pins/collection-christmas-breakfast-recipes-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

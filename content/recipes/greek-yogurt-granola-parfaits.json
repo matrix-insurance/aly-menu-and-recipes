@@ -1,0 +1,301 @@
+{
+  "slug": "greek-yogurt-granola-parfaits",
+  "title": "Greek Yogurt Granola Parfaits With Fresh Fruit",
+  "seoTitle": "Greek Yogurt Granola Parfaits With Fresh Fruit and Easy Honey Granola",
+  "description": "Layered breakfast parfaits with creamy vanilla Greek yogurt, crunchy homemade honey almond granola, orange, kiwi, banana, strawberries and blueberries. A fresh, high protein breakfast you can prep ahead for busy mornings.",
+  "category": "breakfast",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "American",
+  "course": "Breakfast",
+  "keywords": [
+    "yogurt parfait",
+    "greek yogurt parfait",
+    "granola parfait",
+    "fruit and yogurt parfait",
+    "breakfast parfait cups",
+    "homemade honey granola",
+    "healthy breakfast meal prep",
+    "high protein breakfast"
+  ],
+  "datePublished": "2026-12-30",
+  "image": {
+    "src": "greek-yogurt-granola-parfaits/hero.webp",
+    "alt": "Glass cups layered with orange segments, banana slices, strawberries, blueberries and kiwi, and others filled with white yogurt and topped with crunchy granola, on a gray table",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 11182255",
+    "creditUrl": "https://www.pexels.com/photo/11182255/"
+  },
+  "prepTime": 15,
+  "cookTime": 22,
+  "servings": 4,
+  "servingLabel": "parfaits (about 1 1/2 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "When January comes and I want lighter breakfasts, these parfaits are what I make. Thick Greek yogurt, a little honey and vanilla, lots of fresh fruit and a handful of crunchy granola, all layered in a glass so it looks as good as it tastes.",
+    "You can use store-bought granola, but the homemade honey almond granola here takes only 22 minutes in the oven and makes your kitchen smell wonderful. It stays crisp in a jar for two weeks, so one batch covers a lot of breakfasts.",
+    "I use a mix of orange, kiwi, banana, strawberries and blueberries because the colors are so bright in the glass, but any fruit you have works. Each parfait has around 20 grams of protein, so it keeps you full until lunch."
+  ],
+  "whyYoullLove": [
+    "Bright, fresh and ready in 15 minutes once the granola is made",
+    "About 20 grams of protein per glass",
+    "Easy to prep ahead for the week",
+    "Kids love building their own"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Greek yogurt",
+      "text": "Plain whole milk or 2% Greek yogurt is thick enough to hold clean layers. Nonfat works too but tastes more tangy. Regular yogurt is thinner and will run into the fruit layers."
+    },
+    {
+      "title": "Granola",
+      "text": "The homemade granola below uses old-fashioned rolled oats, sliced almonds, honey and coconut oil. If you buy granola, pick one with clusters and check the label so it has no gelatin or marshmallow pieces."
+    },
+    {
+      "title": "Fruit",
+      "text": "Firm fruit like orange segments, kiwi and berries holds up best. Banana is lovely but browns after a few hours, so add it the morning you eat the parfait."
+    },
+    {
+      "title": "Vanilla",
+      "text": "Use alcohol-free vanilla extract or vanilla bean paste, or skip it and add a pinch of cinnamon to the yogurt instead."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Honey almond granola (makes about 3 cups)",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "old-fashioned rolled oats"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "sliced almonds"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "pumpkin seeds",
+          "note": "optional"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "fine sea salt"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "honey"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "coconut oil",
+          "note": "melted, or a neutral oil"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "dried cranberries",
+          "note": "optional, stirred in after baking"
+        }
+      ]
+    },
+    {
+      "title": "Yogurt",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "cup",
+          "item": "plain Greek yogurt",
+          "note": "whole milk or 2%"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "honey or maple syrup",
+          "note": "more or less to taste"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "alcohol-free vanilla extract"
+        }
+      ]
+    },
+    {
+      "title": "Fruit",
+      "items": [
+        {
+          "amount": 2,
+          "item": "navel oranges or mandarins",
+          "note": "peeled and segmented"
+        },
+        {
+          "amount": 2,
+          "item": "kiwis",
+          "note": "peeled and sliced"
+        },
+        {
+          "amount": 1,
+          "item": "large banana",
+          "note": "sliced"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "strawberries",
+          "note": "hulled and halved"
+        },
+        {
+          "amount": 1,
+          "unit": "cup",
+          "item": "blueberries"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the oven",
+      "text": "Heat the oven to 325°F (160°C) and line a large rimmed baking sheet with parchment paper."
+    },
+    {
+      "title": "Mix the granola",
+      "text": "In a large bowl, stir together the oats, almonds, pumpkin seeds, cinnamon and salt. Pour in the honey and melted coconut oil and stir for about 1 minute, until every oat is lightly coated."
+    },
+    {
+      "title": "Bake the granola",
+      "text": "Spread the mixture in an even layer on the baking sheet and press it down lightly with a spatula. Bake for 20 to 24 minutes, rotating the pan once halfway, until golden brown and fragrant. Do not stir if you want big clusters."
+    },
+    {
+      "title": "Cool until crisp",
+      "text": "Let the granola cool completely on the pan, about 30 minutes. It crisps as it cools. Break it into clusters and stir in the dried cranberries."
+    },
+    {
+      "title": "Sweeten the yogurt",
+      "text": "While the granola cools, stir the Greek yogurt, honey and vanilla together in a bowl until smooth. Taste and add a little more honey if you like it sweeter."
+    },
+    {
+      "title": "Layer the parfaits",
+      "text": "In 4 glasses or jars (12 to 16 oz each), add a layer of orange segments and berries, then about 1/3 cup yogurt, then 2 tablespoons granola. Add banana and kiwi slices, the rest of the yogurt, and finish with more fruit and 2 to 3 tablespoons granola on top. Serve right away."
+    }
+  ],
+  "tips": [
+    "Put a layer of fruit on the bottom, not granola. Granola under wet yogurt goes soft fast.",
+    "Press the granola into the pan before baking and leave it alone while it cools for big crunchy clusters.",
+    "Pat washed berries dry with a paper towel so extra water does not thin the yogurt.",
+    "For meal prep, keep the granola in a separate small container and sprinkle it on just before eating."
+  ],
+  "mistakes": [
+    {
+      "mistake": "Granola is chewy, not crunchy",
+      "fix": "It came out of the oven too early or was stored before it cooled. Bake until deep golden and let it cool fully on the pan."
+    },
+    {
+      "mistake": "Granola burned at the edges",
+      "fix": "Ovens have hot spots. Rotate the pan halfway and check at 18 minutes. Nuts and honey brown quickly at the end."
+    },
+    {
+      "mistake": "Watery parfaits",
+      "fix": "Regular yogurt or wet fruit was used. Choose thick Greek yogurt and dry the fruit well."
+    },
+    {
+      "mistake": "Soggy granola layer",
+      "fix": "The parfait sat too long with granola inside. Add the granola within a few minutes of serving."
+    }
+  ],
+  "substitutions": [
+    {
+      "swap": "Greek yogurt",
+      "with": "Skyr, labneh thinned with a little milk, or a thick coconut yogurt for a dairy-free version."
+    },
+    {
+      "swap": "Honey",
+      "with": "Maple syrup in both the granola and the yogurt."
+    },
+    {
+      "swap": "Almonds",
+      "with": "Chopped pecans, walnuts or cashews, or more pumpkin and sunflower seeds for a nut-free version."
+    },
+    {
+      "swap": "Fresh fruit",
+      "with": "Thawed frozen mixed berries, mango cubes, pomegranate seeds or a spoonful of Homemade Cranberry Sauce."
+    }
+  ],
+  "serveWith": [
+    "Mango Lassi or Mixed Berry Smoothie",
+    "Avocado Toast With Jammy Eggs for a bigger brunch",
+    "Blueberry Muffins",
+    "Golden Milk Turmeric Latte"
+  ],
+  "storage": {
+    "fridge": "Assembled parfaits without granola keep, covered, for up to 2 days (add banana fresh). Sweetened yogurt keeps for up to 5 days in an airtight container.",
+    "freezer": "Granola freezes in a freezer bag for up to 3 months. Do not freeze the assembled parfaits; the fruit turns mushy.",
+    "reheat": "No reheating needed. Serve cold. To re-crisp granola that softened, bake it at 325°F (160°C) for 5 minutes and let it cool."
+  },
+  "equipment": [
+    {
+      "name": "Rimmed baking sheet",
+      "amazon": "half sheet pan aluminum",
+      "why": "Gives the granola room to toast evenly in a thin layer."
+    },
+    {
+      "name": "Parfait glasses",
+      "amazon": "glass parfait cups 12 oz",
+      "why": "Show off the colorful layers and are the right size for one serving."
+    },
+    {
+      "name": "Glass jars with lids",
+      "amazon": "16 oz glass mason jars with lids",
+      "why": "Perfect for prepping parfaits ahead and taking them to work."
+    },
+    {
+      "name": "Airtight canister",
+      "amazon": "airtight glass food storage canister",
+      "why": "Keeps homemade granola crunchy for up to 2 weeks."
+    }
+  ],
+  "nutrition": {
+    "calories": 430,
+    "protein": 21,
+    "carbs": 60,
+    "fat": 13,
+    "saturatedFat": 6,
+    "fiber": 7,
+    "sugar": 38,
+    "sodium": 120
+  },
+  "faqs": [
+    {
+      "q": "Can I make yogurt parfaits the night before?",
+      "a": "Yes. Layer the yogurt and firm fruit in jars, cover and refrigerate for up to 2 days. Keep the granola separate and add it and any banana just before eating."
+    },
+    {
+      "q": "How long does homemade granola last?",
+      "a": "Up to 2 weeks at room temperature in an airtight container, or 3 months in the freezer."
+    },
+    {
+      "q": "Are yogurt parfaits healthy?",
+      "a": "They can be a good, balanced breakfast. Greek yogurt brings protein, the fruit adds fiber and vitamins, and the granola adds crunch. Use less honey if you want to cut the sugar."
+    },
+    {
+      "q": "Can I use flavored yogurt?",
+      "a": "Yes. Vanilla or honey Greek yogurt works well; skip the added honey in the yogurt layer since it is already sweet."
+    },
+    {
+      "q": "Is store-bought granola halal?",
+      "a": "Most plain granola is, but some brands add gelatin, marshmallows or flavorings with alcohol. Read the ingredient list, or make the easy honey granola in this recipe."
+    }
+  ]
+}
