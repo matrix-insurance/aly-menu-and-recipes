@@ -956,6 +956,7 @@ export const menus: ChainMenu[] = [
       { q: "What is a low calorie drink at Starbucks?", a: "Brewed coffee, Americano, cold brew and unsweetened iced tea are close to zero calories. Refreshers are about 90 calories for a Grande." },
       { q: "What is a healthy breakfast at Starbucks?", a: "The Spinach, Feta and Egg White Wrap (about 290 calories), Egg White and Roasted Red Pepper Egg Bites (about 170 calories) or the oatmeal (about 160 calories)." },
       { q: "What is on the Starbucks holiday menu in 2026?", a: "The holiday menu arrived on November 5, 2026. Returning drinks are the Peppermint Mocha, Caramel Brulée Latte, Sugar Cookie Latte and Gingerbread Chai, and the new ones include the Tiramisu Velvet Latte (hot or iced), Tiramisu Velvet Cold Brew and the Apple Pomegranate Refresher. The Merry Berry Frappuccino, with white chocolate mocha sauce, strawberry puree and raspberry syrup, joined on December 17 in grande size only at participating stores. Holiday bakery items include the Cranberry Bliss Bar and the Sugar Plum Cheese Danish. Seasonal items are available while they last and prices vary by store." },
+      { q: "When does the Starbucks winter menu start?", a: "The winter menu arrives on January 4, 2027 at stores across North America. New drinks include the Salted Maple Latte (hot or iced), Iced Salted Maple Cream Matcha, Iced Blueberry Pancake Latte, Iced Blueberry Cream Chai, Iced Double Blueberry Cream Matcha, Iced Pistachio Cream Shaken Espresso and the Arctic Berry Refresher Zero, with the Blue Cannon Ball Refresher starting January 12. Mini Maple Protein Pancakes, a Three Cheese and Egg Sandwich and Protein Oatmeal join the year-round food menu. Prices vary by store." },
     ],
   },
   {
@@ -1396,7 +1397,7 @@ export const menus: ChainMenu[] = [
       { name: "3 pc. Whatachick'n Strips Whatameal", price: 9.19, note: "with medium fries and a medium drink" },
       { name: "Double Meat Whataburger Whatameal", price: 10.19, note: "No. 2 with medium fries and a medium drink" },
     ],
-    comboNote: "Any sandwich becomes a Whatameal with medium fries and a medium drink for about $3.20 more. For the holidays, participating locations also have two limited-time treats: the Sleigh Berry Whatafresher (cranberry and citrus with soft whip) starting at $3.69 and the White Chocolate Raspberry Shake starting at $3.99. Prices vary by location.",
+    comboNote: "Any sandwich becomes a Whatameal with medium fries and a medium drink for about $3.20 more. For the holidays, participating locations also have two limited-time treats: the Sleigh Berry Whatafresher (cranberry and citrus with soft whip) starting at $3.69 and the White Chocolate Raspberry Shake starting at $3.99. From December 29, 2026, participating locations also have the limited-time Brown Butter Toffee Shake (Vanilla Shake blended with Brown Butter Toffee syrup) starting at $3.99 and Brown Butter Toffee Iced Coffee starting at $2.99 for 16 oz and $3.49 for 20 oz. Prices vary by location.",
     budget: [
       {
         title: "About $3",
