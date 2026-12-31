@@ -1,0 +1,260 @@
+{
+  "slug": "warm-spiced-rose-milk",
+  "title": "Warm Spiced Rose Milk",
+  "seoTitle": "Warm Spiced Rose Milk (Cardamom, Cinnamon and Star Anise, 10 Minutes)",
+  "description": "A cozy cup of warm milk simmered with cardamom, cinnamon and star anise, finished with a splash of rose water, honey and dried rose petals. Caffeine-free, ready in 10 minutes and easy to make dairy-free.",
+  "category": "drinks-smoothies",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "South Asian",
+  "course": "Drinks",
+  "keywords": [
+    "rose milk",
+    "warm rose milk",
+    "spiced milk",
+    "cardamom milk",
+    "rose cardamom milk",
+    "caffeine free warm drink",
+    "bedtime milk",
+    "warm winter drink"
+  ],
+  "datePublished": "2026-12-31",
+  "image": {
+    "src": "warm-spiced-rose-milk/hero.webp",
+    "alt": "Close view of a pale, creamy spiced milk in a rustic stoneware cup, topped with two cinnamon sticks, a star anise pod and dried pink and peach rose petals on a burlap cloth",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 5946623",
+    "creditUrl": "https://www.pexels.com/photo/5946623/"
+  },
+  "prepTime": 2,
+  "cookTime": 10,
+  "servings": 2,
+  "servingLabel": "cups (about 1 cup each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Some nights I want something warm in my hands but not another cup of coffee or tea. This spiced rose milk is what I make then. Milk simmers for a few minutes with cardamom, a cinnamon stick and a star anise pod, and right at the end a small splash of rose water and a little honey go in. It smells like a dessert shop and tastes gentle and soothing.",
+    "Rose and cardamom is a pairing I love from South Asian sweets like kheer and falooda, and this is the easiest way to enjoy it on a weeknight. Everything happens in one small saucepan, and the whole spices are easy to strain out.",
+    "It has no caffeine, so it is a nice cup after a big holiday dinner or before bed. I top it with a few dried rose petals and the cinnamon stick from the pan, which makes even a quiet Tuesday night feel a little special."
+  ],
+  "whyYoullLove": [
+    "Ready in about 10 minutes in one small pan",
+    "Caffeine-free and calming for the evening",
+    "Whole spices give a clean flavor with no gritty bits",
+    "Easy to make with oat or almond milk"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Milk",
+      "text": "Whole milk makes the creamiest cup. Two percent works but tastes lighter. For dairy-free, oat milk is my favorite here because it is naturally a little sweet and creamy."
+    },
+    {
+      "title": "Rose water",
+      "text": "Use food-grade rose water from the baking or international aisle. Brands vary a lot in strength, so start with 1/2 teaspoon, taste and add more a few drops at a time. Too much tastes soapy. Add it off the heat so the scent stays fresh."
+    },
+    {
+      "title": "Cardamom",
+      "text": "Green cardamom pods give the best flavor. Lightly crack them with the flat side of a knife so the seeds can flavor the milk. If you only have ground cardamom, use 1/4 teaspoon and strain the milk through a fine strainer."
+    },
+    {
+      "title": "Dried rose petals",
+      "text": "They are only for the top, but they make the cup look beautiful. Buy culinary dried rose petals sold for cooking or tea, not petals from a florist, which may be sprayed."
+    }
+  ],
+  "ingredients": [
+    {
+      "items": [
+        {
+          "amount": 2,
+          "unit": "cup",
+          "item": "whole milk",
+          "note": "or oat or almond milk"
+        },
+        {
+          "amount": 4,
+          "item": "green cardamom pods",
+          "note": "lightly cracked"
+        },
+        {
+          "amount": 1,
+          "item": "cinnamon stick",
+          "note": "about 3 inches, plus 2 more for serving if you like"
+        },
+        {
+          "amount": 1,
+          "item": "star anise pod",
+          "note": "plus 1 or 2 for serving, optional"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "honey",
+          "note": "or 1 tbsp sugar, plus more to taste"
+        },
+        {
+          "amount": 0.5,
+          "amountMax": 1,
+          "unit": "tsp",
+          "item": "food-grade rose water",
+          "note": "to taste"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "ground nutmeg",
+          "note": "optional"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "culinary dried rose petals",
+          "note": "for the top, optional"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "chopped pistachios",
+          "note": "for the top, optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Add the milk and spices",
+      "text": "Pour the milk into a small saucepan. Add the cracked cardamom pods, cinnamon stick and star anise."
+    },
+    {
+      "title": "Warm it gently",
+      "text": "Set the pan over medium-low heat and warm for 5 to 6 minutes, stirring now and then, until the milk is steaming and tiny bubbles form around the edge, about 160°F (71°C). Do not let it come to a full boil."
+    },
+    {
+      "title": "Let the spices steep",
+      "text": "Turn the heat to the lowest setting and let the milk barely bubble for 3 minutes, stirring once or twice, so the spices flavor it. Take the pan off the heat."
+    },
+    {
+      "title": "Sweeten and add the rose",
+      "text": "Stir in the honey until it dissolves, then add 1/2 teaspoon rose water and the nutmeg if using. Taste and add more rose water a few drops at a time, up to 1 teaspoon in total, and more honey if you like it sweeter."
+    },
+    {
+      "title": "Strain and serve",
+      "text": "Pour the milk through a small fine strainer into 2 cups. Top each with a few dried rose petals and pistachios, and tuck in a cinnamon stick and star anise for decoration if you like. Serve right away while it is hot."
+    }
+  ],
+  "tips": [
+    "Crack the cardamom pods just until they split open. Crushing them to a powder makes the milk gritty.",
+    "Always add rose water off the heat and at the end. Heat dulls its scent, and it is much easier to adjust when the milk is already sweetened.",
+    "For a foamy top, whisk hard in the pan for 30 seconds after straining, or use a handheld milk frother.",
+    "Make a bigger pot for guests: multiply everything by 3, keep it on the lowest heat for up to 30 minutes after straining, and add the rose water just before serving."
+  ],
+  "substitutions": [
+    {
+      "swap": "Whole milk",
+      "with": "Oat, almond or cashew milk in the same amount. Barista style oat milk froths the best."
+    },
+    {
+      "swap": "Honey",
+      "with": "Sugar, maple syrup or date syrup, about 1 tablespoon."
+    },
+    {
+      "swap": "Green cardamom pods",
+      "with": "1/4 tsp ground cardamom, strained out with a fine strainer."
+    },
+    {
+      "swap": "Rose water",
+      "with": "1/2 tsp alcohol-free vanilla flavoring for a vanilla spiced milk, or a few saffron threads steeped with the spices."
+    },
+    {
+      "swap": "Star anise",
+      "with": "2 whole cloves, or leave it out."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "It tastes soapy or like perfume",
+      "fix": "Too much rose water. Stir in a splash more warm milk and a little honey to soften it, and start with 1/2 teaspoon next time."
+    },
+    {
+      "mistake": "Milk boiled over or formed a skin",
+      "fix": "The heat was too high. Keep it at medium-low and lower it as soon as you see steam and small bubbles at the edge."
+    },
+    {
+      "mistake": "Weak spice flavor",
+      "fix": "The pods were not cracked or the spices did not steep long enough. Crack the cardamom and give it the full 3 minutes on low heat."
+    },
+    {
+      "mistake": "Scorched taste",
+      "fix": "Milk stuck to the bottom of the pan. Use a heavy-bottomed pan, stay on medium-low and stir now and then."
+    }
+  ],
+  "serveWith": [
+    "Instant Pot Rice Pudding",
+    "Cranberry Orange Scones",
+    "Coconut Jam Thumbprint Cookies",
+    "Easy Banana Bread"
+  ],
+  "storage": {
+    "fridge": "Strain, cool and keep leftovers in a covered jar in the fridge for up to 2 days. It is also nice cold over ice.",
+    "freezer": "Not recommended. The milk can separate after thawing.",
+    "reheat": "Warm in a small saucepan over medium-low heat, stirring, for 2 to 3 minutes until steaming. Do not boil. Add a drop more rose water if the scent has faded."
+  },
+  "equipment": [
+    {
+      "name": "Small heavy-bottomed saucepan",
+      "amazon": "1.5 quart stainless steel saucepan",
+      "why": "Warms the milk evenly so it does not scorch on the bottom."
+    },
+    {
+      "name": "Small fine mesh strainer",
+      "amazon": "small fine mesh tea strainer",
+      "why": "Catches the cardamom pods and any loose seeds as you pour."
+    },
+    {
+      "name": "Handheld milk frother",
+      "amazon": "handheld milk frother",
+      "why": "Gives the milk a soft, foamy top in about 20 seconds."
+    },
+    {
+      "name": "Stoneware mugs",
+      "amazon": "stoneware mugs set of 4",
+      "why": "Keep the milk hot longer and look cozy on the table."
+    }
+  ],
+  "nutrition": {
+    "calories": 185,
+    "protein": 8,
+    "carbs": 20,
+    "fat": 8,
+    "saturatedFat": 5,
+    "fiber": 0,
+    "sugar": 20,
+    "sodium": 105
+  },
+  "faqs": [
+    {
+      "q": "What does spiced rose milk taste like?",
+      "a": "It tastes creamy and gently sweet, with warm cardamom and cinnamon and a soft floral finish from the rose water. The star anise adds a light licorice note in the background."
+    },
+    {
+      "q": "Does rose milk have caffeine?",
+      "a": "No. This recipe has no tea or coffee, so it is caffeine-free and a nice drink for the evening."
+    },
+    {
+      "q": "Where do I find rose water?",
+      "a": "Look in the baking aisle, the international aisle or at Middle Eastern and South Asian grocery stores. Choose a food-grade rose water made for cooking, not a cosmetic rose toner."
+    },
+    {
+      "q": "Can I make it dairy-free?",
+      "a": "Yes. Use oat, almond or cashew milk in the same amount and sweeten with maple syrup or sugar. Oat milk gives the creamiest result."
+    },
+    {
+      "q": "Can I serve rose milk cold?",
+      "a": "Yes. Make it, strain it and chill it for at least 2 hours, then pour it over ice. Add a little more honey because cold drinks taste less sweet."
+    },
+    {
+      "q": "Is this the same as falooda?",
+      "a": "No. Falooda is a layered dessert drink with rose syrup, noodles, basil seeds and ice cream. This is a simple warm milk that borrows the same rose and cardamom flavors."
+    }
+  ]
+}

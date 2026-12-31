@@ -1,0 +1,293 @@
+{
+  "slug": "air-fryer-spiced-cauliflower-almonds",
+  "title": "Air Fryer Spiced Cauliflower with Toasted Almonds",
+  "seoTitle": "Air Fryer Spiced Cauliflower with Toasted Almonds and Lemon Butter (20 Minutes)",
+  "description": "Big golden cauliflower pieces tossed with olive oil, turmeric, smoked paprika and cumin, air fried at 390°F for 15 to 18 minutes until browned and tender, then finished with lemon garlic butter, toasted sliced almonds and fresh oregano.",
+  "category": "air-fryer",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "Mediterranean",
+  "course": "Side Dish",
+  "keywords": [
+    "air fryer cauliflower",
+    "spiced cauliflower",
+    "roasted cauliflower with almonds",
+    "air fryer vegetables",
+    "turmeric cauliflower",
+    "easy vegetable side dish",
+    "vegetarian side dish",
+    "healthy side dish"
+  ],
+  "datePublished": "2026-12-31",
+  "image": {
+    "src": "air-fryer-spiced-cauliflower-almonds/hero.webp",
+    "alt": "Overhead view of a large golden spiced roasted cauliflower wedge topped with toasted sliced almonds and fresh oregano leaves in a buttery sauce on a white plate over a gray stone surface",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 38431249",
+    "creditUrl": "https://www.pexels.com/photo/38431249/"
+  },
+  "prepTime": 10,
+  "cookTime": 18,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "After all the rich holiday food, I start craving vegetables, and this cauliflower is the one I keep making. Big pieces get a coat of olive oil and warm spices, then the air fryer turns the edges deep golden while the centers stay tender. It takes less than 20 minutes and the oven stays free for everything else.",
+    "The finish is what makes it feel special. While the cauliflower cooks, I melt a little butter with garlic and lemon and toast a handful of sliced almonds. Everything gets spooned over the top with a few fresh oregano leaves, and suddenly a plain head of cauliflower looks like something from a nice restaurant.",
+    "I serve it next to roast chicken or salmon, or with rice and a spoon of yogurt as a light meatless dinner. It is a good way to start the new year with more vegetables without feeling like you are missing out."
+  ],
+  "whyYoullLove": [
+    "Golden, browned edges in under 20 minutes",
+    "Warm spices with a bright lemon butter finish",
+    "Crunchy toasted almonds on every bite",
+    "Vegetarian, gluten-free and easy to make vegan"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Cauliflower",
+      "text": "Pick a firm, heavy head with tight white florets and no brown spots, about 2 pounds. Cut it into large pieces about 2 inches wide, each with a flat side. Big pieces brown on the outside before they turn soft."
+    },
+    {
+      "title": "Spices",
+      "text": "Turmeric gives the golden color, smoked paprika adds a gentle smoky taste and cumin makes it warm and earthy. A little garlic powder in the spice mix helps the flavor cling to every piece."
+    },
+    {
+      "title": "Sliced almonds",
+      "text": "Thin sliced almonds toast in 2 to 3 minutes and give a light crunch. Slivered almonds or chopped pistachios work too. Watch them closely because nuts go from golden to burnt quickly."
+    },
+    {
+      "title": "Fresh oregano",
+      "text": "A few fresh oregano leaves on top add a fresh, slightly peppery bite. Fresh parsley or mint is a good swap if you cannot find oregano."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Cauliflower",
+      "items": [
+        {
+          "amount": 1,
+          "item": "large head cauliflower",
+          "note": "about 2 lb, cut into 2 inch pieces"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "ground turmeric"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    },
+    {
+      "title": "Lemon butter and topping",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "unsalted butter",
+          "note": "or olive oil for vegan"
+        },
+        {
+          "amount": 2,
+          "item": "garlic cloves",
+          "note": "finely grated"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lemon juice",
+          "note": "plus 1/2 tsp grated lemon zest"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "sliced almonds"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh oregano leaves",
+          "note": "or parsley"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "flaky salt",
+          "note": "optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Heat the air fryer",
+      "text": "Preheat the air fryer to 390°F (200°C) for 3 to 5 minutes. Meanwhile, cut the cauliflower into large 2 inch pieces, rinse and pat them very dry with a clean towel."
+    },
+    {
+      "title": "Season the cauliflower",
+      "text": "In a large bowl, stir together the smoked paprika, turmeric, cumin, garlic powder, salt and pepper. Add the cauliflower and olive oil and toss with your hands or a large spoon until every piece is evenly yellow and coated."
+    },
+    {
+      "title": "Air fry",
+      "text": "Arrange the cauliflower in the basket in a single layer, flat sides down, with a little space between pieces. Cook in 2 batches if your air fryer is smaller than 5 quarts. Air fry for 15 to 18 minutes, shaking the basket or turning the pieces halfway through, until the edges are deep golden and a knife slides easily into the thickest stem."
+    },
+    {
+      "title": "Toast the almonds",
+      "text": "While the cauliflower cooks, toast the sliced almonds in a dry small skillet over medium-low heat for 2 to 3 minutes, stirring often, until light golden and fragrant. Tip them onto a plate so they stop cooking."
+    },
+    {
+      "title": "Make the lemon butter",
+      "text": "In the same skillet, melt the butter over medium-low heat. Add the garlic and cook for 30 to 60 seconds, just until fragrant and not browned. Take the pan off the heat and stir in the lemon juice and zest."
+    },
+    {
+      "title": "Finish and serve",
+      "text": "Pile the hot cauliflower onto a serving plate. Spoon the lemon garlic butter over it, scatter the toasted almonds and oregano on top and finish with a pinch of flaky salt. Serve right away."
+    }
+  ],
+  "tips": [
+    "Dry the cauliflower well after rinsing. Water on the florets steams them and stops the edges from browning.",
+    "Do not crowd the basket. A single layer with a little space is the difference between golden pieces and pale, soft ones.",
+    "Cut every piece to about the same size so they finish cooking at the same time.",
+    "For extra color, add 2 more minutes at the end. Some dark, almost charred edges taste great here.",
+    "For a plated look like the photo, cut a small head into 4 wedges through the core instead of pieces. Air fry them in a single layer at 375°F (190°C) for 20 to 24 minutes, turning once, until a knife slides easily into the core."
+  ],
+  "substitutions": [
+    {
+      "swap": "Butter",
+      "with": "Olive oil for a vegan and dairy-free version. Warm the garlic in the oil the same way."
+    },
+    {
+      "swap": "Sliced almonds",
+      "with": "Chopped pistachios, toasted pine nuts or pumpkin seeds for a nut-free option."
+    },
+    {
+      "swap": "Smoked paprika",
+      "with": "Sweet paprika, or 1/2 tsp paprika plus a pinch of chili flakes for some heat."
+    },
+    {
+      "swap": "Fresh oregano",
+      "with": "Fresh parsley, mint or cilantro."
+    },
+    {
+      "swap": "Air fryer",
+      "with": "A 425°F (220°C) oven. Spread the pieces on a parchment-lined sheet pan and roast for 25 to 30 minutes, turning once."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Pale and soft cauliflower",
+      "fix": "The basket was too full or the cauliflower was wet. Dry it well and cook in batches in a single layer."
+    },
+    {
+      "mistake": "Burnt outside, hard center",
+      "fix": "The pieces were cut too thick or the temperature was too high for your air fryer. Cut 2 inch pieces and lower the heat to 375°F (190°C) for the last few minutes."
+    },
+    {
+      "mistake": "Bitter, burnt almonds",
+      "fix": "Nuts burn fast. Keep the heat at medium-low, stir often and move them to a plate as soon as they turn light golden."
+    },
+    {
+      "mistake": "Spices taste raw or dusty",
+      "fix": "Not enough oil to coat. Toss until every piece looks evenly wet and yellow before it goes in the basket."
+    }
+  ],
+  "serveWith": [
+    "Lemon Herb Roast Chicken",
+    "Pan-Seared Salmon with Dill Yogurt Sauce",
+    "Beef Kofta Kebabs",
+    "Classic Hummus with warm Garlic Naan"
+  ],
+  "storage": {
+    "fridge": "Keep leftovers in an airtight container for up to 4 days. Store the almonds separately so they stay crunchy.",
+    "freezer": "Not recommended. Cooked cauliflower turns watery and soft after thawing.",
+    "reheat": "Reheat in the air fryer at 375°F (190°C) for 3 to 4 minutes, or in a 400°F (200°C) oven for 6 to 8 minutes, until hot and the edges crisp again. Add the almonds after reheating."
+  },
+  "equipment": [
+    {
+      "name": "Air fryer (5 quart or larger)",
+      "amazon": "5.8 quart basket air fryer",
+      "why": "Fits a whole head of cauliflower in one or two batches with room for the hot air to move."
+    },
+    {
+      "name": "Large mixing bowl",
+      "amazon": "stainless steel mixing bowls set",
+      "why": "Gives you space to toss the cauliflower with the oil and spices evenly."
+    },
+    {
+      "name": "Small nonstick skillet",
+      "amazon": "8 inch nonstick skillet",
+      "why": "Toasts the almonds and makes the lemon garlic butter in the same pan."
+    },
+    {
+      "name": "Microplane zester",
+      "amazon": "microplane zester grater",
+      "why": "Grates the garlic and lemon zest finely so they melt into the butter."
+    }
+  ],
+  "nutrition": {
+    "calories": 225,
+    "protein": 6,
+    "carbs": 13,
+    "fat": 18,
+    "saturatedFat": 6,
+    "fiber": 5,
+    "sugar": 4,
+    "sodium": 420
+  },
+  "faqs": [
+    {
+      "q": "How long do you air fry cauliflower?",
+      "a": "Large 2 inch pieces take 15 to 18 minutes at 390°F (200°C). Smaller florets take about 12 minutes. Shake the basket halfway and cook until the edges are deep golden and a knife slides easily into the stems."
+    },
+    {
+      "q": "Do I need to preheat the air fryer for cauliflower?",
+      "a": "It helps. A preheated basket starts browning the cauliflower right away, so the pieces get golden before they turn soft. Most air fryers preheat in 3 to 5 minutes."
+    },
+    {
+      "q": "Can I use frozen cauliflower?",
+      "a": "You can, but it will be softer and less browned. Do not thaw it. Toss the frozen florets with oil and spices and air fry at 400°F (200°C) for 18 to 22 minutes, shaking twice."
+    },
+    {
+      "q": "How do I keep cauliflower from getting soggy in the air fryer?",
+      "a": "Dry it well, use enough oil to coat every piece, and cook in a single layer. Crowding the basket traps steam and makes the pieces soft."
+    },
+    {
+      "q": "Can I make this ahead for a party?",
+      "a": "Cut and season the cauliflower up to 1 day ahead and keep it covered in the fridge. Air fry just before serving, and toast the almonds and make the butter while it cooks."
+    },
+    {
+      "q": "Is this recipe vegan?",
+      "a": "It is vegetarian as written. Use olive oil instead of butter for the lemon garlic topping and it becomes vegan and dairy-free."
+    }
+  ]
+}

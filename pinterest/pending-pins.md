@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 143 recipes
+Total: 145 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -23,6 +23,7 @@ Total: 143 recipes
 - air-fryer-jalapeno-poppers
 - air-fryer-mozzarella-sticks
 - air-fryer-potato-wedges
+- air-fryer-spiced-cauliflower-almonds
 - apple-cinnamon-oatmeal
 - avocado-toast-jammy-eggs
 - baked-brie-honey-cashews
@@ -153,6 +154,7 @@ Total: 143 recipes
 - turkish-stuffed-eggplant
 - tuscan-chicken-pasta
 - vegetable-samosas
+- warm-spiced-rose-milk
 - watermelon-agua-fresca
 - white-chocolate-cranberry-pistachio-bark
 - whole-roasted-sea-bream
@@ -263,6 +265,9 @@ Our version:
 - 2026-12-30: searched Pexels again for the two dishes left on the list (through web search limited to pexels.com). Christmas crack: only plain, graham and round crackers (38483954), no saltine toffee. Cranberry brie bites: only puff pastry displays (6215300, 19499041) and cranberry bread (7693939). Both stay on the list.
 - 2026-12-30: own picks added instead (smallest categories vegetarian 11 and breakfast 11, light January breakfast and New Year's Eve pizza night): homemade-margherita-pizza (Pexels 23017571, close side view of a margherita pizza with charred crust, mozzarella and basil) and greek-yogurt-granola-parfaits (Pexels 11182255, glass cups of yogurt, granola and fresh fruit, colors lifted slightly). Only 2 this run. Skipped: overnight oats 7752366 (dry oats in a jar, not the dish), tofu stir fry 40327621 (the fried cubes could not be identified for sure), creamy mushroom tagliatelle 34380282 (pale strips could be chicken or mushroom).
 - 2026-12-30: christmas-breakfast-recipes updated from 17 to 18 (added greek-yogurt-granola-parfaits to "Lighter options and warm drinks") and new-years-eve-party-food from 37 to 38 (added homemade-margherita-pizza to "Hot finger foods"). Collage pins rebuilt with "18" and "38" (public/pins/collection-christmas-breakfast-recipes-1.jpg to -4.jpg, public/pins/collection-new-years-eve-party-food-1.jpg to -4.jpg), still no CSV. No new roundup: every roundup on the "Next roundups" list is done.
+- 2026-12-31: searched Pexels again for the two dishes left on the list (through web search limited to pexels.com). Christmas crack: only toffee candy (14631349), round crackers (38483954) and Christmas crackers (9524030). Cranberry brie bites: only puff pastry displays (6215300, 19499041) and cranberry bread (7693939, 7693942). Both stay on the list.
+- 2026-12-31: own picks added instead (smallest categories air-fryer 14 and drinks-smoothies 14, light January food and a cozy caffeine-free drink): air-fryer-spiced-cauliflower-almonds (Pexels 38431249, golden spiced cauliflower wedge with toasted sliced almonds and oregano on a white plate) and warm-spiced-rose-milk (Pexels 5946623, pale spiced milk in a stoneware cup with cinnamon sticks, star anise and dried rose petals, cropped from 2:3; named rose milk, not chai, because the drink in the photo is milk-white). Only 2 this run. Skipped: sweet potato fries 33755328 (printed restaurant name on the paper liner), dim restaurant cauliflower 29989990, white beans 38431288 (printed "Bon Appetit" paper).
+- 2026-12-31: no roundup changed. The cauliflower would fit christmas-side-dishes, but that one stays at 18 because its pins are scheduled; the rose milk fits no roundup. Every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).
