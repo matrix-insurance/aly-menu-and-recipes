@@ -1,7 +1,7 @@
 {
  "/": {
   "published": "2026-11-05",
-  "modified": "2026-12-31"
+  "modified": "2027-01-01"
  },
  "/about/": {
   "published": "2026-11-05",
@@ -13,7 +13,7 @@
  },
  "/categories/": {
   "published": "2026-11-05",
-  "modified": "2026-12-31"
+  "modified": "2027-01-01"
  },
  "/category/air-fryer/": {
   "published": "2026-11-05",
@@ -21,7 +21,7 @@
  },
  "/category/appetizers-snacks/": {
   "published": "2026-11-05",
-  "modified": "2026-12-26"
+  "modified": "2027-01-01"
  },
  "/category/baking-bread/": {
   "published": "2026-11-06",
@@ -37,7 +37,7 @@
  },
  "/category/chicken/": {
   "published": "2026-11-05",
-  "modified": "2026-12-29"
+  "modified": "2027-01-01"
  },
  "/category/copycat-recipes/": {
   "published": "2026-11-06",
@@ -61,7 +61,7 @@
  },
  "/category/salads/": {
   "published": "2026-11-06",
-  "modified": "2026-12-28"
+  "modified": "2027-01-01"
  },
  "/category/seafood/": {
   "published": "2026-11-06",
@@ -69,7 +69,7 @@
  },
  "/category/slow-cooker-instant-pot/": {
   "published": "2026-11-06",
-  "modified": "2026-12-28"
+  "modified": "2027-01-01"
  },
  "/category/soups-stews/": {
   "published": "2026-11-06",
@@ -77,51 +77,51 @@
  },
  "/category/vegetarian/": {
   "published": "2026-11-06",
-  "modified": "2026-12-31"
+  "modified": "2027-01-01"
  },
  "/collection/chicken-dinner-ideas/": {
   "published": "2026-12-02",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/collection/christmas-appetizers/": {
   "published": "2026-11-28",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/collection/christmas-breakfast-recipes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/collection/christmas-cookies-and-desserts/": {
   "published": "2026-11-27",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/collection/christmas-recipes/": {
   "published": "2026-11-08",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/collection/christmas-side-dishes/": {
   "published": "2026-11-27",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/collection/easy-pasta-recipes/": {
   "published": "2026-11-28",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/collection/ground-beef-dinners/": {
   "published": "2026-12-03",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/collection/healthy-dinner-ideas/": {
   "published": "2026-11-27",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/collection/new-years-eve-party-food/": {
   "published": "2026-12-04",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/collection/thanksgiving-recipes/": {
   "published": "2026-11-06",
-  "modified": "2026-12-30"
+  "modified": "2027-01-01"
  },
  "/contact/": {
   "published": "2026-11-06",
@@ -254,6 +254,10 @@
  "/recipe/apple-cinnamon-oatmeal/": {
   "published": "2026-11-20",
   "modified": "2026-11-20"
+ },
+ "/recipe/arugula-chickpea-feta-salad/": {
+  "published": "2027-01-01",
+  "modified": "2027-01-01"
  },
  "/recipe/avocado-toast-jammy-eggs/": {
   "published": "2026-12-17",
@@ -542,6 +546,10 @@
  "/recipe/crispy-onion-rings/": {
   "published": "2026-12-18",
   "modified": "2026-12-18"
+ },
+ "/recipe/crispy-panko-chicken-nuggets/": {
+  "published": "2027-01-01",
+  "modified": "2027-01-01"
  },
  "/recipe/crispy-shrimp-cocktail-cups/": {
   "published": "2026-11-28",
@@ -887,6 +895,10 @@
   "published": "2026-11-08",
   "modified": "2026-11-08"
  },
+ "/recipe/slow-cooker-lamb-shanks/": {
+  "published": "2027-01-01",
+  "modified": "2027-01-01"
+ },
  "/recipe/slow-cooker-minestrone-soup/": {
   "published": "2026-11-07",
   "modified": "2026-11-07"
@@ -1005,7 +1017,7 @@
  },
  "/recipes/": {
   "published": "2026-11-05",
-  "modified": "2026-12-31"
+  "modified": "2027-01-01"
  },
  "/terms-of-use/": {
   "published": "2026-11-06",
