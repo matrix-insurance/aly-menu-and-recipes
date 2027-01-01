@@ -1,0 +1,303 @@
+{
+  "slug": "crispy-panko-chicken-nuggets",
+  "title": "Crispy Homemade Panko Chicken Nuggets",
+  "seoTitle": "Crispy Homemade Panko Chicken Nuggets (Pan Fried or Air Fryer, 30 Minutes)",
+  "description": "Juicy bite-size pieces of chicken breast coated in seasoned flour, egg and panko, shallow fried in 3 to 4 minutes per side until golden and 165°F inside. Kid friendly, freezer friendly and better than the drive-thru, with an air fryer option.",
+  "category": "chicken",
+  "extraCategories": [
+    "appetizers-snacks"
+  ],
+  "cuisine": "American",
+  "course": "Main Course",
+  "keywords": [
+    "homemade chicken nuggets",
+    "panko chicken nuggets",
+    "crispy chicken nuggets",
+    "chicken nuggets recipe",
+    "air fryer chicken nuggets",
+    "kid friendly dinner",
+    "halal chicken nuggets",
+    "game day food"
+  ],
+  "datePublished": "2027-01-01",
+  "image": {
+    "src": "crispy-panko-chicken-nuggets/hero.webp",
+    "alt": "Golden crispy breaded chicken nuggets on a round wooden plate with a small white bowl of tomato ketchup and fresh cilantro sprigs scattered over the top",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 39551220",
+    "creditUrl": "https://www.pexels.com/photo/39551220/"
+  },
+  "prepTime": 15,
+  "cookTime": 15,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Chicken nuggets are the one food everyone in my house agrees on, and homemade ones are so much better than the frozen kind. You get real pieces of chicken breast with a thin, crunchy panko coat, and you know exactly what is in them. They are also an easy way to make sure the chicken is halal.",
+    "The method is the same three-bowl breading I use for tenders: seasoned flour, beaten egg, then panko mixed with a little Parmesan. A short soak in the egg keeps the chicken juicy, and shallow frying in about half an inch of oil gets them golden in 3 to 4 minutes per side. If you prefer the air fryer, I have that method below too.",
+    "I serve them with ketchup, honey mustard or a quick garlic yogurt dip, with fries or a salad on the side. They are just as good as a game day snack as they are for a weeknight dinner, and a batch in the freezer has saved me more than once."
+  ],
+  "whyYoullLove": [
+    "Crunchy panko outside, juicy chicken inside",
+    "Ready in 30 minutes with pantry ingredients",
+    "Pan fry or air fry, whichever you like",
+    "Freezes well for quick lunches and busy nights"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Chicken breast",
+      "text": "Boneless, skinless halal chicken breast makes classic white meat nuggets. Cut it into even 1 1/2 inch pieces about 3/4 inch thick so they cook through at the same time. Boneless thighs also work and stay even juicier."
+    },
+    {
+      "title": "Panko",
+      "text": "Japanese panko breadcrumbs are larger and lighter than regular breadcrumbs, so they fry up extra crunchy. Pressing them on firmly helps the coating stay on."
+    },
+    {
+      "title": "Parmesan",
+      "text": "Finely grated Parmesan in the panko adds a savory, salty taste and helps the coating brown. Check the label for microbial or vegetarian rennet if you want a fully halal cheese, or leave it out."
+    },
+    {
+      "title": "Oil",
+      "text": "Use a neutral oil with a high smoke point such as canola, vegetable or peanut oil. You need about 1/2 inch in the pan, which is around 1 1/2 cups in a 12 inch skillet."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Chicken",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "lb",
+          "item": "boneless skinless halal chicken breasts",
+          "note": "cut into 1 1/2 inch pieces"
+        },
+        {
+          "amount": 0.75,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "garlic powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "paprika"
+        }
+      ]
+    },
+    {
+      "title": "Breading",
+      "items": [
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "onion powder"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 2,
+          "item": "large eggs"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "milk"
+        },
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "panko breadcrumbs"
+        },
+        {
+          "amount": 0.33,
+          "unit": "cup",
+          "item": "finely grated Parmesan",
+          "note": "optional"
+        }
+      ]
+    },
+    {
+      "title": "To fry and serve",
+      "items": [
+        {
+          "amount": 1.5,
+          "unit": "cups",
+          "item": "canola or vegetable oil",
+          "note": "for shallow frying"
+        },
+        {
+          "amount": 1,
+          "unit": "pinch",
+          "item": "flaky salt"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped fresh cilantro or parsley",
+          "note": "optional"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "ketchup or honey mustard",
+          "note": "for dipping"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Cut and season the chicken",
+      "text": "Pat the chicken dry and cut it into even 1 1/2 inch pieces about 3/4 inch thick. Toss the pieces in a bowl with the salt, garlic powder and paprika."
+    },
+    {
+      "title": "Set up the breading",
+      "text": "Set out 3 shallow bowls. In the first, mix the flour, onion powder and pepper. In the second, beat the eggs with the milk. In the third, mix the panko and Parmesan."
+    },
+    {
+      "title": "Bread the nuggets",
+      "text": "Working a few pieces at a time, toss the chicken in the flour and shake off the extra, dip it in the egg and let the extra drip off, then press it firmly into the panko on all sides. Set the breaded nuggets on a baking sheet. Let them sit for 5 minutes so the coating sets."
+    },
+    {
+      "title": "Heat the oil",
+      "text": "Pour about 1/2 inch of oil into a large heavy skillet and heat over medium heat to 350°F (175°C). If you do not have a thermometer, a pinch of panko should sizzle and turn golden in about 30 seconds."
+    },
+    {
+      "title": "Fry",
+      "text": "Fry the nuggets in 2 or 3 batches without crowding, for 3 to 4 minutes per side, until deep golden and the thickest piece reads 165°F (74°C) on an instant-read thermometer. Adjust the heat to keep the oil between 325°F and 350°F."
+    },
+    {
+      "title": "Drain and serve",
+      "text": "Move the nuggets to a wire rack set over a baking sheet and sprinkle with a pinch of flaky salt right away. Keep finished batches warm in a 200°F (95°C) oven while you fry the rest. Scatter with cilantro and serve hot with ketchup or honey mustard."
+    }
+  ],
+  "tips": [
+    "Cut the chicken to the same size. Even pieces cook at the same rate, so none are dry and none are underdone.",
+    "Use one hand for the flour and panko and the other for the egg. Your fingers will not get coated in breading.",
+    "Drain on a wire rack, not paper towels. Paper traps steam under the nuggets and softens the bottom.",
+    "Let the breaded nuggets rest for 5 minutes before frying. The coating sticks better and falls off less.",
+    "Always check the thickest nugget with a thermometer. Golden color alone does not tell you the chicken reached 165°F."
+  ],
+  "substitutions": [
+    {
+      "swap": "Pan frying",
+      "with": "Air fryer: spray the breaded nuggets well on both sides with oil and air fry at 400°F (200°C) for 10 to 12 minutes in a single layer, flipping halfway, until golden and 165°F inside."
+    },
+    {
+      "swap": "Chicken breast",
+      "with": "Boneless skinless chicken thighs for juicier nuggets. Cook them to 165°F the same way."
+    },
+    {
+      "swap": "Panko",
+      "with": "Regular dry breadcrumbs, crushed cornflakes, or gluten-free panko with a gluten-free flour blend."
+    },
+    {
+      "swap": "Eggs",
+      "with": "1/2 cup plain yogurt or buttermilk thinned with 2 tbsp milk."
+    },
+    {
+      "swap": "Parmesan",
+      "with": "Leave it out and add an extra 1/4 tsp salt to the panko."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Breading falls off",
+      "fix": "The chicken was wet or the panko was not pressed on. Pat the chicken dry, shake off extra flour and egg, and press the crumbs on firmly."
+    },
+    {
+      "mistake": "Dark outside, raw inside",
+      "fix": "The oil was too hot or the pieces too thick. Keep the oil at 325°F to 350°F and cut the chicken no thicker than 3/4 inch."
+    },
+    {
+      "mistake": "Greasy, pale nuggets",
+      "fix": "The oil was not hot enough or the pan was crowded. Heat the oil to 350°F and fry in batches so it stays hot."
+    },
+    {
+      "mistake": "Dry chicken",
+      "fix": "They cooked too long. Pull them as soon as the thickest piece hits 165°F."
+    }
+  ],
+  "serveWith": [
+    "Copycat Five Guys Cajun Fries",
+    "Air Fryer Potato Wedges",
+    "Classic Greek Salad",
+    "Copycat Chick-fil-A Sauce"
+  ],
+  "storage": {
+    "fridge": "Cool completely and keep in an airtight container for up to 3 days.",
+    "freezer": "Freeze cooked nuggets in a single layer on a baking sheet, then move to a freezer bag for up to 3 months. You can also freeze them breaded and uncooked, then cook from frozen, adding 2 to 3 minutes.",
+    "reheat": "Reheat in the air fryer at 375°F (190°C) for 4 to 6 minutes, or in a 400°F (200°C) oven for 10 to 12 minutes (15 minutes from frozen), until hot and 165°F in the center. Avoid the microwave, which makes the coating soft."
+  },
+  "equipment": [
+    {
+      "name": "Large heavy skillet",
+      "amazon": "12 inch cast iron skillet",
+      "why": "Holds steady heat so the oil stays hot and the nuggets brown evenly."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks the oil temperature and that the chicken reaches 165°F."
+    },
+    {
+      "name": "Wire cooling rack",
+      "amazon": "wire cooling rack for baking sheet",
+      "why": "Lets air flow under the nuggets so they stay crispy."
+    },
+    {
+      "name": "Shallow breading dishes",
+      "amazon": "breading trays set",
+      "why": "Keeps the flour, egg and panko station neat and quick."
+    }
+  ],
+  "nutrition": {
+    "calories": 430,
+    "protein": 45,
+    "carbs": 27,
+    "fat": 15,
+    "saturatedFat": 3,
+    "fiber": 1,
+    "sugar": 2,
+    "sodium": 620
+  },
+  "faqs": [
+    {
+      "q": "What temperature should chicken nuggets be cooked to?",
+      "a": "Chicken is safe to eat at 165°F (74°C), the USDA safe internal temperature for poultry. Check the thickest nugget with an instant-read thermometer."
+    },
+    {
+      "q": "Can I make these chicken nuggets in the air fryer?",
+      "a": "Yes. Spray the breaded nuggets with oil on both sides and air fry at 400°F (200°C) for 10 to 12 minutes in a single layer, flipping halfway, until golden and 165°F inside."
+    },
+    {
+      "q": "Can I bake homemade chicken nuggets?",
+      "a": "Yes. Place the breaded nuggets on an oiled wire rack set on a baking sheet, spray the tops with oil and bake at 425°F (220°C) for 15 to 18 minutes, turning once, until golden and 165°F inside."
+    },
+    {
+      "q": "How do I keep the breading from falling off?",
+      "a": "Pat the chicken dry, shake off extra flour, let the egg drip off, then press the panko on firmly. Resting the breaded nuggets for 5 minutes before cooking also helps."
+    },
+    {
+      "q": "Can I freeze homemade chicken nuggets?",
+      "a": "Yes, cooked or uncooked. Freeze them in one layer on a baking sheet first so they do not stick together, then bag them for up to 3 months."
+    },
+    {
+      "q": "Are these chicken nuggets halal?",
+      "a": "They are when you use halal chicken. Everything else in the recipe is halal friendly and has no alcohol. If you add Parmesan, check that it is made with microbial or vegetarian rennet, or skip it."
+    }
+  ]
+}

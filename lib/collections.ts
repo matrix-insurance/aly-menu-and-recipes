@@ -183,19 +183,19 @@ export const collections: Collection[] = [
   },
   {
     slug: "chicken-dinner-ideas",
-    title: "25 Easy Chicken Dinner Ideas",
-    seoTitle: "25 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
+    title: "26 Easy Chicken Dinner Ideas",
+    seoTitle: "26 Easy Chicken Dinner Ideas (Baked, Creamy, Takeout Style and Weeknight Meals)",
     description:
-      "25 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, air fryer honey garlic drumsticks, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, aloo chicken curry with peas, chicken biryani, one-pot creamy garlic chicken pasta, creamy Tuscan chicken pasta, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, slow cooker chipotle chicken tacos, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, Caesar salad, honey mustard chicken salad, chicken noodle soup and chicken pozole blanco.",
+      "26 easy chicken dinner ideas for busy weeknights and Sunday dinners: lemon herb roast chicken, garlic butter chicken thighs, air fryer honey garlic drumsticks, sheet pan chicken and potatoes, stuffed chicken breast, chicken pot pie, tikka masala, butter chicken, slow cooker chicken curry, aloo chicken curry with peas, chicken biryani, one-pot creamy garlic chicken pasta, creamy Tuscan chicken pasta, chicken Alfredo, garlic Parmesan chicken pasta, fajitas, slow cooker chipotle chicken tacos, burritos, orange chicken, sheet pan chicken shawarma, crispy buttermilk chicken tenders, homemade panko chicken nuggets, Caesar salad, honey mustard chicken salad, chicken noodle soup and chicken pozole blanco.",
     intro: [
-      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 25 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
+      "Chicken is on our table more than any other protein, so it helps to have more than a few ways to cook it. These 26 easy chicken dinner ideas go from a whole roast chicken for Sunday to quick fajitas and salads for a busy Tuesday.",
       "There is a group for every kind of night: baked, roasted and air fried chicken, chicken curries and biryani, chicken pasta, takeout favorites made at home, and lighter salads and soups. Whichever you pick, raw chicken is done when it reaches the USDA safe internal temperature of 165°F in the thickest part.",
     ],
     groups: [
       { title: "Baked, roasted and air fried chicken", recipes: ["lemon-herb-roast-chicken", "garlic-butter-baked-chicken-thighs", "air-fryer-honey-garlic-chicken-drumsticks", "sheet-pan-chicken-thighs-potatoes", "spinach-stuffed-chicken-breast", "easy-chicken-pot-pie"] },
       { title: "Chicken curries and biryani", recipes: ["chicken-tikka-masala", "slow-cooker-butter-chicken", "slow-cooker-chicken-curry", "chicken-potato-curry", "chicken-biryani"] },
       { title: "Chicken pasta", recipes: ["one-pot-creamy-garlic-chicken-pasta", "tuscan-chicken-pasta", "copycat-olive-garden-chicken-alfredo", "slow-cooker-garlic-parmesan-chicken-pasta"] },
-      { title: "Takeout favorites at home", recipes: ["chicken-fajitas", "slow-cooker-chipotle-chicken-tacos", "copycat-chipotle-chicken-burrito", "copycat-panda-express-orange-chicken", "sheet-pan-chicken-shawarma", "crispy-buttermilk-chicken-tenders"] },
+      { title: "Takeout favorites at home", recipes: ["chicken-fajitas", "slow-cooker-chipotle-chicken-tacos", "copycat-chipotle-chicken-burrito", "copycat-panda-express-orange-chicken", "sheet-pan-chicken-shawarma", "crispy-buttermilk-chicken-tenders", "crispy-panko-chicken-nuggets"] },
       { title: "Salads and soups", recipes: ["chicken-caesar-salad", "grilled-chicken-salad-honey-mustard", "homemade-chicken-noodle-soup", "chicken-pozole-blanco"] },
     ],
   },

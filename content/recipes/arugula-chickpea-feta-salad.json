@@ -1,0 +1,293 @@
+{
+  "slug": "arugula-chickpea-feta-salad",
+  "title": "Arugula Chickpea Salad with Feta and Olives",
+  "seoTitle": "Arugula Chickpea Salad with Feta, Olives and Lemon Dressing (15 Minutes)",
+  "description": "A bright 15 minute salad of peppery arugula, chickpeas, crumbled feta, black olives, cucumber, red bell pepper and shredded carrot, tossed in a simple lemon olive oil dressing. Vegetarian, filling and great for meal prep lunches.",
+  "category": "salads",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "Mediterranean",
+  "course": "Salad",
+  "keywords": [
+    "arugula chickpea salad",
+    "chickpea feta salad",
+    "arugula salad with feta",
+    "mediterranean chickpea salad",
+    "chickpea salad with olives",
+    "healthy lunch salad",
+    "vegetarian salad",
+    "lemon olive oil dressing"
+  ],
+  "datePublished": "2027-01-01",
+  "image": {
+    "src": "arugula-chickpea-feta-salad/hero.webp",
+    "alt": "Close side view of a white bowl of arugula salad with cubes of feta, chickpeas, black olives, red bell pepper, cucumber and shredded carrot, with a glass of olive oil, a lemon half and dried chickpeas on a wooden board",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 27850079",
+    "creditUrl": "https://www.pexels.com/photo/27850079/"
+  },
+  "prepTime": 15,
+  "cookTime": 0,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "Every January I want a salad that actually fills me up, and this is the one I keep coming back to. Peppery arugula, a whole can of chickpeas, salty feta and black olives get tossed in a lemon and olive oil dressing that takes one minute to shake together in a jar.",
+    "It is a simple salad, so each part counts. The chickpeas give it protein and make it a real lunch, the feta and olives bring the salt, and crunchy cucumber, sweet red pepper and a little shredded carrot add color. There is no cooking at all, and it is on the table in 15 minutes.",
+    "I eat it on its own with warm pita, or next to grilled chicken or salmon for dinner. It also packs well for work if you keep the dressing on the side, which makes it an easy way to start the new year with a few more vegetables."
+  ],
+  "whyYoullLove": [
+    "Ready in 15 minutes with no cooking",
+    "Filling enough for lunch thanks to the chickpeas",
+    "Simple lemon olive oil dressing you can shake in a jar",
+    "Vegetarian, gluten-free and easy to meal prep"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Arugula",
+      "text": "Baby arugula is tender and mildly peppery. Give it a quick look and pull out any wilted leaves. If arugula is too sharp for you, use half arugula and half baby spinach."
+    },
+    {
+      "title": "Chickpeas",
+      "text": "One 15 ounce can is perfect. Rinse and drain them well, then pat them dry with a towel so the dressing clings to them instead of getting watered down."
+    },
+    {
+      "title": "Feta",
+      "text": "Buy a block of feta in brine and cut or crumble it yourself. It is creamier and tastes better than pre-crumbled feta. Check the label for microbial or vegetarian rennet if you want a fully halal cheese."
+    },
+    {
+      "title": "Black olives",
+      "text": "Kalamata olives give the most flavor, but ripe black olives from a can are milder and also good. Use pitted olives so nobody bites on a pit."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Salad",
+      "items": [
+        {
+          "amount": 5,
+          "unit": "oz",
+          "item": "baby arugula",
+          "note": "about 6 packed cups"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "chickpeas",
+          "note": "15 oz, rinsed, drained and patted dry"
+        },
+        {
+          "amount": 6,
+          "unit": "oz",
+          "item": "feta cheese",
+          "note": "cut into small cubes or crumbled"
+        },
+        {
+          "amount": 0.5,
+          "unit": "cup",
+          "item": "pitted black or Kalamata olives"
+        },
+        {
+          "amount": 1,
+          "item": "mini cucumber",
+          "note": "or 1/2 English cucumber, diced"
+        },
+        {
+          "amount": 1,
+          "item": "small red bell pepper",
+          "note": "diced"
+        },
+        {
+          "amount": 1,
+          "item": "medium carrot",
+          "note": "peeled and coarsely grated"
+        }
+      ]
+    },
+    {
+      "title": "Lemon dressing",
+      "items": [
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "extra virgin olive oil"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "fresh lemon juice",
+          "note": "about 1 lemon"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "Dijon mustard"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "honey"
+        },
+        {
+          "amount": 1,
+          "item": "small garlic clove",
+          "note": "finely grated"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "dried oregano"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Make the dressing",
+      "text": "Add the olive oil, lemon juice, Dijon mustard, honey, garlic, oregano, salt and pepper to a small jar. Close the lid and shake hard for 20 seconds until creamy. Taste and add a little more salt or lemon if you like."
+    },
+    {
+      "title": "Prepare the chickpeas",
+      "text": "Rinse and drain the chickpeas in a colander, then spread them on a clean kitchen towel and pat dry. Put them in a large salad bowl with 1 tablespoon of the dressing and toss so they soak up some flavor while you chop."
+    },
+    {
+      "title": "Chop the vegetables",
+      "text": "Dice the cucumber and red bell pepper into small pieces about the size of a chickpea. Grate the carrot on the large holes of a box grater. Cut the feta into small cubes and halve any large olives."
+    },
+    {
+      "title": "Toss the salad",
+      "text": "Add the arugula, cucumber, bell pepper, carrot and olives to the bowl with the chickpeas. Drizzle with most of the remaining dressing and toss gently with your hands or salad tongs until the leaves are lightly coated."
+    },
+    {
+      "title": "Add the feta and serve",
+      "text": "Scatter the feta over the top and drizzle with the last of the dressing. Serve right away, while the arugula is crisp."
+    }
+  ],
+  "tips": [
+    "Dry the arugula and chickpeas well. Water on the leaves and beans dilutes the dressing and makes the salad soggy.",
+    "Dress the salad just before serving. Arugula is delicate and starts to wilt about 15 minutes after the dressing goes on.",
+    "Add the feta last so it stays in neat cubes instead of breaking into the dressing.",
+    "For meal prep, pack the chickpeas, vegetables, olives and feta in containers with the arugula on top and the dressing in a small jar on the side."
+  ],
+  "substitutions": [
+    {
+      "swap": "Arugula",
+      "with": "Baby spinach, mixed greens or chopped romaine for a milder salad."
+    },
+    {
+      "swap": "Feta",
+      "with": "Cubes of halloumi seared in a dry pan, goat cheese, or a vegan feta for a dairy-free salad."
+    },
+    {
+      "swap": "Chickpeas",
+      "with": "Cannellini beans, butter beans or 1 1/2 cups cooked green lentils."
+    },
+    {
+      "swap": "Honey",
+      "with": "Maple syrup to make the dressing vegan."
+    },
+    {
+      "swap": "Lemon juice",
+      "with": "Apple cider vinegar or white vinegar. Start with 2 tbsp and add more to taste."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Wilted, soggy salad",
+      "fix": "The salad was dressed too early. Keep the dressing separate until just before serving."
+    },
+    {
+      "mistake": "Bland chickpeas",
+      "fix": "Canned chickpeas need seasoning. Toss them with a spoon of dressing first so they absorb the flavor."
+    },
+    {
+      "mistake": "Too salty",
+      "fix": "Feta and olives are both salty. Taste before adding any extra salt to the dressing, and rinse the feta quickly if it is very briny."
+    },
+    {
+      "mistake": "Dressing separates",
+      "fix": "The Dijon mustard keeps the oil and lemon together. Shake the jar again right before pouring."
+    }
+  ],
+  "serveWith": [
+    "Pan-Seared Salmon with Dill Yogurt Sauce",
+    "Sheet Pan Chicken Shawarma",
+    "Classic Hummus with warm pita",
+    "Turkish Red Lentil Soup"
+  ],
+  "storage": {
+    "fridge": "Store the undressed salad in an airtight container for up to 3 days and the dressing in a jar for up to 1 week. Once dressed, it is best eaten the same day.",
+    "freezer": "Not recommended. Arugula and cucumber turn watery and limp after freezing.",
+    "reheat": "Serve cold. Let the dressing sit at room temperature for 10 minutes and shake it well if the olive oil thickens in the fridge."
+  },
+  "equipment": [
+    {
+      "name": "Large salad bowl",
+      "amazon": "large wooden salad bowl",
+      "why": "Gives room to toss the arugula without crushing it."
+    },
+    {
+      "name": "Salad spinner",
+      "amazon": "salad spinner",
+      "why": "Dries the arugula fast so the dressing sticks to the leaves."
+    },
+    {
+      "name": "Glass jar with lid",
+      "amazon": "glass mason jars with lids 8 oz",
+      "why": "Shakes the dressing in seconds and stores leftovers."
+    },
+    {
+      "name": "Box grater",
+      "amazon": "stainless steel box grater",
+      "why": "Grates the carrot quickly into fine, even shreds."
+    }
+  ],
+  "nutrition": {
+    "calories": 340,
+    "protein": 12,
+    "carbs": 21,
+    "fat": 24,
+    "saturatedFat": 7,
+    "fiber": 6,
+    "sugar": 5,
+    "sodium": 720
+  },
+  "faqs": [
+    {
+      "q": "Can I make this salad ahead of time?",
+      "a": "Yes, up to 3 days ahead if you keep the parts separate. Store the chickpeas, chopped vegetables, olives and feta together, the arugula on top or in its own container, and the dressing in a jar. Toss just before eating."
+    },
+    {
+      "q": "Is this salad filling enough for a meal?",
+      "a": "Yes. The chickpeas and feta give each serving about 12 grams of protein and 6 grams of fiber. For a bigger meal, add grilled chicken, salmon or a boiled egg."
+    },
+    {
+      "q": "What can I use instead of arugula?",
+      "a": "Baby spinach, mixed greens or chopped romaine all work. Spinach is the mildest, and a half and half mix with arugula keeps a little peppery bite."
+    },
+    {
+      "q": "Should I rinse canned chickpeas?",
+      "a": "Yes. Rinsing removes the starchy, salty liquid from the can. Drain them well and pat dry so the dressing coats them."
+    },
+    {
+      "q": "Is this salad gluten-free and vegetarian?",
+      "a": "Yes. Every ingredient is naturally gluten-free and meat-free. Check the labels on the Dijon mustard and feta if you need to be strict."
+    },
+    {
+      "q": "How long does lemon olive oil dressing last?",
+      "a": "Up to 1 week in a closed jar in the fridge. The olive oil may thicken when cold, so let it sit out for a few minutes and shake it before using."
+    }
+  ]
+}

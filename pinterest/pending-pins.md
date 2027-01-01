@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 145 recipes
+Total: 148 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -25,6 +25,7 @@ Total: 145 recipes
 - air-fryer-potato-wedges
 - air-fryer-spiced-cauliflower-almonds
 - apple-cinnamon-oatmeal
+- arugula-chickpea-feta-salad
 - avocado-toast-jammy-eggs
 - baked-brie-honey-cashews
 - baked-meatballs-tomato-pepper-sauce
@@ -74,6 +75,7 @@ Total: 145 recipes
 - crispy-buttermilk-chicken-tenders
 - crispy-garlic-roast-potatoes
 - crispy-onion-rings
+- crispy-panko-chicken-nuggets
 - crispy-shrimp-cocktail-cups
 - crispy-vegetable-spring-rolls
 - easy-chicken-pot-pie
@@ -136,6 +138,7 @@ Total: 145 recipes
 - slow-cooker-chipotle-chicken-tacos
 - slow-cooker-garlic-parmesan-chicken-pasta
 - slow-cooker-italian-meatball-soup
+- slow-cooker-lamb-shanks
 - slow-cooker-vegetable-beef-soup
 - smashed-chickpea-salad
 - smashed-cucumber-tomato-salad
@@ -268,6 +271,9 @@ Our version:
 - 2026-12-31: searched Pexels again for the two dishes left on the list (through web search limited to pexels.com). Christmas crack: only toffee candy (14631349), round crackers (38483954) and Christmas crackers (9524030). Cranberry brie bites: only puff pastry displays (6215300, 19499041) and cranberry bread (7693939, 7693942). Both stay on the list.
 - 2026-12-31: own picks added instead (smallest categories air-fryer 14 and drinks-smoothies 14, light January food and a cozy caffeine-free drink): air-fryer-spiced-cauliflower-almonds (Pexels 38431249, golden spiced cauliflower wedge with toasted sliced almonds and oregano on a white plate) and warm-spiced-rose-milk (Pexels 5946623, pale spiced milk in a stoneware cup with cinnamon sticks, star anise and dried rose petals, cropped from 2:3; named rose milk, not chai, because the drink in the photo is milk-white). Only 2 this run. Skipped: sweet potato fries 33755328 (printed restaurant name on the paper liner), dim restaurant cauliflower 29989990, white beans 38431288 (printed "Bon Appetit" paper).
 - 2026-12-31: no roundup changed. The cauliflower would fit christmas-side-dishes, but that one stays at 18 because its pins are scheduled; the rose milk fits no roundup. Every roundup on the "Next roundups" list is done.
+- 2027-01-01: searched Pexels again for the two dishes left on the list (through web search limited to pexels.com). Christmas crack: only Christmas crackers (9524030), toffee candy (14631349) and round crackers (38483954). Cranberry brie bites: only puff pastry displays (19499041, 6215300, 19498991) and a cheese appetizer (16134595). Both stay on the list.
+- 2027-01-01: own picks added instead (smallest categories slow-cooker-instant-pot 13, salads 15, plus an easy family dinner): slow-cooker-lamb-shanks (Pexels 30403529, braised lamb shank in brown gravy with cauliflower, carrots and pea shoots in a dark bowl, cropped from portrait; no alcohol), arugula-chickpea-feta-salad (Pexels 27850079, arugula salad with feta cubes, chickpeas, black olives and red pepper in a white bowl) and crispy-panko-chicken-nuggets (Pexels 39551220, breaded chicken nuggets with ketchup and cilantro on a wooden plate). Skipped: Pakistani chicken stew 41456882 (too close to chicken-potato-curry), dark lamb stew 27846446.
+- 2027-01-01: chicken-dinner-ideas updated from 25 to 26 (added crispy-panko-chicken-nuggets to "Takeout favorites at home"). Collage pins rebuilt with "26" (public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. new-years-eve-party-food left at 38 (the party is over). No new roundup: every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

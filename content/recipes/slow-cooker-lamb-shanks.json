@@ -1,0 +1,332 @@
+{
+  "slug": "slow-cooker-lamb-shanks",
+  "title": "Slow Cooker Lamb Shanks in Rich Tomato Gravy",
+  "seoTitle": "Slow Cooker Lamb Shanks in Rich Tomato Gravy (Fall Off the Bone, No Alcohol)",
+  "description": "Halal lamb shanks browned in a skillet, then slow cooked on LOW for 8 hours with onion, garlic, carrots, tomato paste, rosemary and broth until the meat falls off the bone. The cooking liquid simmers down into a glossy gravy. No alcohol.",
+  "category": "slow-cooker-instant-pot",
+  "extraCategories": [],
+  "cuisine": "Mediterranean",
+  "course": "Main Course",
+  "keywords": [
+    "slow cooker lamb shanks",
+    "lamb shanks recipe",
+    "braised lamb shanks without alcohol",
+    "halal lamb shanks",
+    "crock pot lamb shanks",
+    "lamb shank gravy",
+    "Sunday dinner",
+    "slow cooker dinner"
+  ],
+  "datePublished": "2027-01-01",
+  "image": {
+    "src": "slow-cooker-lamb-shanks/hero.webp",
+    "alt": "Overhead view of a braised lamb shank coated in thick brown gravy with the bone showing, served with a cauliflower floret, orange and yellow carrots, pea shoots, an edible flower and a crisp pastry triangle in a dark speckled bowl",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 30403529",
+    "creditUrl": "https://www.pexels.com/photo/30403529/"
+  },
+  "prepTime": 25,
+  "cookTime": 480,
+  "restTime": 10,
+  "servings": 4,
+  "servingLabel": "lamb shanks",
+  "difficulty": "Easy",
+  "intro": [
+    "Lamb shanks look like restaurant food, but they are one of the easiest things you can make in a slow cooker. The shank is a hard working cut full of connective tissue, and long, gentle heat melts all of it. After 8 hours the meat slides off the bone with a fork and the bone itself gives the sauce a deep, rich taste.",
+    "Many braised lamb shank recipes call for alcohol. I make mine without any. Tomato paste cooked until dark, good broth, a spoon of pomegranate molasses and a squeeze of lemon at the end give the gravy real depth and a little tang, and the whole thing stays halal.",
+    "The work happens in the first 25 minutes: brown the shanks, soften the vegetables and pour everything into the slow cooker. Then the kitchen smells amazing all afternoon. I like to serve them for a cozy Sunday dinner in January over creamy mashed potatoes, with the gravy spooned over everything."
+  ],
+  "whyYoullLove": [
+    "Fall off the bone tender with very little hands-on time",
+    "Rich, glossy gravy made with no alcohol",
+    "Impressive enough for guests, easy enough for a Sunday",
+    "Leftovers taste even better the next day"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Lamb shanks",
+      "text": "Look for halal lamb shanks that are 12 to 16 ounces each, with a good amount of meat around the bone. Fore shanks are smaller and hind shanks are meatier. Ask the butcher to trim any thick silver skin if you like."
+    },
+    {
+      "title": "Tomato paste",
+      "text": "Cooking the tomato paste in the pan for 2 minutes until it turns brick red takes away the raw taste and gives the gravy its deep color and flavor. It does a lot of the work in a gravy made without alcohol."
+    },
+    {
+      "title": "Pomegranate molasses",
+      "text": "A thick, sweet and sour syrup made from pomegranate juice. One tablespoon adds a fruity depth that works beautifully with lamb. If you cannot find it, use 2 teaspoons honey plus 2 teaspoons lemon juice."
+    },
+    {
+      "title": "Broth",
+      "text": "Use low-sodium beef or chicken broth so you can control the salt. The gravy reduces at the end, and regular broth can make it too salty."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Lamb shanks",
+      "items": [
+        {
+          "amount": 4,
+          "item": "halal lamb shanks",
+          "note": "12 to 16 oz each"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "ground cinnamon"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "all-purpose flour"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil"
+        }
+      ]
+    },
+    {
+      "title": "Braising liquid",
+      "items": [
+        {
+          "amount": 1,
+          "item": "large yellow onion",
+          "note": "diced"
+        },
+        {
+          "amount": 2,
+          "item": "medium carrots",
+          "note": "cut into 1 inch pieces"
+        },
+        {
+          "amount": 2,
+          "item": "celery ribs",
+          "note": "sliced"
+        },
+        {
+          "amount": 6,
+          "item": "garlic cloves",
+          "note": "smashed"
+        },
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "crushed tomatoes",
+          "note": "14.5 oz"
+        },
+        {
+          "amount": 2,
+          "unit": "cups",
+          "item": "low-sodium beef or chicken broth"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "pomegranate molasses",
+          "note": "or 2 tsp honey plus 2 tsp lemon juice"
+        },
+        {
+          "amount": 2,
+          "item": "sprigs fresh rosemary"
+        },
+        {
+          "amount": 4,
+          "item": "sprigs fresh thyme"
+        },
+        {
+          "amount": 2,
+          "item": "bay leaves"
+        }
+      ]
+    },
+    {
+      "title": "To finish",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "cornstarch",
+          "note": "mixed with 2 tbsp cold water, optional"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lemon juice"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "chopped fresh parsley"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Season the shanks",
+      "text": "Pat the lamb shanks dry with paper towels. Mix the salt, pepper, cumin and cinnamon and rub it all over the shanks. Dust them lightly with the flour and shake off the extra."
+    },
+    {
+      "title": "Brown the lamb",
+      "text": "Heat the olive oil in a large skillet over medium-high heat. Brown the shanks 2 at a time, turning every 2 minutes, for 8 to 10 minutes per batch until deep golden on all sides. Move them to the slow cooker (6 quart or larger), standing them up or laying them side by side."
+    },
+    {
+      "title": "Soften the vegetables",
+      "text": "Lower the heat to medium. Add the onion, carrots and celery to the same skillet and cook for 5 minutes, stirring and scraping up the browned bits, until the onion softens. Add the garlic and cook for 1 minute."
+    },
+    {
+      "title": "Cook the tomato paste",
+      "text": "Stir in the tomato paste and cook for 2 minutes, stirring often, until it darkens to a brick red. Pour in 1 cup of the broth and scrape the bottom of the pan well, then add the crushed tomatoes and pomegranate molasses and bring to a simmer."
+    },
+    {
+      "title": "Slow cook",
+      "text": "Pour the vegetable mixture and the remaining 1 cup broth over the shanks. Tuck in the rosemary, thyme and bay leaves. The liquid should come about halfway up the meat. Cover and cook on LOW for 8 to 9 hours or on HIGH for 5 to 6 hours, until the meat is very tender and pulls away from the bone easily. It will be well past the USDA safe minimum of 145°F; braised shanks get tender at about 195°F to 205°F."
+    },
+    {
+      "title": "Make the gravy",
+      "text": "Gently lift the shanks onto a platter and cover with foil to rest for 10 minutes. Remove the herb stems and bay leaves and spoon off the fat from the top of the liquid. Pour the liquid and vegetables into a saucepan and simmer over medium-high heat for 8 to 10 minutes until reduced by about a third. For a thicker gravy, stir in the cornstarch slurry and simmer for 1 minute more."
+    },
+    {
+      "title": "Finish and serve",
+      "text": "Stir the lemon juice into the gravy and taste for salt. Serve each shank over mashed potatoes, rice or couscous with plenty of gravy and vegetables spooned over, and sprinkle with parsley."
+    }
+  ],
+  "tips": [
+    "Do not skip browning. The golden crust on the lamb and the browned bits in the pan give the gravy most of its flavor.",
+    "Brown the shanks in batches. Crowding the pan steams the meat instead of browning it.",
+    "If your shanks are very long, ask the butcher to cut them across the bone so they fit in the slow cooker.",
+    "Make it a day ahead. Chill the shanks in the liquid overnight, lift off the hardened fat and reheat. The flavor gets deeper and the gravy is less greasy.",
+    "Check for tenderness, not time. If the meat still feels firm at 8 hours on LOW, give it another hour."
+  ],
+  "substitutions": [
+    {
+      "swap": "Pomegranate molasses",
+      "with": "2 tsp honey plus 2 tsp lemon juice, or 1 tbsp date syrup with an extra squeeze of lemon at the end."
+    },
+    {
+      "swap": "Lamb shanks",
+      "with": "2 1/2 lb halal bone-in beef short ribs or beef shanks. Cook for the same time."
+    },
+    {
+      "swap": "Fresh rosemary and thyme",
+      "with": "1 tsp dried rosemary and 1 tsp dried thyme."
+    },
+    {
+      "swap": "All-purpose flour",
+      "with": "Skip it for gluten-free and thicken the gravy with the cornstarch slurry only."
+    },
+    {
+      "swap": "Slow cooker",
+      "with": "A Dutch oven in a 325°F (165°C) oven. Bring to a simmer on the stove, cover and braise for 2 1/2 to 3 hours, turning the shanks once."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Tough, chewy meat",
+      "fix": "The shanks need more time. Connective tissue only melts after long cooking, so keep going until the meat pulls easily from the bone."
+    },
+    {
+      "mistake": "Thin, watery gravy",
+      "fix": "Slow cookers trap steam. Reduce the liquid in a saucepan at the end and use the cornstarch slurry if needed."
+    },
+    {
+      "mistake": "Greasy sauce",
+      "fix": "Lamb releases a lot of fat. Skim it off with a spoon, use a fat separator, or chill the liquid so the fat hardens and lifts off."
+    },
+    {
+      "mistake": "Flat, one-note flavor",
+      "fix": "Cook the tomato paste until it darkens and finish the gravy with lemon juice. A little acid at the end wakes everything up."
+    }
+  ],
+  "serveWith": [
+    "Creamy Mashed Potatoes",
+    "Garlic Green Beans",
+    "Honey Roasted Carrots",
+    "Garlic Naan"
+  ],
+  "storage": {
+    "fridge": "Keep the shanks in their gravy in an airtight container for up to 4 days.",
+    "freezer": "Freeze the shanks covered in gravy for up to 3 months. Thaw overnight in the fridge.",
+    "reheat": "Reheat covered in a saucepan over medium-low heat for 15 to 20 minutes, or in a 325°F (165°C) oven for 25 to 30 minutes, until the meat reaches 165°F in the center."
+  },
+  "equipment": [
+    {
+      "name": "Slow cooker (6 quart or larger)",
+      "amazon": "6 quart programmable slow cooker",
+      "why": "Fits 4 lamb shanks with enough room for the liquid to cover them halfway."
+    },
+    {
+      "name": "Large skillet",
+      "amazon": "12 inch stainless steel skillet",
+      "why": "Browns the shanks well and builds the browned bits for the gravy."
+    },
+    {
+      "name": "Instant-read thermometer",
+      "amazon": "instant read meat thermometer",
+      "why": "Checks the meat and leftovers reach a safe temperature."
+    },
+    {
+      "name": "Fat separator",
+      "amazon": "gravy fat separator cup",
+      "why": "Pours off the lamb fat so the gravy stays rich but not greasy."
+    }
+  ],
+  "nutrition": {
+    "calories": 560,
+    "protein": 52,
+    "carbs": 22,
+    "fat": 28,
+    "saturatedFat": 10,
+    "fiber": 4,
+    "sugar": 10,
+    "sodium": 780
+  },
+  "faqs": [
+    {
+      "q": "How long do lamb shanks take in the slow cooker?",
+      "a": "About 8 to 9 hours on LOW or 5 to 6 hours on HIGH. They are ready when the meat pulls away from the bone easily with a fork. LOW gives the most tender result."
+    },
+    {
+      "q": "Do I have to brown lamb shanks before slow cooking?",
+      "a": "You can skip it if you are short on time and the shanks will still get tender, but browning adds a lot of flavor and color to the meat and gravy. I always do it."
+    },
+    {
+      "q": "Can I make braised lamb shanks without alcohol?",
+      "a": "Yes. This recipe uses broth, tomato paste cooked until dark, pomegranate molasses and lemon juice for depth and tang, with no alcohol at all."
+    },
+    {
+      "q": "What temperature should lamb shanks be cooked to?",
+      "a": "The USDA safe minimum for whole cuts of lamb is 145°F with a 3 minute rest. For tender braised shanks, cook them much longer, until the meat is about 195°F to 205°F and falls off the bone."
+    },
+    {
+      "q": "Can I make this in an Instant Pot?",
+      "a": "Yes. Brown the shanks and vegetables on Saute, add the liquid and herbs, and pressure cook on High for 50 minutes with a 15 minute natural release. Reduce the sauce on Saute at the end."
+    },
+    {
+      "q": "How many lamb shanks per person?",
+      "a": "One shank per person is usual for a 12 to 16 ounce shank. Very large hind shanks can feed 2 people each if you pull the meat off the bone."
+    }
+  ]
+}
