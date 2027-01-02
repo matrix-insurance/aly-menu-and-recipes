@@ -4,7 +4,7 @@ These recipes are live on the site but have no Pinterest pins scheduled yet.
 When the go-ahead comes, make pins and one schedule CSV for all of them together.
 Remove a recipe from this list once its pins are in `scheduled.json`.
 
-Total: 148 recipes
+Total: 151 recipes
 
 ## Christmas (CSV already made, saved in `drafts/christmas-2026-part1.csv`)
 
@@ -109,6 +109,7 @@ Total: 148 recipes
 - lemon-herb-roast-chicken
 - lemon-posset
 - mango-lassi
+- mango-orange-chia-pudding
 - mini-cheeseburger-sliders
 - mixed-berry-smoothie
 - mushroom-cheese-frittata
@@ -120,6 +121,7 @@ Total: 148 recipes
 - pan-seared-salmon-lemon-green-beans
 - penne-arrabbiata
 - pesto-bow-tie-pasta-salad
+- pinto-bean-soup
 - red-velvet-crinkle-cookies
 - rosemary-focaccia
 - salmon-tacos-mango-salsa
@@ -152,6 +154,7 @@ Total: 148 recipes
 - stuffed-cheesy-garlic-bread
 - thai-basil-beef
 - thai-steak-salad
+- tofu-green-bean-stir-fry
 - tuna-green-bean-salad
 - turkish-red-lentil-soup
 - turkish-stuffed-eggplant
@@ -274,6 +277,9 @@ Our version:
 - 2027-01-01: searched Pexels again for the two dishes left on the list (through web search limited to pexels.com). Christmas crack: only Christmas crackers (9524030), toffee candy (14631349) and round crackers (38483954). Cranberry brie bites: only puff pastry displays (19499041, 6215300, 19498991) and a cheese appetizer (16134595). Both stay on the list.
 - 2027-01-01: own picks added instead (smallest categories slow-cooker-instant-pot 13, salads 15, plus an easy family dinner): slow-cooker-lamb-shanks (Pexels 30403529, braised lamb shank in brown gravy with cauliflower, carrots and pea shoots in a dark bowl, cropped from portrait; no alcohol), arugula-chickpea-feta-salad (Pexels 27850079, arugula salad with feta cubes, chickpeas, black olives and red pepper in a white bowl) and crispy-panko-chicken-nuggets (Pexels 39551220, breaded chicken nuggets with ketchup and cilantro on a wooden plate). Skipped: Pakistani chicken stew 41456882 (too close to chicken-potato-curry), dark lamb stew 27846446.
 - 2027-01-01: chicken-dinner-ideas updated from 25 to 26 (added crispy-panko-chicken-nuggets to "Takeout favorites at home"). Collage pins rebuilt with "26" (public/pins/collection-chicken-dinner-ideas-1.jpg to -4.jpg), still no CSV. new-years-eve-party-food left at 38 (the party is over). No new roundup: every roundup on the "Next roundups" list is done.
+- 2027-01-02: searched Pexels again for the two dishes left on the list (web search limited to pexels.com). Christmas crack: only chocolate bark with nuts (15940399, 15940401) and toffee search pages. Cranberry brie bites: only puff pastry (6215300, 19499041) and cranberry bread (7693939, 7693942). Both stay on the list (both are Christmas dishes, so they may be better kept for next December).
+- 2027-01-02: own picks added instead (light January food; breakfast, vegetarian and soups are small categories): mango-orange-chia-pudding (Pexels 6544226, chia pudding over orange segments topped with diced mango and granola in a gold-rimmed glass, cropped from portrait), tofu-green-bean-stir-fry (Pexels 40327621, tofu cubes with green beans and three bell peppers in a dark pan, Pexels description confirms tofu, cropped from portrait) and pinto-bean-soup (Pexels 30635687, pinto bean soup with green onions in a white bowl on a lilac placemat; vegetarian). Skipped: dry oats in a jar 7752366 (not overnight oats), takeout tofu bowl 9213853, stir fry with sliced fish cakes 32036920.
+- 2027-01-02: no roundup changed. healthy-dinner-ideas stays at 20 because its pins are scheduled (tofu-green-bean-stir-fry and pinto-bean-soup could join later with new pins); christmas-breakfast-recipes is out of season. Every roundup on the "Next roundups" list is done.
 
 ## Recipe card pins for THE TASTY EDITS account (full recipe on the pin, no link, branding only)
 Images: `python3 scripts/make_recipe_card_pins.py <slugs>` -> public/pins/<slug>-card.jpg (1000x2100: photo, times, all ingredients, all steps).

@@ -1,0 +1,328 @@
+{
+  "slug": "tofu-green-bean-stir-fry",
+  "title": "Crispy Tofu and Green Bean Stir Fry",
+  "seoTitle": "Crispy Tofu and Green Bean Stir Fry with Bell Peppers (40 Minutes)",
+  "description": "Golden pan-fried tofu cubes tossed with crisp green beans and red, yellow and green bell peppers in a quick garlic ginger soy sauce. A colorful 40 minute vegetarian dinner that is great over rice.",
+  "category": "vegetarian",
+  "cuisine": "Asian",
+  "course": "Main Course",
+  "keywords": [
+    "tofu green bean stir fry",
+    "crispy tofu stir fry",
+    "tofu and vegetable stir fry",
+    "green bean stir fry",
+    "vegetarian stir fry",
+    "bell pepper tofu stir fry",
+    "easy tofu dinner",
+    "meatless dinner"
+  ],
+  "datePublished": "2027-01-02",
+  "image": {
+    "src": "tofu-green-bean-stir-fry/hero.webp",
+    "alt": "Close view of a dark pan of stir fry with golden tofu cubes, green beans and red, yellow and green bell pepper pieces, with a wooden spoon resting in the pan",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 40327621",
+    "creditUrl": "https://www.pexels.com/photo/40327621/"
+  },
+  "prepTime": 20,
+  "cookTime": 20,
+  "servings": 4,
+  "servingLabel": "servings",
+  "difficulty": "Easy",
+  "intro": [
+    "This is the stir fry I make when I want a dinner that is mostly vegetables but still feels like a real meal. Cubes of extra-firm tofu get a light coat of cornstarch and fry until golden and crisp on the outside, then they go back into the pan with snappy green beans, three colors of bell pepper and a simple garlic ginger soy sauce.",
+    "The trick with tofu is getting the water out before it hits the pan. A 15 minute press while you trim the beans and cut the peppers makes all the difference. Dry tofu browns and holds its crunch in the sauce instead of steaming and falling apart.",
+    "It takes about 40 minutes from start to finish and uses one large skillet or wok. I serve it over steamed jasmine rice, and any leftovers are a very good packed lunch the next day."
+  ],
+  "whyYoullLove": [
+    "Crispy golden tofu without deep frying",
+    "Bright, crunchy vegetables and a glossy sauce in one pan",
+    "About 14 g protein per serving, fully vegetarian",
+    "Pantry sauce made with soy sauce, garlic, ginger and a little brown sugar"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Extra-firm tofu",
+      "text": "Use extra-firm or firm tofu packed in water, not silken tofu. Silken tofu is too soft and breaks apart in a stir fry. Pressing it for 15 minutes removes enough water for it to brown well."
+    },
+    {
+      "title": "Cornstarch",
+      "text": "A light coating of cornstarch is what makes the tofu crisp. Potato starch or arrowroot work the same way."
+    },
+    {
+      "title": "Green beans",
+      "text": "Fresh green beans stay the crunchiest. Trim the stem ends and cut them into 2 inch pieces so they cook in the same time as the peppers."
+    },
+    {
+      "title": "Soy sauce and rice vinegar",
+      "text": "Low sodium soy sauce keeps the dish from getting too salty. Use plain rice vinegar, not seasoned, and skip mirin or cooking wine. The brown sugar gives the sauce its gentle sweetness instead."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Crispy tofu",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "block",
+          "item": "extra-firm tofu",
+          "note": "14 to 16 oz, drained and pressed"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "cornstarch"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "kosher salt"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "neutral oil",
+          "note": "avocado, peanut or canola"
+        }
+      ]
+    },
+    {
+      "title": "Vegetables",
+      "items": [
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "neutral oil"
+        },
+        {
+          "amount": 12,
+          "unit": "oz",
+          "item": "fresh green beans",
+          "note": "trimmed and cut into 2 inch pieces"
+        },
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "water"
+        },
+        {
+          "amount": 1,
+          "item": "red bell pepper",
+          "note": "cut into 1 inch pieces"
+        },
+        {
+          "amount": 1,
+          "item": "yellow bell pepper",
+          "note": "cut into 1 inch pieces"
+        },
+        {
+          "amount": 1,
+          "item": "green bell pepper",
+          "note": "cut into 1 inch pieces"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh ginger",
+          "note": "finely grated"
+        }
+      ]
+    },
+    {
+      "title": "Stir fry sauce",
+      "items": [
+        {
+          "amount": 3,
+          "unit": "tbsp",
+          "item": "low sodium soy sauce"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "rice vinegar"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "brown sugar"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "toasted sesame oil"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "cornstarch"
+        },
+        {
+          "amount": 0.25,
+          "unit": "cup",
+          "item": "water"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "red pepper flakes",
+          "note": "optional"
+        },
+        {
+          "item": "small handful of Thai basil or regular basil leaves",
+          "note": "optional, to finish"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Press the tofu",
+      "text": "Wrap the drained tofu in a clean kitchen towel or a few layers of paper towels. Set it on a plate, put a heavy pan or a few cans on top and leave it for 15 minutes while you prepare the vegetables and sauce."
+    },
+    {
+      "title": "Mix the sauce",
+      "text": "In a small bowl, whisk the soy sauce, rice vinegar, brown sugar, sesame oil, 1 teaspoon cornstarch, water and red pepper flakes until the cornstarch dissolves. Set it aside."
+    },
+    {
+      "title": "Coat the tofu",
+      "text": "Unwrap the tofu and cut it into 3/4 inch cubes. Put the cubes in a bowl, sprinkle with 2 tablespoons cornstarch and the salt, and toss gently until every side is lightly coated."
+    },
+    {
+      "title": "Fry the tofu",
+      "text": "Heat 2 tablespoons oil in a large nonstick skillet or wok over medium-high heat until it shimmers. Add the tofu in a single layer and cook for 8 to 10 minutes, turning every 2 minutes, until golden and crisp on most sides. Move the tofu to a plate."
+    },
+    {
+      "title": "Cook the green beans",
+      "text": "Add 1 tablespoon oil to the same pan. Add the green beans and 2 tablespoons water, cover and cook for 3 minutes. Uncover and stir fry for 2 more minutes, until bright green and crisp-tender."
+    },
+    {
+      "title": "Add the peppers and aromatics",
+      "text": "Add the bell peppers and stir fry for 2 minutes, until they just start to soften at the edges. Push the vegetables to the side, add the garlic and ginger to the empty spot and stir for 30 seconds until fragrant, then mix everything together."
+    },
+    {
+      "title": "Sauce and serve",
+      "text": "Whisk the sauce again and pour it into the pan. Stir for about 1 minute, until it bubbles and turns glossy. Return the tofu, toss for 30 seconds to coat, tear in the basil if using and serve right away over rice."
+    }
+  ],
+  "tips": [
+    "Pat the tofu dry again after cutting it. Any water on the surface stops it from crisping and makes the oil spatter.",
+    "Give the tofu space in the pan. If your skillet is smaller than 12 inches, fry it in two batches.",
+    "Add the tofu back at the very end. It stays crisp if it spends only 30 seconds in the sauce.",
+    "Cut the vegetables to a similar size so they finish cooking at the same time."
+  ],
+  "substitutions": [
+    {
+      "swap": "Tofu",
+      "with": "1 pound boneless chicken breast or peeled shrimp. Cook chicken until it reaches 165°F and shrimp until pink and opaque, about 145°F."
+    },
+    {
+      "swap": "Green beans",
+      "with": "Broccoli florets, snap peas or asparagus cut into 2 inch pieces."
+    },
+    {
+      "swap": "Low sodium soy sauce",
+      "with": "Tamari or coconut aminos for a gluten-free stir fry."
+    },
+    {
+      "swap": "Brown sugar",
+      "with": "Honey or maple syrup."
+    },
+    {
+      "swap": "Rice vinegar",
+      "with": "Fresh lime juice or apple cider vinegar."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Soft, pale tofu",
+      "fix": "The tofu was not pressed or the pan was crowded. Press for 15 minutes, coat in cornstarch and fry in one layer over medium-high heat."
+    },
+    {
+      "mistake": "Tofu sticks to the pan",
+      "fix": "Let it cook undisturbed for 2 minutes before turning. It releases once a crust forms. A nonstick pan helps."
+    },
+    {
+      "mistake": "Limp, dull vegetables",
+      "fix": "They cooked too long. Green beans need about 5 minutes and peppers about 2. Take the pan off the heat as soon as the sauce is glossy."
+    },
+    {
+      "mistake": "Lumpy or thin sauce",
+      "fix": "Whisk the sauce again right before adding it, since cornstarch settles, and let it bubble for a full minute so it thickens."
+    }
+  ],
+  "serveWith": [
+    "Steamed jasmine or brown rice",
+    "Easy Shrimp Fried Rice for a bigger meal",
+    "Crispy Vegetable Spring Rolls",
+    "Smashed Cucumber Tomato Salad With Garlic and Chili"
+  ],
+  "storage": {
+    "fridge": "Store leftovers in an airtight container for up to 4 days. The tofu softens a little in the sauce but still tastes good.",
+    "freezer": "Not recommended. Frozen tofu turns spongy and the green beans and peppers go limp.",
+    "reheat": "Reheat in a skillet over medium heat for 3 to 4 minutes, stirring often, until hot. You can also microwave for 1 1/2 to 2 minutes, stirring halfway."
+  },
+  "equipment": [
+    {
+      "name": "Large nonstick skillet",
+      "amazon": "12 inch nonstick skillet",
+      "why": "Gives the tofu enough room to brown in one layer without sticking."
+    },
+    {
+      "name": "Tofu press",
+      "amazon": "tofu press",
+      "why": "Squeezes out water evenly so the tofu gets crisp."
+    },
+    {
+      "name": "Wooden spatula",
+      "amazon": "wooden spatula set",
+      "why": "Turns the tofu gently without scratching the pan."
+    },
+    {
+      "name": "Microplane grater",
+      "amazon": "microplane zester grater",
+      "why": "Grates fresh ginger and garlic into a fine paste in seconds."
+    }
+  ],
+  "nutrition": {
+    "calories": 280,
+    "protein": 14,
+    "carbs": 21,
+    "fat": 17,
+    "saturatedFat": 2,
+    "fiber": 5,
+    "sugar": 9,
+    "sodium": 480
+  },
+  "faqs": [
+    {
+      "q": "How do I get tofu crispy in a stir fry?",
+      "a": "Use extra-firm tofu, press it for 15 minutes, toss the cubes in cornstarch and fry them in a single layer in hot oil before cooking the vegetables. Add the tofu back at the end so it only spends a few seconds in the sauce."
+    },
+    {
+      "q": "Do I have to press tofu?",
+      "a": "For a stir fry, yes. Unpressed tofu holds a lot of water, so it steams instead of browning. If you are short on time, press it for at least 10 minutes with a heavy pan on top."
+    },
+    {
+      "q": "Can I use frozen green beans?",
+      "a": "Yes. Skip the 2 tablespoons of water and cook them from frozen, uncovered, for 5 to 6 minutes until hot. They will be softer than fresh beans."
+    },
+    {
+      "q": "Can I make this in an air fryer?",
+      "a": "You can air fry the coated tofu at 400°F for 12 to 15 minutes, shaking the basket halfway. Then cook the vegetables and sauce in a skillet and toss in the tofu at the end."
+    },
+    {
+      "q": "Is this stir fry vegan?",
+      "a": "Yes. Every ingredient is plant-based. If you swap the brown sugar for honey, it is vegetarian but not vegan."
+    },
+    {
+      "q": "What can I serve with tofu stir fry?",
+      "a": "Steamed jasmine or brown rice is the classic choice. Rice noodles, cauliflower rice or quinoa also work well."
+    }
+  ]
+}

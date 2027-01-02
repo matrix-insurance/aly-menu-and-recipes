@@ -1,0 +1,311 @@
+{
+  "slug": "pinto-bean-soup",
+  "title": "Smoky Pinto Bean Soup",
+  "seoTitle": "Smoky Pinto Bean Soup with Canned Beans (45 Minutes, Vegetarian)",
+  "description": "A cozy, budget friendly pinto bean soup made with canned beans, onion, carrot, celery, tomatoes, cumin and smoked paprika, partly blended so it is thick and creamy without any cream. Vegetarian and ready in 45 minutes.",
+  "category": "soups-stews",
+  "extraCategories": [
+    "vegetarian"
+  ],
+  "cuisine": "Tex-Mex",
+  "course": "Soup",
+  "keywords": [
+    "pinto bean soup",
+    "smoky bean soup",
+    "canned pinto bean soup",
+    "vegetarian bean soup",
+    "easy bean soup",
+    "tex mex bean soup",
+    "healthy soup",
+    "budget soup"
+  ],
+  "datePublished": "2027-01-02",
+  "image": {
+    "src": "pinto-bean-soup/hero.webp",
+    "alt": "Overhead view of a white bowl of orange-red pinto bean soup with whole beans and sliced green onions on a lilac knitted placemat",
+    "width": 1200,
+    "height": 800,
+    "credit": "Pexels photo 30635687",
+    "creditUrl": "https://www.pexels.com/photo/30635687/"
+  },
+  "prepTime": 10,
+  "cookTime": 35,
+  "servings": 6,
+  "servingLabel": "servings (about 1 1/2 cups each)",
+  "difficulty": "Easy",
+  "intro": [
+    "Pinto beans show up in my kitchen in some form almost every week. Here in Houston they go into refried beans, bean and cheese tacos and, on the few cold nights we get, a good bowl of soup. This is my quick version, made with canned beans so it is ready in 45 minutes instead of a whole afternoon.",
+    "The soup starts like most good soups do: onion, carrot and celery softened in olive oil, then garlic, tomato paste, cumin, chili powder and smoked paprika. The smoked paprika gives it that deep, smoky flavor you would normally get from meat, so the pot stays fully vegetarian.",
+    "Before serving I blend about a third of the soup and stir it back in. That one step makes the broth thick and creamy, with plenty of whole beans left to bite into. A squeeze of lime at the end wakes everything up, and a piece of cornbread on the side makes it dinner."
+  ],
+  "whyYoullLove": [
+    "Made with canned beans, so no soaking and ready in 45 minutes",
+    "Thick and creamy from blending part of the soup, no cream needed",
+    "Smoky and warming with cumin, chili powder and smoked paprika",
+    "Cheap, vegetarian and freezes well"
+  ],
+  "ingredientNotes": [
+    {
+      "title": "Pinto beans",
+      "text": "Three 15 ounce cans give about 4 1/2 cups of beans. Rinse them well to remove the salty canning liquid. If you cook dried beans, use 4 1/2 cups cooked beans."
+    },
+    {
+      "title": "Smoked paprika",
+      "text": "This is where the smoky flavor comes from, so do not swap it for sweet paprika. Look for pimentón or a jar labeled smoked paprika."
+    },
+    {
+      "title": "Vegetable broth",
+      "text": "Low sodium broth lets you control the salt, since canned beans and tomatoes already have some. Chicken broth works too if you do not need the soup to be vegetarian."
+    },
+    {
+      "title": "Lime juice",
+      "text": "A tablespoon of fresh lime juice stirred in at the end brightens all the earthy flavors. Do not leave it out."
+    }
+  ],
+  "ingredients": [
+    {
+      "title": "Soup",
+      "items": [
+        {
+          "amount": 2,
+          "unit": "tbsp",
+          "item": "olive oil"
+        },
+        {
+          "amount": 1,
+          "item": "medium yellow onion",
+          "note": "diced"
+        },
+        {
+          "amount": 1,
+          "item": "medium carrot",
+          "note": "peeled and diced"
+        },
+        {
+          "amount": 1,
+          "item": "celery stalk",
+          "note": "diced"
+        },
+        {
+          "amount": 4,
+          "item": "garlic cloves",
+          "note": "minced"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "tomato paste"
+        },
+        {
+          "amount": 1.5,
+          "unit": "tsp",
+          "item": "ground cumin"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "smoked paprika"
+        },
+        {
+          "amount": 1,
+          "unit": "tsp",
+          "item": "chili powder"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "dried oregano",
+          "note": "Mexican oregano if you have it"
+        },
+        {
+          "amount": 3,
+          "unit": "cans",
+          "item": "pinto beans",
+          "note": "15 oz each, rinsed and drained"
+        },
+        {
+          "amount": 1,
+          "unit": "can",
+          "item": "diced tomatoes",
+          "note": "14.5 oz, with juices"
+        },
+        {
+          "amount": 4,
+          "unit": "cups",
+          "item": "low sodium vegetable broth"
+        },
+        {
+          "amount": 1,
+          "item": "bay leaf"
+        },
+        {
+          "amount": 0.5,
+          "unit": "tsp",
+          "item": "kosher salt",
+          "note": "plus more to taste"
+        },
+        {
+          "amount": 0.25,
+          "unit": "tsp",
+          "item": "black pepper"
+        },
+        {
+          "amount": 1,
+          "unit": "tbsp",
+          "item": "fresh lime juice"
+        }
+      ]
+    },
+    {
+      "title": "To serve",
+      "items": [
+        {
+          "amount": 2,
+          "item": "green onions",
+          "note": "thinly sliced"
+        },
+        {
+          "item": "chopped cilantro, sour cream or shredded cheddar",
+          "note": "optional"
+        }
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "title": "Soften the vegetables",
+      "text": "Heat the olive oil in a large pot or Dutch oven over medium heat. Add the onion, carrot and celery with a pinch of salt and cook for 7 to 8 minutes, stirring now and then, until soft and the onion is translucent."
+    },
+    {
+      "title": "Toast the garlic and spices",
+      "text": "Add the garlic, tomato paste, cumin, smoked paprika, chili powder and oregano. Stir for 1 minute, until the tomato paste darkens slightly and the spices smell toasty."
+    },
+    {
+      "title": "Simmer the soup",
+      "text": "Add the pinto beans, diced tomatoes with their juices, vegetable broth, bay leaf, salt and pepper. Bring to a boil over medium-high heat, then lower the heat and simmer uncovered for 20 minutes, stirring a few times, until the carrots are tender."
+    },
+    {
+      "title": "Blend part of the soup",
+      "text": "Remove the bay leaf. Ladle about 3 cups of soup into a blender, let it cool for 5 minutes, then blend until smooth with the lid vented and covered with a towel. Stir it back into the pot. Or use an immersion blender and pulse 5 or 6 times right in the pot."
+    },
+    {
+      "title": "Finish and serve",
+      "text": "Simmer for 2 more minutes to thicken. Turn off the heat, stir in the lime juice, then taste and add more salt if needed. Ladle into bowls and top with green onions and any other toppings you like."
+    }
+  ],
+  "tips": [
+    "Let the soup cool for a few minutes before blending. Hot liquid expands in a blender and can push the lid off.",
+    "For a thicker soup, blend half instead of a third. For a brothy soup, skip blending and mash a few beans against the side of the pot.",
+    "Taste before adding more salt. Canned beans and tomatoes vary a lot in sodium.",
+    "The soup thickens as it sits. Add a splash of broth or water when reheating."
+  ],
+  "substitutions": [
+    {
+      "swap": "Pinto beans",
+      "with": "Black beans, kidney beans or a mix of beans."
+    },
+    {
+      "swap": "Vegetable broth",
+      "with": "Chicken broth, or water plus 1 extra teaspoon of salt."
+    },
+    {
+      "swap": "Diced tomatoes",
+      "with": "Fire-roasted diced tomatoes for more smoky flavor, or a can of diced tomatoes with green chiles for a little heat."
+    },
+    {
+      "swap": "Smoked paprika",
+      "with": "1 minced chipotle pepper in adobo sauce, which adds smoke and heat."
+    },
+    {
+      "swap": "Lime juice",
+      "with": "1 teaspoon apple cider vinegar."
+    }
+  ],
+  "mistakes": [
+    {
+      "mistake": "Thin, watery soup",
+      "fix": "Blend more of the soup, or simmer it uncovered for 5 to 10 minutes longer until it thickens."
+    },
+    {
+      "mistake": "Flat, bland flavor",
+      "fix": "It usually needs salt and acid. Add salt a pinch at a time and do not skip the lime juice at the end."
+    },
+    {
+      "mistake": "Bitter or burnt spices",
+      "fix": "The heat was too high when toasting the spices. Keep it at medium and stir for only 1 minute before adding the liquid."
+    },
+    {
+      "mistake": "Too salty",
+      "fix": "Rinse the canned beans well and use low sodium broth. If it is already salty, add a cup of water and another squeeze of lime."
+    }
+  ],
+  "serveWith": [
+    "Buttermilk Cornbread",
+    "Cheese and Pepper Quesadillas",
+    "Easy Homemade Guacamole with tortilla chips",
+    "Warm flour tortillas"
+  ],
+  "storage": {
+    "fridge": "Cool the soup, then store it in airtight containers for up to 5 days. It gets thicker and tastes even better the next day.",
+    "freezer": "Freeze in freezer-safe containers for up to 3 months, leaving 1 inch of space at the top. Thaw overnight in the fridge.",
+    "reheat": "Reheat on the stove over medium heat for 5 to 8 minutes, stirring often and adding a splash of broth or water to loosen it, until it is steaming hot (165°F). Or microwave individual bowls for 2 to 3 minutes, stirring halfway."
+  },
+  "equipment": [
+    {
+      "name": "Dutch oven",
+      "amazon": "enameled cast iron dutch oven 5 quart",
+      "why": "Holds steady heat so the vegetables soften without scorching."
+    },
+    {
+      "name": "Immersion blender",
+      "amazon": "immersion hand blender",
+      "why": "Blends part of the soup right in the pot with no transferring."
+    },
+    {
+      "name": "Can opener",
+      "amazon": "smooth edge can opener",
+      "why": "You will open four cans for this soup."
+    },
+    {
+      "name": "Soup ladle",
+      "amazon": "stainless steel soup ladle",
+      "why": "Makes it easy to move soup to the blender and into bowls."
+    }
+  ],
+  "nutrition": {
+    "calories": 225,
+    "protein": 11,
+    "carbs": 39,
+    "fat": 5,
+    "saturatedFat": 1,
+    "fiber": 11,
+    "sugar": 4,
+    "sodium": 520
+  },
+  "faqs": [
+    {
+      "q": "Do I need to soak beans for this soup?",
+      "a": "No. This recipe uses canned pinto beans, so there is no soaking or long cooking. If you prefer dried beans, cook them first and use 4 1/2 cups of cooked beans."
+    },
+    {
+      "q": "How do I thicken bean soup?",
+      "a": "Blend about a third of the soup and stir it back in. The blended beans thicken the broth naturally. You can also mash some beans against the side of the pot or simmer it uncovered a little longer."
+    },
+    {
+      "q": "Can I make pinto bean soup in a slow cooker?",
+      "a": "Yes. Soften the onion, carrot, celery, garlic and spices in a skillet first, then add everything except the lime juice to the slow cooker. Cook on low for 6 hours or high for 3 hours, blend part of it and stir in the lime juice."
+    },
+    {
+      "q": "Is this soup vegetarian?",
+      "a": "Yes, when made with vegetable broth. Skip the sour cream and cheese toppings for a vegan bowl."
+    },
+    {
+      "q": "How long does bean soup last in the fridge?",
+      "a": "Up to 5 days in an airtight container. It also freezes well for up to 3 months."
+    },
+    {
+      "q": "What goes well with pinto bean soup?",
+      "a": "Cornbread, quesadillas, warm tortillas or a simple green salad. A spoon of sour cream and some shredded cheddar on top make it more filling."
+    }
+  ]
+}
