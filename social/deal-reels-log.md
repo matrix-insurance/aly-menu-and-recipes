@@ -131,3 +131,23 @@
 - 2026-12-26 16:39 UTC: ufm-en-2 image post: scheduled 2026-12-27T15:00:00 America/New_York on ['facebook'] 
 - 2026-12-26 16:39 UTC: mi-en-2 reel: scheduled 2026-12-28T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2026-12-28T20:00:00.000Z)  chains: Culver's, Church's Texas Chicken, 7 Brew, Krispy Kreme
 - 2026-12-26 16:40 UTC: mi-en-2 image post: scheduled 2026-12-28T18:00:00 America/New_York on ['facebook'] 
+
+## Run 2027-01-02 17:07 UTC
+- 2027-01-02 17:00 UTC: ufm-en-1 reel: scheduled 2027-01-03T12:00:00 America/New_York on ['youtube', 'facebook'] (utc 2027-01-03T17:00:00.000Z)  chains: A&W, Arby’s, Bojangles, Bonefish Grill
+- 2027-01-02 17:00 UTC: ufm-en-1 image post: scheduled 2027-01-03T15:00:00 America/New_York on ['facebook'] 
+- 2027-01-02 17:01 UTC: mi-en-1 reel: scheduled 2027-01-04T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2027-01-04T20:00:00.000Z)  chains: Krispy Kreme, Fogo de Chão, Cracker Barrel, McDonald's
+- 2027-01-02 17:01 UTC: mi-en-1 image post: scheduled 2027-01-04T18:00:00 America/New_York on ['facebook'] 
+- 2027-01-02 17:02 UTC: mi-es-1 reel: scheduled 2027-01-05T20:00:00 America/New_York on ['youtube', 'facebook'] (utc 2027-01-06T01:00:00.000Z)  chains: McDonald's, Chipotle, Subway, Chili's
+- 2027-01-02 17:02 UTC: mi-es-1 image post: scheduled 2027-01-05T23:00:00 America/New_York on ['facebook'] 
+- 2027-01-02 17:03 UTC: mi-de-1 reel: scheduled 2027-01-06T18:00:00 Europe/Berlin on ['youtube', 'facebook'] (utc 2027-01-06T17:00:00.000Z)  chains: Domino's, Call a Pizza, McDonald's, Burger King
+- 2027-01-02 17:03 UTC: mi-de-1 image post: scheduled 2027-01-06T21:00:00 Europe/Berlin on ['facebook'] 
+- 2027-01-02 17:03 UTC: mi-pl-1 reel: scheduled 2027-01-07T18:30:00 Europe/Warsaw on ['youtube', 'facebook'] (utc 2027-01-07T17:30:00.000Z)  chains: McDonald's, KFC, Domino's, Telepizza
+- 2027-01-02 17:04 UTC: mi-pl-1 image post: scheduled 2027-01-07T21:30:00 Europe/Warsaw on ['facebook'] 
+- 2027-01-02 17:04 UTC: mi-fi-1 reel: scheduled 2027-01-08T18:00:00 Europe/Helsinki on ['youtube', 'facebook'] (utc 2027-01-08T16:00:00.000Z)  chains: Coffee House, Rax Pizzabuffet, Classic Pizza, Hesburger
+- 2027-01-02 17:04 UTC: mi-fi-1 image post: scheduled 2027-01-08T21:00:00 Europe/Helsinki on ['facebook'] 
+- 2027-01-02 17:05 UTC: mi-au-1 reel: scheduled 2027-01-09T18:00:00 Australia/Sydney on ['youtube', 'facebook'] (utc 2027-01-09T07:00:00.000Z)  chains: McDonald's, Grill'd, Nando's, Guzman y Gomez
+- 2027-01-02 17:05 UTC: mi-au-1 image post: scheduled 2027-01-09T21:00:00 Australia/Sydney on ['facebook'] 
+- 2027-01-02 17:06 UTC: ufm-en-2 reel: scheduled 2027-01-03T12:00:00 America/New_York on ['youtube', 'facebook'] (utc 2027-01-03T17:00:00.000Z)  chains: Bubba Gump, Buffalo Wild Wings, Burger King, Captain D’s
+- 2027-01-02 17:06 UTC: ufm-en-2 image post: scheduled 2027-01-03T15:00:00 America/New_York on ['facebook'] 
+- 2027-01-02 17:07 UTC: mi-en-2 reel: scheduled 2027-01-04T15:00:00 America/New_York on ['youtube', 'facebook'] (utc 2027-01-04T20:00:00.000Z)  chains: White Castle, Freddy's, Bojangles, Buffalo Wild Wings
+- 2027-01-02 17:07 UTC: mi-en-2 image post: scheduled 2027-01-04T18:00:00 America/New_York on ['facebook'] 
